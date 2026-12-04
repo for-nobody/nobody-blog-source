@@ -1,5 +1,5 @@
 /* ==============================================
-   nobody-lab — 类苹果液态玻璃设计系统 v2.0
+   nobody-lab — 液态玻璃设计系统 v2.0
    按钮规范 v1.0 — 所有模块必须遵从此规范
    全面支持深色/浅色双主题
    ============================================== */
@@ -38,7 +38,7 @@
     --text-secondary: #b0a0d0;
     --text-tertiary: #7c6ca0;
 
-    /* —— 类苹果液态玻璃核心变量 —— */
+    /* —— 液态玻璃核心变量 —— */
     --glass-grad: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.02) 100%);
     --glass-grad-hover: linear-gradient(135deg, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0.04) 100%);
 
@@ -51,7 +51,6 @@
     --nav-icon-bg: rgba(255,255,255,0.05);
     --nav-icon-hover-bg: rgba(255,255,255,0.1);
     --node-core-border: rgba(255,255,255,0.1);
-    --glow-bar-bg: rgba(255,255,255,0.08);
     --footer-border: rgba(255,255,255,0.04);
     --morph-active-bg: rgba(45,45,50,0.7);
     --orbit-border: rgba(255,255,255,0.05);
@@ -91,8 +90,8 @@
     --radius-round: 50%;
 
     /* —— 字体 —— */
-    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --font-mono: "SF Mono", "Cascadia Code", "Fira Code", monospace;
+    --font-sans: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-mono: "Cascadia Code", "Fira Code", ui-monospace, monospace;
 }
 
 /* ============================
@@ -132,7 +131,6 @@
     --nav-icon-bg: rgba(0,0,0,0.04);
     --nav-icon-hover-bg: rgba(0,0,0,0.08);
     --node-core-border: rgba(0,0,0,0.08);
-    --glow-bar-bg: rgba(0,0,0,0.06);
     --footer-border: rgba(0,0,0,0.06);
     --morph-active-bg: rgba(255,255,255,0.85);
     --orbit-border: rgba(0,0,0,0.06);
@@ -453,7 +451,7 @@ html {
 }
 
 /* ============================
-   C. 类苹果液态玻璃卡片 .glass-card
+   C. 液态玻璃卡片 .glass-card
    ============================ */
 .glass-card {
     background: var(--glass-grad);
@@ -926,21 +924,8 @@ html {
     50% { opacity: 1; transform: scale(1.3); }
 }
 
-.constellation-map { position: relative; width: 100%; height: 400px; }
-
-.skill-node {
-    position: absolute;
-    left: var(--node-x); top: var(--node-y);
-    transform: translate(-50%, -50%);
-    display: flex; flex-direction: column; align-items: center; gap: 8px;
-    transition: transform 0.5s var(--spring-bouncy);
-    cursor: default; z-index: 2;
-}
-
-.skill-node:hover { transform: translate(-50%, -50%) scale(1.2); z-index: 5; }
-
 .node-core {
-    width: 64px; height: 64px; border-radius: 50%;
+    border-radius: 50%;
     background: var(--glass-grad);
     backdrop-filter: blur(20px);
     border: 0.5px solid var(--node-core-border);
@@ -966,24 +951,6 @@ html {
     70% { box-shadow: 0 0 0 20px transparent; }
     100% { box-shadow: 0 0 0 0 transparent; }
 }
-
-.node-label { font-size: 0.8rem; color: var(--text-secondary); font-weight: 600; letter-spacing: 1px; }
-
-.node-glow-bar {
-    width: 50px; height: 3px;
-    background: var(--glow-bar-bg);
-    border-radius: 2px; overflow: hidden; position: relative;
-}
-
-.node-glow-bar::after {
-    content: '';
-    position: absolute; left: 0; top: 0;
-    width: var(--fill); height: 100%;
-    background: var(--gradient-brand-simple);
-    border-radius: 2px;
-}
-
-.constellation-lines { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
 
 /* ==========================================
    文章页面
@@ -1413,14 +1380,6 @@ html {
                 visibility 0s 0s;
 }
 
-/* 留白面板特殊处理 */
-.project-panel-liubai.active {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 400px;
-}
-
 /* 占位/空状态卡片 */
 .project-placeholder,
 .project-empty-state {
@@ -1501,85 +1460,6 @@ html {
 }
 
 .category-dot:last-child { animation-delay: 1s; }
-
-/* ==========================================
-    留白面板
-   ========================================== */
-.liubai-space {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 32px;
-    padding: 60px 40px;
-    position: relative;
-}
-
-.liubai-orb {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    background: var(--glass-grad);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    box-shadow: var(--liquid-shadow-lg);
-    animation: orbFloat 7s ease-in-out infinite;
-    position: relative;
-}
-
-.liubai-orb::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    border-radius: 50%;
-    background: var(--glass-highlight);
-    pointer-events: none;
-}
-
-.liubai-orb-small {
-    width: 60px;
-    height: 60px;
-    animation: orbFloat 6s ease-in-out infinite reverse;
-    opacity: 0.6;
-}
-
-@keyframes orbFloat {
-    0%, 100% { transform: translateY(0) translateX(0); }
-    25% { transform: translateY(-15px) translateX(8px); }
-    50% { transform: translateY(5px) translateX(-5px); }
-    75% { transform: translateY(-8px) translateX(-3px); }
-}
-
-.liubai-text {
-    text-align: center;
-    z-index: 1;
-}
-
-.liubai-symbol {
-    font-size: 4rem;
-    font-weight: 300;
-    color: var(--color-primary-light);
-    opacity: 0.35;
-    display: block;
-    margin-bottom: 10px;
-    font-family: var(--font-mono);
-    animation: symbolFade 4s ease-in-out infinite;
-}
-
-.liubai-motto {
-    font-size: 1.4rem;
-    font-weight: 400;
-    color: var(--text-primary);
-    letter-spacing: 4px;
-    margin-bottom: 8px;
-}
-
-.liubai-sub {
-    font-size: 1rem;
-    color: var(--text-secondary);
-    letter-spacing: 3px;
-    margin-top: 4px;
-}
 
 /* ==========================================
     右侧半隐藏分类标签栏
@@ -1720,7 +1600,6 @@ html {
     .articles-waterfall { grid-template-columns: repeat(2, 1fr); }
     .card-size-lg, .card-size-md { grid-column: span 2; }
     .card-offset-right, .card-offset-left { margin-top: 0; }
-    .constellation-map { height: 350px; }
 }
 
 @media (max-width: 768px) {
@@ -1741,10 +1620,6 @@ html {
     .articles-header { flex-direction: column; align-items: flex-start; }
     .articles-waterfall { grid-template-columns: 1fr; }
     .card-size-lg, .card-size-md, .card-size-sm { grid-column: span 1; }
-    .constellation-map { height: auto; display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
-    .skill-node { position: relative; left: auto; top: auto; transform: none; }
-    .skill-node:hover { transform: scale(1.1); }
-    .constellation-lines { display: none; }
     .stats-staggered { flex-direction: column; align-items: center; }
     .stat-offset { margin-top: 0; }
     .glass-nav-vertical { top: 12px; left: 12px; padding: 0; gap: 4px; border-radius: 0; }
@@ -1777,24 +1652,6 @@ html {
         font-size: 0.75rem;
         letter-spacing: 1px;
     }
-    .liubai-space {
-        padding: 40px 20px;
-        gap: 24px;
-    }
-    .liubai-orb {
-        width: 80px;
-        height: 80px;
-    }
-    .liubai-orb-small {
-        width: 44px;
-        height: 44px;
-    }
-    .liubai-symbol {
-        font-size: 2.8rem;
-    }
-    .liubai-motto {
-        font-size: 1.1rem;
-    }
 }
 
 /* ==========================================
@@ -1826,7 +1683,6 @@ html {
     font-family: var(--font-mono);
     font-size: 0.7rem;
     letter-spacing: 3px;
-    text-transform: uppercase;
     color: var(--text-tertiary);
     opacity: 0.5;
     transition: opacity 0.3s ease, color 0.3s ease;
@@ -1867,7 +1723,6 @@ html {
                 box-shadow 0.3s ease;
 }
 
-/* v3 (Acid) 激活时 thumb 滑到右侧并变绿 */
 .version-v3-active .toggle-thumb {
     transform: translateX(24px);
     background: #00ff88;

@@ -1,37 +1,29 @@
-<!-- ===== 项目主区域 ===== -->
+<% const sections = project_sections(site.data.projects); %>
 <main class="projects-main">
-    <!-- 默认标题区（始终可见） -->
     <div class="projects-header">
         <div class="projects-title-block">
             <h1 class="projects-big-title">
                 <span class="proj-title-pre">我的</span>
                 <span class="proj-title-main">项目</span>
             </h1>
-            <p class="projects-subtitle">从 C++ 底层到算法设计，从解决方案到留白思考</p>
+            <p class="projects-subtitle">从 C++ 底层到算法设计，从技术探索到解决方案</p>
         </div>
     </div>
 
-    <div class="project-tag-sidebar" id="projectTagSidebar" role="group" aria-label="项目分类">
-        <% for (const [index, category, label, icon] of [
-            [0, 'cpp', 'C++', 'fa-code'],
-            [1, 'algorithm', '算法', 'fa-brain'],
-            [2, 'solution', '解决方案', 'fa-lightbulb'],
-            [3, 'liubai', '留白', 'fa-feather']
-        ]) { %>
-            <button type="button" class="btn-glass project-tag-btn" data-category="<%= category %>"
-                data-index="<%= index %>" aria-controls="panel-<%= category %>" aria-pressed="false" disabled>
+    <div class="project-tag-sidebar" id="projectTagSidebar" role="group" aria-label="项目分类" hidden>
+        <% for (const { key, label, icon } of sections) { %>
+            <button type="button" class="btn-glass project-tag-btn" data-category="<%= key %>"
+                aria-controls="panel-<%= key %>" aria-pressed="false" disabled>
                 <span class="project-tag-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></span>
                 <span class="project-tag-text"><%= label %></span>
             </button>
         <% } %>
     </div>
 
-    <!-- 项目内容面板容器 -->
     <div class="projects-content-area" id="projectsContentArea">
-        <!-- 默认空状态 -->
-        <div class="project-default-panel active" id="panel-default">
+        <div class="project-default-panel" id="panel-default" hidden>
             <div class="project-placeholder glass-card">
-                <div class="placeholder-icon">
+                <div class="placeholder-icon" aria-hidden="true">
                     <i class="fas fa-hand-point-right"></i>
                 </div>
                 <h3>选择一个分类标签</h3>
@@ -39,66 +31,58 @@
             </div>
         </div>
 
-        <!-- C++ 面板 -->
-        <div class="project-category-panel" id="panel-cpp" aria-hidden="true">
-            <div class="project-category-header">
-                <span class="category-dot"></span>
-                <h2>C++</h2>
-                <span class="category-dot"></span>
-            </div>
-            <div class="project-empty-state glass-card">
-                <div class="placeholder-icon">
-                    <i class="fas fa-code"></i>
+        <% for (const { key, label, icon, projects } of sections) { %>
+            <section class="project-category-panel" id="panel-<%= key %>" aria-labelledby="category-<%= key %>">
+                <div class="project-category-header">
+                    <span class="category-dot" aria-hidden="true"></span>
+                    <h2 id="category-<%= key %>"><%= label %></h2>
+                    <span class="category-dot" aria-hidden="true"></span>
                 </div>
-                <h3>暂无项目</h3>
-                <p>C++ 相关项目即将上线，敬请期待。</p>
-            </div>
-        </div>
-
-        <!-- 算法面板 -->
-        <div class="project-category-panel" id="panel-algorithm" aria-hidden="true">
-            <div class="project-category-header">
-                <span class="category-dot"></span>
-                <h2>算法</h2>
-                <span class="category-dot"></span>
-            </div>
-            <div class="project-empty-state glass-card">
-                <div class="placeholder-icon">
-                    <i class="fas fa-brain"></i>
-                </div>
-                <h3>暂无项目</h3>
-                <p>算法相关项目即将上线，敬请期待。</p>
-            </div>
-        </div>
-
-        <!-- 解决方案面板 -->
-        <div class="project-category-panel" id="panel-solution" aria-hidden="true">
-            <div class="project-category-header">
-                <span class="category-dot"></span>
-                <h2>解决方案</h2>
-                <span class="category-dot"></span>
-            </div>
-            <div class="project-empty-state glass-card">
-                <div class="placeholder-icon">
-                    <i class="fas fa-lightbulb"></i>
-                </div>
-                <h3>暂无项目</h3>
-                <p>解决方案相关项目即将上线，敬请期待。</p>
-            </div>
-        </div>
-
-        <!-- 留白面板 -->
-        <div class="project-category-panel project-panel-liubai" id="panel-liubai" aria-hidden="true">
-            <div class="liubai-space">
-                <div class="liubai-orb"></div>
-                <div class="liubai-text">
-                    <span class="liubai-symbol">∅</span>
-                    <p class="liubai-motto">留白，是未言说的可能性。</p>
-                    <p class="liubai-sub">—— nobody，即无限。</p>
-                </div>
-                <div class="liubai-orb liubai-orb-small"></div>
-            </div>
-        </div>
+                <% if (!projects.length) { %>
+                    <div class="project-empty-state glass-card">
+                        <div class="placeholder-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></div>
+                        <h3>暂无项目</h3>
+                    </div>
+                <% } else { %>
+                    <div class="project-list">
+                        <% for (const project of projects) {
+                            const metadata = [
+                                ['平台', project.platform],
+                                ['许可证', project.license],
+                                ['版本', project.version],
+                                ['技术栈', project.technologies.join('、')]
+                            ].filter(([, value]) => value);
+                            const cardId = 'showcase-' + project.id;
+                        %>
+                            <article class="project-card glass-card" aria-labelledby="<%= cardId %>-title">
+                                <h3 id="<%= cardId %>-title"><%= project.name %></h3>
+                                <p class="project-description"><%= project.description %></p>
+                                <% if (metadata.length) { %>
+                                    <dl class="project-metadata">
+                                        <% for (const [term, value] of metadata) { %>
+                                            <div><dt><%= term %></dt><dd><%= value %></dd></div>
+                                        <% } %>
+                                    </dl>
+                                <% } %>
+                                <% if (project.website || project.repository) { %>
+                                    <div class="project-links">
+                                        <% if (project.website) { %>
+                                            <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>了解更多</a>
+                                        <% } %>
+                                        <% if (project.repository) { %>
+                                            <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                                        <% } %>
+                                    </div>
+                                    <% if (project.websitePlanned) { %>
+                                        <p class="project-status" id="<%= cardId %>-status">详情页建设中</p>
+                                    <% } %>
+                                <% } %>
+                            </article>
+                        <% } %>
+                    </div>
+                <% } %>
+            </section>
+        <% } %>
     </div>
 </main>
 

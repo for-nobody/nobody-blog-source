@@ -34,6 +34,10 @@ function inspectOutput(fixture) {
     const ids = [...document.querySelectorAll('[id]')].map(element => element.id);
     assert.equal(new Set(ids).size, ids.length, 'duplicate IDs in ' + route);
     const bootstrap = document.querySelector('script[data-acid-style]');
+    assert.deepEqual(Object.keys(bootstrap.dataset).sort(), ['acidScript', 'acidStyle', 'glassScript', 'glassStyle']);
+    assert.deepEqual([...document.querySelectorAll('.version-label')].map(label => label.textContent), ['glass', 'acid']);
+    assert.equal(document.querySelector('.version-label[aria-current="true"]').textContent, 'acid');
+    assert.equal(document.getElementById('versionToggle').getAttribute('aria-label'), '切换到 glass 界面');
     const links = [...document.querySelectorAll('a[href], link[href], script[src], img[src]')]
       .map(element => element.getAttribute('href') ?? element.getAttribute('src'))
       .concat(Object.values(bootstrap.dataset));
@@ -59,6 +63,15 @@ test('JS syntax and four version files', () => {
   }
 });
 
+test('current theme assets use independent names and contain no retired controls', () => {
+  const assets = path.join(project, 'themes/nobody-lab/source');
+  for (const name of ['site.js', 'site.css', 'script-v2.js', 'script-v3.js', 'style-v2.css', 'style-v3.css']) {
+    const contents = fs.readFileSync(path.join(assets, name), 'utf8');
+    assert.doesNotMatch(contents, /apple|苹果|blinkmacsystemfont|sf\s+(?:pro|mono)|cupertino|macos|acid v3/i, name);
+    assert.doesNotMatch(contents, /node-glow-bar|glow-bar-bg|--fill\b|liubai|orbFloat|fa-feather/i, name);
+  }
+});
+
 test('zero posts render the home, archive empty state, about and projects', t => {
   const fixture = buildFixture(0);
   t.after(fixture.close);
@@ -67,6 +80,102 @@ test('zero posts render the home, archive empty state, about and projects', t =>
   assert.equal(archive.querySelector('.archive-empty').textContent.trim(), '暂无文章。');
   assert.deepEqual(cardPaths(archive), []);
   assert.equal(archive.querySelector('#articlesTree'), null);
+
+  const about = page(fixture, '/about/');
+  const constellation = about.querySelector('.skills-constellation');
+  assert.equal(constellation.querySelector('h2').textContent.replace(/\s/g, ''), '◆技能◆');
+  assert.deepEqual([...constellation.querySelectorAll('.skill-node')].map(node => [
+    node.querySelector('.node-label').textContent,
+    node.querySelector('.node-core[aria-hidden="true"] i')?.className ?? node.querySelector('.node-core[aria-hidden="true"] b').textContent
+  ]), [
+    ['QT', 'Qt'], ['React', 'fab fa-react'], ['Node.js', 'fab fa-node-js'], ['Docker', 'fab fa-docker'],
+    ['数据库', 'fas fa-database'], ['NGINX', 'N'], ['Python', 'fab fa-python']
+  ]);
+  assert.equal(constellation.querySelectorAll('svg[aria-hidden="true"] polygon').length, 1);
+  assert.doesNotMatch(constellation.outerHTML, /glow-bar|--fill\b/);
+
+  const projects = page(fixture, '/projects/');
+  const categories = [...projects.querySelectorAll('.project-tag-btn')];
+  assert.deepEqual(categories.map(button => button.textContent.trim()), ['C++', '算法', '解决方案']);
+  const panels = [...projects.querySelectorAll('.project-category-panel')];
+  assert.deepEqual(panels.map(panel => panel.id), ['panel-cpp', 'panel-algorithm', 'panel-solution']);
+  assert.deepEqual(categories.map(button => button.getAttribute('aria-controls')), panels.map(panel => panel.id));
+  assert.ok(panels.every(panel => !panel.hidden && !panel.hasAttribute('aria-hidden') && !panel.hasAttribute('inert')));
+  assert.ok(projects.getElementById('panel-default').hidden);
+  assert.ok(projects.getElementById('projectTagSidebar').hidden);
+  assert.doesNotMatch(projects.querySelector('main').outerHTML, /liubai|留白/);
+});
+
+test('project data renders one InputFlow card with the planned and repository links under a base path', t => {
+  const fixture = buildFixture(0, '/preview/blog');
+  t.after(fixture.close);
+  const projects = page(fixture, '/projects/');
+  for (const id of ['panel-cpp', 'panel-algorithm']) {
+    const panel = projects.getElementById(id);
+    assert.equal(panel.querySelector('h3').textContent, '暂无项目');
+    assert.equal(panel.querySelector('.project-card'), null);
+  }
+  const cards = projects.querySelectorAll('#panel-solution .project-card');
+  assert.equal(cards.length, 1);
+  assert.equal(projects.querySelectorAll('.project-card').length, 1);
+  const [card] = cards;
+  assert.equal(card.querySelector('h3').textContent, 'InputFlow');
+  assert.equal(card.getAttribute('aria-labelledby'), 'showcase-input-flow-title');
+  assert.equal(card.querySelector('.project-description').textContent,
+    '一款面向 Windows 的开源输入重映射工具，支持键盘、鼠标及实验性触控板输入扩展，为用户提供个性化的输入交互方式。');
+  assert.deepEqual([...card.querySelectorAll('dl div')].map(entry => [
+    entry.querySelector('dt').textContent, entry.querySelector('dd').textContent
+  ]), [['平台', 'Windows'], ['许可证', 'MIT'], ['版本', 'v1.0.0'], ['技术栈', 'Rust、Win32 API、WinUI 3']]);
+  assert.deepEqual([...card.querySelectorAll('a')].map(link => [link.textContent, link.getAttribute('href')]), [
+    ['了解更多', 'https://solutions.for-nobody.com/input-flow'], ['GitHub 仓库', 'https://github.com/for-nobody/input-flow']
+  ]);
+  for (const link of card.querySelectorAll('a')) {
+    assert.equal(link.target, '_blank');
+    assert.ok(link.relList.contains('noopener') && link.relList.contains('noreferrer'));
+  }
+  const notice = projects.getElementById(card.querySelector('.project-primary-link').getAttribute('aria-describedby'));
+  assert.equal(notice.textContent, '详情页建设中');
+  assert.equal(fs.existsSync(path.join(fixture.publicDir, '_data')), false);
+  assert.equal(fs.existsSync(path.join(fixture.publicDir, 'projects.yml')), false);
+});
+
+test('empty and missing project data keep all three empty states', t => {
+  for (const projects of [[], null]) {
+    const fixture = buildFixture(0, '', { projects });
+    t.after(fixture.close);
+    const document = page(fixture, '/projects/');
+    assert.deepEqual([...document.querySelectorAll('.project-empty-state h3')].map(title => title.textContent),
+      ['暂无项目', '暂无项目', '暂无项目']);
+    assert.equal(document.querySelectorAll('.project-card').length, 0);
+  }
+});
+
+test('project data rejects invalid entries and links, and escapes valid text', t => {
+  const title = '工具 <example> & "引号"';
+  const base = { id: 'utility', category: 'cpp', name: title, description: '<b>普通文字</b>' };
+  const unsafeRepository = 'https://example-user:example-password@example.org/project';
+  const fixture = buildFixture(0, '', { projects: [
+    { ...base, website: 'mailto:fixture@example.org', repository: unsafeRepository },
+    { ...base, id: 'invalid category', category: 'missing', name: '', description: 10 },
+    { ...base, category: 'algorithm' },
+    { ...base, id: 'live', category: 'solution', website: 'http://example.org/project', website_status: 'live' }
+  ] });
+  t.after(fixture.close);
+  assert.match(fixture.build, /entry 1: website must be an absolute HTTP\(S\) URL/);
+  assert.match(fixture.build, /entry 1: repository must be an absolute HTTP\(S\) URL/);
+  assert.doesNotMatch(fixture.build, /example-password/);
+  assert.match(fixture.build, /entry 2: skipped project with invalid id .*category .*name, description/);
+  assert.match(fixture.build, /entry 3: skipped project with invalid id/);
+  const document = page(fixture, '/projects/');
+  const card = document.querySelector('#panel-cpp .project-card');
+  assert.equal(card.querySelector('h3').textContent, title);
+  assert.equal(card.querySelector('.project-description').textContent, base.description);
+  assert.equal(card.querySelector('dl, a, example, p b'), null);
+  assert.equal(document.querySelector('#panel-algorithm h3').textContent, '暂无项目');
+  const live = document.querySelector('#panel-solution .project-card');
+  assert.equal(live.querySelector('a').getAttribute('href'), 'http://example.org/project');
+  assert.equal(live.querySelector('.project-status'), null);
+  assert.equal(document.querySelectorAll('.project-card').length, 2);
 });
 
 test('one fixture post is visible and linked under all and other', t => {

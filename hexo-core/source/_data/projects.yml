@@ -1,0 +1,14 @@
+- id: input-flow
+  name: InputFlow
+  category: solution
+  description: 一款面向 Windows 的开源输入重映射工具，支持键盘、鼠标及实验性触控板输入扩展，为用户提供个性化的输入交互方式。
+  platform: Windows
+  license: MIT
+  version: '1.0.0'
+  technologies:
+    - Rust
+    - Win32 API
+    - WinUI 3
+  website: https://solutions.for-nobody.com/input-flow
+  repository: https://github.com/for-nobody/input-flow
+  website_status: planned

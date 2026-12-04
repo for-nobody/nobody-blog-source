@@ -20,8 +20,8 @@
 
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><text x='50%25' y='55%25' text-anchor='middle' dy='.1em' font-size='18' fill='white' font-family='sans-serif' font-weight='bold'>n</text></svg>" />
     <script src="<%= url_for('site.js') %>"
-        data-apple-style="<%= url_for('style-v2.css') %>" data-acid-style="<%= url_for('style-v3.css') %>"
-        data-apple-script="<%= url_for('script-v2.js') %>" data-acid-script="<%= url_for('script-v3.js') %>"></script>
+        data-glass-style="<%= url_for('style-v2.css') %>" data-acid-style="<%= url_for('style-v3.css') %>"
+        data-glass-script="<%= url_for('script-v2.js') %>" data-acid-script="<%= url_for('script-v3.js') %>"></script>
     <noscript><link rel="stylesheet" href="<%= url_for('style-v3.css') %>"></noscript>
     <link rel="stylesheet" href="<%= url_for('site.css') %>">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -76,11 +76,11 @@
     <footer class="footer-minimal">
         <!-- ===== UI 版本切换开关 ===== -->
         <div class="version-switch-container version-v3-active" id="versionSwitchContainer">
-            <span class="version-label v2-label">Apple v2</span>
-            <button type="button" class="version-toggle" id="versionToggle" aria-label="Acid v3 界面" aria-pressed="true" disabled>
+            <span class="version-label v2-label" aria-current="false">glass</span>
+            <button type="button" class="version-toggle" id="versionToggle" aria-label="切换到 glass 界面" disabled>
                 <span class="toggle-thumb"></span>
             </button>
-            <span class="version-label v3-label">Acid v3</span>
+            <span class="version-label v3-label" aria-current="true">acid</span>
         </div>
 
         <div class="footer-symbol">

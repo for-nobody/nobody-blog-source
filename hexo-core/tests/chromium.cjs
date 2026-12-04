@@ -106,7 +106,7 @@ async function openChromium() {
       pending.get(message.id)?.(message);
     });
 
-    function send(method, params = {}) {
+    function send(method, params = {}, sessionId) {
       return new Promise((resolve, reject) => {
         const current = ++id;
         const timer = setTimeout(() => {
@@ -119,30 +119,41 @@ async function openChromium() {
           if (reply.error) reject(new Error(method + ': ' + reply.error.message));
           else resolve(reply.result);
         });
-        socket.send(JSON.stringify({ id: current, method, params }));
+        socket.send(JSON.stringify({ id: current, method, params, sessionId }));
       });
     }
 
-    async function evaluate(fn, ...args) {
-      const query = '(' + fn.toString() + ')(...' + JSON.stringify(args) + ')';
-      const result = await send('Runtime.evaluate', { expression: query, returnByValue: true, awaitPromise: true });
-      if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
-      return result.result.value;
+    function pageCommands(sessionId) {
+      const sendToPage = (method, params) => send(method, params, sessionId);
+      async function evaluate(fn, ...args) {
+        const query = '(' + fn.toString() + ')(...' + JSON.stringify(args) + ')';
+        const result = await sendToPage('Runtime.evaluate', { expression: query, returnByValue: true, awaitPromise: true });
+        if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
+        return result.result.value;
+      }
+
+      async function waitFor(fn, args, label) {
+        return until(async () => {
+          try {
+            return await evaluate(fn, ...args);
+          } catch (error) {
+            if (!/execution context|navigat/i.test(error.message)) throw error;
+            return false;
+          }
+        }, label);
+      }
+
+      return { send: sendToPage, evaluate, waitFor };
     }
 
-    async function waitFor(fn, args, label) {
-      return until(async () => {
-        try {
-          return await evaluate(fn, ...args);
-        } catch (error) {
-          if (!/execution context|navigat/i.test(error.message)) throw error;
-          return false;
-        }
-      }, label);
+    async function openTab() {
+      const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
+      const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
+      return { ...pageCommands(sessionId), close: () => send('Target.closeTarget', { targetId }) };
     }
 
     for (const domain of ['Page', 'Runtime', 'Network']) await send(domain + '.enable');
-    return { send, evaluate, waitFor, close, version, exceptions, responses, networkErrors, consoleErrors };
+    return { ...pageCommands(), openTab, close, version, exceptions, responses, networkErrors, consoleErrors };
   } catch (error) {
     await close();
     throw error;

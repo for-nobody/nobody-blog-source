@@ -36,10 +36,10 @@
     }
 
     const version = getVersion();
-    const apple = version === 'v2';
+    const glass = version === 'v2';
     const variantStyle = document.createElement('link');
     variantStyle.rel = 'stylesheet';
-    variantStyle.href = apple ? bootstrap.dataset.appleStyle : bootstrap.dataset.acidStyle;
+    variantStyle.href = glass ? bootstrap.dataset.glassStyle : bootstrap.dataset.acidStyle;
     variantStyle.id = 'variant-style';
     bootstrap.after(variantStyle);
     root.dataset.uiVersion = version;
@@ -76,8 +76,11 @@
         });
 
         const versionToggle = document.getElementById('versionToggle');
-        document.getElementById('versionSwitchContainer').classList.toggle('version-v3-active', !apple);
-        versionToggle.setAttribute('aria-pressed', String(!apple));
+        const versionSwitch = document.getElementById('versionSwitchContainer');
+        versionSwitch.classList.toggle('version-v3-active', !glass);
+        versionSwitch.querySelector('.v2-label').setAttribute('aria-current', String(glass));
+        versionSwitch.querySelector('.v3-label').setAttribute('aria-current', String(!glass));
+        versionToggle.setAttribute('aria-label', glass ? '切换到 acid 界面' : '切换到 glass 界面');
         function disableVersionSwitch() {
             versionToggle.disabled = true;
             versionToggle.title = '浏览器存储不可用';
@@ -85,7 +88,7 @@
         if (storage) versionToggle.disabled = false;
         else disableVersionSwitch();
         versionToggle.addEventListener('click', () => {
-            if (save(versionKey, apple ? 'v3' : 'v2')) location.reload();
+            if (save(versionKey, glass ? 'v3' : 'v2')) location.reload();
             else disableVersionSwitch();
         });
 
@@ -190,8 +193,11 @@
         function show(button) {
             const selectedPanel = button?.getAttribute('aria-controls') ?? 'panel-default';
             for (const panel of panels) {
-                panel.classList.toggle('active', panel.id === selectedPanel);
-                panel.setAttribute('aria-hidden', String(panel.id !== selectedPanel));
+                const selected = panel.id === selectedPanel;
+                if (!selected && panel.contains(document.activeElement)) (button ?? current)?.focus();
+                panel.classList.toggle('active', selected);
+                panel.inert = !selected;
+                panel.setAttribute('aria-hidden', String(!selected));
             }
             for (const tag of buttons) {
                 tag.classList.toggle('tag-active', tag === button);
@@ -224,6 +230,10 @@
                 }, 250);
             });
         }
+
+        show(null);
+        document.getElementById('panel-default').hidden = false;
+        document.getElementById('projectTagSidebar').hidden = false;
     }
 
     function initializeDecorations() {
@@ -277,7 +287,7 @@
         updateProgress();
 
         const variantScript = document.createElement('script');
-        variantScript.src = apple ? bootstrap.dataset.appleScript : bootstrap.dataset.acidScript;
+        variantScript.src = glass ? bootstrap.dataset.glassScript : bootstrap.dataset.acidScript;
         variantScript.id = 'variant-script';
         document.body.append(variantScript);
     });

@@ -172,7 +172,7 @@ class MagneticPlanet {
     // ==========================================
     const planets = [];
     const targetElements = document.querySelectorAll(
-        ".btn-glass:not(.tree-tag-btn, .project-tag-btn), .nav-btn-glass, .glass-card:not(.tree-droplet, .post-content)"
+        ".btn-glass:not(.tree-tag-btn, .project-tag-btn), .nav-btn-glass, .glass-card:not(.tree-droplet, .post-content, .project-card)"
     );
 
     targetElements.forEach((el) => {

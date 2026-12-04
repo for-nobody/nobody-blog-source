@@ -26,7 +26,7 @@ npm run server
 
 ### 界面
 
-页脚可在 Apple v2 与 Acid v3 间切换，首次访问默认使用 Acid v3。主导航中的主题按钮单独控制明暗模式，首次访问跟随系统。浏览器在 `nobody-lab-version` 和 `nobody-lab-theme` 中分别保存两项设置。主题位于 `hexo-core/themes/nobody-lab/`，其 `layout/` 和 `source/` 分别存放模板与资源。`_design_backup/` 保存迁移前的静态原型，供视觉与交互参考。
+页脚可在 glass 与 acid 间切换，首次访问默认使用 acid。浏览器在 `nobody-lab-version` 中保存界面偏好，既有值 `v2` 对应 glass，`v3` 对应 acid。主导航的主题按钮或 `T` 键可独立切换明暗模式，首次访问跟随系统，手动选择保存在 `nobody-lab-theme`。主题位于 `hexo-core/themes/nobody-lab/`，其中 `layout/` 存放模板，`source/` 存放前端资源。`_design_backup/` 保存迁移前的静态原型，供视觉与交互参考。
 
 ### 写文章
 
@@ -45,13 +45,21 @@ tags: [Hexo]
 
 文章归档、分类页和标签页按站点日历日期降序排列，同一天按源文件名升序排列，再按所属路由分页。树状面板和筛选均作用于当前页。分类名称或 slug 匹配 `技术 / tech`、`生活 / life`、`思考 / thought` 或 `教程 / tutorial` 时归入对应组，英文大小写不敏感。一篇文章可同时进入多组。其余分类与未分类文章可通过「其他 / 未分类」及「全部」找到。标签仍可从文章详情进入独立归档。
 
+### 展示项目
+
+项目页包含 C++（`cpp`）、算法（`algorithm`）和解决方案（`solution`）。InputFlow 展示在解决方案下，C++ 和算法暂时为空。
+
+在 [projects.yml](hexo-core/source/_data/projects.yml) 的列表中添加项目。填写唯一且稳定的小写 `id`、`name`、`category` 和 `description`，再按需添加 `platform`、`license`、`version`、`technologies`、`website` 和 `repository`。版本号可填写 `'1.0.0'`，卡片显示 `v1.0.0`。链接使用完整的 HTTP(S) 地址。详情页建设期间使用 `website_status: planned`，确认可用后改为 `live`。运行 `npm run build` 更新静态页面。
+
 ### 验证
 
 在 `hexo-core/` 运行 `npm test`，检查干净生成结果、路由、链接及 0、1、13 篇文章的边界。用 `npm run test:browser` 在已安装的 Chrome 或 Edge 中运行浏览器用例。若浏览器安装在自定义路径，将 `CHROME_BIN` 设为可执行文件路径。两套测试均使用隔离的临时站点及锁文件中的依赖，浏览器用例通过回环地址访问测试站点。
 
 ## 部署状态
 
-`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。生产地址、自定义域名、GitHub Pages 发布方式和上线 SEO 均待部署阶段确认。开发任务和验收记录见 [tasks/README.md](tasks/README.md)。
+`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io`，现有部署配置指向 `main`。Task 06 负责生产 URL、SEO、Sitemap、Robots 和自定义 404，Task 07 负责发布并验收域名、HTTPS 和 Pages 配置。开发记录见 [tasks/README.md](tasks/README.md)。
+
+InputFlow 的独立详情页正在建设，正式目标为 `https://solutions.for-nobody.com/input-flow`。博客卡片提供 GitHub 仓库入口，首次正式发布前将核验详情页状态。
 
 ## 许可
 

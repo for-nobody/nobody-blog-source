@@ -34,7 +34,7 @@ async function measureVortex({ send, evaluate }) {
         const comparison = concealed[index];
         let changed = 0;
         for (let i = 0; i < region.length; i += 4) {
-          // Two RGB levels tolerate rasterization noise while detecting Acid v3's subtle gradient.
+          // Two RGB levels tolerate rasterization noise while detecting the acid gradient.
           if (Math.abs(region[i] - comparison[i]) >= 2 ||
               Math.abs(region[i + 1] - comparison[i + 1]) >= 2 ||
               Math.abs(region[i + 2] - comparison[i + 2]) >= 2) changed++;

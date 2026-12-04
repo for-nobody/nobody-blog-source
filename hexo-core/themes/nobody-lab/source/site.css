@@ -12,6 +12,59 @@ body { isolation: isolate; }
 
 .text-card h2 { font-size: 1.2rem; margin-block-end: 0.5rem; }
 
+.constellation-map {
+    --skill-icon-size: 64px;
+    position: relative;
+    height: 400px;
+}
+
+.skill-node {
+    position: absolute;
+    left: var(--node-x);
+    top: var(--node-y);
+    /* Anchor the icon center to the SVG point, regardless of the label height. */
+    transform: translate(-50%, calc(var(--skill-icon-size) * -0.5));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+}
+
+.skill-node:hover { z-index: 3; }
+.skill-node .node-core { width: var(--skill-icon-size); height: var(--skill-icon-size); }
+.node-label { font-size: 0.8rem; color: var(--text-secondary); font-weight: 600; letter-spacing: 1px; }
+
+.constellation-lines {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.constellation-lines polygon {
+    fill: none;
+    stroke: rgba(137, 118, 213, 0.36);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 8;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+}
+
+@media (max-width: 600px) {
+    .constellation-map {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        height: auto;
+    }
+
+    .skill-node { position: relative; inset: auto; transform: none; }
+    .constellation-lines { display: none; }
+}
+
 .archive-filters, .archive-pagination, .post-taxonomies {
     display: flex;
     align-items: center;
@@ -127,6 +180,60 @@ body { isolation: isolate; }
 .project-tag-btn:focus-visible { outline-offset: -3px; transform: translateX(0) !important; }
 .project-tag-btn:focus-visible .project-tag-text { transform: none !important; opacity: 1 !important; }
 .project-tag-btn { min-height: 44px; }
+
+/* Without JavaScript the category sections stay in the document flow. */
+.project-category-panel:not([aria-hidden]) {
+    position: relative;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    margin-block-end: 3rem;
+}
+
+.project-list {
+    display: grid;
+    gap: 1rem;
+    max-width: 44rem;
+    margin-inline: auto;
+}
+
+.project-card.glass-card {
+    min-width: 0;
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-radius: var(--radius-card);
+    overflow-wrap: anywhere;
+    animation: none;
+}
+
+.project-card h3 { font-size: 1.5rem; }
+.project-description { margin-block-start: 0.4rem; }
+
+.project-metadata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+    margin-block-start: 1rem;
+}
+
+.project-metadata dt, .project-status { color: var(--text-secondary); font-size: 0.85rem; }
+.project-metadata dd { font-weight: 500; }
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin-block-start: 0.65rem;
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.project-primary-link { font-weight: 700; }
 
 @media (min-width: 1025px) {
     main:is(.about-main, .articles-main, .projects-main) {

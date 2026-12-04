@@ -63,11 +63,11 @@ Windows PowerShell 等环境使用对应的移动命令即可。归档后建议�
 
 ## 4. 当前阶段边界
 
-**Stage 1 — 修复与验收（已归档）：** 已完成 Hexo EJS 模板迁移、动态文章展示与分类、Apple v2 / Acid v3 双 UI、公共交互和响应式验收。[任务与验收记录](./completed_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md)
+**Stage 1 — 修复与验收（已归档）** 已完成 Hexo EJS 模板迁移、动态文章展示与分类、双 UI、公共交互和响应式验收。现行界面名称为 glass 和 acid，界面与明暗偏好独立保存。 [任务与验收记录](./completed_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md)
 
-**Stage 2 — 内容建设（后续任务）：** 真实个人介绍、项目内容、文章创作、编辑体验优化等。不得在 Stage 1 擅自虚构这些内容。
+**Stage 2 — 内容建设（本轮收尾完成）** 已导入六篇 Qt 教程，完成 glass/acid 品牌、技能星图和三类项目的收尾。InputFlow 由 `hexo-core/source/_data/projects.yml` 生成并展示在解决方案下。独立 UI 重设计和彩蛋系统由维护者另行安排。 [Task 04 验收记录](./completed_tasks/04_BRANDING_AND_UI_FINALIZATION.md) · [Task 05 验收记录](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md)
 
-**Stage 3 — 部署上线（后续任务）：** GitHub Pages、生产 URL、自定义域名、SEO 上线核查、自动部署等。Stage 1 不应实际发布网站。
+**Stage 3 — 部署上线（后续任务）** Task 06 配置 `https://lab.for-nobody.com`、上线 SEO、Sitemap、Robots 和自定义 404。Task 07 核验 `for-nobody/for-nobody.github.io` 的发布流程、DNS、HTTPS、实际站点及 InputFlow 独立详情页状态。 [发布交接](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md#5-readme-与下一阶段交接)
 
 ## 5. 执行与证据原则
 

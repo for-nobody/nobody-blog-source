@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const { execFileSync } = require('node:child_process');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -94,7 +94,7 @@ function writeManyPosts(posts, media) {
   ));
 }
 
-function buildFixture(count, prefix = '') {
+function buildFixture(count, prefix = '', { projects } = {}) {
   assert.ok([0, 1, 13].includes(count), 'unsupported fixture count');
   const directory = createTemporaryDirectory();
   try {
@@ -106,6 +106,11 @@ function buildFixture(count, prefix = '') {
     fs.mkdirSync(posts);
     if (count === 1) writeSinglePost(posts);
     if (count === 13) writeManyPosts(posts, path.join(fixtureSource, fixtureMedia));
+    if (projects !== undefined) {
+      const data = path.join(fixtureSource, '_data');
+      fs.mkdirSync(data, { recursive: true });
+      fs.writeFileSync(path.join(data, 'projects.yml'), JSON.stringify(projects));
+    }
 
     for (const name of ['themes', 'scaffolds']) {
       fs.cpSync(path.join(project, name), path.join(directory, name), { recursive: true });
@@ -119,7 +124,10 @@ function buildFixture(count, prefix = '') {
       process.platform === 'win32' ? 'junction' : 'dir');
 
     const cli = path.join(project, 'node_modules', 'hexo', 'bin', 'hexo');
-    const build = execFileSync(process.execPath, [cli, 'generate'], { cwd: directory, encoding: 'utf8' });
+    const result = spawnSync(process.execPath, [cli, 'generate'], { cwd: directory, encoding: 'utf8' });
+    if (result.error) throw result.error;
+    const build = result.stdout + result.stderr;
+    assert.equal(result.status, 0, build);
     assert.ok(!/^ERROR\b/m.test(build), build);
     return {
       publicDir: path.join(directory, 'public'),
