@@ -3,6 +3,7 @@ const { execFileSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const { test } = require('node:test');
+const { Script } = require('node:vm');
 const { JSDOM } = require('jsdom');
 const {
   buildFixture, page, testTitle, lastPost, singlePost, singlePostPath, expectedGroups, expectedArchiveOrder, project
@@ -27,20 +28,27 @@ function inspectOutput(fixture) {
     const url = new URL(fixture.prefix + '/' + route.replace(/index\.html$/, ''), 'http://127.0.0.1');
     const html = fs.readFileSync(path.join(fixture.publicDir, route), 'utf8');
     const { document } = new JSDOM(html, { url }).window;
-    assert.equal(document.querySelectorAll('main').length, 1, route);
-    assert.equal(document.querySelectorAll('h1').length, 1, route);
-    assert.equal(document.querySelectorAll('.glass-nav-vertical [aria-current]').length, 1, route);
-    assert.equal(document.querySelectorAll('a[href="#"]').length, 0, route);
-    const ids = [...document.querySelectorAll('[id]')].map(element => element.id);
-    assert.equal(new Set(ids).size, ids.length, 'duplicate IDs in ' + route);
-    const bootstrap = document.querySelector('script[data-acid-style]');
-    assert.deepEqual(Object.keys(bootstrap.dataset).sort(), ['acidScript', 'acidStyle', 'glassScript', 'glassStyle']);
-    assert.deepEqual([...document.querySelectorAll('.version-label')].map(label => label.textContent), ['glass', 'acid']);
-    assert.equal(document.querySelector('.version-label[aria-current="true"]').textContent, 'acid');
-    assert.equal(document.getElementById('versionToggle').getAttribute('aria-label'), '切换到 glass 界面');
-    const links = [...document.querySelectorAll('a[href], link[href], script[src], img[src]')]
-      .map(element => element.getAttribute('href') ?? element.getAttribute('src'))
-      .concat(Object.values(bootstrap.dataset));
+    const alternate = document.getElementById('glass-template').content;
+    const active = document.getElementById('theme-root');
+    assert.equal(active.dataset.activeTheme, 'rupture');
+    assert.notEqual(active.firstElementChild.tagName, alternate.firstElementChild.tagName);
+    for (const view of [active, alternate]) {
+      assert.equal(view.querySelectorAll('main').length, 1, route);
+      assert.equal(view.querySelectorAll('h1').length, 1, route);
+      assert.equal(view.querySelectorAll('[aria-label="主导航"] [aria-current]').length, 1, route);
+      assert.equal(view.querySelectorAll('a[href="#"]').length, 0, route);
+      const ids = [...view.querySelectorAll('[id]')].map(element => element.id);
+      assert.equal(new Set(ids).size, ids.length, 'duplicate IDs in ' + route);
+    }
+    assert.deepEqual(cardPathsFor(active), cardPathsFor(alternate), route);
+    assert.equal(alternate.querySelectorAll('[data-prose]').length, 0);
+    assert.equal(active.querySelectorAll('[data-prose]').length, active.querySelectorAll('[data-prose-slot]').length);
+    const bootstrap = document.querySelector('script[data-glass][data-rupture]');
+    assert.doesNotThrow(() => new Script(bootstrap.textContent));
+    const findLinks = view => [...view.querySelectorAll('a[href], link[href], script[src], img[src]')]
+      .map(element => element.getAttribute('href') ?? element.getAttribute('src'));
+    const links = findLinks(document).concat(findLinks(alternate),
+      Object.values(bootstrap.dataset).flatMap(base => [base + 'theme.css', base + 'theme.js']));
     for (const value of links) {
       const link = new URL(value, url);
       if (link.origin !== url.origin) continue;
@@ -54,21 +62,26 @@ function inspectOutput(fixture) {
   return routes;
 }
 
-test('JS syntax and four version files', () => {
-  for (const name of ['site.js', 'script-v2.js', 'script-v3.js']) {
+function cardPathsFor(view) {
+  return [...view.querySelectorAll('[data-archive-item] h2 a')].map(link => link.getAttribute('href'));
+}
+
+test('JS syntax and independent theme assets', () => {
+  for (const name of ['core/site.js', 'glass/theme.js', 'glass/motion.js', 'rupture/theme.js']) {
     execFileSync(process.execPath, ['--check', path.join(project, 'themes/nobody-lab/source', name)]);
   }
-  for (const name of ['style-v2.css', 'style-v3.css']) {
+  for (const name of ['core/base.css', 'glass/theme.css', 'rupture/theme.css']) {
     assert.ok(fs.statSync(path.join(project, 'themes/nobody-lab/source', name)).size);
   }
 });
 
 test('current theme assets use independent names and contain no retired controls', () => {
   const assets = path.join(project, 'themes/nobody-lab/source');
-  for (const name of ['site.js', 'site.css', 'script-v2.js', 'script-v3.js', 'style-v2.css', 'style-v3.css']) {
+  for (const name of fs.readdirSync(assets, { recursive: true }).filter(name => /\.(?:js|css)$/.test(name))) {
     const contents = fs.readFileSync(path.join(assets, name), 'utf8');
     assert.doesNotMatch(contents, /apple|苹果|blinkmacsystemfont|sf\s+(?:pro|mono)|cupertino|macos|acid v3/i, name);
     assert.doesNotMatch(contents, /node-glow-bar|glow-bar-bg|--fill\b|liubai|orbFloat|fa-feather/i, name);
+    assert.doesNotMatch(contents, /prefers-color-scheme|themeToggle|versionToggle|data-theme=/, name);
   }
 });
 

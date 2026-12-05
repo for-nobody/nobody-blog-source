@@ -141,10 +141,19 @@ function buildFixture(count, prefix = '', { projects } = {}) {
   }
 }
 
-function page(fixture, route) {
+function page(fixture, route, theme = 'glass') {
   const target = path.join(fixture.publicDir, route, 'index.html');
   const url = new URL(fixture.prefix + route, 'http://127.0.0.1');
-  return new JSDOM(fs.readFileSync(target, 'utf8'), { url }).window.document;
+  const { document } = new JSDOM(fs.readFileSync(target, 'utf8'), { url }).window;
+  if (theme === 'glass') {
+    const root = document.getElementById('theme-root');
+    const alternate = document.getElementById('glass-template').content.cloneNode(true);
+    const prose = root.querySelector('[data-prose]');
+    if (prose) alternate.querySelector('[data-prose-slot]').append(prose);
+    root.replaceChildren(alternate);
+    root.dataset.activeTheme = theme;
+  }
+  return document;
 }
 
 module.exports = {

@@ -1,0 +1,89 @@
+<main class="projects-main">
+    <div class="projects-header">
+        <div class="projects-title-block">
+            <h1 class="projects-big-title">
+                <span class="proj-title-pre">我的</span>
+                <span class="proj-title-main">项目</span>
+            </h1>
+            <p class="projects-subtitle">从 C++ 底层到算法设计，从技术探索到解决方案</p>
+        </div>
+    </div>
+
+    <div class="project-tag-sidebar" id="projectTagSidebar" data-project-controls role="group" aria-label="项目分类" hidden>
+        <% for (const { key, label, icon } of sections) { %>
+            <button type="button" class="btn-glass project-tag-btn" data-project-toggle data-category="<%= key %>"
+                aria-controls="panel-<%= key %>" aria-pressed="false" disabled>
+                <span class="project-tag-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></span>
+                <span class="project-tag-text"><%= label %></span>
+            </button>
+        <% } %>
+    </div>
+
+    <div class="projects-content-area" id="projectsContentArea">
+        <div class="project-default-panel" id="panel-default" data-project-panel data-project-default hidden>
+            <div class="project-placeholder glass-card">
+                <div class="placeholder-icon" aria-hidden="true">
+                    <i class="fas fa-hand-point-right"></i>
+                </div>
+                <h3>选择一个分类标签</h3>
+                <p>选择分类，查看对应项目。</p>
+            </div>
+        </div>
+
+        <% for (const { key, label, icon, projects } of sections) { %>
+            <section class="project-category-panel" data-project-panel id="panel-<%= key %>" aria-labelledby="category-<%= key %>">
+                <div class="project-category-header">
+                    <span class="category-dot" aria-hidden="true"></span>
+                    <h2 id="category-<%= key %>"><%= label %></h2>
+                    <span class="category-dot" aria-hidden="true"></span>
+                </div>
+                <% if (!projects.length) { %>
+                    <div class="project-empty-state glass-card">
+                        <div class="placeholder-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></div>
+                        <h3>暂无项目</h3>
+                    </div>
+                <% } else { %>
+                    <div class="project-list">
+                        <% for (const project of projects) {
+                            const metadata = [
+                                ['平台', project.platform],
+                                ['许可证', project.license],
+                                ['版本', project.version],
+                                ['技术栈', project.technologies.join('、')]
+                            ].filter(([, value]) => value);
+                            const cardId = 'showcase-' + project.id;
+                        %>
+                            <article class="project-card glass-card" aria-labelledby="<%= cardId %>-title">
+                                <h3 id="<%= cardId %>-title"><%= project.name %></h3>
+                                <p class="project-description"><%= project.description %></p>
+                                <% if (metadata.length) { %>
+                                    <dl class="project-metadata">
+                                        <% for (const [term, value] of metadata) { %>
+                                            <div><dt><%= term %></dt><dd><%= value %></dd></div>
+                                        <% } %>
+                                    </dl>
+                                <% } %>
+                                <% if (project.website || project.repository) { %>
+                                    <div class="project-links">
+                                        <% if (project.website) { %>
+                                            <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>了解更多</a>
+                                        <% } %>
+                                        <% if (project.repository) { %>
+                                            <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                                        <% } %>
+                                    </div>
+                                    <% if (project.websitePlanned) { %>
+                                        <p class="project-status" id="<%= cardId %>-status">详情页建设中</p>
+                                    <% } %>
+                                <% } %>
+                            </article>
+                        <% } %>
+                    </div>
+                <% } %>
+            </section>
+        <% } %>
+    </div>
+</main>
+
+<!-- ===== 圆形揭示遮罩层 ===== -->
+<div class="circle-reveal-overlay" id="circleRevealOverlay" aria-hidden="true"></div>

@@ -1,0 +1,18 @@
+<div class="rupture-shell">
+    <header class="rupture-header">
+        <a class="rupture-brand" href="<%= navigation[0].url %>"><%= config.title %></a>
+    </header>
+    <div class="rupture-chassis">
+        <nav class="rupture-navigation" aria-label="主导航">
+            <% for (const item of navigation) { %>
+                <a href="<%= item.url %>"<% if (item.current) { %> aria-current="<%= item.current %>"<% } %>><%= item.label %></a>
+            <% } %>
+        </nav>
+        <%- content %>
+    </div>
+    <div data-reading-progress aria-hidden="true"></div>
+    <footer class="rupture-footer">
+        <span>&copy; 2026 <%= config.title %></span>
+        <% if (config.social?.github) { %><a href="<%= config.social.github %>">GitHub</a><% } %>
+    </footer>
+</div>

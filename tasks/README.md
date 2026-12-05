@@ -63,11 +63,13 @@ Windows PowerShell 等环境使用对应的移动命令即可。归档后建议�
 
 ## 4. 当前阶段边界
 
-**Stage 1 — 修复与验收（已归档）** 已完成 Hexo EJS 模板迁移、动态文章展示与分类、双 UI、公共交互和响应式验收。现行界面名称为 glass 和 acid，界面与明暗偏好独立保存。 [任务与验收记录](./completed_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md)
+**Stage 1 — 修复与验收（已归档）** 已完成 Hexo EJS 模板迁移、动态文章展示与分类、双 UI、公共交互和响应式验收。 [任务与验收记录](./completed_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md)
 
-**Stage 2 — 内容建设（本轮收尾完成）** 已导入六篇 Qt 教程，完成 glass/acid 品牌、技能星图和三类项目的收尾。InputFlow 由 `hexo-core/source/_data/projects.yml` 生成并展示在解决方案下。独立 UI 重设计和彩蛋系统由维护者另行安排。 [Task 04 验收记录](./completed_tasks/04_BRANDING_AND_UI_FINALIZATION.md) · [Task 05 验收记录](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md)
+**Stage 2 — 内容建设（已归档）** 已导入六篇 Qt 教程并完成技能星图和三类项目的收尾。InputFlow 由 `hexo-core/source/_data/projects.yml` 生成并展示在解决方案下。glass 与 acid 的旧外观记录保留于历史验收。 [Task 04 验收记录](./completed_tasks/04_BRANDING_AND_UI_FINALIZATION.md) · [Task 05 验收记录](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md)
 
-**Stage 3 — 部署上线（后续任务）** Task 06 配置 `https://lab.for-nobody.com`、上线 SEO、Sitemap、Robots 和自定义 404。Task 07 核验 `for-nobody/for-nobody.github.io` 的发布流程、DNS、HTTPS、实际站点及 InputFlow 独立详情页状态。 [发布交接](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md#5-readme-与下一阶段交接)
+**Stage 2.5 — 双主题架构与 rupture（已归档）** [06A 架构迁移](./completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md)、[06B rupture 设计](./completed_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md) 和 [06C 联合验收](./completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md) 的阻断验收全部通过，证据在 `artifacts/` 各阶段目录。glass 重设计和彩蛋系统另立任务。glass 落地后共同设计正式主题切换与 404，404 保留「这里什么都没有喵。」和「The page you are looking for has been eaten by meow.」及返回首页入口。
+
+**Stage 3 — 部署上线（后续任务）** 原生产 Task 06/07 后移，编号待统一。生产阶段配置 `https://lab.for-nobody.com`、SEO、Sitemap、Robots，并通过 `for-nobody/for-nobody.github.io` 验收发布流程、DNS、HTTPS、404 与 InputFlow 详情站状态。 [发布交接](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md#5-readme-与下一阶段交接)
 
 ## 5. 执行与证据原则
 

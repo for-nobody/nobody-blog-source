@@ -52,6 +52,34 @@ $RECYCLE.BIN/
 *.7z
 
 # ================================
+# 候选原图与验收证据
+# ================================
+/art_resources/rupture/
+/artifacts/*
+!/artifacts/06A/
+/artifacts/06A/*
+!/artifacts/06A/final/
+/artifacts/06A/final/*
+!/artifacts/06A/final/glass-startup.json
+!/artifacts/06A/final/original-assets.json
+!/artifacts/06A/final/routes.json
+!/artifacts/06A/final/rupture-startup.json
+!/artifacts/06B/
+/artifacts/06B/*
+!/artifacts/06B/asset-optimization.json
+!/artifacts/06C/
+/artifacts/06C/*
+!/artifacts/06C/functional.json
+!/artifacts/06C/outline-interactions.json
+!/artifacts/06C/performance.json
+!/artifacts/06C/protection.json
+!/artifacts/06C/publication.json
+!/artifacts/06C/pages/
+/artifacts/06C/pages/*
+!/artifacts/06C/pages/rupture-home-1440.png
+!/artifacts/06C/pages/rupture-home-390.png
+
+# ================================
 # Node / npm（若未来引入）
 # ================================
 node_modules/

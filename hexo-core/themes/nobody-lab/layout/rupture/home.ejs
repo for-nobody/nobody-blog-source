@@ -1,0 +1,19 @@
+<main class="rupture-home">
+    <section class="rupture-poster">
+        <div class="rupture-hero-art" data-background aria-hidden="true">
+            <div class="rupture-horizon"></div>
+            <div class="rupture-bust"></div>
+            <div class="rupture-signal"></div>
+        </div>
+        <div class="rupture-poster-copy">
+            <h1><%= config.title %></h1>
+            <div class="rupture-motto">
+                <% for (const line of motto) { %><p><%= line %></p><% } %>
+            </div>
+            <div class="rupture-actions">
+                <a class="rupture-button" href="<%= navigation.find(item => item.key === 'archive').url %>">浏览文章 <span aria-hidden="true">↗</span></a>
+                <a class="rupture-button rupture-button-secondary" href="<%= navigation.find(item => item.key === 'projects').url %>">项目 <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </section>
+</main>

@@ -1,0 +1,17 @@
+﻿{
+    "GitBaseline":  "e901811",
+    "OriginalPngs":  27,
+    "OriginalAssetSha256":  "all matched",
+    "TrackedProtectedPaths":  [
+                                  "_design_backup",
+                                  "archives",
+                                  "hexo-core/source/_posts",
+                                  "hexo-core/source/_data/projects.yml",
+                                  "hexo-core/source/about",
+                                  "hexo-core/_config.yml",
+                                  "hexo-core/package-lock.json",
+                                  "LICENSE"
+                              ],
+    "TrackedProtectedPathsUnchanged":  true,
+    "DiffCheck":  "PASS"
+}

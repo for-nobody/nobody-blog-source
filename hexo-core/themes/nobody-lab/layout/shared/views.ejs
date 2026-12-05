@@ -1,0 +1,7 @@
+<% const view = theme_view(type); %>
+<div id="theme-root" data-active-theme="rupture">
+    <%- partial('rupture/shell', { ...view, content: partial('rupture/' + type, view) }) %>
+</div>
+<template id="glass-template">
+    <%- partial('glass/shell', { ...view, content: partial('glass/' + type, view) }) %>
+</template>

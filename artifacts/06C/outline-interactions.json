@@ -1,0 +1,132 @@
+{
+  "browser": "Chrome/158.0.8127.107",
+  "observedWithoutScrolling": true,
+  "cases": [
+    {
+      "attempt": 0,
+      "method": "mouse",
+      "hit": true,
+      "closed": true,
+      "events": []
+    },
+    {
+      "attempt": 1,
+      "method": "keyboard",
+      "hit": true,
+      "closed": true,
+      "events": []
+    },
+    {
+      "attempt": 2,
+      "method": "mouse",
+      "hit": true,
+      "closed": true,
+      "events": [
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "processing": 0.09999999403953552,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "processing": 0,
+          "interaction": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "processing": 0,
+          "target": "SUMMARY",
+          "interaction": 0
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "method": "mouse",
+      "hit": true,
+      "closed": true,
+      "events": []
+    },
+    {
+      "attempt": 4,
+      "method": "keyboard",
+      "hit": true,
+      "closed": true,
+      "events": []
+    }
+  ],
+  "mobile": {
+    "hit": true,
+    "fixedTop": true,
+    "escape": true
+  }
+}

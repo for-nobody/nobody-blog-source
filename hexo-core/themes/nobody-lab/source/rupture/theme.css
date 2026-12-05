@@ -1,0 +1,638 @@
+:root {
+    --rupture-base: #090a0b;
+    --rupture-panel: #17191b;
+    --rupture-raised: #202326;
+    --rupture-text: #f2f2f0;
+    --rupture-muted: #b4b8b8;
+    --rupture-line: #6b7272;
+    --rupture-green: #00ff88;
+    --rupture-orange: #ff4800;
+    --rupture-gutter: clamp(1rem, 4vw, 4rem);
+    --rupture-display: "Arial Black", "Segoe UI Black", system-ui, sans-serif;
+    --rupture-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+    --rupture-strike: 90ms;
+    --rupture-invert: 130ms;
+    --rupture-cut: 180ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--rupture-base);
+    color: var(--rupture-text);
+    font: 1rem/1.65 system-ui, "Segoe UI", sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.rupture-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+}
+
+.rupture-header, .rupture-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem 2rem;
+    padding-inline: var(--rupture-gutter);
+    background: var(--rupture-panel);
+}
+
+.rupture-header {
+    min-height: 4.1rem;
+    border-bottom: 1px solid var(--rupture-line);
+    box-shadow: inset 0 2px var(--rupture-orange);
+}
+
+.rupture-header::after {
+    content: '';
+    width: clamp(2.5rem, 10vw, 8rem);
+    height: 8px;
+    background: repeating-linear-gradient(130deg, var(--rupture-line) 0 2px, transparent 2px 6px);
+    clip-path: polygon(0 100%, 7% 0, 100% 0, 93% 100%);
+}
+
+.rupture-footer {
+    flex-wrap: wrap;
+    margin-block-start: auto;
+    padding-block: .7rem;
+    border-top: 1px solid var(--rupture-line);
+    color: var(--rupture-muted);
+    font: .85rem/1.3 var(--rupture-mono);
+}
+
+.rupture-chassis { width: 100%; max-width: 105rem; margin-inline: auto; flex: 1; }
+
+.rupture-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    padding: .5rem var(--rupture-gutter);
+    border-bottom: 1px solid var(--rupture-line);
+    background: var(--rupture-base);
+}
+
+.rupture-shell a { color: var(--rupture-green); text-underline-offset: .22em; }
+.rupture-shell a:hover { text-decoration-thickness: 2px; }
+
+.rupture-navigation a, .rupture-footer a, .rupture-brand, .rupture-button,
+.rupture-shell button, .archive-pagination a, .project-links a,
+.rupture-profile-links a, .rupture-back, .rupture-page-heading > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    min-width: 44px;
+    min-height: 44px;
+    padding: .4rem .75rem;
+}
+
+.rupture-shell .rupture-brand {
+    color: var(--rupture-text);
+    font: 800 1.28rem/1 var(--rupture-mono);
+    letter-spacing: -.075em;
+    text-decoration: none;
+    padding-inline: 0;
+}
+
+.rupture-navigation a {
+    position: relative;
+    color: var(--rupture-text);
+    text-decoration: none;
+    background: var(--rupture-panel);
+    transition: color var(--rupture-invert), background-color var(--rupture-invert);
+}
+
+.rupture-navigation [aria-current] {
+    color: var(--rupture-green);
+    box-shadow: inset 0 -3px var(--rupture-green);
+    font-weight: 750;
+}
+
+.rupture-shell :is(a, button, summary):focus-visible {
+    outline: 2px solid var(--rupture-orange);
+    outline-offset: 3px;
+    z-index: 2;
+}
+
+.rupture-shell [data-reading-progress] {
+    position: fixed;
+    z-index: 5;
+    inset: 0 auto auto 0;
+    width: 0;
+    height: 3px;
+    background: var(--rupture-green);
+    pointer-events: none;
+}
+
+.rupture-shell main {
+    min-width: 0;
+    padding: clamp(1.5rem, 5vw, 4rem) var(--rupture-gutter);
+}
+
+.rupture-shell h1 {
+    margin-block: 0 1.25rem;
+    font: 900 clamp(3rem, 8vw, 7rem)/.98 var(--rupture-display);
+    letter-spacing: -.075em;
+}
+
+.rupture-shell :is(h2, h3) { line-height: 1.2; }
+
+.rupture-shell .rupture-button {
+    position: relative;
+    isolation: isolate;
+    padding-inline: 1rem;
+    color: var(--rupture-base);
+    font-weight: 800;
+    text-decoration: none;
+    transition: color var(--rupture-invert), transform var(--rupture-strike);
+}
+
+.rupture-button::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--rupture-green);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 13px), calc(100% - 13px) 100%, 0 100%);
+    z-index: -1;
+    transition: background-color var(--rupture-invert), clip-path var(--rupture-cut);
+}
+
+.rupture-shell .rupture-button-secondary {
+    border: 1px solid var(--rupture-line);
+    color: var(--rupture-text);
+}
+
+.rupture-button-secondary::before { background: transparent; }
+
+.rupture-shell .rupture-button:active {
+    transform: translate(2px, 2px) skewX(-5deg);
+    color: var(--rupture-base);
+}
+
+.rupture-button:active::before {
+    background: var(--rupture-orange);
+    clip-path: polygon(12px 0, 100% 0, 100% 100%, 0 100%, 0 12px);
+}
+
+.rupture-shell .rupture-home { display: grid; padding: 0; }
+
+.rupture-poster {
+    display: grid;
+    align-items: center;
+    min-height: clamp(37rem, 77svh, 55rem);
+    position: relative;
+    isolation: isolate;
+    border-bottom: 1px solid var(--rupture-line);
+    background: var(--rupture-base);
+}
+
+.rupture-hero-art {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
+    background: linear-gradient(110deg, #090a0b 20%, #14191a 70%, #0a0b0d);
+}
+
+.rupture-hero-art::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-left: 5px solid var(--rupture-orange);
+    background: linear-gradient(90deg, #090a0b 0%, #090a0bf2 20%, #090a0b94 48%, transparent 76%);
+}
+
+.rupture-horizon, .rupture-bust, .rupture-signal {
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+}
+
+.rupture-horizon {
+    background-image: url('./assets/hero-horizon.webp');
+    background-position: center bottom;
+    background-size: cover;
+    opacity: .68;
+}
+
+.rupture-bust {
+    inset: 1% 2.5% 0 36%;
+    background-image: url('./assets/hero-bust.webp');
+    background-position: right center;
+    background-size: contain;
+    transform: rotate(-3deg);
+    transition: transform var(--rupture-cut);
+}
+
+.rupture-signal {
+    inset: auto 0 6% 35%;
+    height: 35%;
+    background-image: url('./assets/hero-signal.webp');
+    background-position: right center;
+    background-size: contain;
+    opacity: .22;
+    transform: skewX(-15deg);
+    transition: opacity var(--rupture-cut), transform var(--rupture-cut);
+}
+
+.rupture-poster-copy { padding: var(--rupture-gutter); padding-block: 3rem; }
+.rupture-poster h1 {
+    margin-bottom: 1.4rem;
+    font-size: clamp(3.2rem, 9vw, 9rem);
+    letter-spacing: -.1em;
+    text-shadow: 3px 2px 0 #090a0b, -2px 0 #090a0b, 5px 3px 0 #ff4800;
+}
+
+.rupture-motto {
+    width: fit-content;
+    max-width: 100%;
+    margin-block: 1.5rem 2rem;
+    padding: .5rem .85rem;
+    border-left: 2px solid var(--rupture-green);
+    background: #090a0bf2;
+    font-size: clamp(1rem, 2.3vw, 1.5rem);
+}
+
+.rupture-motto p { margin: .12em 0; }
+.rupture-motto p:last-child { color: var(--rupture-muted); font-size: .85em; }
+.rupture-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+.rupture-panel {
+    position: relative;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid var(--rupture-line);
+    border-left: 4px solid var(--rupture-green);
+    background: var(--rupture-panel);
+}
+
+.rupture-panel > :first-child { margin-top: 0; }
+
+.rupture-profile {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
+    align-items: center;
+    gap: 1rem;
+    min-height: 22rem;
+    background: linear-gradient(115deg, transparent 70%, #151b19);
+}
+
+.rupture-profile-copy { z-index: 1; }
+
+.rupture-orb {
+    min-height: 23rem;
+    background: url('./assets/about-orb.webp') center / contain no-repeat;
+    transform: translate(0, 1rem) rotate(8deg);
+}
+
+.rupture-profile-links { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.rupture-profile-links p { margin: 0; color: var(--rupture-muted); }
+.rupture-profile-links strong { color: var(--rupture-green); font: 800 1.3rem/1.4 var(--rupture-mono); }
+
+.rupture-skill-section { margin-top: 2.5rem; }
+.rupture-skill-section h2 { border-bottom: 1px solid var(--rupture-line); padding-bottom: .65rem; }
+
+.rupture-skills, .rupture-entry-tags, .post-taxonomies { padding: 0; margin: 0; list-style: none; }
+
+.rupture-about .constellation-map {
+    position: relative;
+    height: clamp(18rem, 32vw, 27rem);
+    border: 1px solid var(--rupture-line);
+    background: repeating-linear-gradient(90deg, #ffffff0d 0 1px, transparent 1px 4rem),
+        linear-gradient(160deg, var(--rupture-panel), var(--rupture-base));
+}
+
+.rupture-about .constellation-lines { position: absolute; width: 100%; height: 100%; inset: 0; }
+.rupture-about polygon {
+    fill: none;
+    stroke: var(--rupture-green);
+    stroke-opacity: .64;
+    stroke-width: 1.5;
+    stroke-dasharray: 6 6;
+    vector-effect: non-scaling-stroke;
+}
+
+.rupture-about .skill-node {
+    display: grid;
+    justify-items: center;
+    gap: .5rem;
+    position: absolute;
+    left: var(--node-x);
+    top: var(--node-y);
+    width: 30px;
+    height: 30px;
+    transform: translate(-50%, -15px);
+}
+
+.rupture-about .node-core {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    background: var(--rupture-green);
+    clip-path: polygon(22% 0, 100% 0, 100% 78%, 78% 100%, 0 100%, 0 22%);
+    transition: background-color var(--rupture-invert), transform var(--rupture-cut);
+}
+
+.rupture-about .node-core::before { content: ''; width: 8px; height: 8px; background: var(--rupture-base); }
+.rupture-about .node-label {
+    position: absolute;
+    top: calc(100% + .4rem);
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    padding: .2rem .45rem;
+    color: var(--rupture-text);
+    background: var(--rupture-base);
+}
+
+.rupture-about .skill-node:nth-child(-n+3) .node-label { top: auto; bottom: calc(100% + .4rem); }
+.rupture-about [data-skill="docker"] .node-label { top: 50%; left: calc(100% + .4rem); transform: translateY(-50%); }
+.rupture-about [data-skill="python"] .node-label { top: 50%; left: auto; right: calc(100% + .4rem); transform: translateY(-50%); }
+
+.rupture-page-heading {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    align-content: end;
+    justify-items: start;
+    min-height: clamp(10rem, 24vw, 18rem);
+    margin-bottom: 1.5rem;
+    padding: clamp(.8rem, 3vw, 2rem);
+    border: 1px solid var(--rupture-line);
+    border-bottom: 4px solid var(--rupture-orange);
+    background: var(--rupture-panel);
+}
+
+.rupture-page-heading h1 { margin: 0; }
+.rupture-page-heading > a { justify-content: start; padding-left: 0; }
+
+.rupture-archive-art, .rupture-project-art {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-repeat: no-repeat;
+}
+
+.rupture-archive-art {
+    background-image: linear-gradient(90deg, #17191b 8%, #17191bdb 40%, transparent 92%),
+        url('./assets/archive-terrain.webp');
+    background-position: center, right 58%;
+    background-size: cover, cover;
+}
+
+.rupture-project-art {
+    background-image: linear-gradient(90deg, #17191b 12%, #17191bba 42%, transparent 70%),
+        url('./assets/project-shards.webp');
+    background-position: center, right center;
+    background-size: cover, min(72%, 48rem) auto;
+}
+
+.post-taxonomies, .project-metadata, .project-links, [data-project-controls],
+[data-archive-filters], .archive-pagination, .rupture-entry-tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem .75rem;
+}
+
+.rupture-shell button {
+    border: 1px solid var(--rupture-line);
+    background: var(--rupture-panel);
+    color: var(--rupture-text);
+    font: 650 .95rem/1.25 system-ui, sans-serif;
+    cursor: pointer;
+    transition: background-color var(--rupture-invert), color var(--rupture-invert), transform var(--rupture-strike);
+}
+
+.rupture-shell button[aria-pressed="true"], .rupture-shell button[aria-expanded="true"] {
+    border-color: var(--rupture-green);
+    box-shadow: inset 0 -3px var(--rupture-green);
+}
+
+.rupture-shell button:active { transform: translateY(2px) skewX(-3deg); background: var(--rupture-orange); color: var(--rupture-base); }
+
+.rupture-shell [data-archive-tree] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: .55rem;
+    margin-block: 1rem;
+}
+
+.rupture-shell [data-archive-branch] { min-width: 0; border: 1px solid var(--rupture-line); }
+.rupture-shell [data-tree-toggle] { width: 100%; }
+.rupture-shell [data-archive-branch] p { margin-inline: 1rem; }
+
+.rupture-index { margin-block: 1.25rem; border-top: 1px solid var(--rupture-line); }
+.rupture-index article {
+    display: grid;
+    grid-template-columns: minmax(7rem, .3fr) minmax(0, 1fr);
+    gap: .75rem 2rem;
+    padding: 1.25rem clamp(.5rem, 2vw, 1.2rem);
+    border-bottom: 1px solid var(--rupture-line);
+}
+
+.rupture-index article:nth-child(odd) { background: var(--rupture-panel); }
+.rupture-entry-meta { display: grid; align-content: start; gap: .25rem; color: var(--rupture-muted); font: .85rem/1.5 var(--rupture-mono); }
+.rupture-entry-content { min-width: 0; }
+.rupture-entry-content h2 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.85rem); }
+.rupture-entry-content h2 a {
+    display: inline-block;
+    min-height: 44px;
+    padding-block: .35rem;
+    color: var(--rupture-text);
+    text-decoration: none;
+}
+.rupture-entry-content h2 a:hover { text-decoration: underline; }
+.rupture-entry-content h2 span { color: var(--rupture-green); }
+.rupture-entry-content p { margin-block: .4rem .6rem; color: var(--rupture-muted); }
+.rupture-entry-tags a, .post-taxonomies a {
+    display: inline-block;
+    padding: .2rem .45rem;
+    border: 1px solid var(--rupture-line);
+    color: var(--rupture-text);
+    font: .8rem/1.4 var(--rupture-mono);
+}
+
+.archive-pagination { margin-block: 1.5rem; font-family: var(--rupture-mono); }
+.archive-pagination a { border: 1px solid var(--rupture-line); }
+
+.rupture-project-section { margin-block: 1.5rem 2.5rem; }
+.rupture-shell [data-project-panel][aria-hidden="true"] { display: none; }
+.rupture-shell [data-project-default] { margin-top: 1.25rem; }
+.rupture-shell [data-project-default] p { margin: 0; }
+
+.rupture-projects .project-card {
+    min-width: 0;
+    max-width: 50rem;
+    border-left-color: var(--rupture-orange);
+    background: linear-gradient(120deg, var(--rupture-panel) 68%, var(--rupture-raised));
+}
+
+.project-card h3 { margin-block: 0 .5rem; font: 900 clamp(1.75rem, 5vw, 3rem)/1 var(--rupture-display); letter-spacing: -.04em; }
+.project-description { max-width: 54ch; }
+.project-metadata { gap: .6rem 1.5rem; align-items: start; border-top: 1px solid var(--rupture-line); padding-block: 1rem .15rem; }
+.project-metadata dt, .project-status, .post-meta { color: var(--rupture-muted); }
+.project-metadata dt { font: .83rem/1.4 var(--rupture-mono); }
+.project-metadata dd { margin-inline-start: 0; }
+.project-links a { border: 1px solid var(--rupture-line); }
+.project-links .project-primary-link { background: var(--rupture-green); color: var(--rupture-base); font-weight: 800; }
+.project-status { font-size: .9rem; }
+
+.rupture-shell .rupture-post { width: 100%; max-width: 78rem; }
+.rupture-post-heading { border-bottom: 2px solid var(--rupture-line); margin-bottom: 1.5rem; padding-bottom: 1rem; }
+.rupture-post h1 { margin-block: .65rem 1rem; font-size: clamp(2rem, 6vw, 5rem); line-height: 1.13; letter-spacing: -.035em; }
+.rupture-back { padding-inline-start: 0; justify-content: start; }
+.rupture-reading { min-width: 0; }
+.rupture-contents { margin-bottom: 1rem; border: 1px solid var(--rupture-line); background: var(--rupture-panel); }
+.rupture-contents summary { cursor: pointer; min-height: 44px; padding: .5rem .7rem; font-weight: 800; }
+.rupture-contents nav { padding: .4rem .75rem .75rem; max-height: 55svh; overflow: auto; contain: layout paint; }
+.rupture-contents ol { list-style: none; padding-left: 0; margin: 0; }
+.rupture-contents ol ol { padding-left: .7rem; }
+.rupture-contents a { display: block; padding-block: .3rem; color: var(--rupture-text); font-size: .86rem; }
+
+.post-content { min-width: 0; max-width: 53rem; font-size: clamp(1rem, 1.4vw, 1.1rem); line-height: 1.82; }
+.post-content [id] { scroll-margin-block-start: 1.25rem; }
+.post-content img { max-width: 100%; height: auto; }
+.post-content figure { margin-inline: 0; }
+.post-content :is(figure.highlight, pre, table) { max-width: 100%; overflow: auto; }
+.post-content > [data-prose] > table { display: block; border-collapse: collapse; }
+.post-content :is(td, th) { padding: .3rem .65rem; }
+.post-content > [data-prose] > table :is(td, th) { border: 1px solid var(--rupture-line); }
+.post-content :is(figure.highlight, [data-prose] > pre) {
+    background: var(--rupture-panel);
+    border: 1px solid var(--rupture-line);
+    padding: .75rem 1rem;
+}
+.post-content figure.highlight::before {
+    content: 'CODE';
+    display: block;
+    margin-bottom: .5rem;
+    color: var(--rupture-muted);
+    font: .76rem/1.2 var(--rupture-mono);
+}
+.post-content figure.highlight:is(.cpp, [class~="c++"])::before { content: 'C++'; }
+.post-content figure.highlight.css::before { content: 'CSS'; }
+.post-content figure.highlight.cmake::before { content: 'CMake'; }
+.post-content figure.highlight.txt::before { content: 'TXT'; }
+.post-content figure.highlight.javascript::before { content: 'JavaScript'; }
+.post-content figure.highlight.bash::before { content: 'Bash'; }
+.post-content figure.highlight pre { margin: 0; }
+.post-content .highlight .gutter { color: var(--rupture-muted); }
+.post-content .highlight .keyword { color: #ffa885; }
+.post-content .highlight .string { color: #83f0bd; }
+.post-content .highlight .comment { color: #b4b8b8; }
+.post-content .highlight .number { color: #e3ba72; }
+.post-content blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: 3px solid var(--rupture-orange); }
+
+@media (max-width: 999px) {
+    .rupture-contents[data-contents-interactive] {
+        position: relative;
+        z-index: 1;
+    }
+
+    .rupture-contents[data-contents-interactive] nav {
+        position: absolute;
+        inset: 100% -1px auto;
+        border: 1px solid var(--rupture-line);
+        background: var(--rupture-panel);
+        box-shadow: 0 6px var(--rupture-base);
+    }
+}
+
+@media (min-width: 1000px) {
+    .rupture-chassis {
+        display: grid;
+        grid-template-columns: minmax(8.5rem, 12%) minmax(0, 1fr);
+    }
+
+    .rupture-navigation {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: start;
+        gap: .4rem;
+        padding: 1.5rem .85rem;
+        border-right: 1px solid var(--rupture-line);
+        border-bottom: 0;
+        background: var(--rupture-panel);
+    }
+
+    .rupture-navigation a { justify-content: space-between; padding-inline: .65rem; border-bottom: 1px solid var(--rupture-line); }
+    .rupture-navigation a::after {
+        content: '';
+        height: .5rem;
+        width: .5rem;
+        border-top: 1px solid;
+        border-right: 1px solid;
+        transform: rotate(45deg);
+    }
+    .rupture-navigation [aria-current] { box-shadow: inset 3px 0 var(--rupture-green); }
+
+    .rupture-reading:has(.rupture-contents) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(10rem, 17%);
+        align-items: start;
+        gap: clamp(.9rem, 2.5vw, 2rem);
+    }
+    .rupture-reading .post-content { grid-row: 1; grid-column: 1; }
+    .rupture-reading .rupture-contents { grid-row: 1; grid-column: 2; position: sticky; top: 1rem; }
+}
+
+@media (max-width: 680px) {
+    .rupture-header { min-height: 3.15rem; }
+    .rupture-navigation { gap: 1px; padding: 0; }
+    .rupture-navigation a { flex: 1 1 auto; padding-inline: .45rem; }
+    .rupture-poster { min-height: 39rem; align-items: end; }
+    .rupture-poster-copy { padding-block: 1.35rem 1.9rem; }
+    .rupture-poster h1 { font-size: clamp(2.7rem, 14vw, 5.5rem); letter-spacing: -.095em; margin-bottom: .75rem; }
+    .rupture-motto { margin-block: .65rem 1.25rem; }
+    .rupture-horizon { background-image: url('./assets/hero-horizon-small.webp'); background-position: 63% 8%; background-size: auto 70%; }
+    .rupture-bust {
+        inset: 0 -7% 26% 2%;
+        background-image: url('./assets/hero-bust-small.webp');
+        background-position: 68% top;
+        background-size: contain;
+        transform: rotate(-5deg);
+    }
+    .rupture-hero-art::after {
+        border-left-width: 3px;
+        background: linear-gradient(0deg, #090a0b 5%, #090a0b 23%, #090a0b00 57%);
+    }
+    .rupture-signal { display: none; }
+    .rupture-profile { grid-template-columns: 1fr; gap: .25rem; }
+    .rupture-orb { min-height: 16rem; transform: rotate(3deg); }
+    .rupture-about .constellation-map { height: auto; }
+    .rupture-about .constellation-lines { display: none; }
+    .rupture-about .rupture-skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.2rem, 1fr)); }
+    .rupture-about .skill-node { position: static; width: auto; height: auto; transform: none; padding: .65rem .25rem; }
+    .rupture-about .skill-node .node-label { position: static; transform: none; }
+    .rupture-index article { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+    .rupture-entry-meta { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+    .rupture-project-art { background-size: cover, min(82%, 24rem) auto; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .rupture-navigation a:hover { background: var(--rupture-green); color: var(--rupture-base); }
+    .rupture-shell button:hover { border-color: var(--rupture-green); }
+    .rupture-shell .rupture-button:hover:not(:active) { color: var(--rupture-text); }
+    .rupture-button:hover:not(:active)::before {
+        background: #244137;
+        clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+    }
+    .rupture-poster:has(.rupture-button:hover) .rupture-bust { transform: translate3d(5px, -3px, 0) rotate(-4deg); }
+    .rupture-poster:has(.rupture-button:active) .rupture-signal { opacity: .8; transform: translateX(-6px) skewX(-20deg); }
+    .rupture-about .skill-node:hover .node-core { background: var(--rupture-orange); transform: rotate(16deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rupture-shell *, .rupture-shell *::before, .rupture-shell *::after { transition: none !important; animation: none !important; }
+    .rupture-shell :is(button, .rupture-button):active { transform: none; }
+    .rupture-poster:has(.rupture-button:hover) .rupture-bust,
+    .rupture-poster:has(.rupture-button:active) .rupture-signal,
+    .rupture-about .skill-node:hover .node-core { transform: none; }
+}

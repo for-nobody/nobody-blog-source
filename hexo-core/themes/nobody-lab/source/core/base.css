@@ -1,0 +1,19 @@
+[hidden] { display: none !important; }
+
+html {
+    color-scheme: dark;
+    background: #101014;
+    color: #f0f0f4;
+}
+
+html[data-theme-pending] #theme-root { opacity: 0; }
+html[data-theme-pending] #theme-root,
+html[data-theme-pending] #theme-root * { pointer-events: none !important; }
+[data-background] { pointer-events: none; }
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+html[data-inactive] [data-background],
+html[data-inactive] [data-background] * {
+    animation-play-state: paused !important;
+}

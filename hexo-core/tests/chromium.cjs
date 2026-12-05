@@ -18,8 +18,9 @@ async function until(read, label, ms = 8000) {
   throw new Error('Timed out: ' + label);
 }
 
-async function serve(fixtures) {
-  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png' };
+async function serve(fixtures, { cacheControl } = {}) {
+  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
+    '.png': 'image/png', '.webp': 'image/webp' };
   const failures = [];
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, 'http://127.0.0.1');
@@ -28,6 +29,7 @@ async function serve(fixtures) {
     const file = path.resolve(fixture.publicDir, '.' + relative + (relative.endsWith('/') ? 'index.html' : ''));
     if (file.startsWith(fixture.publicDir + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
       res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
+      if (cacheControl) res.setHeader('Cache-Control', cacheControl);
       fs.createReadStream(file).pipe(res);
     } else {
       failures.push(url.pathname);
@@ -93,6 +95,7 @@ async function openChromium() {
     const requests = new Map();
     const networkErrors = [];
     const consoleErrors = [];
+    const listeners = new Map();
     socket.on('message', data => {
       const message = JSON.parse(data);
       const { method, params } = message;
@@ -103,6 +106,7 @@ async function openChromium() {
       if (method === 'Network.loadingFailed' && !params.canceled) {
         networkErrors.push({ url: requests.get(params.requestId), error: params.errorText });
       }
+      listeners.get(method)?.forEach(listener => listener(params));
       pending.get(message.id)?.(message);
     });
 
@@ -153,7 +157,12 @@ async function openChromium() {
     }
 
     for (const domain of ['Page', 'Runtime', 'Network']) await send(domain + '.enable');
-    return { ...pageCommands(), openTab, close, version, exceptions, responses, networkErrors, consoleErrors };
+    function on(method, listener) {
+      if (!listeners.has(method)) listeners.set(method, new Set());
+      listeners.get(method).add(listener);
+      return () => listeners.get(method).delete(listener);
+    }
+    return { ...pageCommands(), on, openTab, close, version, exceptions, responses, networkErrors, consoleErrors };
   } catch (error) {
     await close();
     throw error;

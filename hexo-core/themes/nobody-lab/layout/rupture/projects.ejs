@@ -1,0 +1,47 @@
+<main class="rupture-projects">
+    <header class="rupture-page-heading rupture-project-heading">
+        <div class="rupture-project-art" data-background aria-hidden="true"></div>
+        <h1>我的项目</h1>
+    </header>
+    <div data-project-controls role="group" aria-label="项目分类" hidden>
+        <% for (const { key, label } of sections) { %>
+            <button type="button" data-project-toggle data-category="<%= key %>" aria-controls="project-<%= key %>" aria-pressed="false"><%= label %></button>
+        <% } %>
+    </div>
+    <section class="rupture-panel" data-project-panel data-project-default id="project-default" hidden>
+        <p>选择分类，查看对应项目。</p>
+    </section>
+    <% for (const { key, label, projects } of sections) { %>
+        <section class="rupture-project-section" data-project-panel id="project-<%= key %>" aria-labelledby="project-title-<%= key %>">
+            <h2 id="project-title-<%= key %>"><%= label %></h2>
+            <% if (!projects.length) { %><p>暂无项目</p><% } %>
+            <% for (const project of projects) { %>
+                <% const cardId = 'showcase-' + project.id; %>
+                <article class="project-card rupture-panel" aria-labelledby="<%= cardId %>-title">
+                    <header>
+                        <h3 id="<%= cardId %>-title"><%= project.name %></h3>
+                        <p class="project-description"><%= project.description %></p>
+                    </header>
+                    <% const details = [['平台', project.platform], ['许可证', project.license],
+                        ['版本', project.version], ['技术栈', project.technologies.join('、')]].filter(([, value]) => value); %>
+                    <% if (details.length) { %>
+                        <dl class="project-metadata">
+                            <% for (const [term, value] of details) { %><div><dt><%= term %></dt><dd><%= value %></dd></div><% } %>
+                        </dl>
+                    <% } %>
+                    <% if (project.website || project.repository) { %>
+                        <div class="project-links">
+                            <% if (project.website) { %>
+                                <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>了解更多</a>
+                            <% } %>
+                            <% if (project.repository) { %>
+                                <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                            <% } %>
+                        </div>
+                    <% } %>
+                    <% if (project.websitePlanned) { %><p class="project-status" id="<%= cardId %>-status">详情页建设中</p><% } %>
+                </article>
+            <% } %>
+        </section>
+    <% } %>
+</main>

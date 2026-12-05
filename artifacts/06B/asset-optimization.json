@@ -1,0 +1,154 @@
+[
+  {
+    "batch": "v1-Classical_Corruption",
+    "filename": "Surreal Glitch-Melt Marble Bust.png",
+    "originalBytes": 1919973,
+    "published": "hero-bust.webp",
+    "quality": 0.82,
+    "use": "首页主体",
+    "bytes": 179850,
+    "original": [
+      1164,
+      1351
+    ],
+    "dimensions": [
+      864,
+      1003
+    ],
+    "transparent": 415115,
+    "translucent": 451476
+  },
+  {
+    "batch": "v1-Classical_Corruption",
+    "filename": "Surreal Glitch-Melt Marble Bust.png",
+    "originalBytes": 1919973,
+    "published": "hero-bust-small.webp",
+    "quality": 0.82,
+    "use": "手机首页主体",
+    "bytes": 73670,
+    "original": [
+      1164,
+      1351
+    ],
+    "dimensions": [
+      520,
+      604
+    ],
+    "transparent": 150197,
+    "translucent": 163883
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Glitched Neon Wireframe Sunset.png",
+    "originalBytes": 1077870,
+    "published": "hero-horizon.webp",
+    "quality": 0.8,
+    "use": "首页远景",
+    "bytes": 66304,
+    "original": [
+      1672,
+      941
+    ],
+    "dimensions": [
+      1440,
+      810
+    ],
+    "transparent": 0,
+    "translucent": 0
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Glitched Neon Wireframe Sunset.png",
+    "originalBytes": 1077870,
+    "published": "hero-horizon-small.webp",
+    "quality": 0.8,
+    "use": "手机首页远景",
+    "bytes": 26178,
+    "original": [
+      1672,
+      941
+    ],
+    "dimensions": [
+      760,
+      428
+    ],
+    "transparent": 0,
+    "translucent": 0
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Neon RGB Glitch Overlay.png",
+    "originalBytes": 1619432,
+    "published": "hero-signal.webp",
+    "quality": 0.72,
+    "use": "首页局部信号条",
+    "bytes": 56714,
+    "original": [
+      1536,
+      1024
+    ],
+    "dimensions": [
+      650,
+      433
+    ],
+    "transparent": 215309,
+    "translucent": 66141
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Glitching Chrome Orb with Neon Fractures.png",
+    "originalBytes": 1876189,
+    "published": "about-orb.webp",
+    "quality": 0.84,
+    "use": "关于页镀铬球体",
+    "bytes": 92772,
+    "original": [
+      1254,
+      1254
+    ],
+    "dimensions": [
+      620,
+      620
+    ],
+    "transparent": 199744,
+    "translucent": 184656
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Neon Wireframe Mountain Glitchscape.png",
+    "originalBytes": 1044452,
+    "published": "archive-terrain.webp",
+    "quality": 0.77,
+    "use": "归档页线框远景",
+    "bytes": 42186,
+    "original": [
+      1672,
+      941
+    ],
+    "dimensions": [
+      920,
+      518
+    ],
+    "transparent": 0,
+    "translucent": 0
+  },
+  {
+    "batch": "v2-Digital_Environment",
+    "filename": "Molten Chrome and Blackmetal Shards.png",
+    "originalBytes": 2746159,
+    "published": "project-shards.webp",
+    "quality": 0.83,
+    "use": "项目页金属碎片",
+    "bytes": 166672,
+    "original": [
+      1536,
+      1024
+    ],
+    "dimensions": [
+      900,
+      600
+    ],
+    "transparent": 233256,
+    "translucent": 306744
+  }
+]

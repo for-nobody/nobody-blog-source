@@ -30,14 +30,14 @@ postSchema.virtual('archive_filename', function () {
 
 const categories = [
   { key: 'all', label: '全部', icon: 'fa-globe-asia' },
-  { key: 'tech', label: '技术', icon: 'fa-laptop-code', position: '--btn-x:68%;--btn-y:48%' },
-  { key: 'life', label: '生活', icon: 'fa-heart', position: '--btn-x:14%;--btn-y:30%' },
-  { key: 'thought', label: '思考', icon: 'fa-lightbulb', position: '--btn-x:82%;--btn-y:20%' },
-  { key: 'tutorial', label: '教程', icon: 'fa-graduation-cap', position: '--btn-x:32%;--btn-y:12%' },
+  { key: 'tech', label: '技术', icon: 'fa-laptop-code', tree: true },
+  { key: 'life', label: '生活', icon: 'fa-heart', tree: true },
+  { key: 'thought', label: '思考', icon: 'fa-lightbulb', tree: true },
+  { key: 'tutorial', label: '教程', icon: 'fa-graduation-cap', tree: true },
   { key: 'other', label: '其他 / 未分类', icon: 'fa-folder' }
 ];
 
-const groupsByAlias = new Map(categories.filter(category => category.position).flatMap(({ key, label }) => [
+const groupsByAlias = new Map(categories.filter(category => category.tree).flatMap(({ key, label }) => [
   [key, key], [label, key]
 ]));
 

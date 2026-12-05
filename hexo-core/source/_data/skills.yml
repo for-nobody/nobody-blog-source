@@ -1,0 +1,21 @@
+- id: qt
+  label: QT
+  mark: Qt
+- id: react
+  label: React
+  icon: fab fa-react
+- id: node
+  label: Node.js
+  icon: fab fa-node-js
+- id: docker
+  label: Docker
+  icon: fab fa-docker
+- id: database
+  label: 数据库
+  icon: fas fa-database
+- id: nginx
+  label: NGINX
+  mark: N
+- id: python
+  label: Python
+  icon: fab fa-python

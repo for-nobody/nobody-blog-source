@@ -1,0 +1,36 @@
+<main class="rupture-about">
+    <section class="rupture-profile">
+        <div class="rupture-profile-copy">
+            <h1>关于我</h1>
+            <div class="rupture-panel">
+                <h2>个人简介</h2>
+                <% if (page.content?.trim()) { %><%- page.content %><% } else { %><p>个人资料待补充。</p><% } %>
+                <div class="rupture-profile-links">
+                    <p><strong><%= site.posts.length %></strong> 篇文章</p>
+                    <% if (config.social?.github) { %><a href="<%= config.social.github %>">GitHub <span aria-hidden="true">↗</span></a><% } %>
+                </div>
+            </div>
+        </div>
+        <div class="rupture-orb" data-background aria-hidden="true"></div>
+    </section>
+    <section class="rupture-skill-section">
+        <h2>技能</h2>
+        <%
+            const positions = { qt: [13, 33], react: [37, 14], node: [77, 20], docker: [86, 52], database: [71, 77], nginx: [34, 81], python: [12, 61] };
+            const nodes = skills.map(skill => ({ ...skill, point: positions[skill.id] }));
+        %>
+        <div class="constellation-map">
+            <svg class="constellation-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <polygon points="<%= nodes.map(({ point }) => point.join(',')).join(' ') %>" />
+            </svg>
+            <ul class="rupture-skills">
+                <% for (const { id, label, point: [x, y] } of nodes) { %>
+                    <li class="skill-node" data-skill="<%= id %>" style="--node-x:<%= x %>%;--node-y:<%= y %>%">
+                        <span class="node-core" aria-hidden="true"></span>
+                        <span class="node-label"><%= label %></span>
+                    </li>
+                <% } %>
+            </ul>
+        </div>
+    </section>
+</main>

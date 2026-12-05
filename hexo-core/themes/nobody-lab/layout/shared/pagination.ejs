@@ -1,0 +1,11 @@
+<% if (pagination) { %>
+    <nav class="archive-pagination" aria-label="文章分页">
+        <% if (pagination.previous) { %>
+            <a class="btn-glass" href="<%= pagination.previous %>" rel="prev">上一页</a>
+        <% } %>
+        <span>第 <%= pagination.current %> / <%= pagination.total %> 页</span>
+        <% if (pagination.next) { %>
+            <a class="btn-glass" href="<%= pagination.next %>" rel="next">下一页</a>
+        <% } %>
+    </nav>
+<% } %>

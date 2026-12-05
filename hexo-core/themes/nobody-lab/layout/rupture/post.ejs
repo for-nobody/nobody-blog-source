@@ -1,0 +1,19 @@
+<main class="rupture-post">
+    <article>
+        <header class="rupture-post-heading">
+            <a class="rupture-back" href="<%= navigation.find(item => item.key === 'archive').url %>"><span aria-hidden="true">↖</span> 文章归档</a>
+            <h1><%= page.title %></h1>
+            <%- partial('shared/post-meta', { published, taxonomies }) %>
+        </header>
+        <% const outline = toc(page.content, { min_depth: 2, max_depth: 4, list_number: false, class: 'rupture-toc' }); %>
+        <div class="rupture-reading">
+            <% if (outline) { %>
+                <details class="rupture-contents" data-reading-outline>
+                    <summary>目录</summary>
+                    <nav aria-label="文章目录"><%- outline %></nav>
+                </details>
+            <% } %>
+            <div class="post-content" data-prose-slot><div data-prose><%- page.content %></div></div>
+        </div>
+    </article>
+</main>

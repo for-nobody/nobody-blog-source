@@ -26,7 +26,11 @@ npm run server
 
 ### 界面
 
-页脚可在 glass 与 acid 间切换，首次访问默认使用 acid。浏览器在 `nobody-lab-version` 中保存界面偏好，既有值 `v2` 对应 glass，`v3` 对应 acid。主导航的主题按钮或 `T` 键可独立切换明暗模式，首次访问跟随系统，手动选择保存在 `nobody-lab-theme`。主题位于 `hexo-core/themes/nobody-lab/`，其中 `layout/` 存放模板，`source/` 存放前端资源。`_design_backup/` 保存迁移前的静态原型，供视觉与交互参考。
+每条 URL 由 Hexo 生成两套独立模板。默认的暗色 rupture 直接输出为可读页面，glass 位于原生 `<template>` 中，按保存的偏好同址加载。两套界面共享文章、导航、项目和技能数据，亮暗切换已移除。glass 当前沿用暗色迁移基线。
+
+正式切换界面安排在 glass 重设计后。目前可从浏览器开发者工具执行 `nobodyLabTheme.set('glass')` 或 `nobodyLabTheme.set('rupture')`，保存后页面会在当前 URL 重载。新偏好键为 `nobody-lab-ui`，旧 `v2` 偏好迁移至 glass，旧 `v3` 与 `acid` 偏好迁移至 rupture。关闭 JavaScript 时呈现 rupture，导航、文章及各类项目均可访问。
+
+两套模板与资源分别位于 `hexo-core/themes/nobody-lab/layout/{glass,rupture}/` 和 `source/{glass,rupture}/`。共用启动模板在 `layout/shared/`，归档和项目交互在 `source/core/site.js`，构建时数据适配在 `scripts/`。运行所需的 WebP 与主题一同提交。`_design_backup/` 保存早期静态原型，维护者本地的 `art_resources/rupture/` 保存候选原图。
 
 ### 写文章
 
@@ -55,9 +59,13 @@ tags: [Hexo]
 
 在 `hexo-core/` 运行 `npm test`，检查干净生成结果、路由、链接及 0、1、13 篇文章的边界。用 `npm run test:browser` 在已安装的 Chrome 或 Edge 中运行浏览器用例。若浏览器安装在自定义路径，将 `CHROME_BIN` 设为可执行文件路径。两套测试均使用隔离的临时站点及锁文件中的依赖，浏览器用例通过回环地址访问测试站点。
 
+需要复跑 Stage 2.5 联合验收时，先运行 `npm run clean` 和 `npm run build`，再运行 `npm run test:acceptance`。它使用真实构建，检查全部生成路由、双主题内容、首屏和移动节流性能。新报告和截图默认写入 `artifacts/runs/06C/`，可通过 `THEME_EVIDENCE` 指定证据路径。
+
+Git 仅跟踪选定的验收报告和桌面、手机首页预览。完整截图、录制帧和运行日志保存在验收工作区。 [桌面预览](artifacts/06C/pages/rupture-home-1440.png) · [手机预览](artifacts/06C/pages/rupture-home-390.png) · [联合验收](tasks/completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md)
+
 ## 部署状态
 
-`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io`，现有部署配置指向 `main`。Task 06 负责生产 URL、SEO、Sitemap、Robots 和自定义 404，Task 07 负责发布并验收域名、HTTPS 和 Pages 配置。开发记录见 [tasks/README.md](tasks/README.md)。
+`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io`，现有部署配置指向 `main`。Stage 2.5 已完成双主题架构、rupture 第一版与联合验收。后续依次推进 glass 重设计、正式主题切换与 404，以及生产 URL、SEO、Sitemap、Robots 和 Pages 发布与公网验收。开发记录见 [tasks/README.md](tasks/README.md)。
 
 InputFlow 的独立详情页正在建设，正式目标为 `https://solutions.for-nobody.com/input-flow`。博客卡片提供 GitHub 仓库入口，首次正式发布前将核验详情页状态。
 

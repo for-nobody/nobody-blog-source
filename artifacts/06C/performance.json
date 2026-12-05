@@ -1,0 +1,4735 @@
+{
+  "browser": "Chrome/158.0.8127.107",
+  "profiles": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "cpu": 4,
+      "network": {
+        "offline": false,
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750
+      }
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "cpu": 1,
+      "network": {
+        "offline": false,
+        "latency": 0,
+        "downloadThroughput": -1,
+        "uploadThroughput": -1
+      }
+    }
+  ],
+  "cases": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "lcpMedian": 1552,
+      "clsMax": 0,
+      "artMaximum": 100448,
+      "maxEvent": 0,
+      "typicalColdEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1476,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "artBytes": 100448,
+          "wireBytes": 141276,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=1",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 26384
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 73885
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 1552,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [
+            {
+              "at": 398,
+              "duration": 78
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "artBytes": 100448,
+          "wireBytes": 141276,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=2",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 26384
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 73885
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [
+              {
+                "at": 398,
+                "duration": 78
+              }
+            ],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 1576,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [
+            {
+              "at": 1029,
+              "duration": 51
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "artBytes": 100448,
+          "wireBytes": 141276,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=3",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 73885
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 26384
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [
+              {
+                "at": 1029,
+                "duration": 51
+              }
+            ],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 448,
+          "element": "rupture-bust",
+          "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp"
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+            "transferBytes": 0,
+            "encodedBytes": 26178
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+            "transferBytes": 0,
+            "encodedBytes": 73670
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 11084,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/?lab-run=5",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 11084
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon-small.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust-small.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [],
+          "laterLongTasks": [],
+          "scroll": {
+            "distance": 0,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "lcpMedian": 916,
+      "clsMax": 0,
+      "artMaximum": 166972,
+      "maxEvent": 72,
+      "typicalColdEvent": 64,
+      "maxFrameGap": 83,
+      "cold": [
+        {
+          "lcp": {
+            "at": 960,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [
+            {
+              "at": 730,
+              "duration": 161
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            }
+          ],
+          "artBytes": 166972,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=6",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerup",
+                "duration": 32,
+                "interaction": 6040
+              },
+              {
+                "name": "click",
+                "duration": 32,
+                "interaction": 6040
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 730,
+                "duration": 161
+              },
+              {
+                "at": 2200,
+                "duration": 80
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 112,
+              "gaps": [
+                17,
+                83,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 916,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=7",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 64,
+                "interaction": 185
+              },
+              {
+                "name": "pointerup",
+                "duration": 48,
+                "interaction": 185
+              },
+              {
+                "name": "click",
+                "duration": 48,
+                "interaction": 185
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 112,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 868,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=8",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 72,
+                "interaction": 1964
+              },
+              {
+                "name": "pointerup",
+                "duration": 40,
+                "interaction": 1964
+              },
+              {
+                "name": "click",
+                "duration": 40,
+                "interaction": 1964
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 112,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 536,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+            "transferBytes": 0,
+            "encodedBytes": 166672
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 19333,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/projects/?lab-run=10",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 19333
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "pointerdown",
+              "duration": 72,
+              "interaction": 1816
+            },
+            {
+              "name": "pointerup",
+              "duration": 72,
+              "interaction": 1816
+            },
+            {
+              "name": "click",
+              "duration": 72,
+              "interaction": 1816
+            }
+          ],
+          "laterLongTasks": [],
+          "solution": "true",
+          "scroll": {
+            "distance": 112,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "lcpMedian": 1076,
+      "clsMax": 0,
+      "artMaximum": 0,
+      "maxEvent": 128,
+      "typicalColdEvent": 88,
+      "maxFrameGap": 100,
+      "cold": [
+        {
+          "lcp": {
+            "at": 2144,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=11",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 48,
+                "interaction": 3458
+              },
+              {
+                "name": "pointerup",
+                "duration": 88,
+                "interaction": 3458
+              },
+              {
+                "name": "click",
+                "duration": 88,
+                "interaction": 3458
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 2975,
+                "duration": 283
+              },
+              {
+                "at": 3827,
+                "duration": 64
+              },
+              {
+                "at": 3948,
+                "duration": 83
+              },
+              {
+                "at": 4073,
+                "duration": 54
+              },
+              {
+                "at": 4132,
+                "duration": 58
+              },
+              {
+                "at": 4197,
+                "duration": 66
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                33,
+                67,
+                33,
+                100,
+                33,
+                67,
+                17,
+                50,
+                67,
+                50,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 1076,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [
+            {
+              "at": 749,
+              "duration": 55
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=12",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 16,
+                "interaction": 7435
+              },
+              {
+                "name": "pointerup",
+                "duration": 48,
+                "interaction": 7435
+              },
+              {
+                "name": "click",
+                "duration": 48,
+                "interaction": 7435
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 749,
+                "duration": 55
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                33,
+                33,
+                17,
+                33,
+                17,
+                34,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 1000,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [
+            {
+              "at": 792,
+              "duration": 99
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=13",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 128,
+                "interaction": 1199
+              },
+              {
+                "name": "pointerup",
+                "duration": 104,
+                "interaction": 1199
+              },
+              {
+                "name": "click",
+                "duration": 104,
+                "interaction": 1199
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 792,
+                "duration": 99
+              },
+              {
+                "at": 1983,
+                "duration": 102
+              },
+              {
+                "at": 2383,
+                "duration": 62
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                33,
+                33,
+                50,
+                50,
+                33,
+                50,
+                50,
+                33,
+                17,
+                33,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 520,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [
+          {
+            "at": 436,
+            "duration": 54
+          }
+        ],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 43636,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=15",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 43636
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "pointerdown",
+              "duration": 72,
+              "interaction": 1991
+            },
+            {
+              "name": "pointerup",
+              "duration": 48,
+              "interaction": 1991
+            },
+            {
+              "name": "click",
+              "duration": 48,
+              "interaction": 1991
+            }
+          ],
+          "laterLongTasks": [
+            {
+              "at": 436,
+              "duration": 54
+            }
+          ],
+          "scroll": {
+            "distance": 880,
+            "gaps": [
+              17,
+              17,
+              33,
+              33,
+              17,
+              33,
+              33,
+              17,
+              33,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "lcpMedian": 2052,
+      "clsMax": 0.009478672985781991,
+      "artMaximum": 0,
+      "maxEvent": 152,
+      "typicalColdEvent": 96,
+      "maxFrameGap": 167,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1696,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "shifts": [
+            {
+              "at": 1337,
+              "value": 0.009478672985781991,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [
+            {
+              "at": 473,
+              "duration": 57
+            },
+            {
+              "at": 1155,
+              "duration": 115
+            },
+            {
+              "at": 1447,
+              "duration": 51
+            },
+            {
+              "at": 1564,
+              "duration": 52
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 125366,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=16",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19178
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 56,
+                "interaction": 780
+              },
+              {
+                "name": "keypress",
+                "duration": 56,
+                "interaction": 780
+              },
+              {
+                "name": "click",
+                "duration": 56,
+                "interaction": 780
+              },
+              {
+                "name": "keyup",
+                "duration": 40,
+                "interaction": 780
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 473,
+                "duration": 57
+              },
+              {
+                "at": 1155,
+                "duration": 115
+              },
+              {
+                "at": 1447,
+                "duration": 51
+              },
+              {
+                "at": 1564,
+                "duration": 52
+              },
+              {
+                "at": 3210,
+                "duration": 60
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 253,
+              "gaps": [
+                17,
+                33,
+                17,
+                33,
+                33,
+                33,
+                67,
+                17,
+                67,
+                17,
+                33,
+                83,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 2052,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "shifts": [
+            {
+              "at": 1299,
+              "value": 0.009478672985781991,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [
+            {
+              "at": 1030,
+              "duration": 58
+            },
+            {
+              "at": 1337,
+              "duration": 201
+            },
+            {
+              "at": 1796,
+              "duration": 137
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 125700,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=17",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19512
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 136,
+                "interaction": 144
+              },
+              {
+                "name": "keypress",
+                "duration": 136,
+                "interaction": 144
+              },
+              {
+                "name": "click",
+                "duration": 136,
+                "interaction": 144
+              },
+              {
+                "name": "keyup",
+                "duration": 104,
+                "interaction": 144
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 1030,
+                "duration": 58
+              },
+              {
+                "at": 1337,
+                "duration": 201
+              },
+              {
+                "at": 1796,
+                "duration": 137
+              },
+              {
+                "at": 3298,
+                "duration": 70
+              },
+              {
+                "at": 3379,
+                "duration": 68
+              },
+              {
+                "at": 3469,
+                "duration": 71
+              },
+              {
+                "at": 3612,
+                "duration": 60
+              },
+              {
+                "at": 3856,
+                "duration": 80
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 253,
+              "gaps": [
+                17,
+                67,
+                83,
+                83,
+                100,
+                150,
+                33,
+                17,
+                50,
+                33,
+                83,
+                33,
+                33,
+                33,
+                33
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 2364,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "shifts": [
+            {
+              "at": 1383,
+              "value": 0.009478672985781991,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [
+            {
+              "at": 641,
+              "duration": 75
+            },
+            {
+              "at": 1396,
+              "duration": 169
+            },
+            {
+              "at": 1762,
+              "duration": 84
+            },
+            {
+              "at": 2010,
+              "duration": 173
+            }
+          ],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 125669,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=18",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19481
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 96,
+                "interaction": 8471
+              },
+              {
+                "name": "keypress",
+                "duration": 96,
+                "interaction": 8471
+              },
+              {
+                "name": "click",
+                "duration": 96,
+                "interaction": 8471
+              },
+              {
+                "name": "keyup",
+                "duration": 48,
+                "interaction": 8471
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 641,
+                "duration": 75
+              },
+              {
+                "at": 1396,
+                "duration": 169
+              },
+              {
+                "at": 1762,
+                "duration": 84
+              },
+              {
+                "at": 2010,
+                "duration": 173
+              },
+              {
+                "at": 3595,
+                "duration": 70
+              },
+              {
+                "at": 3738,
+                "duration": 61
+              },
+              {
+                "at": 3826,
+                "duration": 57
+              },
+              {
+                "at": 3885,
+                "duration": 90
+              },
+              {
+                "at": 4000,
+                "duration": 66
+              },
+              {
+                "at": 4232,
+                "duration": 53
+              },
+              {
+                "at": 4308,
+                "duration": 78
+              },
+              {
+                "at": 4462,
+                "duration": 71
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 253,
+              "gaps": [
+                167,
+                67,
+                100,
+                150,
+                83,
+                83,
+                67,
+                83,
+                83,
+                67,
+                67,
+                67,
+                33,
+                33,
+                33
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 944,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [
+          {
+            "at": 466,
+            "duration": 318
+          },
+          {
+            "at": 865,
+            "duration": 209
+          }
+        ],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 59253
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 2967
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/motion.js",
+            "transferBytes": 0,
+            "encodedBytes": 17946
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "transferBytes": 0,
+            "encodedBytes": 18859
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 19333,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/projects/?lab-run=20",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 19333
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/motion.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2",
+            "type": "Font",
+            "status": 200,
+            "cache": true,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2",
+            "type": "Font",
+            "status": 200,
+            "cache": true,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "keydown",
+              "duration": 152,
+              "interaction": 7284
+            },
+            {
+              "name": "keypress",
+              "duration": 152,
+              "interaction": 7284
+            },
+            {
+              "name": "click",
+              "duration": 152,
+              "interaction": 7284
+            },
+            {
+              "name": "keyup",
+              "duration": 120,
+              "interaction": 7284
+            }
+          ],
+          "laterLongTasks": [
+            {
+              "at": 466,
+              "duration": 318
+            },
+            {
+              "at": 865,
+              "duration": 209
+            },
+            {
+              "at": 2479,
+              "duration": 106
+            },
+            {
+              "at": 2621,
+              "duration": 68
+            },
+            {
+              "at": 2696,
+              "duration": 52
+            },
+            {
+              "at": 2795,
+              "duration": 110
+            },
+            {
+              "at": 2951,
+              "duration": 77
+            },
+            {
+              "at": 3101,
+              "duration": 50
+            },
+            {
+              "at": 3418,
+              "duration": 54
+            }
+          ],
+          "solution": "true",
+          "scroll": {
+            "distance": 253,
+            "gaps": [
+              50,
+              133,
+              83,
+              100,
+              167,
+              67,
+              83,
+              67,
+              33,
+              67,
+              67,
+              50,
+              33,
+              50,
+              33
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "lcpMedian": 200,
+      "clsMax": 0.005555555555555556,
+      "artMaximum": 303768,
+      "maxEvent": 0,
+      "typicalColdEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 200,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 303768,
+          "wireBytes": 344519,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=21",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 66518
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 180074
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 56920
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 204,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 75,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 303768,
+          "wireBytes": 344519,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=22",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 66518
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 180074
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 56920
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 180,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 70,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 303768,
+          "wireBytes": 344519,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/?lab-run=23",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 11084
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 66518
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 56920
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 180074
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 168,
+          "element": "rupture-horizon",
+          "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp"
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+            "transferBytes": 0,
+            "encodedBytes": 66304
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+            "transferBytes": 0,
+            "encodedBytes": 179850
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+            "transferBytes": 0,
+            "encodedBytes": 56714
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 11084,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/?lab-run=25",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 11084
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-horizon.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-bust.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/hero-signal.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [],
+          "laterLongTasks": [],
+          "scroll": {
+            "distance": 0,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "lcpMedian": 108,
+      "clsMax": 0.005614035087719298,
+      "artMaximum": 166972,
+      "maxEvent": 32,
+      "typicalColdEvent": 24,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 216,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 103,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 166972,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=26",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 347
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 347
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 347
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 205,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 104,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 45,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 166972,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=27",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 6835
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 6835
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 6835
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 205,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 108,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 50,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 166972,
+          "wireBytes": 216152,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=28",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+              "type": "Image",
+              "status": 200,
+              "cache": false,
+              "bytes": 166896
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 3342
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 3342
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 3342
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 205,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 80,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+            "transferBytes": 0,
+            "encodedBytes": 166672
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 19333,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/projects/?lab-run=30",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 19333
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/assets/project-shards.webp",
+            "type": "Image",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "pointerdown",
+              "duration": 32,
+              "interaction": 6332
+            },
+            {
+              "name": "pointerup",
+              "duration": 24,
+              "interaction": 6332
+            },
+            {
+              "name": "click",
+              "duration": 24,
+              "interaction": 6332
+            }
+          ],
+          "laterLongTasks": [],
+          "solution": "true",
+          "scroll": {
+            "distance": 205,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "lcpMedian": 112,
+      "clsMax": 0.005614035087719298,
+      "artMaximum": 0,
+      "maxEvent": 272,
+      "typicalColdEvent": 264,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 112,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 63,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=31",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerup",
+                "duration": 256,
+                "interaction": 9034
+              },
+              {
+                "name": "click",
+                "duration": 256,
+                "interaction": 9034
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 124,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 70,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=32",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 264,
+                "interaction": 5756
+              },
+              {
+                "name": "pointerup",
+                "duration": 256,
+                "interaction": 5756
+              },
+              {
+                "name": "click",
+                "duration": 256,
+                "interaction": 5756
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 104,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 60,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "transferBytes": 22992,
+              "encodedBytes": 22692
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "transferBytes": 1053,
+              "encodedBytes": 753
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 73559,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=33",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 43636
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 22896
+            },
+            {
+              "url": "http://127.0.0.1:50699/rupture/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 963
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerup",
+                "duration": 264,
+                "interaction": 9771
+              },
+              {
+                "name": "click",
+                "duration": 264,
+                "interaction": 9771
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 64,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 43636,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=35",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 43636
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "pointerdown",
+              "duration": 272,
+              "interaction": 8986
+            },
+            {
+              "name": "pointerup",
+              "duration": 272,
+              "interaction": 8986
+            },
+            {
+              "name": "click",
+              "duration": 272,
+              "interaction": 8986
+            }
+          ],
+          "laterLongTasks": [],
+          "scroll": {
+            "distance": 880,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      },
+      "warmRepeat": {
+        "lcp": {
+          "at": 76,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 22692
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 753
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 43636,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/2026/01/28/qt-01-first-project/?lab-run=36",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 43636
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/rupture/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "pointerup",
+              "duration": 256,
+              "interaction": 5012
+            },
+            {
+              "name": "click",
+              "duration": 256,
+              "interaction": 5012
+            }
+          ],
+          "laterLongTasks": [],
+          "scroll": {
+            "distance": 880,
+            "gaps": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          }
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "lcpMedian": 152,
+      "clsMax": 0.005555555555555556,
+      "artMaximum": 0,
+      "maxEvent": 40,
+      "typicalColdEvent": 24,
+      "maxFrameGap": 67,
+      "cold": [
+        {
+          "lcp": {
+            "at": 152,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 55,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 400273,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=37",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19512
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 117339
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 157234
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 32,
+                "interaction": 8844
+              },
+              {
+                "name": "keypress",
+                "duration": 32,
+                "interaction": 8844
+              },
+              {
+                "name": "click",
+                "duration": 32,
+                "interaction": 8844
+              },
+              {
+                "name": "keyup",
+                "duration": 24,
+                "interaction": 8844
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 193,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                33,
+                33,
+                50,
+                33,
+                33
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 148,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 51,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 400155,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=38",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19479
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 117308
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 157180
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 24,
+                "interaction": 5672
+              },
+              {
+                "name": "keypress",
+                "duration": 24,
+                "interaction": 5672
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 5672
+              },
+              {
+                "name": "keyup",
+                "duration": 16,
+                "interaction": 5672
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 193,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                17,
+                33,
+                33,
+                33,
+                33,
+                33,
+                17,
+                34
+              ]
+            }
+          }
+        },
+        {
+          "lcp": {
+            "at": 160,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 41,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "longTasks": [],
+          "events": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "transferBytes": 59553,
+              "encodedBytes": 59253
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "transferBytes": 3267,
+              "encodedBytes": 2967
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "transferBytes": 18246,
+              "encodedBytes": 17946
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "transferBytes": 19159,
+              "encodedBytes": 18859
+            }
+          ],
+          "artBytes": 0,
+          "wireBytes": 400168,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:50699/projects/?lab-run=39",
+              "type": "Document",
+              "status": 200,
+              "cache": false,
+              "bytes": 19333
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/base.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 736
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 59457
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/theme.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 3177
+            },
+            {
+              "url": "http://127.0.0.1:50699/core/site.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 5328
+            },
+            {
+              "url": "http://127.0.0.1:50699/glass/motion.js",
+              "type": "Script",
+              "status": 200,
+              "cache": false,
+              "bytes": 18157
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+              "type": "Stylesheet",
+              "status": 200,
+              "cache": false,
+              "bytes": 19476
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 117326
+            },
+            {
+              "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2",
+              "type": "Font",
+              "status": 200,
+              "cache": false,
+              "bytes": 157178
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 24,
+                "interaction": 2542
+              },
+              {
+                "name": "keypress",
+                "duration": 24,
+                "interaction": 2542
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 2542
+              },
+              {
+                "name": "keyup",
+                "duration": 16,
+                "interaction": 2542
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 193,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                33,
+                33,
+                33,
+                33,
+                33,
+                17,
+                33
+              ]
+            }
+          }
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 144,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "shifts": [],
+        "longTasks": [],
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "transferBytes": 0,
+            "encodedBytes": 533
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.css",
+            "transferBytes": 0,
+            "encodedBytes": 59253
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.js",
+            "transferBytes": 0,
+            "encodedBytes": 2967
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "transferBytes": 0,
+            "encodedBytes": 5117
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/motion.js",
+            "transferBytes": 0,
+            "encodedBytes": 17946
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "transferBytes": 0,
+            "encodedBytes": 18859
+          }
+        ],
+        "artBytes": 0,
+        "wireBytes": 19333,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:50699/projects/?lab-run=41",
+            "type": "Document",
+            "status": 200,
+            "cache": false,
+            "bytes": 19333
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/base.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/theme.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/core/site.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:50699/glass/motion.js",
+            "type": "Script",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "type": "Stylesheet",
+            "status": 200,
+            "cache": false,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2",
+            "type": "Font",
+            "status": 200,
+            "cache": true,
+            "bytes": 0
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2",
+            "type": "Font",
+            "status": 200,
+            "cache": true,
+            "bytes": 0
+          }
+        ],
+        "interaction": {
+          "events": [
+            {
+              "name": "keydown",
+              "duration": 40,
+              "interaction": 3175
+            },
+            {
+              "name": "keypress",
+              "duration": 40,
+              "interaction": 3175
+            },
+            {
+              "name": "click",
+              "duration": 40,
+              "interaction": 3175
+            },
+            {
+              "name": "keyup",
+              "duration": 32,
+              "interaction": 3175
+            }
+          ],
+          "laterLongTasks": [],
+          "solution": "true",
+          "scroll": {
+            "distance": 193,
+            "gaps": [
+              17,
+              17,
+              17,
+              33,
+              33,
+              17,
+              33,
+              67,
+              67,
+              67,
+              50,
+              50,
+              50,
+              50,
+              50
+            ]
+          }
+        }
+      },
+      "warmRepeat": null
+    }
+  ]
+}

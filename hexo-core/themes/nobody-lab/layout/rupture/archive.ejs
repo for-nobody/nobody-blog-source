@@ -1,0 +1,54 @@
+<main class="rupture-archive" data-article-archive>
+    <header class="rupture-page-heading rupture-archive-heading">
+        <div class="rupture-archive-art" data-background aria-hidden="true"></div>
+        <h1><%= archive.heading || '最新文章' %></h1>
+        <% if (archive.heading) { %><a href="<%= archive.url %>">查看所有文章 <span aria-hidden="true">↗</span></a><% } %>
+    </header>
+    <% if (archive.articles.length) { %>
+        <section data-archive-tree aria-label="树状文章分类" hidden>
+            <% for (const group of archive.categories.filter(category => category.tree)) { %>
+                <div data-archive-branch data-category="<%= group.key %>">
+                    <button type="button" data-tree-toggle data-category="<%= group.key %>" aria-expanded="false" aria-controls="branch-<%= group.key %>"><%= group.label %></button>
+                    <div id="branch-<%= group.key %>" hidden>
+                        <% const entries = archive.articles.filter(item => item.groups.includes(group.key)); %>
+                        <% if (entries.length) { %>
+                            <ul>
+                                <% for (const { post, date } of entries) { %>
+                                    <li><a href="<%= url_for(post.path) %>"><%= post.title %></a> <time datetime="<%= date %>"><%= date %></time></li>
+                                <% } %>
+                            </ul>
+                        <% } else { %><p>本页暂无<%= group.label %>文章。</p><% } %>
+                    </div>
+                </div>
+            <% } %>
+        </section>
+        <div data-archive-filters role="group" aria-label="筛选本页文章" hidden>
+            <% for (const group of archive.categories) { %>
+                <button type="button" data-filter="<%= group.key %>" aria-controls="article-index" aria-pressed="<%= group.key === 'all' %>"><%= group.label %></button>
+            <% } %>
+        </div>
+        <p role="status" data-filter-empty hidden>本页没有符合此分类的文章。</p>
+        <div class="rupture-index" id="article-index">
+            <% for (const { post, groups, names, summary, date } of archive.articles) { %>
+                <article data-archive-item data-category="<%= groups.join(' ') %>">
+                    <div class="rupture-entry-meta">
+                        <time datetime="<%= date %>"><%= date %></time>
+                        <span><%= names.join('、') || '未分类' %></span>
+                    </div>
+                    <div class="rupture-entry-content">
+                        <h2><a href="<%= url_for(post.path) %>"><%= post.title %> <span aria-hidden="true">↗</span></a></h2>
+                        <p><%= summary %></p>
+                        <% if (post.tags?.length) { %>
+                            <ul class="rupture-entry-tags" aria-label="标签">
+                                <% post.tags.forEach(term => { %>
+                                    <li><a href="<%= url_for(term.path) %>"><%= term.name %></a></li>
+                                <% }); %>
+                            </ul>
+                        <% } %>
+                    </div>
+                </article>
+            <% } %>
+        </div>
+    <% } else { %><p role="status">暂无文章。</p><% } %>
+    <%- partial('shared/pagination', { pagination: archive.pagination }) %>
+</main>

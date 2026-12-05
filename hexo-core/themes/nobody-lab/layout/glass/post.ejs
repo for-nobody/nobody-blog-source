@@ -1,0 +1,9 @@
+<main class="about-main post-main">
+    <article>
+        <header class="about-staggered-title">
+            <h1 class="about-big-title post-title"><%= page.title %></h1>
+            <%- partial('shared/post-meta', { published, taxonomies }) %>
+        </header>
+        <div class="post-content glass-card" data-prose-slot></div>
+    </article>
+</main>
