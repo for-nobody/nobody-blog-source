@@ -1,0 +1,40 @@
+{
+  "originalCount": 27,
+  "originalsUnchanged": true,
+  "added": [],
+  "removed": [],
+  "assets": [
+    {
+      "path": "rupture/assets/about-orb.webp",
+      "sha256": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72"
+    },
+    {
+      "path": "rupture/assets/archive-terrain.webp",
+      "sha256": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432"
+    },
+    {
+      "path": "rupture/assets/hero-bust-small.webp",
+      "sha256": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5"
+    },
+    {
+      "path": "rupture/assets/hero-bust.webp",
+      "sha256": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9"
+    },
+    {
+      "path": "rupture/assets/hero-horizon-small.webp",
+      "sha256": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928"
+    },
+    {
+      "path": "rupture/assets/hero-horizon.webp",
+      "sha256": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6"
+    },
+    {
+      "path": "rupture/assets/hero-signal.webp",
+      "sha256": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327"
+    },
+    {
+      "path": "rupture/assets/project-shards.webp",
+      "sha256": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915"
+    }
+  ]
+}

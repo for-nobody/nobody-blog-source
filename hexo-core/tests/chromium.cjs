@@ -79,7 +79,12 @@ async function openChromium() {
       if (launchError) throw launchError;
       if (proc.exitCode !== null) throw new Error(stderr || 'Chromium exited during launch.');
       const file = path.join(profile, 'DevToolsActivePort');
-      if (fs.existsSync(file)) return fs.readFileSync(file, 'utf8').trim().split('\n')[0];
+      try {
+        return fs.readFileSync(file, 'utf8').trim().split('\n')[0];
+      } catch (error) {
+        if (error.code !== 'ENOENT' && error.code !== 'EBUSY') throw error;
+        return undefined;
+      }
     }, 'Chromium DevTools endpoint');
     const debuggerRoot = 'http://127.0.0.1:' + endpoint;
     const version = (await fetch(debuggerRoot + '/json/version').then(res => res.json())).Browser;

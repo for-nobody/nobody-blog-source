@@ -1,0 +1,178 @@
+{
+  "baseline": "artifacts/runs/06D/baseline-20261205T214718638Z/public-baseline",
+  "comparisons": [
+    {
+      "directory": "hexo-core/public",
+      "identical": 30,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    {
+      "directory": "artifacts/runs/06D/final-20261205T215356988Z/isolation/proposed/hexo-core/public",
+      "identical": 30,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    {
+      "directory": "artifacts/runs/06D/final-20261205T215356988Z/isolation/hexo-only/hexo-core/public",
+      "identical": 30,
+      "added": [],
+      "removed": [],
+      "changed": []
+    }
+  ],
+  "files": [
+    {
+      "path": "2026/01/28/qt-01-first-project/index.html",
+      "bytes": 43416,
+      "sha256": "c4264531d8df741eae58a4d6e100f3dd2e00c76c6b6542f7e6bec0af31f9a8ba"
+    },
+    {
+      "path": "2026/01/28/qt-02-ui-layout/index.html",
+      "bytes": 31497,
+      "sha256": "1666c60ab042a819d7ecadad97954f368e8e3b7eee36b519ab8d94a1dea1d147"
+    },
+    {
+      "path": "2026/01/29/qt-03-second-window/index.html",
+      "bytes": 20483,
+      "sha256": "3dd3aa17e96b7b5e7046225ff4b12914e3a8a4748dff67508132f29f0f260f1f"
+    },
+    {
+      "path": "2026/01/29/qt-04-packaging/index.html",
+      "bytes": 15551,
+      "sha256": "9aa633ccc28195ced9d3ba03618cf3b1e21073cf09675b1658af04fa13a2c301"
+    },
+    {
+      "path": "2026/02/02/qt-05-persistence/index.html",
+      "bytes": 35757,
+      "sha256": "2b60c07d54d74f4bdf5457286c62c4fe7d1c82f2a30af4022d4da611f31c684f"
+    },
+    {
+      "path": "2026/02/03/qt-06-media-resources/index.html",
+      "bytes": 17215,
+      "sha256": "39603f7442fcf27e70882a5f7e6df221f1949e337a0ff0ce322885554e2439fd"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 16915,
+      "sha256": "51dd0145288448221edae93dc5b9b5ab856fdabdff3ab057cc7fa6a25276b7e7"
+    },
+    {
+      "path": "archives/2026/01/index.html",
+      "bytes": 32434,
+      "sha256": "ec0986b55044c84d1df4fa3a22e2563fa278539c3ac36571d7313f8c054a05f4"
+    },
+    {
+      "path": "archives/2026/02/index.html",
+      "bytes": 25845,
+      "sha256": "bdd1eb4780eb93331c2f89c7fb8d6a6b25e709f92281700538ec10bd62a07a53"
+    },
+    {
+      "path": "archives/2026/index.html",
+      "bytes": 39277,
+      "sha256": "d4ab6e76c7df293f2fd091f61789268b1617ab14b8656fed1dc724f08958f3d1"
+    },
+    {
+      "path": "archives/index.html",
+      "bytes": 39291,
+      "sha256": "cc95caae39c6e8eb1fa7cc40c590544dde746fbd80a7d8ff3df5b4fc1f4773a7"
+    },
+    {
+      "path": "categories/教程/index.html",
+      "bytes": 39281,
+      "sha256": "af751353d19b50d4be1236110b96ad4e05759b0eeb8c6aebc789778748d00686"
+    },
+    {
+      "path": "core/base.css",
+      "bytes": 533,
+      "sha256": "d60d7647750328f99fe5966a187ebc1e50c566f042a8cdb7e82cf254bf688c53"
+    },
+    {
+      "path": "core/site.js",
+      "bytes": 5117,
+      "sha256": "84d88f5ac650dbfb2bcafd225bb48f0418d1517a20455e7970eb9a76948dade3"
+    },
+    {
+      "path": "glass/motion.js",
+      "bytes": 17946,
+      "sha256": "4b86c2142501dfe2c388a72d79cb4e3788adcf32518cde45cc728a03d326e0ab"
+    },
+    {
+      "path": "glass/theme.css",
+      "bytes": 59253,
+      "sha256": "624f9842ef05800df9c42dab8d279ea4baab69c489a0a97060ae1fdf12636294"
+    },
+    {
+      "path": "glass/theme.js",
+      "bytes": 2966,
+      "sha256": "8eed754b0056201a24418cb85e187e8aca72a9831e1491da5403fab3d290dfd2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10864,
+      "sha256": "2f0c908114c97ac40103a4e9dda79b42426b1bcf9ebe91c7c4f111b66fe00173"
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 19113,
+      "sha256": "7c810a3287ad4cb05c00434e6cb5cdf75590831c0f0a68d3fda935201de8b057"
+    },
+    {
+      "path": "rupture/assets/about-orb.webp",
+      "bytes": 92772,
+      "sha256": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72"
+    },
+    {
+      "path": "rupture/assets/archive-terrain.webp",
+      "bytes": 42186,
+      "sha256": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432"
+    },
+    {
+      "path": "rupture/assets/hero-bust-small.webp",
+      "bytes": 73670,
+      "sha256": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5"
+    },
+    {
+      "path": "rupture/assets/hero-bust.webp",
+      "bytes": 179850,
+      "sha256": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9"
+    },
+    {
+      "path": "rupture/assets/hero-horizon-small.webp",
+      "bytes": 26178,
+      "sha256": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928"
+    },
+    {
+      "path": "rupture/assets/hero-horizon.webp",
+      "bytes": 66304,
+      "sha256": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6"
+    },
+    {
+      "path": "rupture/assets/hero-signal.webp",
+      "bytes": 56714,
+      "sha256": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327"
+    },
+    {
+      "path": "rupture/assets/project-shards.webp",
+      "bytes": 166672,
+      "sha256": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915"
+    },
+    {
+      "path": "rupture/theme.css",
+      "bytes": 22692,
+      "sha256": "ec6f63632f6fd76cecd09b4784b77c4fd45a914b62ea9cfae722ce663cc81d02"
+    },
+    {
+      "path": "rupture/theme.js",
+      "bytes": 753,
+      "sha256": "591fca5aab91dd5c1f8a3d51314bc4e5f0288fac191c49e56a2380ada2c3d851"
+    },
+    {
+      "path": "tags/Qt/index.html",
+      "bytes": 39261,
+      "sha256": "6ae21cd5aa2224d40b39f81f0344412d8c49b37cc7992ddbaced4fbefc136c25"
+    }
+  ]
+}

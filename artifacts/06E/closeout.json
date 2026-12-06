@@ -1,0 +1,500 @@
+{
+  "status": "COMPLETED",
+  "closeoutDate": "2026-12-06",
+  "timezone": "Australia/Brisbane",
+  "maintainerReview": {
+    "result": "PASS",
+    "confirmation": "维护者确认完成预览，项目达到结项水平，正式结束 06E。"
+  },
+  "acceptance": "06E-01 to 06E-16 PASS",
+  "finalWordmarkLetterSpacing": "-0.035em",
+  "archive": [
+    "tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md",
+    "tasks/completed_tasks/06E-A.md",
+    "tasks/completed_tasks/06E-B.md",
+    "tasks/completed_tasks/06E-C.md"
+  ],
+  "run": "artifacts/runs/06E/closeout-20261206T023008943Z/",
+  "comparison": "artifacts/runs/06E-C/chosen-final-20261206T022204771Z/",
+  "browser": "Chrome/158.0.8127.107",
+  "commands": [
+    {
+      "step": "clean",
+      "command": "npm.cmd run clean",
+      "seconds": 1.3,
+      "exit": 0
+    },
+    {
+      "step": "build",
+      "command": "npm.cmd run build",
+      "seconds": 1.46,
+      "exit": 0
+    },
+    {
+      "step": "static",
+      "command": "npm.cmd test",
+      "seconds": 16.92,
+      "exit": 0
+    },
+    {
+      "step": "visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "seconds": 40.18,
+      "exit": 0
+    },
+    {
+      "step": "browser",
+      "command": "npm.cmd run test:browser",
+      "seconds": 41.42,
+      "exit": 0
+    },
+    {
+      "step": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "seconds": 163.08,
+      "exit": 0
+    },
+    {
+      "exit": 0,
+      "step": "tracking"
+    },
+    {
+      "exit": 0,
+      "step": "verify-art"
+    },
+    {
+      "exit": 0,
+      "step": "diff-check"
+    },
+    {
+      "exit": 2,
+      "step": "staged-check"
+    },
+    {
+      "step": "archive-diff-recheck",
+      "exit": 0,
+      "details": "Markdown hard-break spaces replaced with paragraph spacing before staging again."
+    }
+  ],
+  "releasedFiles": 30,
+  "routes": 15,
+  "layoutChecks": 130,
+  "checkedLinks": 591,
+  "httpResponses": 1641,
+  "local404s": 0,
+  "wordmarkViewports": 19,
+  "naturalStartupRecordings": 12,
+  "unchangedReviewedCaptures": 30,
+  "candidateOriginals": 27,
+  "publishedDerivatives": 8,
+  "performance": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "medianLcpMs": 1352,
+      "maxCls": 0.009478672985781991,
+      "maxInteractionMs": 0
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "medianLcpMs": 1968,
+      "maxCls": 0,
+      "maxInteractionMs": 24
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "medianLcpMs": 1040,
+      "maxCls": 0,
+      "maxInteractionMs": 48
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "medianLcpMs": 1432,
+      "maxCls": 0.009478672985781991,
+      "maxInteractionMs": 40
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "medianLcpMs": 88,
+      "maxCls": 0.005555555555555556,
+      "maxInteractionMs": 0
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "medianLcpMs": 56,
+      "maxCls": 0.005614035087719298,
+      "maxInteractionMs": 16
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "medianLcpMs": 60,
+      "maxCls": 0.005614035087719298,
+      "maxInteractionMs": 248
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "medianLcpMs": 140,
+      "maxCls": 0.005594405594405594,
+      "maxInteractionMs": 136
+    }
+  ],
+  "isolatedOutlineRetest": {
+    "browser": "Chrome/158.0.8127.107",
+    "cases": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 4689
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 4689
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 4689
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 9501
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 9501
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 9501
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 16,
+            "id": 9501
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerover",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "mouseover",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 32,
+            "id": 3924
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 24,
+            "id": 3924
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 24,
+            "id": 3924
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 32,
+            "id": 279
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 32,
+            "id": 279
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 32,
+            "id": 279
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 32,
+            "id": 279
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerover",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "mouseover",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 32,
+            "id": 3816
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 32,
+            "id": 3816
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 32,
+            "id": 3816
+          }
+        ]
+      }
+    ]
+  },
+  "productionFieldINP": "NOT RUN (deferred to publication)"
+}

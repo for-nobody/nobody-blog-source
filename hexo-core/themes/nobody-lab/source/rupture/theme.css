@@ -2,17 +2,24 @@
     --rupture-base: #090a0b;
     --rupture-panel: #17191b;
     --rupture-raised: #202326;
+    --rupture-seam: #343b3a;
     --rupture-text: #f2f2f0;
     --rupture-muted: #b4b8b8;
     --rupture-line: #6b7272;
     --rupture-green: #00ff88;
     --rupture-orange: #ff4800;
     --rupture-gutter: clamp(1rem, 4vw, 4rem);
+    --rupture-angle: 18px;
+    --rupture-angle-large: clamp(1.65rem, 5vw, 5rem);
+    --rupture-notch: polygon(0 0, 100% 0, 100% calc(100% - var(--rupture-angle)), calc(100% - var(--rupture-angle)) 100%, 0 100%);
     --rupture-display: "Arial Black", "Segoe UI Black", system-ui, sans-serif;
     --rupture-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
-    --rupture-strike: 90ms;
-    --rupture-invert: 130ms;
+    --rupture-strike: 80ms;
+    --rupture-fill: 120ms;
+    --rupture-return: 150ms;
+    --rupture-invert: var(--rupture-return);
     --rupture-cut: 180ms;
+    --rupture-snap: cubic-bezier(.16, .76, .22, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -41,37 +48,89 @@ body {
 }
 
 .rupture-header {
-    min-height: 4.1rem;
-    border-bottom: 1px solid var(--rupture-line);
-    box-shadow: inset 0 2px var(--rupture-orange);
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    min-height: 4.5rem;
+    background: var(--rupture-base);
+}
+
+.rupture-header::before {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: .7rem;
+    background: linear-gradient(90deg, var(--rupture-orange) 0 12%, var(--rupture-line) 12% 62%, var(--rupture-green) 62% 74%, var(--rupture-seam) 74%);
+    clip-path: polygon(0 72%, 26% 72%, calc(26% + .7rem) 0, 54% 0, calc(54% + .6rem) 72%, 100% 72%, 100% 100%, 0 100%);
+    pointer-events: none;
 }
 
 .rupture-header::after {
     content: '';
-    width: clamp(2.5rem, 10vw, 8rem);
-    height: 8px;
-    background: repeating-linear-gradient(130deg, var(--rupture-line) 0 2px, transparent 2px 6px);
-    clip-path: polygon(0 100%, 7% 0, 100% 0, 93% 100%);
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 23%;
+    pointer-events: none;
+    background:
+        linear-gradient(127deg, var(--rupture-orange) 0 .6rem, transparent .6rem 1rem, var(--rupture-seam) 1rem 1.2rem, transparent 1.2rem) left / 5rem 100% no-repeat,
+        repeating-linear-gradient(127deg, var(--rupture-seam) 0 2px, transparent 2px 9px) right 1.5rem center / 5rem .55rem no-repeat,
+        var(--rupture-panel);
+    clip-path: polygon(1.8rem 0, 66% 0, calc(66% + 1.5rem) 18%, 100% 18%, 100% 100%, 0 100%, 0 52%);
 }
 
 .rupture-footer {
+    position: relative;
+    isolation: isolate;
     flex-wrap: wrap;
     margin-block-start: auto;
     padding-block: .7rem;
-    border-top: 1px solid var(--rupture-line);
     color: var(--rupture-muted);
     font: .85rem/1.3 var(--rupture-mono);
+    background: var(--rupture-base);
 }
 
-.rupture-chassis { width: 100%; max-width: 105rem; margin-inline: auto; flex: 1; }
+.rupture-footer::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    inset: 0;
+    background: linear-gradient(115deg, var(--rupture-orange) 0 .35rem, var(--rupture-panel) .35rem 58%, var(--rupture-seam) 58% 59%, var(--rupture-raised) 59%);
+    clip-path: polygon(0 0, 37% 0, calc(37% + .75rem) .6rem, 75% .6rem, calc(75% + .5rem) 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.rupture-footer::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    inset: 0 0 auto;
+    height: 2px;
+    background: linear-gradient(90deg, var(--rupture-green), transparent);
+    opacity: 0;
+}
+
+.rupture-chassis { width: 100%; flex: 1; }
 
 .rupture-navigation {
     display: flex;
     flex-wrap: wrap;
-    gap: 1px;
+    gap: 3px;
     padding: .5rem var(--rupture-gutter);
-    border-bottom: 1px solid var(--rupture-line);
-    background: var(--rupture-base);
+    border-bottom: 2px solid var(--rupture-seam);
+    background: var(--rupture-panel);
+}
+
+[data-rupture-page="home"] .rupture-navigation { position: relative; }
+
+[data-rupture-page="home"] .rupture-navigation::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    inset: auto 0 -2px;
+    height: .42rem;
+    pointer-events: none;
+    background: linear-gradient(90deg, var(--rupture-orange) 0 76%, var(--rupture-green) 76% 85%, var(--rupture-orange) 85%);
+    clip-path: polygon(0 0, 62% 0, 63% 36%, 76% 36%, 77% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .rupture-shell a { color: var(--rupture-green); text-underline-offset: .22em; }
@@ -90,26 +149,51 @@ body {
 }
 
 .rupture-shell .rupture-brand {
-    color: var(--rupture-text);
-    font: 800 1.28rem/1 var(--rupture-mono);
-    letter-spacing: -.075em;
+    isolation: isolate;
+    position: relative;
+    color: var(--rupture-base);
+    font: 900 1.4rem/1 var(--rupture-display);
+    letter-spacing: -.085em;
     text-decoration: none;
-    padding-inline: 0;
+    padding-inline: .85rem 1.65rem;
+}
+
+.rupture-brand::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--rupture-green);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 1rem) 100%, 0 100%);
+    transition: background-color var(--rupture-return), clip-path var(--rupture-return), transform var(--rupture-return);
 }
 
 .rupture-navigation a {
     position: relative;
+    isolation: isolate;
     color: var(--rupture-text);
     text-decoration: none;
-    background: var(--rupture-panel);
-    transition: color var(--rupture-invert), background-color var(--rupture-invert);
+    transition: color var(--rupture-invert);
 }
 
-.rupture-navigation [aria-current] {
-    color: var(--rupture-green);
-    box-shadow: inset 0 -3px var(--rupture-green);
-    font-weight: 750;
+.rupture-navigation a::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--rupture-raised);
+    clip-path: var(--rupture-notch);
+    transition: background-color var(--rupture-return), clip-path var(--rupture-return), transform var(--rupture-return);
 }
+
+.rupture-navigation [aria-current] { color: var(--rupture-base); font-weight: 900; }
+.rupture-navigation [aria-current]::before { background: var(--rupture-green); }
+.rupture-navigation a:active::before, .rupture-brand:active::before {
+    background: var(--rupture-orange);
+    transform: translate(3px, 2px);
+    transition: transform var(--rupture-strike);
+}
+.rupture-navigation a:active { color: var(--rupture-base); }
 
 .rupture-shell :is(a, button, summary):focus-visible {
     outline: 2px solid var(--rupture-orange);
@@ -147,7 +231,7 @@ body {
     color: var(--rupture-base);
     font-weight: 800;
     text-decoration: none;
-    transition: color var(--rupture-invert), transform var(--rupture-strike);
+    transition: color var(--rupture-invert);
 }
 
 .rupture-button::before {
@@ -155,9 +239,9 @@ body {
     position: absolute;
     inset: 0;
     background: var(--rupture-green);
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 13px), calc(100% - 13px) 100%, 0 100%);
+    clip-path: var(--rupture-notch);
     z-index: -1;
-    transition: background-color var(--rupture-invert), clip-path var(--rupture-cut);
+    transition: background-color var(--rupture-return), clip-path var(--rupture-return), transform var(--rupture-return);
 }
 
 .rupture-shell .rupture-button-secondary {
@@ -165,16 +249,17 @@ body {
     color: var(--rupture-text);
 }
 
-.rupture-button-secondary::before { background: transparent; }
+.rupture-button-secondary::before { background: var(--rupture-raised); }
 
 .rupture-shell .rupture-button:active {
-    transform: translate(2px, 2px) skewX(-5deg);
     color: var(--rupture-base);
 }
 
 .rupture-button:active::before {
     background: var(--rupture-orange);
     clip-path: polygon(12px 0, 100% 0, 100% 100%, 0 100%, 0 12px);
+    transform: translate(2px, 2px) skewX(-5deg);
+    transition: clip-path var(--rupture-strike), transform var(--rupture-strike);
 }
 
 .rupture-shell .rupture-home { display: grid; padding: 0; }
@@ -182,11 +267,36 @@ body {
 .rupture-poster {
     display: grid;
     align-items: center;
-    min-height: clamp(37rem, 77svh, 55rem);
+    min-height: clamp(37rem, 77svh, 82rem);
     position: relative;
     isolation: isolate;
-    border-bottom: 1px solid var(--rupture-line);
+    border-bottom: 2px solid var(--rupture-seam);
     background: var(--rupture-base);
+}
+
+.rupture-poster::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    inset: 0;
+    background:
+        linear-gradient(150deg, var(--rupture-green) 0 .55rem, transparent .55rem) 0 0 / 12rem 5rem no-repeat,
+        linear-gradient(var(--rupture-seam), var(--rupture-seam)) 0 2.8rem / 14% 1px no-repeat,
+        linear-gradient(var(--rupture-orange), var(--rupture-orange)) bottom 1.3rem right / 24% 2px no-repeat;
+}
+
+.rupture-poster::after {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    width: min(22vw, 24rem);
+    height: 2.2rem;
+    right: 0;
+    bottom: 0;
+    background: var(--rupture-orange);
+    clip-path: polygon(2.6rem 38%, 55% 38%, 64% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .rupture-hero-art {
@@ -194,6 +304,7 @@ body {
     z-index: -1;
     inset: 0;
     overflow: hidden;
+    pointer-events: none;
     background: linear-gradient(110deg, #090a0b 20%, #14191a 70%, #0a0b0d);
 }
 
@@ -201,8 +312,8 @@ body {
     content: '';
     position: absolute;
     inset: 0;
-    border-left: 5px solid var(--rupture-orange);
-    background: linear-gradient(90deg, #090a0b 0%, #090a0bf2 20%, #090a0b94 48%, transparent 76%);
+    z-index: 5;
+    background: linear-gradient(90deg, #090a0b 0%, #090a0bef 17%, #090a0b80 46%, transparent 73%);
 }
 
 .rupture-horizon, .rupture-bust, .rupture-signal {
@@ -218,8 +329,42 @@ body {
     opacity: .68;
 }
 
+.rupture-hero-rails {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(134deg,
+        transparent calc(58% - 1px), var(--rail-near) calc(58% - 1px) calc(58% + 1px),
+        transparent calc(58% + 1px) calc(59% - .7px), var(--rail-far) calc(59% - .7px) calc(59% + .7px),
+        transparent calc(59% + .7px));
+}
+
+.rupture-hero-rails-rear {
+    z-index: 1;
+    --rail-near: #657d76;
+    --rail-far: #4a6159;
+}
+
+.rupture-hero-rails-front {
+    z-index: 3;
+    --rail-near: #92dbb8;
+    --rail-far: #fe7b4eaa;
+    clip-path: polygon(51% 71%, 62% 50%, 70% 52%, 58% 72%);
+}
+
+.rupture-horizon::after {
+    content: '';
+    position: absolute;
+    inset: 13% 3% auto auto;
+    width: min(24%, 28rem);
+    height: 30%;
+    background: linear-gradient(0deg, transparent 27%, #0d0804 27% 31%, transparent 31% 58%, #0d0804 58% 61%, transparent 61%);
+    clip-path: polygon(32% 0, 78% 4%, 100% 42%, 94% 77%, 77% 92%, 0 100%, 16% 57%);
+    opacity: 0;
+}
+
 .rupture-bust {
-    inset: 1% 2.5% 0 36%;
+    inset: 2% 1.5% 0 43%;
+    z-index: 2;
     background-image: url('./assets/hero-bust.webp');
     background-position: right center;
     background-size: contain;
@@ -229,6 +374,7 @@ body {
 
 .rupture-signal {
     inset: auto 0 6% 35%;
+    z-index: 4;
     height: 35%;
     background-image: url('./assets/hero-signal.webp');
     background-position: right center;
@@ -238,33 +384,137 @@ body {
     transition: opacity var(--rupture-cut), transform var(--rupture-cut);
 }
 
-.rupture-poster-copy { padding: var(--rupture-gutter); padding-block: 3rem; }
-.rupture-poster h1 {
-    margin-bottom: 1.4rem;
-    font-size: clamp(3.2rem, 9vw, 9rem);
-    letter-spacing: -.1em;
-    text-shadow: 3px 2px 0 #090a0b, -2px 0 #090a0b, 5px 3px 0 #ff4800;
+.rupture-poster-copy {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+    padding: clamp(4.2rem, 10vh, 8rem) var(--rupture-gutter);
+}
+
+.rupture-home .rupture-wordmark {
+    position: relative;
+    isolation: isolate;
+    width: fit-content;
+    max-width: 100%;
+    padding: 0 0 .12em;
+    margin: 0 0 1.05rem;
+    font-size: clamp(3.15rem, 7.8vw, 11.15rem);
+    line-height: .99;
+    letter-spacing: -.035em;
+    color: var(--rupture-text);
+    text-shadow: .027em .024em #bc3d18;
+}
+
+@media (1000px <= width < 1280px), (min-width: 1000px) and (aspect-ratio < 8/5) {
+    .rupture-home .rupture-wordmark { letter-spacing: -.088em; }
+}
+
+@media (min-width: 1280px) and (aspect-ratio >= 8/5) {
+    .rupture-home .rupture-wordmark {
+        margin-inline-start: clamp(-2.625rem, calc((100vw - 170vh) * .4), 0px);
+    }
+}
+
+.rupture-wordmark::before, .rupture-wordmark::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+}
+
+.rupture-wordmark::before {
+    inset: auto auto 0 0;
+    width: 48%;
+    height: .075em;
+    background: var(--rupture-green);
+    clip-path: polygon(0 60%, 59% 60%, 63% 0, 100% 0, 100% 36%, 65% 36%, 61% 100%, 0 100%);
+}
+
+.rupture-wordmark::after {
+    inset: .06em -.28em auto auto;
+    width: .34em;
+    height: .18em;
+    background: var(--rupture-orange);
+    clip-path: polygon(0 0, 100% 0, 62% 100%, 44% 100%, 71% 27%, 0 27%);
+}
+
+.rupture-wordmark-label { display: block; }
+.rupture-wordmark-slices, .rupture-wordmark-slice { position: absolute; inset: 0; pointer-events: none; }
+.rupture-wordmark-slices { display: none; }
+.rupture-wordmark-slice {
+    visibility: hidden;
+    --slice-wait: 32ms;
+    --slice-duration: 313ms;
+    --slice-x: -.23em;
+    --slice-y: -.055em;
+    --slice-mask: polygon(0 7%, 57% 7%, 60% 0, 100% 0, 96% 34%, 0 34%);
+}
+.rupture-wordmark-slice:nth-child(2) {
+    --slice-wait: 59ms;
+    --slice-duration: 334ms;
+    --slice-x: .16em;
+    --slice-y: .014em;
+    --slice-mask: polygon(0 32%, 64% 32%, 68% 25%, 98% 25%, 91% 63%, 0 63%);
+}
+.rupture-wordmark-slice:nth-child(3) {
+    --slice-wait: 81ms;
+    --slice-duration: 332ms;
+    --slice-x: -.13em;
+    --slice-y: .065em;
+    --slice-mask: polygon(0 60%, 36% 60%, 40% 55%, 93% 55%, 87% 94%, 58% 94%, 54% 87%, 0 87%);
+}
+.rupture-wordmark-slice::before {
+    content: attr(data-wordmark);
+    display: block;
+    height: 100%;
+    color: var(--rupture-base);
+    background: var(--rupture-text);
+    text-shadow: none;
+    clip-path: var(--slice-mask);
 }
 
 .rupture-motto {
     width: fit-content;
     max-width: 100%;
-    margin-block: 1.5rem 2rem;
-    padding: .5rem .85rem;
-    border-left: 2px solid var(--rupture-green);
-    background: #090a0bf2;
+    margin-block: .8rem 1.6rem;
+    padding: .7rem .95rem;
+    border-left: 4px solid var(--rupture-green);
+    border-bottom: 1px solid var(--rupture-seam);
+    background: #090a0bf0;
     font-size: clamp(1rem, 2.3vw, 1.5rem);
 }
 
 .rupture-motto p { margin: .12em 0; }
 .rupture-motto p:last-child { color: var(--rupture-muted); font-size: .85em; }
-.rupture-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.rupture-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.rupture-actions a { min-height: 49px; padding-inline: 1rem 1.4rem; font-weight: 900; }
+.rupture-actions .rupture-button-secondary { background: var(--rupture-base); }
+.rupture-shell .rupture-replay { padding: 0; min-height: 49px; color: var(--rupture-green); font-size: 1.38rem; }
+
+.rupture-ambient {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.rupture-ambient::before {
+    content: '';
+    position: absolute;
+    width: clamp(3.25rem, 13vw, 12rem);
+    height: .9rem;
+    right: 2%;
+    bottom: 2.5rem;
+    opacity: .18;
+    background: repeating-linear-gradient(135deg, var(--rupture-green) 0 3px, transparent 3px 7px);
+    clip-path: polygon(1rem 0, 100% 0, calc(100% - 1rem) 100%, 0 100%);
+}
 
 .rupture-panel {
     position: relative;
     padding: clamp(1rem, 3vw, 2rem);
     border: 1px solid var(--rupture-line);
-    border-left: 4px solid var(--rupture-green);
+    border-left: 5px solid var(--rupture-green);
     background: var(--rupture-panel);
 }
 
@@ -277,10 +527,27 @@ body {
     align-items: center;
     gap: 1rem;
     min-height: 22rem;
-    background: linear-gradient(115deg, transparent 70%, #151b19);
+    isolation: isolate;
+    border-block-end: 2px solid var(--rupture-seam);
+}
+
+.rupture-profile::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 2.4rem 0 0 43%;
+    background: linear-gradient(135deg, var(--rupture-green) 0 24px, var(--rupture-seam) 24px 26px, transparent 26px),
+        linear-gradient(125deg, var(--rupture-panel), var(--rupture-base));
+    clip-path: polygon(14% 0, 100% 0, 100% 88%, 90% 100%, 0 100%, 0 24%);
 }
 
 .rupture-profile-copy { z-index: 1; }
+.rupture-profile-copy h1 { margin-bottom: .4rem; }
+.rupture-profile .rupture-panel {
+    border-block-start: 3px solid var(--rupture-green);
+    box-shadow: .6rem .6rem 0 var(--rupture-seam);
+    margin: .9rem 0 1.3rem;
+}
 
 .rupture-orb {
     min-height: 23rem;
@@ -293,7 +560,14 @@ body {
 .rupture-profile-links strong { color: var(--rupture-green); font: 800 1.3rem/1.4 var(--rupture-mono); }
 
 .rupture-skill-section { margin-top: 2.5rem; }
-.rupture-skill-section h2 { border-bottom: 1px solid var(--rupture-line); padding-bottom: .65rem; }
+.rupture-skill-section h2 {
+    width: fit-content;
+    margin-bottom: 0;
+    padding: .55rem 2.2rem .55rem .85rem;
+    background: var(--rupture-green);
+    color: var(--rupture-base);
+    clip-path: var(--rupture-notch);
+}
 
 .rupture-skills, .rupture-entry-tags, .post-taxonomies { padding: 0; margin: 0; list-style: none; }
 
@@ -301,6 +575,7 @@ body {
     position: relative;
     height: clamp(18rem, 32vw, 27rem);
     border: 1px solid var(--rupture-line);
+    border-block-start: 4px solid var(--rupture-green);
     background: repeating-linear-gradient(90deg, #ffffff0d 0 1px, transparent 1px 4rem),
         linear-gradient(160deg, var(--rupture-panel), var(--rupture-base));
 }
@@ -360,18 +635,32 @@ body {
     display: grid;
     align-content: end;
     justify-items: start;
-    min-height: clamp(10rem, 24vw, 18rem);
+    min-height: clamp(9rem, 19vw, 15rem);
     margin-bottom: 1.5rem;
     padding: clamp(.8rem, 3vw, 2rem);
-    border: 1px solid var(--rupture-line);
-    border-bottom: 4px solid var(--rupture-orange);
-    background: var(--rupture-panel);
+    border-bottom: 3px solid var(--rupture-orange);
+    background: var(--rupture-base);
 }
 
-.rupture-page-heading h1 { margin: 0; }
+.rupture-page-heading::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: var(--rupture-panel);
+    clip-path: polygon(0 0, 61% 0, 69% 16%, 100% 16%, 100% 100%, 0 100%);
+}
+
+.rupture-page-heading h1 {
+    margin: 0;
+    padding: .13em .45em .15em .09em;
+    background: linear-gradient(125deg, var(--rupture-text) 0 .045em, var(--rupture-panel) .045em);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
 .rupture-page-heading > a { justify-content: start; padding-left: 0; }
 
-.rupture-archive-art, .rupture-project-art {
+.rupture-archive-art {
     position: absolute;
     inset: 0;
     z-index: -1;
@@ -383,13 +672,45 @@ body {
         url('./assets/archive-terrain.webp');
     background-position: center, right 58%;
     background-size: cover, cover;
+    clip-path: polygon(32% 0, 60% 0, 70% 17%, 100% 17%, 100% 100%, 15% 100%);
+}
+
+.rupture-projects {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    --rupture-deck: min(74%, 72rem);
 }
 
 .rupture-project-art {
-    background-image: linear-gradient(90deg, #17191b 12%, #17191bba 42%, transparent 70%),
-        url('./assets/project-shards.webp');
-    background-position: center, right center;
-    background-size: cover, min(72%, 48rem) auto;
+    position: absolute;
+    z-index: 1;
+    inset: 2.3rem var(--rupture-gutter) auto auto;
+    width: min(55%, 42rem);
+    height: clamp(10rem, 20vw, 16rem);
+    background: url('./assets/project-shards.webp') left center / contain no-repeat;
+    mask-image: linear-gradient(90deg, transparent, #000 24%);
+    pointer-events: none;
+}
+
+.rupture-project-heading {
+    isolation: auto;
+    background: transparent;
+    min-height: clamp(10rem, 21vw, 18rem);
+    border-bottom-color: var(--rupture-green);
+}
+
+.rupture-project-heading::before {
+    background: linear-gradient(123deg, var(--rupture-orange) 0 .45rem, var(--rupture-panel) .45rem 55%, var(--rupture-seam) 55%);
+    clip-path: polygon(0 0, 43% 0, 47% 12%, 100% 12%, 100% 100%, 0 100%);
+}
+
+.rupture-project-heading h1 {
+    position: relative;
+    z-index: 2;
+    background: var(--rupture-green);
+    color: var(--rupture-base);
+    clip-path: var(--rupture-notch);
 }
 
 .post-taxonomies, .project-metadata, .project-links, [data-project-controls],
@@ -401,20 +722,35 @@ body {
 }
 
 .rupture-shell button {
+    position: relative;
+    isolation: isolate;
     border: 1px solid var(--rupture-line);
     background: var(--rupture-panel);
     color: var(--rupture-text);
     font: 650 .95rem/1.25 system-ui, sans-serif;
     cursor: pointer;
-    transition: background-color var(--rupture-invert), color var(--rupture-invert), transform var(--rupture-strike);
+    transition: background-color var(--rupture-invert), color var(--rupture-invert);
 }
 
 .rupture-shell button[aria-pressed="true"], .rupture-shell button[aria-expanded="true"] {
     border-color: var(--rupture-green);
-    box-shadow: inset 0 -3px var(--rupture-green);
+    background: var(--rupture-green);
+    color: var(--rupture-base);
+    box-shadow: inset 0 -3px var(--rupture-base);
+    font-weight: 850;
 }
 
-.rupture-shell button:active { transform: translateY(2px) skewX(-3deg); background: var(--rupture-orange); color: var(--rupture-base); }
+.rupture-shell button:active:not(:disabled) { color: var(--rupture-base); }
+.rupture-shell button:active:not(:disabled)::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -1px;
+    background: var(--rupture-orange);
+    clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%, 0 10px);
+    animation: rupture-press var(--rupture-strike) var(--rupture-snap) both;
+}
+.rupture-shell button:disabled { opacity: .55; cursor: default; }
 
 .rupture-shell [data-archive-tree] {
     display: grid;
@@ -423,21 +759,52 @@ body {
     margin-block: 1rem;
 }
 
-.rupture-shell [data-archive-branch] { min-width: 0; border: 1px solid var(--rupture-line); }
-.rupture-shell [data-tree-toggle] { width: 100%; }
+.rupture-shell [data-archive-branch] { min-width: 0; border: 1px solid var(--rupture-line); border-bottom-width: 3px; }
+.rupture-shell [data-archive-branch]:has([aria-expanded="true"]) { border-bottom-color: var(--rupture-green); }
+.rupture-shell [data-tree-toggle] { width: 100%; justify-content: space-between; border: none; }
+.rupture-shell [data-tree-toggle]::after {
+    content: '';
+    width: .54rem;
+    height: .54rem;
+    border-right: 2px solid;
+    border-bottom: 2px solid;
+    transform: rotate(45deg) translate(-.13em, -.13em);
+}
+.rupture-shell [data-tree-toggle][aria-expanded="true"]::after { transform: rotate(225deg); }
 .rupture-shell [data-archive-branch] p { margin-inline: 1rem; }
 
-.rupture-index { margin-block: 1.25rem; border-top: 1px solid var(--rupture-line); }
+.rupture-index { position: relative; margin-block: 1.25rem; border-top: 2px solid var(--rupture-seam); }
+.rupture-index::before {
+    content: '';
+    position: absolute;
+    inset: -.4rem auto auto 1.2rem;
+    width: min(35%, 24rem);
+    height: .4rem;
+    background: var(--rupture-green);
+    clip-path: polygon(0 0, calc(100% - .7rem) 0, 100% 100%, 0 100%);
+    pointer-events: none;
+}
 .rupture-index article {
     display: grid;
     grid-template-columns: minmax(7rem, .3fr) minmax(0, 1fr);
     gap: .75rem 2rem;
     padding: 1.25rem clamp(.5rem, 2vw, 1.2rem);
+    border-inline-start: 3px solid var(--rupture-seam);
     border-bottom: 1px solid var(--rupture-line);
 }
 
 .rupture-index article:nth-child(odd) { background: var(--rupture-panel); }
-.rupture-entry-meta { display: grid; align-content: start; gap: .25rem; color: var(--rupture-muted); font: .85rem/1.5 var(--rupture-mono); }
+.rupture-index article:focus-within { border-inline-start-color: var(--rupture-green); }
+.rupture-entry-meta { display: grid; align-content: start; gap: .4rem; color: var(--rupture-muted); font: .85rem/1.5 var(--rupture-mono); }
+.rupture-entry-meta time {
+    width: fit-content;
+    max-width: 100%;
+    padding: .18rem .9rem .18rem .4rem;
+    background: var(--rupture-raised);
+    color: var(--rupture-text);
+    box-shadow: inset 2px 0 var(--rupture-green);
+    clip-path: polygon(0 0, 100% 0, calc(100% - .55rem) 100%, 0 100%);
+}
 .rupture-entry-content { min-width: 0; }
 .rupture-entry-content h2 { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.85rem); }
 .rupture-entry-content h2 a {
@@ -462,15 +829,45 @@ body {
 .archive-pagination a { border: 1px solid var(--rupture-line); }
 
 .rupture-project-section { margin-block: 1.5rem 2.5rem; }
+.rupture-project-section > h2 {
+    width: fit-content;
+    margin-bottom: 0;
+    padding: .5rem 1.8rem .5rem .75rem;
+    background: var(--rupture-raised);
+    clip-path: var(--rupture-notch);
+}
 .rupture-shell [data-project-panel][aria-hidden="true"] { display: none; }
 .rupture-shell [data-project-default] { margin-top: 1.25rem; }
 .rupture-shell [data-project-default] p { margin: 0; }
 
 .rupture-projects .project-card {
+    isolation: isolate;
     min-width: 0;
-    max-width: 50rem;
+    max-width: 58rem;
     border-left-color: var(--rupture-orange);
-    background: linear-gradient(120deg, var(--rupture-panel) 68%, var(--rupture-raised));
+    border-block-start: 3px solid var(--rupture-orange);
+    background: var(--rupture-panel);
+    margin-block-end: 1rem;
+}
+
+.rupture-projects .project-card::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 46%;
+    background: linear-gradient(126deg, var(--rupture-seam) 0 .55rem, var(--rupture-raised) .55rem);
+    clip-path: polygon(2.2rem 0, 100% 0, 100% 100%, 0 100%, 0 3rem);
+}
+
+.rupture-projects .project-card::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    inset: -.2rem 0 -.45rem .65rem;
+    border: 1px solid var(--rupture-seam);
+    border-block-end: .4rem solid var(--rupture-green);
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 96% 100%, 11% 100%, 0 88%);
+    transition: transform var(--rupture-return) var(--rupture-snap), clip-path var(--rupture-return) var(--rupture-snap);
 }
 
 .project-card h3 { margin-block: 0 .5rem; font: 900 clamp(1.75rem, 5vw, 3rem)/1 var(--rupture-display); letter-spacing: -.04em; }
@@ -479,18 +876,55 @@ body {
 .project-metadata dt, .project-status, .post-meta { color: var(--rupture-muted); }
 .project-metadata dt { font: .83rem/1.4 var(--rupture-mono); }
 .project-metadata dd { margin-inline-start: 0; }
-.project-links a { border: 1px solid var(--rupture-line); }
-.project-links .project-primary-link { background: var(--rupture-green); color: var(--rupture-base); font-weight: 800; }
+.project-links a {
+    position: relative;
+    isolation: isolate;
+    border: 1px solid var(--rupture-line);
+    text-underline-offset: .24em;
+    transition: color var(--rupture-return);
+}
+.project-links a::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    clip-path: var(--rupture-notch);
+    transition: background-color var(--rupture-return), clip-path var(--rupture-return), transform var(--rupture-return);
+}
+.project-links .project-primary-link { color: var(--rupture-base); font-weight: 800; }
+.project-links .project-primary-link::before { background: var(--rupture-green); }
+.project-links a:active { color: var(--rupture-base); }
+.project-links a:active::before {
+    background: var(--rupture-orange);
+    transform: translate(2px, 1px);
+    transition: transform var(--rupture-strike);
+}
 .project-status { font-size: .9rem; }
 
-.rupture-shell .rupture-post { width: 100%; max-width: 78rem; }
-.rupture-post-heading { border-bottom: 2px solid var(--rupture-line); margin-bottom: 1.5rem; padding-bottom: 1rem; }
+.rupture-shell .rupture-post { width: 100%; }
+.rupture-post-heading {
+    position: relative;
+    border-bottom: 2px solid var(--rupture-seam);
+    border-inline-start: 4px solid var(--rupture-green);
+    margin-bottom: 1.75rem;
+    padding: 0 0 1rem clamp(.65rem, 2vw, 1.35rem);
+}
+.rupture-post-heading::after {
+    content: '';
+    position: absolute;
+    inset: auto auto -2px 0;
+    width: min(36%, 12rem);
+    height: .35rem;
+    background: var(--rupture-green);
+    clip-path: polygon(0 0, calc(100% - .6rem) 0, 100% 100%, 0 100%);
+    pointer-events: none;
+}
 .rupture-post h1 { margin-block: .65rem 1rem; font-size: clamp(2rem, 6vw, 5rem); line-height: 1.13; letter-spacing: -.035em; }
 .rupture-back { padding-inline-start: 0; justify-content: start; }
 .rupture-reading { min-width: 0; }
-.rupture-contents { margin-bottom: 1rem; border: 1px solid var(--rupture-line); background: var(--rupture-panel); }
+.rupture-contents { margin-bottom: 1rem; border: 1px solid var(--rupture-line); border-block-start: 3px solid var(--rupture-green); background: var(--rupture-panel); }
 .rupture-contents summary { cursor: pointer; min-height: 44px; padding: .5rem .7rem; font-weight: 800; }
-.rupture-contents nav { padding: .4rem .75rem .75rem; max-height: 55svh; overflow: auto; contain: layout paint; }
+.rupture-contents nav { position: relative; padding: .4rem .75rem .75rem; max-height: 55svh; overflow: auto; contain: layout paint; }
 .rupture-contents ol { list-style: none; padding-left: 0; margin: 0; }
 .rupture-contents ol ol { padding-left: .7rem; }
 .rupture-contents a { display: block; padding-block: .3rem; color: var(--rupture-text); font-size: .86rem; }
@@ -512,7 +946,11 @@ body {
     content: 'CODE';
     display: block;
     margin-bottom: .5rem;
-    color: var(--rupture-muted);
+    width: max-content;
+    padding: .25rem .75rem .25rem .4rem;
+    background: var(--rupture-raised);
+    color: var(--rupture-text);
+    box-shadow: inset 2px 0 var(--rupture-green);
     font: .76rem/1.2 var(--rupture-mono);
 }
 .post-content figure.highlight:is(.cpp, [class~="c++"])::before { content: 'C++'; }
@@ -547,7 +985,7 @@ body {
 @media (min-width: 1000px) {
     .rupture-chassis {
         display: grid;
-        grid-template-columns: minmax(8.5rem, 12%) minmax(0, 1fr);
+        grid-template-columns: clamp(10rem, 13vw, 20rem) minmax(0, 1fr);
     }
 
     .rupture-navigation {
@@ -555,14 +993,39 @@ body {
         flex-direction: column;
         align-items: stretch;
         justify-content: start;
-        gap: .4rem;
-        padding: 1.5rem .85rem;
-        border-right: 1px solid var(--rupture-line);
+        gap: .6rem;
+        padding: 2.25rem .8rem 1.5rem clamp(.85rem, 2vw, 1.85rem);
+        border-right: 3px solid var(--rupture-seam);
         border-bottom: 0;
-        background: var(--rupture-panel);
+        background: linear-gradient(163deg, var(--rupture-panel) 0 65%, #121414 65%);
     }
 
-    .rupture-navigation a { justify-content: space-between; padding-inline: .65rem; border-bottom: 1px solid var(--rupture-line); }
+    [data-rupture-page="home"] {
+        --home-rail-column: clamp(10rem, 13vw, 20rem);
+    }
+
+    [data-rupture-page="home"] .rupture-header::before {
+        background: linear-gradient(90deg, var(--rupture-orange) 0 var(--home-rail-column), var(--rupture-line) var(--home-rail-column) 62%, var(--rupture-green) 62% 74%, var(--rupture-seam) 74%);
+    }
+
+    [data-rupture-page="home"] .rupture-navigation::before {
+        inset: 0 -3px 0 auto;
+        width: .66rem;
+        height: auto;
+        background: linear-gradient(var(--rupture-orange) 0 63%, var(--rupture-green) 63% 66%, var(--rupture-orange) 66%);
+        clip-path: polygon(0 0, 100% 0, 100% 22%, 72% 23%, 72% 59%, 100% 60%, 100% 96%, 64% 100%, 0 100%, 0 60%, 32% 59%, 32% 23%, 0 22%);
+    }
+
+    [data-rupture-page="home"] .rupture-navigation [aria-current] { z-index: 2; }
+
+    [data-rupture-page="home"] .rupture-footer::before {
+        background: linear-gradient(90deg, var(--rupture-orange) 0 var(--home-rail-column), transparent var(--home-rail-column)) left top / 100% 3px no-repeat,
+            linear-gradient(115deg, var(--rupture-orange) 0 .35rem, var(--rupture-panel) .35rem 58%, var(--rupture-seam) 58% 59%, var(--rupture-raised) 59%);
+    }
+
+    .rupture-navigation a { justify-content: space-between; padding-inline: .65rem 1rem; }
+    .rupture-navigation a:nth-child(2n) { margin-inline-start: 1rem; }
+    .rupture-navigation a:nth-child(3n) { margin-inline-end: .5rem; }
     .rupture-navigation a::after {
         content: '';
         height: .5rem;
@@ -571,11 +1034,22 @@ body {
         border-right: 1px solid;
         transform: rotate(45deg);
     }
-    .rupture-navigation [aria-current] { box-shadow: inset 3px 0 var(--rupture-green); }
+    .rupture-navigation [aria-current]::before {
+        inset-inline-end: -1.35rem;
+        clip-path: polygon(0 0, calc(100% - 1.2rem) 0, 100% 48%, calc(100% - 1.2rem) 100%, .35rem 100%, 0 80%);
+    }
+
+    .rupture-projects .project-card { width: var(--rupture-deck); max-width: none; }
+    .rupture-project-art {
+        inset: calc(clamp(1.5rem, 5vw, 4rem) + 5.5rem) auto auto calc(var(--rupture-gutter) + var(--rupture-deck) - 8.5rem);
+        width: clamp(10rem, 27vw, 42rem);
+        height: clamp(22rem, 34vw, 33rem);
+        transform: rotate(10deg);
+    }
 
     .rupture-reading:has(.rupture-contents) {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(10rem, 17%);
+        grid-template-columns: minmax(0, 53rem) minmax(10rem, 16rem);
         align-items: start;
         gap: clamp(.9rem, 2.5vw, 2rem);
     }
@@ -583,28 +1057,54 @@ body {
     .rupture-reading .rupture-contents { grid-row: 1; grid-column: 2; position: sticky; top: 1rem; }
 }
 
+@media (min-width: 800px) {
+    .rupture-projects .project-card:has(.project-metadata) {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        column-gap: clamp(1rem, 5vw, 4.5rem);
+        align-items: start;
+    }
+    .rupture-projects .project-card > :not(.project-metadata) { grid-column: 1; }
+    .rupture-projects .project-card .project-metadata {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        border-top: 0;
+        margin: 0;
+        padding: .35rem 0 .5rem;
+    }
+}
+
 @media (max-width: 680px) {
-    .rupture-header { min-height: 3.15rem; }
-    .rupture-navigation { gap: 1px; padding: 0; }
-    .rupture-navigation a { flex: 1 1 auto; padding-inline: .45rem; }
-    .rupture-poster { min-height: 39rem; align-items: end; }
-    .rupture-poster-copy { padding-block: 1.35rem 1.9rem; }
-    .rupture-poster h1 { font-size: clamp(2.7rem, 14vw, 5.5rem); letter-spacing: -.095em; margin-bottom: .75rem; }
+    .rupture-header { min-height: 3.6rem; }
+    .rupture-header::after { inset-inline-start: 49%; }
+    .rupture-navigation { gap: 3px; padding: .3rem .4rem .4rem; }
+    .rupture-navigation a { flex: 1 0 0; padding-inline: .25rem; }
+    .rupture-poster { min-height: clamp(34rem, 72svh, 41rem); align-items: stretch; }
+    .rupture-poster-copy {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        align-items: end;
+        padding-block: clamp(2rem, 6svh, 3.8rem) 2.4rem;
+    }
+    .rupture-home .rupture-wordmark { font-size: clamp(2.55rem, 12vw, 5.5rem); margin-bottom: .75rem; }
     .rupture-motto { margin-block: .65rem 1.25rem; }
-    .rupture-horizon { background-image: url('./assets/hero-horizon-small.webp'); background-position: 63% 8%; background-size: auto 70%; }
+    .rupture-horizon { background-image: url('./assets/hero-horizon-small.webp'); background-position: 63% 16%; background-size: auto 70%; }
     .rupture-bust {
-        inset: 0 -7% 26% 2%;
+        inset: 19% -9% 19% 14%;
         background-image: url('./assets/hero-bust-small.webp');
         background-position: 68% top;
         background-size: contain;
         transform: rotate(-5deg);
     }
     .rupture-hero-art::after {
-        border-left-width: 3px;
-        background: linear-gradient(0deg, #090a0b 5%, #090a0b 23%, #090a0b00 57%);
+        background: linear-gradient(0deg, #090a0b 5%, #090a0b 20%, #090a0b00 56%),
+            linear-gradient(90deg, #090a0be8 0, #090a0b92 43%, transparent 80%);
     }
+    .rupture-hero-rails-front { clip-path: polygon(43% 56%, 57% 37%, 68% 40%, 52% 57%); }
+    .rupture-poster::after { height: 1.05rem; width: 34%; }
     .rupture-signal { display: none; }
     .rupture-profile { grid-template-columns: 1fr; gap: .25rem; }
+    .rupture-profile::before { inset: 31% 0 0 18%; }
     .rupture-orb { min-height: 16rem; transform: rotate(3deg); }
     .rupture-about .constellation-map { height: auto; }
     .rupture-about .constellation-lines { display: none; }
@@ -613,25 +1113,377 @@ body {
     .rupture-about .skill-node .node-label { position: static; transform: none; }
     .rupture-index article { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
     .rupture-entry-meta { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
-    .rupture-project-art { background-size: cover, min(82%, 24rem) auto; }
+    .rupture-project-art { inset-block-start: 1.85rem; width: 62%; height: 10.5rem; }
+    .rupture-projects .project-card::before { inset-inline-start: 62%; }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+    .rupture-poster { min-height: 17.5rem; align-items: center; }
+    .rupture-poster-copy { display: block; padding-block: .9rem 1rem; }
+    .rupture-home .rupture-wordmark { font-size: clamp(2.6rem, 7.5vw, 5.1rem); margin-bottom: .45rem; }
+    .rupture-motto { margin-block: .25rem .65rem; padding-block: .35rem; font-size: 1rem; line-height: 1.27; }
 }
 
 @media (hover: hover) and (pointer: fine) {
-    .rupture-navigation a:hover { background: var(--rupture-green); color: var(--rupture-base); }
-    .rupture-shell button:hover { border-color: var(--rupture-green); }
-    .rupture-shell .rupture-button:hover:not(:active) { color: var(--rupture-text); }
+    .rupture-navigation a:hover:not(:active) { color: var(--rupture-base); }
+    .rupture-navigation a:hover:not(:active)::before {
+        background: var(--rupture-green);
+        clip-path: polygon(0 0, calc(100% - .8rem) 0, 100% 48%, calc(100% - .75rem) 100%, 0 100%);
+        transition-duration: var(--rupture-fill);
+    }
+    .rupture-brand:hover:not(:active)::before {
+        clip-path: polygon(0 0, calc(100% - .6rem) 0, 100% 45%, calc(100% - .6rem) 100%, 0 100%);
+        transition-duration: var(--rupture-fill);
+    }
+    .rupture-shell button:hover:not(:active, :disabled) {
+        background: var(--rupture-green);
+        color: var(--rupture-base);
+        border-color: var(--rupture-green);
+        transition-duration: var(--rupture-fill);
+    }
+    .rupture-shell .project-links a:hover:not(:active) { color: var(--rupture-base); }
+    .project-links a:hover:not(:active)::before {
+        background: var(--rupture-green);
+        clip-path: polygon(0 0, calc(100% - .65rem) 0, 100% 48%, calc(100% - .65rem) 100%, 0 100%);
+        transition-duration: var(--rupture-fill);
+    }
+    .rupture-shell .rupture-button:hover:not(:active) { color: var(--rupture-base); }
     .rupture-button:hover:not(:active)::before {
-        background: #244137;
-        clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+        background: var(--rupture-green);
+        clip-path: polygon(0 0, calc(100% - .85rem) 0, 100% 48%, calc(100% - .85rem) 100%, 0 100%);
+        transform: scaleX(1.04);
+        transition-duration: var(--rupture-fill);
+    }
+    .rupture-projects .project-card:hover::after {
+        transform: translate(5px, 3px) skewX(-2deg);
+        clip-path: polygon(0 0, 100% 0, 100% 67%, 92% 100%, 6% 100%, 0 84%);
     }
     .rupture-poster:has(.rupture-button:hover) .rupture-bust { transform: translate3d(5px, -3px, 0) rotate(-4deg); }
     .rupture-poster:has(.rupture-button:active) .rupture-signal { opacity: .8; transform: translateX(-6px) skewX(-20deg); }
     .rupture-about .skill-node:hover .node-core { background: var(--rupture-orange); transform: rotate(16deg); }
 }
 
+.rupture-shell :is(.rupture-page-heading, .rupture-profile)::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto auto;
+    width: 25%;
+    height: .35rem;
+    background: var(--rupture-green);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, .9rem 100%);
+    pointer-events: none;
+}
+
+.rupture-fragments {
+    position: absolute;
+    inset: 16% 4% auto auto;
+    width: min(33%, 18rem);
+    height: clamp(2.7rem, 8vw, 6.3rem);
+    opacity: .28;
+    transform: skewX(-9deg);
+    pointer-events: none;
+}
+
+.rupture-hero-art .rupture-fragments { inset: auto 2% 9% auto; }
+
+.rupture-fragments::before, .rupture-fragments::after {
+    content: '';
+    position: absolute;
+    display: block;
+    color: var(--rupture-green);
+    font: .69rem/1 var(--rupture-mono);
+    border: 1px solid #789586;
+    background:
+        repeating-linear-gradient(90deg, #273b35 0 8px, transparent 8px 12px) 0 6px / 85% 7px no-repeat,
+        linear-gradient(100deg, #44594c 0 62%, #ff4800 62%) 0 0 / 100% 3px no-repeat,
+        repeating-linear-gradient(0deg, transparent 0 5px, #69887825 5px 6px),
+        #121b18;
+}
+
+.rupture-fragments::before {
+    inset: 0 10% 19% 0;
+    clip-path: polygon(0 0, 100% 0, 100% 52%, 77% 52%, 73% 100%, 0 100%);
+}
+
+.rupture-fragments::after {
+    content: '▚ / ░ ┆ 0x▓';
+    inset: 37% 0 0 39%;
+    padding: 1rem .3rem .2rem;
+    clip-path: polygon(0 0, 100% 0, 100% 69%, 80% 69%, 75% 100%, 0 100%);
+}
+
+.rupture-ambient::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 43%;
+    height: 22%;
+    opacity: .12;
+    background: repeating-linear-gradient(160deg, transparent 0 15px, #00ff88 15px 16px);
+    clip-path: polygon(30% 15%, 100% 74%, 100% 100%, 0 100%);
+}
+
+.rupture-entry {
+    display: none;
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    overflow: clip;
+    pointer-events: none;
+}
+
+.rupture-entry-cut, .rupture-recovery { position: absolute; }
+.rupture-entry-cut { inset: var(--cut-top, 11%) 0 var(--cut-bottom, 7%); }
+.rupture-recovery {
+    inset: var(--signal-top, 19%) var(--signal-end, 15%) auto auto;
+    width: min(36%, 18rem);
+    height: clamp(2.25rem, 8vw, 5.5rem);
+}
+
+.rupture-entry-cut::before, .rupture-entry-cut::after,
+.rupture-recovery::before, .rupture-recovery::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    visibility: hidden;
+}
+
+.rupture-entry-cut::before {
+    background: linear-gradient(106deg, var(--rupture-base) 0 3%, #4b3029 3% 6%, var(--rupture-orange) 6%);
+    clip-path: polygon(10% 0, 15% 0, 11% 38%, 13% 38%, 6% 100%, 2% 100%, 7% 49%, 5% 49%);
+}
+
+.rupture-entry-cut::after {
+    background: linear-gradient(103deg, var(--rupture-base) 0 8%, var(--rupture-line) 8% 10%, var(--rupture-green) 10%);
+    clip-path: polygon(15% 0, 17% 0, 13% 45%, 16% 45%, 10% 100%, 7% 100%, 12% 50%, 10% 50%);
+    --cut-trail: -6%;
+    --cut-alpha: .32;
+}
+
+.rupture-recovery::before {
+    background:
+        repeating-linear-gradient(0deg, transparent 0 4px, var(--rupture-green) 4px 5px) 0 42% / 64% 23% no-repeat,
+        repeating-linear-gradient(90deg, #a94033 0 6px, var(--rupture-orange) 6px 12px, #17191b 12px 19px, transparent 19px 27px);
+    clip-path: polygon(6% 13%, 85% 13%, 85% 21%, 41% 21%, 41% 33%, 97% 33%, 97% 44%, 34% 44%, 34% 63%, 76% 63%, 76% 72%, 12% 72%, 12% 58%, 0 58%, 0 47%, 23% 47%, 23% 26%, 6% 26%);
+    --channel-x: .85rem;
+    --channel-y: -.38rem;
+}
+
+.rupture-recovery::after {
+    background:
+        repeating-linear-gradient(90deg, #7195bd 0 3px, transparent 3px 10px) 0 34% / 90% 45% no-repeat,
+        linear-gradient(90deg, var(--rupture-green) 0 27%, transparent 27% 33%, var(--rupture-line) 33% 67%, transparent 67% 72%, #7195bd 72%);
+    clip-path: polygon(15% 18%, 92% 18%, 92% 21%, 28% 21%, 28% 35%, 78% 35%, 78% 40%, 27% 40%, 27% 65%, 100% 65%, 100% 72%, 45% 72%, 45% 84%, 9% 84%, 9% 76%, 35% 76%, 35% 57%, 3% 57%, 3% 51%, 15% 51%);
+    --channel-x: -.95rem;
+    --channel-y: .26rem;
+}
+
+.rupture-shell {
+    --cut-time: 280ms;
+    --cut-alpha: .93;
+    --cut-stop: 35%;
+    --lock-time: 300ms;
+    --lock-start: 70ms;
+    --title-shift: -1.25rem;
+    --signal-time: 290ms;
+    --signal-start: 160ms;
+    --signal-alpha: .82;
+}
+
+.rupture-home { --cut-top: 19%; --cut-bottom: 19%; --signal-top: 29%; --signal-end: 26%; }
+.rupture-about { --signal-top: 28%; --signal-end: 28%; --cut-stop: 29%; }
+.rupture-projects { --cut-top: 3%; --cut-stop: 42%; --signal-top: 46%; --signal-end: 36%; }
+.rupture-archive { --cut-top: 27%; --cut-stop: 24%; --signal-top: 35%; --signal-end: 24%; }
+[data-rupture-page="about"] { --cut-time: 264ms; --cut-alpha: .82; --signal-alpha: .65; --signal-time: 276ms; }
+[data-rupture-page="projects"] { --signal-alpha: .58; --signal-time: 250ms; }
+[data-rupture-page="archive"] { --cut-time: 232ms; --cut-alpha: .59; --lock-time: 252ms; --title-shift: -.7rem; --signal-alpha: .49; --signal-time: 216ms; }
+
+@media (max-width: 680px) {
+    .rupture-fragments { opacity: .2; width: 35%; }
+    .rupture-home { --cut-top: 13%; --cut-bottom: 48%; --signal-top: 22%; --signal-end: 5%; }
+    .rupture-about, .rupture-projects, .rupture-archive { --signal-end: 9%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-theme-pending]) .rupture-shell[data-motion-ready]:not([data-motion-settled]) {
+        & .rupture-entry { display: block; }
+        & .rupture-entry-cut::before, & .rupture-entry-cut::after {
+            animation: rupture-space-cut calc(var(--cut-time) - var(--cut-delay, 0ms)) var(--cut-delay, 0ms) linear both;
+        }
+        & .rupture-entry-cut::after { --cut-delay: 22ms; }
+        & [data-rupture-scene]::after {
+            transform-origin: right center;
+            animation: rupture-open-seam calc(var(--cut-time) - 42ms) 42ms var(--rupture-snap) backwards;
+        }
+        & .rupture-post-heading::after {
+            --lock-x: -.38rem;
+            animation: rupture-assemble 180ms 60ms var(--rupture-snap) backwards;
+        }
+        &:not([data-rupture-page="post"], [data-rupture-page="page"]) {
+            & :is(.rupture-brand, .rupture-navigation a, .rupture-button)::before,
+            & .rupture-header::after,
+            & [data-rupture-scene] h1 {
+                animation: rupture-assemble var(--lock-time) calc(var(--lock-start) + var(--lock-delay, 0ms)) var(--rupture-snap) backwards;
+            }
+        }
+        & .rupture-recovery::before, & .rupture-recovery::after {
+            animation: rupture-signal-recover calc(var(--signal-time) - var(--channel-delay, 0ms))
+                calc(var(--signal-start) + var(--channel-delay, 0ms)) linear;
+        }
+        & .rupture-recovery::after { --channel-delay: 22ms; }
+        & .rupture-wordmark-slices { display: block; }
+        & .rupture-wordmark-slice {
+            animation: rupture-wordmark-cut var(--slice-duration) var(--slice-wait) linear;
+        }
+        & .rupture-wordmark::before, & .rupture-wordmark::after {
+            animation: rupture-assemble 274ms 82ms var(--rupture-snap) backwards;
+        }
+    }
+
+    .rupture-header::after { --lock-x: 1.3rem; --lock-y: -.35rem; --lock-skew: -7deg; }
+    .rupture-brand::before { --lock-x: -.75rem; --lock-y: -.3rem; --lock-skew: -7deg; }
+    .rupture-navigation a::before { --lock-x: -.58rem; --lock-y: .18rem; --lock-skew: 5deg; --lock-delay: 18ms; }
+    .rupture-navigation a:nth-child(2n)::before { --lock-x: .58rem; --lock-y: -.2rem; --lock-delay: 37ms; }
+    [data-rupture-scene] h1 { --lock-x: var(--title-shift); --lock-y: .62rem; --lock-delay: 50ms; }
+    .rupture-wordmark::before { --lock-x: -1.15rem; --lock-y: .2rem; }
+    .rupture-wordmark::after { --lock-x: .85rem; --lock-y: -.3rem; }
+    .rupture-project-heading h1 { --lock-x: .85rem; --lock-y: -.55rem; }
+    .rupture-button::before { --lock-y: .42rem; --lock-skew: -6deg; --lock-delay: 40ms; }
+
+    @media (max-width: 999px) {
+        .rupture-navigation a::before, .rupture-navigation a:nth-child(2n)::before { --lock-x: 0px; --lock-skew: 0deg; }
+        [data-rupture-scene] h1 { --lock-x: -.35rem; --lock-y: .44rem; }
+    }
+
+    .rupture-shell[data-motion-ready] .rupture-ambient::before { animation: rupture-idle-grid 19s ease-in-out infinite; }
+    .rupture-shell[data-motion-ready] .rupture-ambient::after { animation: rupture-idle-grid 23s 3s ease-in-out infinite; }
+    .rupture-shell[data-motion-ready] .rupture-horizon::after { animation: rupture-idle-sun 23s ease-in-out infinite; }
+    .rupture-shell[data-motion-ready] .rupture-signal { animation: rupture-idle-rgb 21s ease-out infinite; }
+    .rupture-shell[data-motion-ready] .rupture-fragments { animation: rupture-idle-fragments 23s 2s steps(1, end) infinite; }
+    .rupture-shell[data-motion-ready] .rupture-project-art { animation: rupture-idle-metal 22s ease-in-out infinite; }
+    .rupture-shell[data-motion-ready] .rupture-footer:has([data-pause-ambient])::after { animation: rupture-idle-scan 20s ease-in-out infinite; }
+    :root[data-inactive] .rupture-shell :is(.rupture-fragments, .rupture-project-art, .rupture-signal),
+    .rupture-shell:is([data-ambient-outside], [data-ambient-paused]) :is(.rupture-fragments, .rupture-project-art, .rupture-signal),
+    :root[data-inactive] .rupture-horizon::after,
+    .rupture-shell:is([data-ambient-outside], [data-ambient-paused]) .rupture-horizon::after,
+    :root[data-inactive] .rupture-ambient::before, :root[data-inactive] .rupture-ambient::after,
+    .rupture-shell:is([data-ambient-outside], [data-ambient-paused]) .rupture-ambient::before,
+    .rupture-shell:is([data-ambient-outside], [data-ambient-paused]) .rupture-ambient::after,
+    :root[data-inactive] .rupture-footer::after,
+    .rupture-shell:is([data-footer-outside], [data-ambient-paused]) .rupture-footer::after { animation-play-state: paused !important; }
+
+    .rupture-shell [data-archive-branch] > div:not([hidden])::before,
+    .rupture-contents[data-manual-disclosure][open] nav::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+            linear-gradient(var(--rupture-green), var(--rupture-green)) left top / 55% 2px no-repeat,
+            linear-gradient(var(--rupture-orange), var(--rupture-orange)) right 6px / 28% 2px no-repeat,
+            linear-gradient(var(--rupture-green), var(--rupture-green)) left bottom / 24% 1px no-repeat;
+        animation: rupture-menu-latch var(--rupture-cut) steps(3, end) both;
+    }
+    .rupture-shell [data-archive-branch] > div { position: relative; }
+}
+
+@keyframes rupture-space-cut {
+    0% { visibility: visible; opacity: var(--cut-alpha); transform: translateX(calc(-19% + var(--cut-trail, 0%))); }
+    22% { transform: translateX(calc(-1% + var(--cut-trail, 0%))); }
+    55% { transform: translate(calc(var(--cut-stop) + var(--cut-trail, 0%)), -4%); }
+    69% { transform: translate(calc(var(--cut-stop) + 4% + var(--cut-trail, 0%)), -1%); }
+    100% { visibility: hidden; opacity: var(--cut-alpha); transform: translateX(102%); }
+}
+
+@keyframes rupture-open-seam {
+    0% { transform: scaleX(.08); }
+    54% { transform: scaleX(.74); }
+    72% { transform: scaleX(.76); }
+    100% { transform: none; }
+}
+
+@keyframes rupture-wordmark-cut {
+    0% {
+        visibility: visible;
+        clip-path: polygon(0 0, 16% 0, 0 100%, 0 100%);
+        transform: translate(var(--slice-x), var(--slice-y)) skewX(-5deg);
+    }
+    25% {
+        clip-path: polygon(0 0, 67% 0, 55% 100%, 0 100%);
+        transform: translate(var(--slice-x), var(--slice-y)) skewX(-5deg);
+        animation-timing-function: steps(1, end);
+    }
+    42% {
+        clip-path: polygon(0 0, 100% 0, 93% 100%, 0 100%);
+        transform: translate(calc(var(--slice-x) * .32), calc(var(--slice-y) * .5));
+    }
+    53% { clip-path: polygon(0 0, 100% 0, 93% 100%, 0 100%); transform: none; }
+    72% { clip-path: polygon(52% 0, 98% 0, 83% 100%, 39% 100%); }
+    88% { clip-path: polygon(84% 0, 95% 0, 82% 100%, 70% 100%); }
+    100% { visibility: hidden; clip-path: polygon(94% 0, 94% 0, 80% 100%, 80% 100%); transform: none; }
+}
+
+@keyframes rupture-assemble {
+    0% { transform: translate(var(--lock-x, 0px), var(--lock-y, 0px)) skewX(var(--lock-skew, 0deg)); animation-timing-function: steps(1, end); }
+    19% { transform: translate(calc(var(--lock-x, 0px) * .55), calc(var(--lock-y, 0px) * .9)) skewX(calc(var(--lock-skew, 0deg) * .45)); }
+    62% { transform: translate(2px, 0); }
+    78% { transform: translate(1px, 0); }
+    100% { transform: none; }
+}
+
+@keyframes rupture-signal-recover {
+    0% { visibility: visible; transform: translate(var(--channel-x), var(--channel-y)) scaleX(1.08); opacity: var(--signal-alpha); animation-timing-function: steps(1, end); }
+    28% { transform: translate(calc(var(--channel-x) * -.38), 1px) scaleX(.96); opacity: var(--signal-alpha); animation-timing-function: steps(1, end); }
+    57% { transform: translate(calc(var(--channel-x) * .17), 0) scaleX(.89); opacity: calc(var(--signal-alpha) * .64); }
+    81% { transform: scaleX(.73); opacity: calc(var(--signal-alpha) * .26); }
+    100% { visibility: hidden; transform: scaleX(.34); opacity: 0; }
+}
+
+@keyframes rupture-idle-grid {
+    0%, 23%, 36%, 100% { transform: none; }
+    30% { transform: translate(1rem, -.25rem) skewX(-5deg); }
+}
+
+@keyframes rupture-idle-fragments {
+    0%, 56%, 61%, 100% { translate: none; }
+    58% { translate: -.3rem .15rem; }
+}
+
+@keyframes rupture-idle-metal {
+    0%, 31%, 46%, 100% { rotate: 0deg; translate: none; }
+    39% { rotate: -1.6deg; translate: .35rem -.16rem; }
+}
+
+@keyframes rupture-idle-sun {
+    0%, 26%, 33%, 100% { opacity: 0; transform: translateX(-8%); }
+    29.5% { opacity: .46; transform: translateX(4%); }
+}
+
+@keyframes rupture-idle-rgb {
+    0%, 41%, 44%, 100% { translate: none; }
+    42% { translate: .45rem -.15rem; }
+}
+
+@keyframes rupture-idle-scan {
+    0%, 66%, 82%, 100% { clip-path: inset(0 100% 0 0); opacity: 0; }
+    73% { clip-path: inset(0 47% 0 11%); opacity: .45; }
+    79% { clip-path: inset(0 0 0 72%); opacity: .23; }
+}
+
+@keyframes rupture-menu-latch {
+    from { clip-path: polygon(0 0, 20% 0, 25% 100%, 0 100%); }
+    to { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+}
+
+@keyframes rupture-press {
+    from { transform: none; }
+    to { transform: translate(3px, 1px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .rupture-shell *, .rupture-shell *::before, .rupture-shell *::after { transition: none !important; animation: none !important; }
-    .rupture-shell :is(button, .rupture-button):active { transform: none; }
+    .rupture-button:active::before { transform: none; }
+    .rupture-navigation a:active::before, .rupture-brand:active::before, .project-links a:active::before,
+    .rupture-projects .project-card:hover::after, .rupture-button:hover::before { transform: none; }
     .rupture-poster:has(.rupture-button:hover) .rupture-bust,
     .rupture-poster:has(.rupture-button:active) .rupture-signal,
     .rupture-about .skill-node:hover .node-core { transform: none; }

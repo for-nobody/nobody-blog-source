@@ -2,7 +2,7 @@
 
 状态：`COMPLETED`\
 阶段：Stage 2.5 — 独立 UI 重设计 / C：联合验收\
-前置：[06A 架构重构](./completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md)、[06B rupture 设计](./completed_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md) 已完成并通过各自验收\
+前置：[06A 架构重构](./06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md)、[06B rupture 设计](./06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md) 已完成并通过各自验收\
 后续：glass 独立重设计 → 双主题正式切换与 404 联合设计 → 生产准备及发布（另立任务）
 
 ## 1. 目标与验收原则
@@ -261,3 +261,7 @@ LCP/CLS、首屏艺术资源预算是本阶段验收门槛（默认预算来自�
 ## 12. 结项条件
 
 06A、06B、06C 的全部阻断验收均 PASS 且记录完整，方可宣布 **rupture 第一版与双主题架构重构完成**，不是 glass 设计完成，也不是正式上线。将本卡状态改为 COMPLETED 并移至 `tasks/completed_tasks/`。如果本卡或前置任务有阻断 FAIL / NOT RUN，保持 IN_PROGRESS 或 BLOCKED，具体说明复现、下一步及原因；不虚构证据，不擅自降低要求，不先归档后测试。最终保留全部历史任务及原始美术资源。
+
+### 06D 证据位置补记
+
+已选定的 JSON 和桌面、手机首页预览保留原路径。其余本地 `pages/` 截图、`filmstrip/`、网络报告和日志移至 `artifacts/runs/06C/legacy/` 下的相同相对路径。[06D 迁移清单](../../artifacts/06D/migration-map.json)

@@ -187,4 +187,8 @@ Hexo 构建阶段生成两套表现结构。浏览器不是重新执行 EJS，�
 后续联合验收提高了 glass 页脚与项目次要文字的对比度，移除了会导致暖缓存缺失 FCP/LCP 的整页透明度动画，并将既有图标样式改为非阻塞加载。旋涡、技能图、归档、圆形揭示和偏好回归继续通过。最终证据见 [06C 联合验收](./06C_RUPTURE_INTEGRATED_ACCEPTANCE.md)。
 - 最终状态及归档位置：待填
 
+### 06D 证据位置补记
+
+精选 JSON 保持原路径。原 `artifacts/06A/baseline/` 和 `final/` 中的本地日志与截图移至 `artifacts/runs/06A/legacy/{baseline,final}/`，其中保留原文件名。原图哈希记录中的路径是 06A 当时位置。可用文件与新路径见 [06D 迁移清单](../../artifacts/06D/migration-map.json)。
+
 全部阻断项 `PASS` 后方可标记 `COMPLETED` 并将本文件移动至 `tasks/completed_tasks/`，然后进入 06B；任何阻断 `FAIL` / `NOT RUN` 保持 `IN_PROGRESS` 或 `BLOCKED`，如实记录原因。不得通过虚构证据、减少断言、仅静态构建替代浏览器验收来结项。

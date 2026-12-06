@@ -1,4 +1,5 @@
-<div class="rupture-shell">
+<div class="rupture-shell" data-rupture-page="<%= type %>">
+    <% const staged = ['home', 'about', 'projects', 'archive'].includes(type); %>
     <header class="rupture-header">
         <a class="rupture-brand" href="<%= navigation[0].url %>"><%= config.title %></a>
     </header>
@@ -13,6 +14,7 @@
     <div data-reading-progress aria-hidden="true"></div>
     <footer class="rupture-footer">
         <span>&copy; 2026 <%= config.title %></span>
+        <% if (staged) { %><button type="button" data-pause-ambient aria-pressed="false" hidden>暂停装饰动效</button><% } %>
         <% if (config.social?.github) { %><a href="<%= config.social.github %>">GitHub</a><% } %>
     </footer>
 </div>

@@ -1,0 +1,5093 @@
+{
+  "baselineId": "baseline-20261205T220339675Z",
+  "finalId": "final-20261205T221545401Z",
+  "browser": "Chrome/158.0.8127.107",
+  "steps": [
+    {
+      "step": "clean",
+      "command": "npm.cmd run clean",
+      "seconds": 1.28,
+      "exit": 0
+    },
+    {
+      "step": "build",
+      "command": "npm.cmd run build",
+      "seconds": 1.39,
+      "exit": 0
+    },
+    {
+      "step": "static",
+      "command": "npm.cmd test",
+      "seconds": 9.66,
+      "exit": 0
+    },
+    {
+      "step": "browser",
+      "command": "npm.cmd run test:browser",
+      "seconds": 50.11,
+      "exit": 0
+    },
+    {
+      "step": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "seconds": 162.8,
+      "exit": 0
+    },
+    {
+      "step": "visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "seconds": 22.81,
+      "exit": 0
+    },
+    {
+      "step": "verify-art",
+      "command": "node art_resources/verify.cjs",
+      "exit": 0
+    },
+    {
+      "step": "diff-check",
+      "command": "git diff --check",
+      "exit": 0
+    },
+    {
+      "step": "staged-diff-check",
+      "command": "git diff --cached --check",
+      "exit": 0
+    }
+  ],
+  "routeCount": 15,
+  "layouts": 120,
+  "linkCount": 591,
+  "httpResponses": 1566,
+  "changed": [
+    "2026/01/28/qt-01-first-project/index.html",
+    "2026/01/28/qt-02-ui-layout/index.html",
+    "2026/01/29/qt-03-second-window/index.html",
+    "2026/01/29/qt-04-packaging/index.html",
+    "2026/02/02/qt-05-persistence/index.html",
+    "2026/02/03/qt-06-media-resources/index.html",
+    "about/index.html",
+    "archives/2026/01/index.html",
+    "archives/2026/02/index.html",
+    "archives/2026/index.html",
+    "archives/index.html",
+    "categories/教程/index.html",
+    "index.html",
+    "projects/index.html",
+    "rupture/theme.css",
+    "rupture/theme.js",
+    "tags/Qt/index.html"
+  ],
+  "contentUnchanged": true,
+  "glassProtection": [
+    {
+      "image": "glass-home-1440-static.png",
+      "baseline": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f",
+      "final": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+    },
+    {
+      "image": "glass-about-1440-static.png",
+      "baseline": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1",
+      "final": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+    },
+    {
+      "image": "glass-archive-1440-static.png",
+      "baseline": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010",
+      "final": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+    },
+    {
+      "image": "glass-article-1440-static.png",
+      "baseline": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477",
+      "final": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+    },
+    {
+      "image": "glass-projects-1440-static.png",
+      "baseline": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4",
+      "final": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+    },
+    {
+      "image": "glass-home-390-static.png",
+      "baseline": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c",
+      "final": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+    },
+    {
+      "image": "glass-about-390-static.png",
+      "baseline": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2",
+      "final": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+    },
+    {
+      "image": "glass-archive-390-static.png",
+      "baseline": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c",
+      "final": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+    },
+    {
+      "image": "glass-article-390-static.png",
+      "baseline": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7",
+      "final": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+    },
+    {
+      "image": "glass-projects-390-static.png",
+      "baseline": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af",
+      "final": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+    }
+  ],
+  "artOff": [
+    {
+      "theme": "rupture",
+      "page": "home",
+      "width": 1440,
+      "height": 900,
+      "image": "rupture-home-1440-art-off.png",
+      "title": "nobody-lab",
+      "main": [
+        187.1875,
+        72,
+        1252.8125,
+        760.625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        244.78125,
+        244.671875,
+        807.984375,
+        177.796875,
+        "rgb(9, 10, 11)",
+        "rgba(0, 0, 0, 0)",
+        "141.12px",
+        "none"
+      ],
+      "navigation": [
+        [
+          13.59375,
+          108,
+          153.796875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          161.59375,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          13.59375,
+          215.1875,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          268.78125,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/archives/",
+        "/projects/"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "about",
+      "width": 1440,
+      "height": 900,
+      "image": "rupture-about-1440-art-off.png",
+      "title": "关于我",
+      "main": [
+        187.1875,
+        72,
+        1252.8125,
+        998.390625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        244.78125,
+        136.984375,
+        623.125,
+        109.75,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "112px",
+        "none"
+      ],
+      "navigation": [
+        [
+          13.59375,
+          108,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          161.59375,
+          146.609375,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          13.59375,
+          215.1875,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          268.78125,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "https://github.com/for-nobody"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "width": 1440,
+      "height": 900,
+      "image": "rupture-archive-1440-art-off.png",
+      "title": "最新文章",
+      "main": [
+        187.1875,
+        72,
+        1252.8125,
+        1808.625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        276.78125,
+        199.90625,
+        474.875,
+        141.09375,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "112px",
+        "none"
+      ],
+      "navigation": [
+        [
+          13.59375,
+          108,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          161.59375,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          13.59375,
+          215.1875,
+          153.796875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          268.78125,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/2026/02/03/qt-06-media-resources/",
+        "/tags/Qt/",
+        "/2026/02/02/qt-05-persistence/",
+        "/tags/Qt/",
+        "/2026/01/29/qt-03-second-window/",
+        "/tags/Qt/",
+        "/2026/01/29/qt-04-packaging/",
+        "/tags/Qt/",
+        "/2026/01/28/qt-01-first-project/",
+        "/tags/Qt/",
+        "/2026/01/28/qt-02-ui-layout/",
+        "/tags/Qt/"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "width": 1440,
+      "height": 900,
+      "image": "rupture-article-1440-art-off.png",
+      "title": "1.QT初识-第一个项目",
+      "main": [
+        187.1875,
+        72,
+        1248,
+        8318.96875,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        270.375,
+        190.390625,
+        1107.21875,
+        90.390625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "80px",
+        "none"
+      ],
+      "navigation": [
+        [
+          13.59375,
+          108,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          161.59375,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          13.59375,
+          215.1875,
+          153.796875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          268.78125,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/archives/",
+        "/categories/%E6%95%99%E7%A8%8B/",
+        "/tags/Qt/",
+        "#%E9%9B%B6-%E5%89%8D%E6%8F%90",
+        "#QT-UI%E7%9A%84%E5%88%86%E7%B1%BB",
+        "#%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+        "#%E6%96%87%E4%BB%B6%E6%80%BB%E8%A7%88",
+        "#CMakeLists-txt-%E6%96%BD%E5%B7%A5%E8%93%9D%E5%9B%BE",
+        "#main-cpp-%E5%90%AF%E5%8A%A8%E5%BC%80%E5%85%B3",
+        "#test-h-test-cpp-%E5%A4%A7%E8%84%91%E4%B8%8E%E9%80%BB%E8%BE%91",
+        "#test-ui-%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1",
+        "#%E4%B8%80-%E5%88%9B%E5%BB%BA",
+        "#Step-1",
+        "#Step-2",
+        "#Step-3%EF%BC%9A",
+        "#detail%E9%80%89%E6%8B%A9%EF%BC%9A",
+        "#Step-4%EF%BC%9A",
+        "#1-%E5%BA%94%E8%AF%A5%E5%8B%BE%E9%80%89%E5%93%AA%E4%B8%80%E4%B8%AA%EF%BC%9F",
+        "#2-%E7%8A%B6%E6%80%81%E5%9B%BE%E6%A0%87%E4%BB%A3%E8%A1%A8%E4%BB%80%E4%B9%88%EF%BC%9F",
+        "#Step-5%EF%BC%9A",
+        "#%E4%BA%8C-%E8%AE%BE%E8%AE%A1%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%94%B9%E5%8F%98%E6%96%87%E5%AD%97%E5%86%85%E5%AE%B9",
+        "#%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E5%BC%B9%E7%AA%97",
+        "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E8%AE%BE%E8%AE%A1-UI",
+        "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E5%85%B3%E8%81%94%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD%EF%BC%88%E6%A0%B8%E5%BF%83%E6%AD%A5%E9%AA%A4%EF%BC%89",
+        "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E9%80%BB%E8%BE%91",
+        "#%E7%AC%AC%E5%9B%9B%E6%AD%A5%EF%BC%9A%E8%BF%90%E8%A1%8C%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE",
+        "#%E5%B8%B8%E8%A7%81%E5%B0%8F%E9%97%AE%E9%A2%98",
+        "#%E5%86%99%E5%9C%A8%E4%B9%8B%E5%90%8E%EF%BC%9A",
+        "#%E6%A0%B8%E5%BF%83%E7%81%B5%E9%AD%82%EF%BC%9A%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+        "#%E5%AF%B9%E8%B1%A1%E6%A0%91-Object-Tree",
+        "#%E5%B8%83%E5%B1%80%E7%AE%A1%E7%90%86%E5%99%A8-Layouts",
+        "#%E4%B8%89-%E8%AE%BE%E8%AE%A1-%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%E5%B9%B6%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%98%BE%E7%A4%BA%E8%BE%93%E5%85%A5%E5%86%85%E5%AE%B9",
+        "#%E4%B8%BA%E5%AE%83%E6%B7%BB%E5%8A%A0%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E8%AE%A9%E4%BD%A0%E8%BE%93%E5%85%A5%E4%B8%80%E6%AE%B5%E6%96%87%E6%9C%AC%EF%BC%8C%E6%8C%89%E4%B8%8B%E6%8C%89%E9%92%AE%EF%BC%8C%E5%9C%A8label%E6%A0%87%E7%AD%BE%E4%B8%8A%E6%98%BE%E7%A4%BA%E5%86%85%E5%AE%B9",
+        "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%9C%A8-UI-%E7%95%8C%E9%9D%A2%E6%B7%BB%E5%8A%A0%E8%BE%93%E5%85%A5%E6%A1%86",
+        "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E8%81%94%E5%8A%A8%E4%BB%A3%E7%A0%81",
+        "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%90%86%E8%A7%A3%E8%83%8C%E5%90%8E%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9",
+        "#%E8%BF%9B%E9%98%B6%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%8A%9F%E8%83%BD%EF%BC%9A%E5%B0%9D%E8%AF%95%E4%B8%80%E8%BE%B9%E8%BE%93%E5%85%A5%EF%BC%8Clabel%E6%A0%87%E7%AD%BE%E8%B7%9F%E7%9D%80%E5%8F%98%E5%8C%96",
+        "#零-前提",
+        "#QT-UI的分类",
+        "#信号与槽-Signals-Slots",
+        "#文件总览",
+        "#CMakeLists-txt-施工蓝图",
+        "#main-cpp-启动开关",
+        "#test-h-test-cpp-大脑与逻辑",
+        "#test-ui-视觉设计",
+        "#一-创建",
+        "#Step-1",
+        "#Step-2",
+        "#Step-3：",
+        "#detail选择：",
+        "#Step-4：",
+        "#1-应该勾选哪一个？",
+        "#2-状态图标代表什么？",
+        "#Step-5：",
+        "#二-设计：点击按钮以改变文字内容",
+        "#动手实现第一个功能：点击按钮弹窗",
+        "#第一步：设计-UI",
+        "#第二步：关联信号与槽（核心步骤）",
+        "#第三步：编写逻辑",
+        "#第四步：运行你的项目",
+        "#常见小问题",
+        "#写在之后：",
+        "#核心灵魂：信号与槽-Signals-Slots",
+        "#对象树-Object-Tree",
+        "#布局管理器-Layouts",
+        "#三-设计-输入文本并点击按钮以显示输入内容",
+        "#为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+        "#第一步：在-UI-界面添加输入框",
+        "#第二步：编写联动代码",
+        "#第三步：理解背后的知识点",
+        "#进阶一个小功能：尝试一边输入，label标签跟着变化"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "width": 1440,
+      "height": 900,
+      "image": "rupture-projects-1440-art-off.png",
+      "title": "我的项目",
+      "main": [
+        187.1875,
+        72,
+        1252.8125,
+        890.125,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        276.78125,
+        247.90625,
+        474.875,
+        141.09375,
+        "rgb(9, 10, 11)",
+        "rgb(0, 255, 136)",
+        "112px",
+        "polygon(0px 0px, 100% 0px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0px 100%)"
+      ],
+      "navigation": [
+        [
+          13.59375,
+          108,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          161.59375,
+          146.609375,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          13.59375,
+          215.1875,
+          153.796875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          20.78125,
+          268.78125,
+          146.609375,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "https://solutions.for-nobody.com/input-flow",
+        "https://github.com/for-nobody/input-flow"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "home",
+      "width": 390,
+      "height": 844,
+      "image": "rupture-home-390-art-off.png",
+      "title": "nobody-lab",
+      "main": [
+        0,
+        114.78125,
+        390,
+        607.671875,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        16,
+        250.78125,
+        284.78125,
+        61.890625,
+        "rgb(9, 10, 11)",
+        "rgba(0, 0, 0, 0)",
+        "49.14px",
+        "none"
+      ],
+      "navigation": [
+        [
+          6.390625,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          101.4375,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          196.5,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          291.546875,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/archives/",
+        "/projects/"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "about",
+      "width": 390,
+      "height": 844,
+      "image": "rupture-about-390-art-off.png",
+      "title": "关于我",
+      "main": [
+        0,
+        114.78125,
+        390,
+        766.03125,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        16,
+        187.125,
+        358,
+        47.03125,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "48px",
+        "none"
+      ],
+      "navigation": [
+        [
+          6.390625,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          101.4375,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          196.5,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          291.546875,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "https://github.com/for-nobody"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "width": 390,
+      "height": 844,
+      "image": "rupture-archive-390-art-off.png",
+      "title": "最新文章",
+      "main": [
+        0,
+        114.78125,
+        390,
+        2431.5625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        28.796875,
+        206.53125,
+        203.515625,
+        60.453125,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "48px",
+        "none"
+      ],
+      "navigation": [
+        [
+          6.390625,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          101.4375,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          196.5,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          291.546875,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/2026/02/03/qt-06-media-resources/",
+        "/tags/Qt/",
+        "/2026/02/02/qt-05-persistence/",
+        "/tags/Qt/",
+        "/2026/01/29/qt-03-second-window/",
+        "/tags/Qt/",
+        "/2026/01/29/qt-04-packaging/",
+        "/tags/Qt/",
+        "/2026/01/28/qt-01-first-project/",
+        "/tags/Qt/",
+        "/2026/01/28/qt-02-ui-layout/",
+        "/tags/Qt/"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "width": 390,
+      "height": 844,
+      "image": "rupture-article-390-art-off.png",
+      "title": "1.QT初识-第一个项目",
+      "main": [
+        0,
+        114.78125,
+        390,
+        10715.609375,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        30.390625,
+        193.171875,
+        343.609375,
+        36.15625,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "32px",
+        "none"
+      ],
+      "navigation": [
+        [
+          6.390625,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          101.4375,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          196.5,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          291.546875,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "/archives/",
+        "/categories/%E6%95%99%E7%A8%8B/",
+        "/tags/Qt/",
+        "#%E9%9B%B6-%E5%89%8D%E6%8F%90",
+        "#QT-UI%E7%9A%84%E5%88%86%E7%B1%BB",
+        "#%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+        "#%E6%96%87%E4%BB%B6%E6%80%BB%E8%A7%88",
+        "#CMakeLists-txt-%E6%96%BD%E5%B7%A5%E8%93%9D%E5%9B%BE",
+        "#main-cpp-%E5%90%AF%E5%8A%A8%E5%BC%80%E5%85%B3",
+        "#test-h-test-cpp-%E5%A4%A7%E8%84%91%E4%B8%8E%E9%80%BB%E8%BE%91",
+        "#test-ui-%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1",
+        "#%E4%B8%80-%E5%88%9B%E5%BB%BA",
+        "#Step-1",
+        "#Step-2",
+        "#Step-3%EF%BC%9A",
+        "#detail%E9%80%89%E6%8B%A9%EF%BC%9A",
+        "#Step-4%EF%BC%9A",
+        "#1-%E5%BA%94%E8%AF%A5%E5%8B%BE%E9%80%89%E5%93%AA%E4%B8%80%E4%B8%AA%EF%BC%9F",
+        "#2-%E7%8A%B6%E6%80%81%E5%9B%BE%E6%A0%87%E4%BB%A3%E8%A1%A8%E4%BB%80%E4%B9%88%EF%BC%9F",
+        "#Step-5%EF%BC%9A",
+        "#%E4%BA%8C-%E8%AE%BE%E8%AE%A1%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%94%B9%E5%8F%98%E6%96%87%E5%AD%97%E5%86%85%E5%AE%B9",
+        "#%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E5%BC%B9%E7%AA%97",
+        "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E8%AE%BE%E8%AE%A1-UI",
+        "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E5%85%B3%E8%81%94%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD%EF%BC%88%E6%A0%B8%E5%BF%83%E6%AD%A5%E9%AA%A4%EF%BC%89",
+        "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E9%80%BB%E8%BE%91",
+        "#%E7%AC%AC%E5%9B%9B%E6%AD%A5%EF%BC%9A%E8%BF%90%E8%A1%8C%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE",
+        "#%E5%B8%B8%E8%A7%81%E5%B0%8F%E9%97%AE%E9%A2%98",
+        "#%E5%86%99%E5%9C%A8%E4%B9%8B%E5%90%8E%EF%BC%9A",
+        "#%E6%A0%B8%E5%BF%83%E7%81%B5%E9%AD%82%EF%BC%9A%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+        "#%E5%AF%B9%E8%B1%A1%E6%A0%91-Object-Tree",
+        "#%E5%B8%83%E5%B1%80%E7%AE%A1%E7%90%86%E5%99%A8-Layouts",
+        "#%E4%B8%89-%E8%AE%BE%E8%AE%A1-%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%E5%B9%B6%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%98%BE%E7%A4%BA%E8%BE%93%E5%85%A5%E5%86%85%E5%AE%B9",
+        "#%E4%B8%BA%E5%AE%83%E6%B7%BB%E5%8A%A0%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E8%AE%A9%E4%BD%A0%E8%BE%93%E5%85%A5%E4%B8%80%E6%AE%B5%E6%96%87%E6%9C%AC%EF%BC%8C%E6%8C%89%E4%B8%8B%E6%8C%89%E9%92%AE%EF%BC%8C%E5%9C%A8label%E6%A0%87%E7%AD%BE%E4%B8%8A%E6%98%BE%E7%A4%BA%E5%86%85%E5%AE%B9",
+        "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%9C%A8-UI-%E7%95%8C%E9%9D%A2%E6%B7%BB%E5%8A%A0%E8%BE%93%E5%85%A5%E6%A1%86",
+        "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E8%81%94%E5%8A%A8%E4%BB%A3%E7%A0%81",
+        "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%90%86%E8%A7%A3%E8%83%8C%E5%90%8E%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9",
+        "#%E8%BF%9B%E9%98%B6%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%8A%9F%E8%83%BD%EF%BC%9A%E5%B0%9D%E8%AF%95%E4%B8%80%E8%BE%B9%E8%BE%93%E5%85%A5%EF%BC%8Clabel%E6%A0%87%E7%AD%BE%E8%B7%9F%E7%9D%80%E5%8F%98%E5%8C%96",
+        "#零-前提",
+        "#QT-UI的分类",
+        "#信号与槽-Signals-Slots",
+        "#文件总览",
+        "#CMakeLists-txt-施工蓝图",
+        "#main-cpp-启动开关",
+        "#test-h-test-cpp-大脑与逻辑",
+        "#test-ui-视觉设计",
+        "#一-创建",
+        "#Step-1",
+        "#Step-2",
+        "#Step-3：",
+        "#detail选择：",
+        "#Step-4：",
+        "#1-应该勾选哪一个？",
+        "#2-状态图标代表什么？",
+        "#Step-5：",
+        "#二-设计：点击按钮以改变文字内容",
+        "#动手实现第一个功能：点击按钮弹窗",
+        "#第一步：设计-UI",
+        "#第二步：关联信号与槽（核心步骤）",
+        "#第三步：编写逻辑",
+        "#第四步：运行你的项目",
+        "#常见小问题",
+        "#写在之后：",
+        "#核心灵魂：信号与槽-Signals-Slots",
+        "#对象树-Object-Tree",
+        "#布局管理器-Layouts",
+        "#三-设计-输入文本并点击按钮以显示输入内容",
+        "#为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+        "#第一步：在-UI-界面添加输入框",
+        "#第二步：编写联动代码",
+        "#第三步：理解背后的知识点",
+        "#进阶一个小功能：尝试一边输入，label标签跟着变化"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "width": 390,
+      "height": 844,
+      "image": "rupture-projects-390-art-off.png",
+      "title": "我的项目",
+      "main": [
+        0,
+        114.78125,
+        390,
+        791.46875,
+        "rgb(242, 242, 240)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "none"
+      ],
+      "heading": [
+        28.796875,
+        222.53125,
+        203.515625,
+        60.453125,
+        "rgb(9, 10, 11)",
+        "rgb(0, 255, 136)",
+        "48px",
+        "polygon(0px 0px, 100% 0px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0px 100%)"
+      ],
+      "navigation": [
+        [
+          6.390625,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          101.4375,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          196.5,
+          62.390625,
+          92.046875,
+          44,
+          "rgb(242, 242, 240)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ],
+        [
+          291.546875,
+          62.390625,
+          92.0625,
+          44,
+          "rgb(9, 10, 11)",
+          "rgba(0, 0, 0, 0)",
+          "16px",
+          "none"
+        ]
+      ],
+      "scroll": 0,
+      "links": [
+        "https://solutions.for-nobody.com/input-flow",
+        "https://github.com/for-nobody/input-flow"
+      ],
+      "artVisible": 0,
+      "overflow": 0,
+      "requests": 0,
+      "artOff": true
+    }
+  ],
+  "startup": [
+    {
+      "profile": "desktop-cold",
+      "width": 1440,
+      "height": 900,
+      "visibleAt": 29,
+      "frames": [
+        {
+          "at": 0,
+          "file": "frames/desktop-cold/00000-0.jpg"
+        },
+        {
+          "at": 79,
+          "file": "frames/desktop-cold/00079-1.jpg"
+        },
+        {
+          "at": 113,
+          "file": "frames/desktop-cold/00113-2.jpg"
+        },
+        {
+          "at": 129,
+          "file": "frames/desktop-cold/00129-3.jpg"
+        },
+        {
+          "at": 146,
+          "file": "frames/desktop-cold/00146-4.jpg"
+        },
+        {
+          "at": 163,
+          "file": "frames/desktop-cold/00163-5.jpg"
+        },
+        {
+          "at": 179,
+          "file": "frames/desktop-cold/00179-6.jpg"
+        },
+        {
+          "at": 196,
+          "file": "frames/desktop-cold/00196-7.jpg"
+        },
+        {
+          "at": 213,
+          "file": "frames/desktop-cold/00213-8.jpg"
+        },
+        {
+          "at": 229,
+          "file": "frames/desktop-cold/00229-9.jpg"
+        },
+        {
+          "at": 246,
+          "file": "frames/desktop-cold/00246-10.jpg"
+        },
+        {
+          "at": 279,
+          "file": "frames/desktop-cold/00279-11.jpg"
+        },
+        {
+          "at": 296,
+          "file": "frames/desktop-cold/00296-12.jpg"
+        },
+        {
+          "at": 313,
+          "file": "frames/desktop-cold/00313-13.jpg"
+        },
+        {
+          "at": 329,
+          "file": "frames/desktop-cold/00329-14.jpg"
+        },
+        {
+          "at": 346,
+          "file": "frames/desktop-cold/00346-15.jpg"
+        },
+        {
+          "at": 363,
+          "file": "frames/desktop-cold/00363-16.jpg"
+        },
+        {
+          "at": 379,
+          "file": "frames/desktop-cold/00379-17.jpg"
+        },
+        {
+          "at": 396,
+          "file": "frames/desktop-cold/00396-18.jpg"
+        },
+        {
+          "at": 413,
+          "file": "frames/desktop-cold/00413-19.jpg"
+        },
+        {
+          "at": 429,
+          "file": "frames/desktop-cold/00429-20.jpg"
+        },
+        {
+          "at": 446,
+          "file": "frames/desktop-cold/00446-21.jpg"
+        },
+        {
+          "at": 463,
+          "file": "frames/desktop-cold/00463-22.jpg"
+        },
+        {
+          "at": 479,
+          "file": "frames/desktop-cold/00479-23.jpg"
+        },
+        {
+          "at": 496,
+          "file": "frames/desktop-cold/00496-24.jpg"
+        },
+        {
+          "at": 513,
+          "file": "frames/desktop-cold/00513-25.jpg"
+        },
+        {
+          "at": 529,
+          "file": "frames/desktop-cold/00529-26.jpg"
+        },
+        {
+          "at": 546,
+          "file": "frames/desktop-cold/00546-27.jpg"
+        },
+        {
+          "at": 563,
+          "file": "frames/desktop-cold/00563-28.jpg"
+        },
+        {
+          "at": 579,
+          "file": "frames/desktop-cold/00579-29.jpg"
+        },
+        {
+          "at": 596,
+          "file": "frames/desktop-cold/00596-30.jpg"
+        },
+        {
+          "at": 613,
+          "file": "frames/desktop-cold/00613-31.jpg"
+        },
+        {
+          "at": 629,
+          "file": "frames/desktop-cold/00629-32.jpg"
+        },
+        {
+          "at": 646,
+          "file": "frames/desktop-cold/00646-33.jpg"
+        },
+        {
+          "at": 663,
+          "file": "frames/desktop-cold/00663-34.jpg"
+        },
+        {
+          "at": 679,
+          "file": "frames/desktop-cold/00679-35.jpg"
+        },
+        {
+          "at": 696,
+          "file": "frames/desktop-cold/00696-36.jpg"
+        },
+        {
+          "at": 713,
+          "file": "frames/desktop-cold/00713-37.jpg"
+        },
+        {
+          "at": 729,
+          "file": "frames/desktop-cold/00729-38.jpg"
+        },
+        {
+          "at": 746,
+          "file": "frames/desktop-cold/00746-39.jpg"
+        },
+        {
+          "at": 763,
+          "file": "frames/desktop-cold/00763-40.jpg"
+        },
+        {
+          "at": 779,
+          "file": "frames/desktop-cold/00779-41.jpg"
+        },
+        {
+          "at": 796,
+          "file": "frames/desktop-cold/00796-42.jpg"
+        },
+        {
+          "at": 813,
+          "file": "frames/desktop-cold/00813-43.jpg"
+        },
+        {
+          "at": 829,
+          "file": "frames/desktop-cold/00829-44.jpg"
+        },
+        {
+          "at": 846,
+          "file": "frames/desktop-cold/00846-45.jpg"
+        },
+        {
+          "at": 863,
+          "file": "frames/desktop-cold/00863-46.jpg"
+        },
+        {
+          "at": 879,
+          "file": "frames/desktop-cold/00879-47.jpg"
+        },
+        {
+          "at": 896,
+          "file": "frames/desktop-cold/00896-48.jpg"
+        },
+        {
+          "at": 913,
+          "file": "frames/desktop-cold/00913-49.jpg"
+        },
+        {
+          "at": 929,
+          "file": "frames/desktop-cold/00929-50.jpg"
+        },
+        {
+          "at": 946,
+          "file": "frames/desktop-cold/00946-51.jpg"
+        },
+        {
+          "at": 963,
+          "file": "frames/desktop-cold/00963-52.jpg"
+        },
+        {
+          "at": 979,
+          "file": "frames/desktop-cold/00979-53.jpg"
+        },
+        {
+          "at": 996,
+          "file": "frames/desktop-cold/00996-54.jpg"
+        },
+        {
+          "at": 1013,
+          "file": "frames/desktop-cold/01013-55.jpg"
+        },
+        {
+          "at": 1029,
+          "file": "frames/desktop-cold/01029-56.jpg"
+        },
+        {
+          "at": 1046,
+          "file": "frames/desktop-cold/01046-57.jpg"
+        },
+        {
+          "at": 1063,
+          "file": "frames/desktop-cold/01063-58.jpg"
+        },
+        {
+          "at": 1079,
+          "file": "frames/desktop-cold/01079-59.jpg"
+        },
+        {
+          "at": 1096,
+          "file": "frames/desktop-cold/01096-60.jpg"
+        },
+        {
+          "at": 1113,
+          "file": "frames/desktop-cold/01113-61.jpg"
+        },
+        {
+          "at": 1129,
+          "file": "frames/desktop-cold/01129-62.jpg"
+        },
+        {
+          "at": 1146,
+          "file": "frames/desktop-cold/01146-63.jpg"
+        },
+        {
+          "at": 1163,
+          "file": "frames/desktop-cold/01163-64.jpg"
+        },
+        {
+          "at": 1179,
+          "file": "frames/desktop-cold/01179-65.jpg"
+        },
+        {
+          "at": 1196,
+          "file": "frames/desktop-cold/01196-66.jpg"
+        },
+        {
+          "at": 1213,
+          "file": "frames/desktop-cold/01213-67.jpg"
+        },
+        {
+          "at": 1229,
+          "file": "frames/desktop-cold/01229-68.jpg"
+        },
+        {
+          "at": 1246,
+          "file": "frames/desktop-cold/01246-69.jpg"
+        },
+        {
+          "at": 1263,
+          "file": "frames/desktop-cold/01263-70.jpg"
+        },
+        {
+          "at": 1279,
+          "file": "frames/desktop-cold/01279-71.jpg"
+        },
+        {
+          "at": 1296,
+          "file": "frames/desktop-cold/01296-72.jpg"
+        },
+        {
+          "at": 1313,
+          "file": "frames/desktop-cold/01313-73.jpg"
+        },
+        {
+          "at": 1329,
+          "file": "frames/desktop-cold/01329-74.jpg"
+        },
+        {
+          "at": 1346,
+          "file": "frames/desktop-cold/01346-75.jpg"
+        },
+        {
+          "at": 1363,
+          "file": "frames/desktop-cold/01363-76.jpg"
+        },
+        {
+          "at": 1379,
+          "file": "frames/desktop-cold/01379-77.jpg"
+        },
+        {
+          "at": 1396,
+          "file": "frames/desktop-cold/01396-78.jpg"
+        },
+        {
+          "at": 1413,
+          "file": "frames/desktop-cold/01413-79.jpg"
+        },
+        {
+          "at": 1429,
+          "file": "frames/desktop-cold/01429-80.jpg"
+        },
+        {
+          "at": 1446,
+          "file": "frames/desktop-cold/01446-81.jpg"
+        },
+        {
+          "at": 1463,
+          "file": "frames/desktop-cold/01463-82.jpg"
+        },
+        {
+          "at": 1479,
+          "file": "frames/desktop-cold/01479-83.jpg"
+        },
+        {
+          "at": 1496,
+          "file": "frames/desktop-cold/01496-84.jpg"
+        },
+        {
+          "at": 1513,
+          "file": "frames/desktop-cold/01513-85.jpg"
+        },
+        {
+          "at": 1529,
+          "file": "frames/desktop-cold/01529-86.jpg"
+        },
+        {
+          "at": 1546,
+          "file": "frames/desktop-cold/01546-87.jpg"
+        },
+        {
+          "at": 1563,
+          "file": "frames/desktop-cold/01563-88.jpg"
+        },
+        {
+          "at": 1579,
+          "file": "frames/desktop-cold/01579-89.jpg"
+        },
+        {
+          "at": 1596,
+          "file": "frames/desktop-cold/01596-90.jpg"
+        },
+        {
+          "at": 1613,
+          "file": "frames/desktop-cold/01613-91.jpg"
+        },
+        {
+          "at": 1629,
+          "file": "frames/desktop-cold/01629-92.jpg"
+        },
+        {
+          "at": 1646,
+          "file": "frames/desktop-cold/01646-93.jpg"
+        },
+        {
+          "at": 1663,
+          "file": "frames/desktop-cold/01663-94.jpg"
+        },
+        {
+          "at": 1679,
+          "file": "frames/desktop-cold/01679-95.jpg"
+        },
+        {
+          "at": 1696,
+          "file": "frames/desktop-cold/01696-96.jpg"
+        },
+        {
+          "at": 1713,
+          "file": "frames/desktop-cold/01713-97.jpg"
+        },
+        {
+          "at": 1729,
+          "file": "frames/desktop-cold/01729-98.jpg"
+        },
+        {
+          "at": 1746,
+          "file": "frames/desktop-cold/01746-99.jpg"
+        },
+        {
+          "at": 1763,
+          "file": "frames/desktop-cold/01763-100.jpg"
+        },
+        {
+          "at": 1779,
+          "file": "frames/desktop-cold/01779-101.jpg"
+        },
+        {
+          "at": 1796,
+          "file": "frames/desktop-cold/01796-102.jpg"
+        },
+        {
+          "at": 1813,
+          "file": "frames/desktop-cold/01813-103.jpg"
+        },
+        {
+          "at": 1829,
+          "file": "frames/desktop-cold/01829-104.jpg"
+        },
+        {
+          "at": 1846,
+          "file": "frames/desktop-cold/01846-105.jpg"
+        },
+        {
+          "at": 1863,
+          "file": "frames/desktop-cold/01863-106.jpg"
+        },
+        {
+          "at": 1879,
+          "file": "frames/desktop-cold/01879-107.jpg"
+        },
+        {
+          "at": 1896,
+          "file": "frames/desktop-cold/01896-108.jpg"
+        },
+        {
+          "at": 1913,
+          "file": "frames/desktop-cold/01913-109.jpg"
+        },
+        {
+          "at": 1929,
+          "file": "frames/desktop-cold/01929-110.jpg"
+        },
+        {
+          "at": 1946,
+          "file": "frames/desktop-cold/01946-111.jpg"
+        },
+        {
+          "at": 1963,
+          "file": "frames/desktop-cold/01963-112.jpg"
+        },
+        {
+          "at": 1979,
+          "file": "frames/desktop-cold/01979-113.jpg"
+        },
+        {
+          "at": 1996,
+          "file": "frames/desktop-cold/01996-114.jpg"
+        },
+        {
+          "at": 2013,
+          "file": "frames/desktop-cold/02013-115.jpg"
+        },
+        {
+          "at": 2029,
+          "file": "frames/desktop-cold/02029-116.jpg"
+        },
+        {
+          "at": 2046,
+          "file": "frames/desktop-cold/02046-117.jpg"
+        },
+        {
+          "at": 2063,
+          "file": "frames/desktop-cold/02063-118.jpg"
+        },
+        {
+          "at": 2079,
+          "file": "frames/desktop-cold/02079-119.jpg"
+        },
+        {
+          "at": 2096,
+          "file": "frames/desktop-cold/02096-120.jpg"
+        },
+        {
+          "at": 2113,
+          "file": "frames/desktop-cold/02113-121.jpg"
+        },
+        {
+          "at": 2129,
+          "file": "frames/desktop-cold/02129-122.jpg"
+        },
+        {
+          "at": 2146,
+          "file": "frames/desktop-cold/02146-123.jpg"
+        },
+        {
+          "at": 2163,
+          "file": "frames/desktop-cold/02163-124.jpg"
+        },
+        {
+          "at": 2179,
+          "file": "frames/desktop-cold/02179-125.jpg"
+        },
+        {
+          "at": 2196,
+          "file": "frames/desktop-cold/02196-126.jpg"
+        },
+        {
+          "at": 2212,
+          "file": "frames/desktop-cold/02212-127.jpg"
+        },
+        {
+          "at": 2229,
+          "file": "frames/desktop-cold/02229-128.jpg"
+        },
+        {
+          "at": 2246,
+          "file": "frames/desktop-cold/02246-129.jpg"
+        },
+        {
+          "at": 2262,
+          "file": "frames/desktop-cold/02262-130.jpg"
+        },
+        {
+          "at": 2279,
+          "file": "frames/desktop-cold/02279-131.jpg"
+        },
+        {
+          "at": 2296,
+          "file": "frames/desktop-cold/02296-132.jpg"
+        },
+        {
+          "at": 2312,
+          "file": "frames/desktop-cold/02312-133.jpg"
+        },
+        {
+          "at": 2329,
+          "file": "frames/desktop-cold/02329-134.jpg"
+        },
+        {
+          "at": 2346,
+          "file": "frames/desktop-cold/02346-135.jpg"
+        },
+        {
+          "at": 2362,
+          "file": "frames/desktop-cold/02362-136.jpg"
+        },
+        {
+          "at": 2379,
+          "file": "frames/desktop-cold/02379-137.jpg"
+        },
+        {
+          "at": 2396,
+          "file": "frames/desktop-cold/02396-138.jpg"
+        },
+        {
+          "at": 2412,
+          "file": "frames/desktop-cold/02412-139.jpg"
+        },
+        {
+          "at": 2429,
+          "file": "frames/desktop-cold/02429-140.jpg"
+        },
+        {
+          "at": 2446,
+          "file": "frames/desktop-cold/02446-141.jpg"
+        },
+        {
+          "at": 2462,
+          "file": "frames/desktop-cold/02462-142.jpg"
+        },
+        {
+          "at": 2479,
+          "file": "frames/desktop-cold/02479-143.jpg"
+        },
+        {
+          "at": 2496,
+          "file": "frames/desktop-cold/02496-144.jpg"
+        },
+        {
+          "at": 2512,
+          "file": "frames/desktop-cold/02512-145.jpg"
+        },
+        {
+          "at": 3012,
+          "file": "frames/desktop-cold/03012-146.jpg"
+        }
+      ],
+      "samples": [
+        {
+          "at": 29,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              0
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ]
+          ]
+        },
+        {
+          "at": 146,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              83
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              83
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              83
+            ]
+          ]
+        },
+        {
+          "at": 246,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              183
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              183
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              183
+            ]
+          ]
+        },
+        {
+          "at": 346,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              283
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              283
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              283
+            ]
+          ]
+        },
+        {
+          "at": 446,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 546,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              483
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 646,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              583
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 746,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              683
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 846,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              783
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 946,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              883
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1046,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              983
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1146,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1083
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1246,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1183
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1346,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1283
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1446,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1546,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1483
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1646,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1583
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1746,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1683
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1846,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1783
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1946,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1883
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2046,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1983
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2146,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2083
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2246,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2183
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2346,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2283
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2446,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2546,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2646,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2746,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2846,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2946,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3046,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3146,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "mobile-cold",
+      "width": 390,
+      "height": 844,
+      "visibleAt": 37,
+      "frames": [
+        {
+          "at": 37,
+          "file": "frames/mobile-cold/00037-1.jpg"
+        },
+        {
+          "at": 54,
+          "file": "frames/mobile-cold/00054-2.jpg"
+        },
+        {
+          "at": 71,
+          "file": "frames/mobile-cold/00071-3.jpg"
+        },
+        {
+          "at": 87,
+          "file": "frames/mobile-cold/00087-4.jpg"
+        },
+        {
+          "at": 104,
+          "file": "frames/mobile-cold/00104-5.jpg"
+        },
+        {
+          "at": 121,
+          "file": "frames/mobile-cold/00121-6.jpg"
+        },
+        {
+          "at": 137,
+          "file": "frames/mobile-cold/00137-7.jpg"
+        },
+        {
+          "at": 154,
+          "file": "frames/mobile-cold/00154-8.jpg"
+        },
+        {
+          "at": 171,
+          "file": "frames/mobile-cold/00171-9.jpg"
+        },
+        {
+          "at": 187,
+          "file": "frames/mobile-cold/00187-10.jpg"
+        },
+        {
+          "at": 204,
+          "file": "frames/mobile-cold/00204-11.jpg"
+        },
+        {
+          "at": 221,
+          "file": "frames/mobile-cold/00221-12.jpg"
+        },
+        {
+          "at": 237,
+          "file": "frames/mobile-cold/00237-13.jpg"
+        },
+        {
+          "at": 254,
+          "file": "frames/mobile-cold/00254-14.jpg"
+        },
+        {
+          "at": 271,
+          "file": "frames/mobile-cold/00271-15.jpg"
+        },
+        {
+          "at": 287,
+          "file": "frames/mobile-cold/00287-16.jpg"
+        },
+        {
+          "at": 304,
+          "file": "frames/mobile-cold/00304-17.jpg"
+        },
+        {
+          "at": 321,
+          "file": "frames/mobile-cold/00321-18.jpg"
+        },
+        {
+          "at": 337,
+          "file": "frames/mobile-cold/00337-19.jpg"
+        },
+        {
+          "at": 354,
+          "file": "frames/mobile-cold/00354-20.jpg"
+        },
+        {
+          "at": 371,
+          "file": "frames/mobile-cold/00371-21.jpg"
+        },
+        {
+          "at": 387,
+          "file": "frames/mobile-cold/00387-22.jpg"
+        },
+        {
+          "at": 404,
+          "file": "frames/mobile-cold/00404-23.jpg"
+        },
+        {
+          "at": 421,
+          "file": "frames/mobile-cold/00421-24.jpg"
+        },
+        {
+          "at": 437,
+          "file": "frames/mobile-cold/00437-25.jpg"
+        },
+        {
+          "at": 454,
+          "file": "frames/mobile-cold/00454-26.jpg"
+        },
+        {
+          "at": 471,
+          "file": "frames/mobile-cold/00471-27.jpg"
+        },
+        {
+          "at": 487,
+          "file": "frames/mobile-cold/00487-28.jpg"
+        },
+        {
+          "at": 504,
+          "file": "frames/mobile-cold/00504-29.jpg"
+        },
+        {
+          "at": 521,
+          "file": "frames/mobile-cold/00521-30.jpg"
+        },
+        {
+          "at": 537,
+          "file": "frames/mobile-cold/00537-31.jpg"
+        },
+        {
+          "at": 554,
+          "file": "frames/mobile-cold/00554-32.jpg"
+        },
+        {
+          "at": 571,
+          "file": "frames/mobile-cold/00571-33.jpg"
+        },
+        {
+          "at": 587,
+          "file": "frames/mobile-cold/00587-34.jpg"
+        },
+        {
+          "at": 604,
+          "file": "frames/mobile-cold/00604-35.jpg"
+        },
+        {
+          "at": 621,
+          "file": "frames/mobile-cold/00621-36.jpg"
+        },
+        {
+          "at": 637,
+          "file": "frames/mobile-cold/00637-37.jpg"
+        },
+        {
+          "at": 654,
+          "file": "frames/mobile-cold/00654-38.jpg"
+        },
+        {
+          "at": 671,
+          "file": "frames/mobile-cold/00671-39.jpg"
+        },
+        {
+          "at": 687,
+          "file": "frames/mobile-cold/00687-40.jpg"
+        },
+        {
+          "at": 704,
+          "file": "frames/mobile-cold/00704-41.jpg"
+        },
+        {
+          "at": 721,
+          "file": "frames/mobile-cold/00721-42.jpg"
+        },
+        {
+          "at": 737,
+          "file": "frames/mobile-cold/00737-43.jpg"
+        },
+        {
+          "at": 754,
+          "file": "frames/mobile-cold/00754-44.jpg"
+        },
+        {
+          "at": 771,
+          "file": "frames/mobile-cold/00771-45.jpg"
+        },
+        {
+          "at": 787,
+          "file": "frames/mobile-cold/00787-46.jpg"
+        },
+        {
+          "at": 804,
+          "file": "frames/mobile-cold/00804-47.jpg"
+        },
+        {
+          "at": 821,
+          "file": "frames/mobile-cold/00821-48.jpg"
+        },
+        {
+          "at": 837,
+          "file": "frames/mobile-cold/00837-49.jpg"
+        },
+        {
+          "at": 854,
+          "file": "frames/mobile-cold/00854-50.jpg"
+        },
+        {
+          "at": 871,
+          "file": "frames/mobile-cold/00871-51.jpg"
+        },
+        {
+          "at": 887,
+          "file": "frames/mobile-cold/00887-52.jpg"
+        },
+        {
+          "at": 904,
+          "file": "frames/mobile-cold/00904-53.jpg"
+        },
+        {
+          "at": 921,
+          "file": "frames/mobile-cold/00921-54.jpg"
+        },
+        {
+          "at": 937,
+          "file": "frames/mobile-cold/00937-55.jpg"
+        },
+        {
+          "at": 954,
+          "file": "frames/mobile-cold/00954-56.jpg"
+        },
+        {
+          "at": 971,
+          "file": "frames/mobile-cold/00971-57.jpg"
+        },
+        {
+          "at": 987,
+          "file": "frames/mobile-cold/00987-58.jpg"
+        },
+        {
+          "at": 1004,
+          "file": "frames/mobile-cold/01004-59.jpg"
+        },
+        {
+          "at": 1021,
+          "file": "frames/mobile-cold/01021-60.jpg"
+        },
+        {
+          "at": 1037,
+          "file": "frames/mobile-cold/01037-61.jpg"
+        },
+        {
+          "at": 1054,
+          "file": "frames/mobile-cold/01054-62.jpg"
+        },
+        {
+          "at": 1071,
+          "file": "frames/mobile-cold/01071-63.jpg"
+        },
+        {
+          "at": 1087,
+          "file": "frames/mobile-cold/01087-64.jpg"
+        },
+        {
+          "at": 1104,
+          "file": "frames/mobile-cold/01104-65.jpg"
+        },
+        {
+          "at": 1121,
+          "file": "frames/mobile-cold/01121-66.jpg"
+        },
+        {
+          "at": 1137,
+          "file": "frames/mobile-cold/01137-67.jpg"
+        },
+        {
+          "at": 1154,
+          "file": "frames/mobile-cold/01154-68.jpg"
+        },
+        {
+          "at": 1171,
+          "file": "frames/mobile-cold/01171-69.jpg"
+        },
+        {
+          "at": 1187,
+          "file": "frames/mobile-cold/01187-70.jpg"
+        },
+        {
+          "at": 1204,
+          "file": "frames/mobile-cold/01204-71.jpg"
+        },
+        {
+          "at": 1221,
+          "file": "frames/mobile-cold/01221-72.jpg"
+        },
+        {
+          "at": 1237,
+          "file": "frames/mobile-cold/01237-73.jpg"
+        },
+        {
+          "at": 1254,
+          "file": "frames/mobile-cold/01254-74.jpg"
+        },
+        {
+          "at": 1271,
+          "file": "frames/mobile-cold/01271-75.jpg"
+        },
+        {
+          "at": 1287,
+          "file": "frames/mobile-cold/01287-76.jpg"
+        },
+        {
+          "at": 1304,
+          "file": "frames/mobile-cold/01304-77.jpg"
+        },
+        {
+          "at": 1321,
+          "file": "frames/mobile-cold/01321-78.jpg"
+        },
+        {
+          "at": 1337,
+          "file": "frames/mobile-cold/01337-79.jpg"
+        },
+        {
+          "at": 1354,
+          "file": "frames/mobile-cold/01354-80.jpg"
+        },
+        {
+          "at": 1371,
+          "file": "frames/mobile-cold/01371-81.jpg"
+        },
+        {
+          "at": 1387,
+          "file": "frames/mobile-cold/01387-82.jpg"
+        },
+        {
+          "at": 1404,
+          "file": "frames/mobile-cold/01404-83.jpg"
+        },
+        {
+          "at": 1421,
+          "file": "frames/mobile-cold/01421-84.jpg"
+        },
+        {
+          "at": 1437,
+          "file": "frames/mobile-cold/01437-85.jpg"
+        },
+        {
+          "at": 1454,
+          "file": "frames/mobile-cold/01454-86.jpg"
+        },
+        {
+          "at": 1471,
+          "file": "frames/mobile-cold/01471-87.jpg"
+        },
+        {
+          "at": 1487,
+          "file": "frames/mobile-cold/01487-88.jpg"
+        },
+        {
+          "at": 1504,
+          "file": "frames/mobile-cold/01504-89.jpg"
+        },
+        {
+          "at": 1521,
+          "file": "frames/mobile-cold/01521-90.jpg"
+        },
+        {
+          "at": 1537,
+          "file": "frames/mobile-cold/01537-91.jpg"
+        },
+        {
+          "at": 1554,
+          "file": "frames/mobile-cold/01554-92.jpg"
+        },
+        {
+          "at": 1571,
+          "file": "frames/mobile-cold/01571-93.jpg"
+        },
+        {
+          "at": 1587,
+          "file": "frames/mobile-cold/01587-94.jpg"
+        },
+        {
+          "at": 1604,
+          "file": "frames/mobile-cold/01604-95.jpg"
+        },
+        {
+          "at": 1621,
+          "file": "frames/mobile-cold/01621-96.jpg"
+        },
+        {
+          "at": 1637,
+          "file": "frames/mobile-cold/01637-97.jpg"
+        },
+        {
+          "at": 1654,
+          "file": "frames/mobile-cold/01654-98.jpg"
+        },
+        {
+          "at": 1671,
+          "file": "frames/mobile-cold/01671-99.jpg"
+        },
+        {
+          "at": 1687,
+          "file": "frames/mobile-cold/01687-100.jpg"
+        },
+        {
+          "at": 1704,
+          "file": "frames/mobile-cold/01704-101.jpg"
+        },
+        {
+          "at": 1721,
+          "file": "frames/mobile-cold/01721-102.jpg"
+        },
+        {
+          "at": 1737,
+          "file": "frames/mobile-cold/01737-103.jpg"
+        },
+        {
+          "at": 1754,
+          "file": "frames/mobile-cold/01754-104.jpg"
+        },
+        {
+          "at": 1771,
+          "file": "frames/mobile-cold/01771-105.jpg"
+        },
+        {
+          "at": 1787,
+          "file": "frames/mobile-cold/01787-106.jpg"
+        },
+        {
+          "at": 1804,
+          "file": "frames/mobile-cold/01804-107.jpg"
+        },
+        {
+          "at": 1821,
+          "file": "frames/mobile-cold/01821-108.jpg"
+        },
+        {
+          "at": 1837,
+          "file": "frames/mobile-cold/01837-109.jpg"
+        },
+        {
+          "at": 1854,
+          "file": "frames/mobile-cold/01854-110.jpg"
+        },
+        {
+          "at": 1871,
+          "file": "frames/mobile-cold/01871-111.jpg"
+        },
+        {
+          "at": 1887,
+          "file": "frames/mobile-cold/01887-112.jpg"
+        },
+        {
+          "at": 1904,
+          "file": "frames/mobile-cold/01904-113.jpg"
+        },
+        {
+          "at": 1921,
+          "file": "frames/mobile-cold/01921-114.jpg"
+        },
+        {
+          "at": 1937,
+          "file": "frames/mobile-cold/01937-115.jpg"
+        },
+        {
+          "at": 1954,
+          "file": "frames/mobile-cold/01954-116.jpg"
+        },
+        {
+          "at": 1971,
+          "file": "frames/mobile-cold/01971-117.jpg"
+        },
+        {
+          "at": 1987,
+          "file": "frames/mobile-cold/01987-118.jpg"
+        },
+        {
+          "at": 2004,
+          "file": "frames/mobile-cold/02004-119.jpg"
+        },
+        {
+          "at": 2021,
+          "file": "frames/mobile-cold/02021-120.jpg"
+        },
+        {
+          "at": 2037,
+          "file": "frames/mobile-cold/02037-121.jpg"
+        },
+        {
+          "at": 2054,
+          "file": "frames/mobile-cold/02054-122.jpg"
+        },
+        {
+          "at": 2071,
+          "file": "frames/mobile-cold/02071-123.jpg"
+        },
+        {
+          "at": 2087,
+          "file": "frames/mobile-cold/02087-124.jpg"
+        },
+        {
+          "at": 2104,
+          "file": "frames/mobile-cold/02104-125.jpg"
+        },
+        {
+          "at": 2121,
+          "file": "frames/mobile-cold/02121-126.jpg"
+        },
+        {
+          "at": 2137,
+          "file": "frames/mobile-cold/02137-127.jpg"
+        },
+        {
+          "at": 2154,
+          "file": "frames/mobile-cold/02154-128.jpg"
+        },
+        {
+          "at": 2171,
+          "file": "frames/mobile-cold/02171-129.jpg"
+        },
+        {
+          "at": 2187,
+          "file": "frames/mobile-cold/02187-130.jpg"
+        },
+        {
+          "at": 2204,
+          "file": "frames/mobile-cold/02204-131.jpg"
+        },
+        {
+          "at": 2221,
+          "file": "frames/mobile-cold/02221-132.jpg"
+        },
+        {
+          "at": 2237,
+          "file": "frames/mobile-cold/02237-133.jpg"
+        },
+        {
+          "at": 2254,
+          "file": "frames/mobile-cold/02254-134.jpg"
+        },
+        {
+          "at": 2271,
+          "file": "frames/mobile-cold/02271-135.jpg"
+        },
+        {
+          "at": 2287,
+          "file": "frames/mobile-cold/02287-136.jpg"
+        },
+        {
+          "at": 2304,
+          "file": "frames/mobile-cold/02304-137.jpg"
+        },
+        {
+          "at": 2321,
+          "file": "frames/mobile-cold/02321-138.jpg"
+        },
+        {
+          "at": 2337,
+          "file": "frames/mobile-cold/02337-139.jpg"
+        },
+        {
+          "at": 2354,
+          "file": "frames/mobile-cold/02354-140.jpg"
+        },
+        {
+          "at": 2371,
+          "file": "frames/mobile-cold/02371-141.jpg"
+        },
+        {
+          "at": 2387,
+          "file": "frames/mobile-cold/02387-142.jpg"
+        },
+        {
+          "at": 2404,
+          "file": "frames/mobile-cold/02404-143.jpg"
+        },
+        {
+          "at": 2421,
+          "file": "frames/mobile-cold/02421-144.jpg"
+        },
+        {
+          "at": 2437,
+          "file": "frames/mobile-cold/02437-145.jpg"
+        },
+        {
+          "at": 2454,
+          "file": "frames/mobile-cold/02454-146.jpg"
+        },
+        {
+          "at": 2471,
+          "file": "frames/mobile-cold/02471-147.jpg"
+        },
+        {
+          "at": 2487,
+          "file": "frames/mobile-cold/02487-148.jpg"
+        },
+        {
+          "at": 3154,
+          "file": "frames/mobile-cold/03154-149.jpg"
+        }
+      ],
+      "samples": [
+        {
+          "at": 37,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              0
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ]
+          ]
+        },
+        {
+          "at": 137,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              83
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              83
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              83
+            ]
+          ]
+        },
+        {
+          "at": 237,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              183
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              183
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              183
+            ]
+          ]
+        },
+        {
+          "at": 337,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              283
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              283
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              283
+            ]
+          ]
+        },
+        {
+          "at": 437,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 537,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              483
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 637,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              583
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 737,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              683
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 837,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              783
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 937,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              883
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1037,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              983
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1137,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1083
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1237,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1183
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1337,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1283
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1437,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1537,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1483
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1637,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1583
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1737,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1683
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1837,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1783
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1937,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1883
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2037,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1983
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2137,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2083
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2237,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2183
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2337,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2283
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2437,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2383
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2537,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2637,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2737,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2837,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2937,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3037,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3137,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "desktop-warm",
+      "width": 1440,
+      "height": 900,
+      "visibleAt": 9,
+      "frames": [
+        {
+          "at": 76,
+          "file": "frames/desktop-warm/00076-1.jpg"
+        },
+        {
+          "at": 93,
+          "file": "frames/desktop-warm/00093-2.jpg"
+        },
+        {
+          "at": 109,
+          "file": "frames/desktop-warm/00109-3.jpg"
+        },
+        {
+          "at": 126,
+          "file": "frames/desktop-warm/00126-4.jpg"
+        },
+        {
+          "at": 143,
+          "file": "frames/desktop-warm/00143-5.jpg"
+        },
+        {
+          "at": 159,
+          "file": "frames/desktop-warm/00159-6.jpg"
+        },
+        {
+          "at": 176,
+          "file": "frames/desktop-warm/00176-7.jpg"
+        },
+        {
+          "at": 193,
+          "file": "frames/desktop-warm/00193-8.jpg"
+        },
+        {
+          "at": 209,
+          "file": "frames/desktop-warm/00209-9.jpg"
+        },
+        {
+          "at": 226,
+          "file": "frames/desktop-warm/00226-10.jpg"
+        },
+        {
+          "at": 243,
+          "file": "frames/desktop-warm/00243-11.jpg"
+        },
+        {
+          "at": 259,
+          "file": "frames/desktop-warm/00259-12.jpg"
+        },
+        {
+          "at": 276,
+          "file": "frames/desktop-warm/00276-13.jpg"
+        },
+        {
+          "at": 293,
+          "file": "frames/desktop-warm/00293-14.jpg"
+        },
+        {
+          "at": 309,
+          "file": "frames/desktop-warm/00309-15.jpg"
+        },
+        {
+          "at": 326,
+          "file": "frames/desktop-warm/00326-16.jpg"
+        },
+        {
+          "at": 343,
+          "file": "frames/desktop-warm/00343-17.jpg"
+        },
+        {
+          "at": 359,
+          "file": "frames/desktop-warm/00359-18.jpg"
+        },
+        {
+          "at": 376,
+          "file": "frames/desktop-warm/00376-19.jpg"
+        },
+        {
+          "at": 393,
+          "file": "frames/desktop-warm/00393-20.jpg"
+        },
+        {
+          "at": 409,
+          "file": "frames/desktop-warm/00409-21.jpg"
+        },
+        {
+          "at": 426,
+          "file": "frames/desktop-warm/00426-22.jpg"
+        },
+        {
+          "at": 443,
+          "file": "frames/desktop-warm/00443-23.jpg"
+        },
+        {
+          "at": 459,
+          "file": "frames/desktop-warm/00459-24.jpg"
+        },
+        {
+          "at": 476,
+          "file": "frames/desktop-warm/00476-25.jpg"
+        },
+        {
+          "at": 493,
+          "file": "frames/desktop-warm/00493-26.jpg"
+        },
+        {
+          "at": 509,
+          "file": "frames/desktop-warm/00509-27.jpg"
+        },
+        {
+          "at": 526,
+          "file": "frames/desktop-warm/00526-28.jpg"
+        },
+        {
+          "at": 543,
+          "file": "frames/desktop-warm/00543-29.jpg"
+        },
+        {
+          "at": 559,
+          "file": "frames/desktop-warm/00559-30.jpg"
+        },
+        {
+          "at": 576,
+          "file": "frames/desktop-warm/00576-31.jpg"
+        },
+        {
+          "at": 593,
+          "file": "frames/desktop-warm/00593-32.jpg"
+        },
+        {
+          "at": 609,
+          "file": "frames/desktop-warm/00609-33.jpg"
+        },
+        {
+          "at": 626,
+          "file": "frames/desktop-warm/00626-34.jpg"
+        },
+        {
+          "at": 643,
+          "file": "frames/desktop-warm/00643-35.jpg"
+        },
+        {
+          "at": 659,
+          "file": "frames/desktop-warm/00659-36.jpg"
+        },
+        {
+          "at": 676,
+          "file": "frames/desktop-warm/00676-37.jpg"
+        },
+        {
+          "at": 693,
+          "file": "frames/desktop-warm/00693-38.jpg"
+        },
+        {
+          "at": 709,
+          "file": "frames/desktop-warm/00709-39.jpg"
+        },
+        {
+          "at": 726,
+          "file": "frames/desktop-warm/00726-40.jpg"
+        },
+        {
+          "at": 743,
+          "file": "frames/desktop-warm/00743-41.jpg"
+        },
+        {
+          "at": 759,
+          "file": "frames/desktop-warm/00759-42.jpg"
+        },
+        {
+          "at": 776,
+          "file": "frames/desktop-warm/00776-43.jpg"
+        },
+        {
+          "at": 793,
+          "file": "frames/desktop-warm/00793-44.jpg"
+        },
+        {
+          "at": 809,
+          "file": "frames/desktop-warm/00809-45.jpg"
+        },
+        {
+          "at": 826,
+          "file": "frames/desktop-warm/00826-46.jpg"
+        },
+        {
+          "at": 843,
+          "file": "frames/desktop-warm/00843-47.jpg"
+        },
+        {
+          "at": 859,
+          "file": "frames/desktop-warm/00859-48.jpg"
+        },
+        {
+          "at": 876,
+          "file": "frames/desktop-warm/00876-49.jpg"
+        },
+        {
+          "at": 893,
+          "file": "frames/desktop-warm/00893-50.jpg"
+        },
+        {
+          "at": 909,
+          "file": "frames/desktop-warm/00909-51.jpg"
+        },
+        {
+          "at": 926,
+          "file": "frames/desktop-warm/00926-52.jpg"
+        },
+        {
+          "at": 943,
+          "file": "frames/desktop-warm/00943-53.jpg"
+        },
+        {
+          "at": 959,
+          "file": "frames/desktop-warm/00959-54.jpg"
+        },
+        {
+          "at": 976,
+          "file": "frames/desktop-warm/00976-55.jpg"
+        },
+        {
+          "at": 993,
+          "file": "frames/desktop-warm/00993-56.jpg"
+        },
+        {
+          "at": 1009,
+          "file": "frames/desktop-warm/01009-57.jpg"
+        },
+        {
+          "at": 1026,
+          "file": "frames/desktop-warm/01026-58.jpg"
+        },
+        {
+          "at": 1043,
+          "file": "frames/desktop-warm/01043-59.jpg"
+        },
+        {
+          "at": 1059,
+          "file": "frames/desktop-warm/01059-60.jpg"
+        },
+        {
+          "at": 1076,
+          "file": "frames/desktop-warm/01076-61.jpg"
+        },
+        {
+          "at": 1093,
+          "file": "frames/desktop-warm/01093-62.jpg"
+        },
+        {
+          "at": 1109,
+          "file": "frames/desktop-warm/01109-63.jpg"
+        },
+        {
+          "at": 1126,
+          "file": "frames/desktop-warm/01126-64.jpg"
+        },
+        {
+          "at": 1143,
+          "file": "frames/desktop-warm/01143-65.jpg"
+        },
+        {
+          "at": 1159,
+          "file": "frames/desktop-warm/01159-66.jpg"
+        },
+        {
+          "at": 1176,
+          "file": "frames/desktop-warm/01176-67.jpg"
+        },
+        {
+          "at": 1193,
+          "file": "frames/desktop-warm/01193-68.jpg"
+        },
+        {
+          "at": 1209,
+          "file": "frames/desktop-warm/01209-69.jpg"
+        },
+        {
+          "at": 1226,
+          "file": "frames/desktop-warm/01226-70.jpg"
+        },
+        {
+          "at": 1243,
+          "file": "frames/desktop-warm/01243-71.jpg"
+        },
+        {
+          "at": 1259,
+          "file": "frames/desktop-warm/01259-72.jpg"
+        },
+        {
+          "at": 1276,
+          "file": "frames/desktop-warm/01276-73.jpg"
+        },
+        {
+          "at": 1293,
+          "file": "frames/desktop-warm/01293-74.jpg"
+        },
+        {
+          "at": 1309,
+          "file": "frames/desktop-warm/01309-75.jpg"
+        },
+        {
+          "at": 1326,
+          "file": "frames/desktop-warm/01326-76.jpg"
+        },
+        {
+          "at": 1343,
+          "file": "frames/desktop-warm/01343-77.jpg"
+        },
+        {
+          "at": 1359,
+          "file": "frames/desktop-warm/01359-78.jpg"
+        },
+        {
+          "at": 1376,
+          "file": "frames/desktop-warm/01376-79.jpg"
+        },
+        {
+          "at": 1393,
+          "file": "frames/desktop-warm/01393-80.jpg"
+        },
+        {
+          "at": 1409,
+          "file": "frames/desktop-warm/01409-81.jpg"
+        },
+        {
+          "at": 1426,
+          "file": "frames/desktop-warm/01426-82.jpg"
+        },
+        {
+          "at": 1443,
+          "file": "frames/desktop-warm/01443-83.jpg"
+        },
+        {
+          "at": 1459,
+          "file": "frames/desktop-warm/01459-84.jpg"
+        },
+        {
+          "at": 1476,
+          "file": "frames/desktop-warm/01476-85.jpg"
+        },
+        {
+          "at": 1493,
+          "file": "frames/desktop-warm/01493-86.jpg"
+        },
+        {
+          "at": 1509,
+          "file": "frames/desktop-warm/01509-87.jpg"
+        },
+        {
+          "at": 1526,
+          "file": "frames/desktop-warm/01526-88.jpg"
+        },
+        {
+          "at": 1543,
+          "file": "frames/desktop-warm/01543-89.jpg"
+        },
+        {
+          "at": 1559,
+          "file": "frames/desktop-warm/01559-90.jpg"
+        },
+        {
+          "at": 1576,
+          "file": "frames/desktop-warm/01576-91.jpg"
+        },
+        {
+          "at": 1593,
+          "file": "frames/desktop-warm/01593-92.jpg"
+        },
+        {
+          "at": 1609,
+          "file": "frames/desktop-warm/01609-93.jpg"
+        },
+        {
+          "at": 1626,
+          "file": "frames/desktop-warm/01626-94.jpg"
+        },
+        {
+          "at": 1643,
+          "file": "frames/desktop-warm/01643-95.jpg"
+        },
+        {
+          "at": 1659,
+          "file": "frames/desktop-warm/01659-96.jpg"
+        },
+        {
+          "at": 1676,
+          "file": "frames/desktop-warm/01676-97.jpg"
+        },
+        {
+          "at": 1693,
+          "file": "frames/desktop-warm/01693-98.jpg"
+        },
+        {
+          "at": 1709,
+          "file": "frames/desktop-warm/01709-99.jpg"
+        },
+        {
+          "at": 1726,
+          "file": "frames/desktop-warm/01726-100.jpg"
+        },
+        {
+          "at": 1743,
+          "file": "frames/desktop-warm/01743-101.jpg"
+        },
+        {
+          "at": 1759,
+          "file": "frames/desktop-warm/01759-102.jpg"
+        },
+        {
+          "at": 1776,
+          "file": "frames/desktop-warm/01776-103.jpg"
+        },
+        {
+          "at": 1793,
+          "file": "frames/desktop-warm/01793-104.jpg"
+        },
+        {
+          "at": 1809,
+          "file": "frames/desktop-warm/01809-105.jpg"
+        },
+        {
+          "at": 1826,
+          "file": "frames/desktop-warm/01826-106.jpg"
+        },
+        {
+          "at": 1843,
+          "file": "frames/desktop-warm/01843-107.jpg"
+        },
+        {
+          "at": 1859,
+          "file": "frames/desktop-warm/01859-108.jpg"
+        },
+        {
+          "at": 1876,
+          "file": "frames/desktop-warm/01876-109.jpg"
+        },
+        {
+          "at": 1893,
+          "file": "frames/desktop-warm/01893-110.jpg"
+        },
+        {
+          "at": 1909,
+          "file": "frames/desktop-warm/01909-111.jpg"
+        },
+        {
+          "at": 1926,
+          "file": "frames/desktop-warm/01926-112.jpg"
+        },
+        {
+          "at": 1943,
+          "file": "frames/desktop-warm/01943-113.jpg"
+        },
+        {
+          "at": 1959,
+          "file": "frames/desktop-warm/01959-114.jpg"
+        },
+        {
+          "at": 1976,
+          "file": "frames/desktop-warm/01976-115.jpg"
+        },
+        {
+          "at": 1993,
+          "file": "frames/desktop-warm/01993-116.jpg"
+        },
+        {
+          "at": 2009,
+          "file": "frames/desktop-warm/02009-117.jpg"
+        },
+        {
+          "at": 2026,
+          "file": "frames/desktop-warm/02026-118.jpg"
+        },
+        {
+          "at": 2043,
+          "file": "frames/desktop-warm/02043-119.jpg"
+        },
+        {
+          "at": 2059,
+          "file": "frames/desktop-warm/02059-120.jpg"
+        },
+        {
+          "at": 2076,
+          "file": "frames/desktop-warm/02076-121.jpg"
+        },
+        {
+          "at": 2093,
+          "file": "frames/desktop-warm/02093-122.jpg"
+        },
+        {
+          "at": 2109,
+          "file": "frames/desktop-warm/02109-123.jpg"
+        },
+        {
+          "at": 2126,
+          "file": "frames/desktop-warm/02126-124.jpg"
+        },
+        {
+          "at": 2143,
+          "file": "frames/desktop-warm/02143-125.jpg"
+        },
+        {
+          "at": 2159,
+          "file": "frames/desktop-warm/02159-126.jpg"
+        },
+        {
+          "at": 2176,
+          "file": "frames/desktop-warm/02176-127.jpg"
+        },
+        {
+          "at": 2193,
+          "file": "frames/desktop-warm/02193-128.jpg"
+        },
+        {
+          "at": 2209,
+          "file": "frames/desktop-warm/02209-129.jpg"
+        },
+        {
+          "at": 2226,
+          "file": "frames/desktop-warm/02226-130.jpg"
+        },
+        {
+          "at": 2243,
+          "file": "frames/desktop-warm/02243-131.jpg"
+        },
+        {
+          "at": 2259,
+          "file": "frames/desktop-warm/02259-132.jpg"
+        },
+        {
+          "at": 2276,
+          "file": "frames/desktop-warm/02276-133.jpg"
+        },
+        {
+          "at": 2293,
+          "file": "frames/desktop-warm/02293-134.jpg"
+        },
+        {
+          "at": 2309,
+          "file": "frames/desktop-warm/02309-135.jpg"
+        },
+        {
+          "at": 2326,
+          "file": "frames/desktop-warm/02326-136.jpg"
+        },
+        {
+          "at": 2343,
+          "file": "frames/desktop-warm/02343-137.jpg"
+        },
+        {
+          "at": 2359,
+          "file": "frames/desktop-warm/02359-138.jpg"
+        },
+        {
+          "at": 2376,
+          "file": "frames/desktop-warm/02376-139.jpg"
+        },
+        {
+          "at": 2393,
+          "file": "frames/desktop-warm/02393-140.jpg"
+        },
+        {
+          "at": 2409,
+          "file": "frames/desktop-warm/02409-141.jpg"
+        },
+        {
+          "at": 2426,
+          "file": "frames/desktop-warm/02426-142.jpg"
+        },
+        {
+          "at": 2443,
+          "file": "frames/desktop-warm/02443-143.jpg"
+        },
+        {
+          "at": 2459,
+          "file": "frames/desktop-warm/02459-144.jpg"
+        },
+        {
+          "at": 2476,
+          "file": "frames/desktop-warm/02476-145.jpg"
+        },
+        {
+          "at": 2493,
+          "file": "frames/desktop-warm/02493-146.jpg"
+        },
+        {
+          "at": 3009,
+          "file": "frames/desktop-warm/03009-147.jpg"
+        }
+      ],
+      "samples": [
+        {
+          "at": 9,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              0
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              0
+            ]
+          ]
+        },
+        {
+          "at": 126,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              67
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              67
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              67
+            ]
+          ]
+        },
+        {
+          "at": 226,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              167
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              167
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              167
+            ]
+          ]
+        },
+        {
+          "at": 326,
+          "effects": [
+            [
+              "rupture-assemble",
+              "running",
+              267
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              267
+            ],
+            [
+              "rupture-assemble",
+              "running",
+              267
+            ]
+          ]
+        },
+        {
+          "at": 426,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              367
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 526,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              467
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 626,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              567
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 726,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              667
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 826,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              767
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 926,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              867
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1026,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              967
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1126,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1067
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1226,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1167
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1326,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1267
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1426,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1367
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1526,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1467
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1626,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1567
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1726,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1667
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1826,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1767
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 1926,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1867
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2026,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              1967
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2126,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2067
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2226,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2167
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2326,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2267
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2426,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "running",
+              2367
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2526,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2626,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2726,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2826,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 2926,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3026,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        },
+        {
+          "at": 3126,
+          "effects": [
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ],
+            [
+              "rupture-signal-pass",
+              "finished",
+              2400
+            ],
+            [
+              "rupture-assemble",
+              "finished",
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "mobile-reduced",
+      "width": 390,
+      "height": 844,
+      "visibleAt": 8,
+      "frames": [
+        {
+          "at": 42,
+          "file": "frames/mobile-reduced/00042-1.jpg"
+        }
+      ],
+      "samples": [
+        {
+          "at": 8,
+          "effects": []
+        },
+        {
+          "at": 108,
+          "effects": []
+        },
+        {
+          "at": 208,
+          "effects": []
+        },
+        {
+          "at": 308,
+          "effects": []
+        },
+        {
+          "at": 408,
+          "effects": []
+        },
+        {
+          "at": 508,
+          "effects": []
+        },
+        {
+          "at": 608,
+          "effects": []
+        },
+        {
+          "at": 708,
+          "effects": []
+        },
+        {
+          "at": 808,
+          "effects": []
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "mode": "hover-and-press",
+      "click": {
+        "x": 305.578125,
+        "y": 633.4375,
+        "width": 121.59375,
+        "height": 49,
+        "at": 80,
+        "hit": true,
+        "cadence": [
+          "rupture-assemble",
+          "rupture-signal-pass",
+          "rupture-assemble"
+        ]
+      },
+      "hover": [
+        "rgb(36, 65, 55)",
+        "polygon(0px 0px, calc(100% - 12.9601px) 0px, 100% calc(0.306761% + 12.9049px), calc(100% - 0.0552169px) 100%, 0px 100%)"
+      ],
+      "active": {
+        "background": "rgb(255, 72, 0)",
+        "clip": "polygon(12px 0px, 100% 0px, 100% 100%, 0px 100%, 0px 12px)",
+        "transform": "matrix(1, 0, -0.0874887, 1, 2, 2)",
+        "signalOpacity": 0.8,
+        "x": 305.578125,
+        "y": 633.4375
+      },
+      "timing": [
+        {
+          "type": "event",
+          "name": "pointerdown",
+          "duration": 24,
+          "interaction": 3707
+        }
+      ]
+    },
+    {
+      "mode": "tab-visibility",
+      "paused": [
+        "paused",
+        166.7079999787789
+      ],
+      "later": [
+        "paused",
+        166.7079999787789
+      ],
+      "resumed": [
+        "running",
+        233.40199996879514
+      ]
+    },
+    {
+      "mode": "offscreen",
+      "forceScroll": 922,
+      "paused": true,
+      "resumed": true
+    },
+    {
+      "mode": "bfcache",
+      "sameDocument": true,
+      "persisted": true,
+      "origin": 1796509192341.5,
+      "settled": true,
+      "effects": 0,
+      "reasons": []
+    },
+    {
+      "mode": "asset-failure",
+      "heading": "nobody-lab",
+      "target": "/archives/",
+      "hit": true
+    },
+    {
+      "mode": "landscape",
+      "page": "home",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0,
+      "actionTop": 335.046875,
+      "actionBottom": 384.046875
+    },
+    {
+      "mode": "landscape",
+      "page": "about",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "archive",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "article",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "projects",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    }
+  ],
+  "preview": {
+    "baseUrl": "http://127.0.0.1:4040",
+    "routes": [
+      {
+        "route": "/",
+        "status": 200
+      },
+      {
+        "route": "/about/",
+        "status": 200
+      },
+      {
+        "route": "/archives/",
+        "status": 200
+      },
+      {
+        "route": "/2026/01/28/qt-01-first-project/",
+        "status": 200
+      },
+      {
+        "route": "/projects/",
+        "status": 200
+      }
+    ]
+  },
+  "maintainerVisualReview": "NOT RUN"
+}

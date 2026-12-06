@@ -1,0 +1,573 @@
+{
+  "baseline": "artifacts/runs/06E-B/final-20261206T002036659Z",
+  "current": "artifacts/runs/06E-B/home-final-20261206T004324648Z",
+  "steps": [
+    {
+      "step": "clean",
+      "command": "npm.cmd run clean",
+      "seconds": 1.18,
+      "exit": 0
+    },
+    {
+      "step": "build",
+      "command": "npm.cmd run build",
+      "seconds": 1.59,
+      "exit": 0
+    },
+    {
+      "step": "static",
+      "command": "npm.cmd test",
+      "seconds": 14.03,
+      "exit": 0
+    },
+    {
+      "step": "visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "seconds": 37.08,
+      "exit": 0
+    },
+    {
+      "step": "browser",
+      "command": "npm.cmd run test:browser",
+      "seconds": 33.65,
+      "exit": 0
+    },
+    {
+      "step": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "seconds": 159.31,
+      "exit": 0
+    },
+    {
+      "exit": 0,
+      "step": "verify-art"
+    },
+    {
+      "exit": 0,
+      "step": "diff-check"
+    },
+    {
+      "exit": 0,
+      "step": "staged-check"
+    }
+  ],
+  "staticComparison": [
+    {
+      "theme": "rupture",
+      "page": "about",
+      "image": "rupture-about-1440-static.png",
+      "sha256": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "image": "rupture-archive-1440-static.png",
+      "sha256": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "image": "rupture-article-1440-static.png",
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "image": "rupture-projects-1440-static.png",
+      "sha256": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+    },
+    {
+      "theme": "rupture",
+      "page": "about",
+      "image": "rupture-about-390-static.png",
+      "sha256": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "image": "rupture-archive-390-static.png",
+      "sha256": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "image": "rupture-article-390-static.png",
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "image": "rupture-projects-390-static.png",
+      "sha256": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+    },
+    {
+      "theme": "rupture",
+      "page": "about",
+      "image": "rupture-about-1440-art-off.png",
+      "sha256": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "image": "rupture-archive-1440-art-off.png",
+      "sha256": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "image": "rupture-article-1440-art-off.png",
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "image": "rupture-projects-1440-art-off.png",
+      "sha256": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+    },
+    {
+      "theme": "rupture",
+      "page": "about",
+      "image": "rupture-about-390-art-off.png",
+      "sha256": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+    },
+    {
+      "theme": "rupture",
+      "page": "archive",
+      "image": "rupture-archive-390-art-off.png",
+      "sha256": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+    },
+    {
+      "theme": "rupture",
+      "page": "article",
+      "image": "rupture-article-390-art-off.png",
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "theme": "rupture",
+      "page": "projects",
+      "image": "rupture-projects-390-art-off.png",
+      "sha256": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+    },
+    {
+      "theme": "glass",
+      "page": "home",
+      "image": "glass-home-1440-static.png",
+      "sha256": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+    },
+    {
+      "theme": "glass",
+      "page": "about",
+      "image": "glass-about-1440-static.png",
+      "sha256": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+    },
+    {
+      "theme": "glass",
+      "page": "archive",
+      "image": "glass-archive-1440-static.png",
+      "sha256": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+    },
+    {
+      "theme": "glass",
+      "page": "article",
+      "image": "glass-article-1440-static.png",
+      "sha256": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+    },
+    {
+      "theme": "glass",
+      "page": "projects",
+      "image": "glass-projects-1440-static.png",
+      "sha256": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+    },
+    {
+      "theme": "glass",
+      "page": "home",
+      "image": "glass-home-390-static.png",
+      "sha256": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+    },
+    {
+      "theme": "glass",
+      "page": "about",
+      "image": "glass-about-390-static.png",
+      "sha256": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+    },
+    {
+      "theme": "glass",
+      "page": "archive",
+      "image": "glass-archive-390-static.png",
+      "sha256": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+    },
+    {
+      "theme": "glass",
+      "page": "article",
+      "image": "glass-article-390-static.png",
+      "sha256": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+    },
+    {
+      "theme": "glass",
+      "page": "projects",
+      "image": "glass-projects-390-static.png",
+      "sha256": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+    }
+  ],
+  "host": "Chrome/158.0.8127.107",
+  "home": [
+    {
+      "profile": "desktop-cold",
+      "viewport": [
+        1440,
+        900
+      ],
+      "artOff": false,
+      "reduced": false,
+      "frames": 29,
+      "firstVisible": 27,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        127,
+        477
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-cold",
+      "viewport": [
+        390,
+        844
+      ],
+      "artOff": false,
+      "reduced": false,
+      "frames": 38,
+      "firstVisible": 30,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        80,
+        447
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "viewport": [
+        1440,
+        900
+      ],
+      "artOff": false,
+      "reduced": false,
+      "frames": 31,
+      "firstVisible": 9,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        75,
+        442
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-reduced",
+      "viewport": [
+        390,
+        844
+      ],
+      "artOff": false,
+      "reduced": true,
+      "frames": 1,
+      "firstVisible": 6,
+      "slices": [],
+      "observedFromNavigation": null,
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "tablet-cold",
+      "viewport": [
+        768,
+        1024
+      ],
+      "artOff": false,
+      "reduced": false,
+      "frames": 39,
+      "firstVisible": 29,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        95,
+        462
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "home-art-off",
+      "viewport": [
+        1440,
+        900
+      ],
+      "artOff": true,
+      "reduced": false,
+      "frames": 32,
+      "firstVisible": 21,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        71,
+        438
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-art-off",
+      "viewport": [
+        390,
+        844
+      ],
+      "artOff": true,
+      "reduced": false,
+      "frames": 30,
+      "firstVisible": 27,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        60,
+        427
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "wide-cold",
+      "viewport": [
+        2560,
+        1440
+      ],
+      "artOff": false,
+      "reduced": false,
+      "frames": 18,
+      "firstVisible": 35,
+      "slices": [
+        [
+          32,
+          345
+        ],
+        [
+          59,
+          393
+        ],
+        [
+          81,
+          413
+        ]
+      ],
+      "observedFromNavigation": [
+        152,
+        485
+      ],
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    }
+  ],
+  "layoutChecks": 130,
+  "routes": 15,
+  "links": 591,
+  "http": 1643,
+  "replay": {
+    "mode": "wordmark-replay",
+    "navigation": true,
+    "restarted": true,
+    "keyboardSettles": true,
+    "color": "rgb(242, 242, 240)",
+    "background": "rgba(0, 0, 0, 0)",
+    "slices": "none",
+    "activeCuts": 0
+  },
+  "structure": {
+    "front": {
+      "box": {
+        "x": 187.1875,
+        "y": 72,
+        "width": 1252.8125,
+        "height": 759.625,
+        "top": 72,
+        "right": 1440,
+        "bottom": 831.625,
+        "left": 187.1875
+      },
+      "zIndex": "3",
+      "clip": "polygon(51% 71%, 62% 50%, 70% 52%, 58% 72%)",
+      "image": "linear-gradient(134deg, rgba(0, 0, 0, 0) calc(58% - 1px), rgb(146, 219, 184) calc(58% - 1px), rgb(146, 219, 184) calc(58% + 1px), rgba(0, 0, 0, 0) calc(58% + 1px), rgba(0, 0, 0, 0) calc(59% - 0.7px), rgba(254, 123, 78, 0.667) calc(59% - 0.7px), rgba(254, 123, 78, 0.667) calc(59% + 0.7px), rgba(0, 0, 0, 0) calc(59% + 0.7px))"
+    },
+    "rear": {
+      "box": {
+        "x": 187.1875,
+        "y": 72,
+        "width": 1252.8125,
+        "height": 759.625,
+        "top": 72,
+        "right": 1440,
+        "bottom": 831.625,
+        "left": 187.1875
+      },
+      "zIndex": "1",
+      "clip": "none",
+      "image": "linear-gradient(134deg, rgba(0, 0, 0, 0) calc(58% - 1px), rgb(101, 125, 118) calc(58% - 1px), rgb(101, 125, 118) calc(58% + 1px), rgba(0, 0, 0, 0) calc(58% + 1px), rgba(0, 0, 0, 0) calc(59% - 0.7px), rgb(74, 97, 89) calc(59% - 0.7px), rgb(74, 97, 89) calc(59% + 0.7px), rgba(0, 0, 0, 0) calc(59% + 0.7px))"
+    },
+    "bust": {
+      "box": {
+        "x": 706.8866577148438,
+        "y": 69.50228118896484,
+        "width": 733.3359985351562,
+        "height": 779.8079833984375,
+        "top": 69.50228118896484,
+        "right": 1440.22265625,
+        "bottom": 849.3102645874023,
+        "left": 706.8866577148438
+      },
+      "zIndex": "2",
+      "clip": "none",
+      "image": "url(\"http://127.0.0.1:56768/rupture/assets/hero-bust.webp\")"
+    },
+    "title": {
+      "box": {
+        "x": 244.78125,
+        "y": 270.140625,
+        "width": 570.09375,
+        "height": 124.65625,
+        "top": 270.140625,
+        "right": 814.875,
+        "bottom": 394.796875,
+        "left": 244.78125
+      },
+      "zIndex": "auto",
+      "clip": "none",
+      "image": "none"
+    },
+    "divider": {
+      "width": "10.5469px",
+      "background": "linear-gradient(rgb(255, 72, 0) 0px, rgb(255, 72, 0) 63%, rgb(0, 255, 136) 63%, rgb(0, 255, 136) 66%, rgb(255, 72, 0) 66%)",
+      "box": {
+        "x": 0,
+        "y": 72,
+        "width": 187.1875,
+        "height": 761.625,
+        "top": 72,
+        "right": 187.1875,
+        "bottom": 833.625,
+        "left": 0
+      }
+    },
+    "replay": {
+      "previousClock": 233,
+      "restartedClock": 33
+    }
+  },
+  "proof": {
+    "viewport": "1440x900",
+    "rearPixelsOccludedByStatue": 1231,
+    "rearPixelsVisible": 1526,
+    "frontPixelsOnStatue": 118,
+    "orangeRailPixelsAtX183": 711
+  },
+  "maintainerReview": "PENDING_REVIEW"
+}

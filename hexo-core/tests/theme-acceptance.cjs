@@ -5,13 +5,13 @@ const { JSDOM } = require('jsdom');
 const { openChromium, serve } = require('./chromium.cjs');
 const { checkConstellation } = require('./constellation.cjs');
 const { measurePerformance, recordFilmstrip } = require('./theme-performance.cjs');
+const { createEvidenceDirectory } = require('./evidence-directory.cjs');
 
 const publicDir = path.resolve(__dirname, '../public');
-const evidence = path.resolve(process.env.THEME_EVIDENCE || path.join(__dirname, '../../artifacts/runs/06C'));
 const base = 'http://127.0.0.1';
 const themes = ['rupture', 'glass'];
 const viewports = [[320, 800], [360, 800], [390, 844], [680, 844], [681, 844], [720, 450], [768, 1024],
-  [999, 768], [1000, 768], [1024, 768], [1440, 900], [1920, 1080]];
+  [999, 768], [1000, 768], [1024, 768], [1440, 900], [1920, 1080], [2560, 1440]];
 const labels = ['QT', 'React', 'Node.js', 'Docker', '数据库', 'NGINX', 'Python'];
 const firstPost = '/2026/01/28/qt-01-first-project/';
 const codeLabels = new Map([['c++', 'C++'], ['cpp', 'C++'], ['css', 'CSS'], ['txt', 'TXT'], ['cmake', 'CMake'],
@@ -99,11 +99,10 @@ function publicationAudit() {
   return { files, routes, articles, checkedLinks };
 }
 
-function save(name, data) {
-  fs.writeFileSync(path.join(evidence, name), JSON.stringify(data, null, 2) + '\n');
-}
-
 async function run() {
+  const evidence = createEvidenceDirectory();
+  const save = (name, data) => fs.writeFileSync(path.join(evidence, name), JSON.stringify(data, null, 2) + '\n');
+  console.log('Acceptance evidence:', path.relative(path.resolve(__dirname, '../..'), evidence));
   fs.mkdirSync(path.join(evidence, 'pages'), { recursive: true });
   const manifest = publicationAudit();
   save('publication.json', manifest);
@@ -188,6 +187,7 @@ async function run() {
       const mainRect = main.getBoundingClientRect();
       const navRect = nav.getBoundingClientRect();
       const headingRect = heading.getBoundingClientRect();
+      const chassis = root.querySelector('.rupture-chassis')?.getBoundingClientRect();
       const ids = [...document.querySelectorAll('[id]')].map(node => node.id);
       const hiddenArt = [...root.querySelectorAll('[data-background]')].every(node =>
         node.getAttribute('aria-hidden') === 'true' && getComputedStyle(node).pointerEvents === 'none' &&
@@ -205,7 +205,8 @@ async function run() {
           const { width, height } = link.getBoundingClientRect();
           return { width, height, name: link.textContent.trim() };
         }),
-        hiddenArt
+        hiddenArt, chassisWidth: chassis?.width,
+        proseWidth: main.querySelector('.post-content')?.getBoundingClientRect().width
       };
     });
     assert.ok(observed.heading && observed.headingWidth > 0 && observed.overflow <= 1 &&
@@ -213,7 +214,14 @@ async function run() {
       observed.mains === 1 && observed.progress === 1 && observed.footers === 1 && observed.navs === 1 &&
       observed.current === 1 && observed.ids && observed.hiddenArt, JSON.stringify({ theme, name, width, observed }));
     assert.deepEqual(observed.links.map(link => link.name), ['首页', '关于我', '文章', '项目']);
-    if (theme === 'rupture') assert.ok(observed.links.every(({ width, height }) => width >= 44 && height >= 44));
+    if (theme === 'rupture') {
+      assert.ok(observed.links.every(({ width, height }) => width >= 44 && height >= 44));
+      if (width === 2560) {
+        assert.ok(Math.abs(observed.chassisWidth - observed.width) <= 1 &&
+          Math.abs(observed.right - observed.width) <= 1, JSON.stringify(observed));
+        if (name === 'article') assert.ok(observed.proseWidth <= 848);
+      }
+    }
     checks.push({ theme, name, width, height, ...observed });
   }
 
@@ -414,11 +422,13 @@ async function measureContrast(browser, { visit, choose, showProject, viewport, 
   }, 0);
   const contrast = (a, b) => (Math.max(luma(a), luma(b)) + .05) / (Math.min(luma(a), luma(b)) + .05);
   const examples = [
-    { route: '/', name: 'brand', selector: '.rupture-brand', background: '.rupture-header', minimum: 4.5 },
+    { route: '/', name: 'brand', selector: '.rupture-brand', pseudo: '::before', minimum: 4.5 },
+    { route: '/', name: 'selected navigation', selector: '.rupture-navigation [aria-current]', pseudo: '::before', minimum: 4.5 },
     { route: '/', name: 'green action', selector: '.rupture-button', pseudo: '::before', minimum: 4.5 },
     { route: '/', name: 'focus ring', selector: '.rupture-button', background: '.rupture-poster', activeColor: focusColor, minimum: 3 },
     { route: '/about/', name: 'about text', selector: '.rupture-profile .rupture-panel p', background: '.rupture-profile .rupture-panel', minimum: 4.5 },
     { route: '/archives/', name: 'index description', selector: '.rupture-entry-content p', background: '.rupture-index article', minimum: 4.5 },
+    { route: '/projects/', name: 'project heading', selector: '.rupture-project-heading h1', minimum: 3 },
     { route: firstPost, name: 'article text', selector: '[data-prose] p', background: 'body', minimum: 4.5 },
     { route: firstPost, name: 'article navigation', selector: '.rupture-back', background: 'body', minimum: 4.5 }
   ];

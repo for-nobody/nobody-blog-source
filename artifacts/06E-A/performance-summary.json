@@ -1,0 +1,1033 @@
+{
+  "baselineRun": "06E/final-20261205T221545401Z",
+  "final": "artifacts/runs/06E-A/final-20261205T232617743Z",
+  "browser": "Chrome/158.0.8127.107",
+  "profiles": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "cpu": 4,
+      "network": {
+        "offline": false,
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750
+      }
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "cpu": 1,
+      "network": {
+        "offline": false,
+        "latency": 0,
+        "downloadThroughput": -1,
+        "uploadThroughput": -1
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "lcpMedian": 1464,
+      "clsMax": 0,
+      "maxEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1464,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 153651,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1452,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 153651,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1472,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 153651,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 268,
+          "element": "rupture-bust",
+          "url": "http://127.0.0.1:64263/rupture/assets/hero-bust-small.webp"
+        },
+        "cls": 0,
+        "wireBytes": 11209,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "lcpMedian": 800,
+      "clsMax": 0,
+      "maxEvent": 24,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 800,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 780,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 800,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 308,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:64263/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "wireBytes": 19362,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "lcpMedian": 872,
+      "clsMax": 0,
+      "maxEvent": 24,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1108,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 1923,
+              "duration": 53
+            }
+          ]
+        },
+        {
+          "lcp": {
+            "at": 872,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 828,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 432,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 43661,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "lcpMedian": 1384,
+      "clsMax": 0.009478672985781991,
+      "maxEvent": 40,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1412,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 125727,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1352,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 125693,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1384,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 125694,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 548,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 19362,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "lcpMedian": 96,
+      "clsMax": 0.005555555555555556,
+      "maxEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 96,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "wireBytes": 356894,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 100,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 356894,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 76,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:64263/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 356894,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 48,
+          "element": "rupture-horizon",
+          "url": "http://127.0.0.1:64263/rupture/assets/hero-horizon.webp"
+        },
+        "cls": 0,
+        "wireBytes": 11209,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "lcpMedian": 56,
+      "clsMax": 0.005614035087719298,
+      "maxEvent": 24,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 52,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:64263/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 56,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:64263/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 56,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:64263/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 228431,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 36,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:64263/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "wireBytes": 19362,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "lcpMedian": 76,
+      "clsMax": 0.005614035087719298,
+      "maxEvent": 248,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 120,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 21,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "lcp": {
+            "at": 76,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 48,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 85834,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 40,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 43661,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "lcpMedian": 84,
+      "clsMax": 0.005594405594405594,
+      "maxEvent": 40,
+      "maxFrameGap": 33,
+      "cold": [
+        {
+          "lcp": {
+            "at": 112,
+            "element": "projects-big-title",
+            "url": null
+          },
+          "cls": 0.005594405594405594,
+          "wireBytes": 400196,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 72,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 400212,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 84,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 400200,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 60,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 19362,
+        "artCdpBytes": 0
+      }
+    }
+  ],
+  "finalCases": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "lcpMedian": 1572,
+      "clsMax": 0,
+      "maxEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1572,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 171108,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1568,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 171108,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1572,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "wireBytes": 171108,
+          "artCdpBytes": 100269,
+          "artResourceTimingBytes": 100448,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 308,
+          "element": "rupture-bust",
+          "url": "http://127.0.0.1:61239/rupture/assets/hero-bust-small.webp"
+        },
+        "cls": 0,
+        "wireBytes": 11563,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "lcpMedian": 1928,
+      "clsMax": 0,
+      "maxEvent": 32,
+      "maxFrameGap": 33,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1892,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1928,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 1976,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 336,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "wireBytes": 19708,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "lcpMedian": 1020,
+      "clsMax": 0,
+      "maxEvent": 56,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1280,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 976,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 846,
+              "duration": 54
+            }
+          ]
+        },
+        {
+          "lcp": {
+            "at": 1020,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 909,
+              "duration": 81
+            }
+          ]
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 452,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 43680,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "lcpMedian": 1508,
+      "clsMax": 0.009478672985781991,
+      "maxEvent": 56,
+      "maxFrameGap": 67,
+      "cold": [
+        {
+          "lcp": {
+            "at": 1508,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 126078,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 1041,
+              "duration": 69
+            }
+          ]
+        },
+        {
+          "lcp": {
+            "at": 1412,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 126038,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": [
+            {
+              "at": 1311,
+              "duration": 58
+            }
+          ]
+        },
+        {
+          "lcp": {
+            "at": 1528,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "wireBytes": 126036,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 648,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 19708,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "lcpMedian": 132,
+      "clsMax": 0.005555555555555556,
+      "maxEvent": 0,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 144,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "wireBytes": 374351,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 132,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 374351,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 112,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:61239/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 374351,
+          "artCdpBytes": 303512,
+          "artResourceTimingBytes": 303768,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 136,
+          "element": "rupture-horizon",
+          "url": "http://127.0.0.1:61239/rupture/assets/hero-horizon.webp"
+        },
+        "cls": 0,
+        "wireBytes": 11563,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "lcpMedian": 68,
+      "clsMax": 0.005614035087719298,
+      "maxEvent": 24,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 84,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 68,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 68,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 245880,
+          "artCdpBytes": 166896,
+          "artResourceTimingBytes": 166972,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 44,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:61239/rupture/assets/project-shards.webp"
+        },
+        "cls": 0,
+        "wireBytes": 19708,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "lcpMedian": 76,
+      "clsMax": 0.005614035087719298,
+      "maxEvent": 16,
+      "maxFrameGap": 17,
+      "cold": [
+        {
+          "lcp": {
+            "at": 292,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 68,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 76,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 102956,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 44,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 43680,
+        "artCdpBytes": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "lcpMedian": 112,
+      "clsMax": 0.005555555555555556,
+      "maxEvent": 40,
+      "maxFrameGap": 67,
+      "cold": [
+        {
+          "lcp": {
+            "at": 108,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0.005555555555555556,
+          "wireBytes": 400541,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 116,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 400549,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        },
+        {
+          "lcp": {
+            "at": 112,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "wireBytes": 400534,
+          "artCdpBytes": 0,
+          "artResourceTimingBytes": 0,
+          "longTasks": []
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 88,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0,
+        "wireBytes": 19708,
+        "artCdpBytes": 0
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "mode": "hover-and-press",
+      "click": {
+        "x": 305.578125,
+        "y": 633.9375,
+        "width": 121.59375,
+        "height": 49,
+        "at": 83,
+        "hit": true,
+        "cadence": [
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-idle-sun",
+          "rupture-idle-rgb",
+          "rupture-idle-fragments",
+          "rupture-idle-grid",
+          "rupture-idle-grid",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-space-cut",
+          "rupture-space-cut",
+          "rupture-signal-recover",
+          "rupture-signal-recover",
+          "rupture-idle-scan"
+        ]
+      },
+      "hover": [
+        "rgb(0, 255, 136)",
+        "polygon(0px 0px, calc(100% - 13.6px) 0px, 100% 48%, calc(100% - 13.6px) 100%, 0px 100%)"
+      ],
+      "active": {
+        "background": "rgb(255, 72, 0)",
+        "clip": "polygon(12px 0px, 100% 0px, 100% 100%, 0px 100%, 0px 12px)",
+        "transform": "matrix(1, 0, -0.0874887, 1, 2, 2)",
+        "signalOpacity": 0.798231,
+        "entranceSettled": true,
+        "x": 305.578125,
+        "y": 633.9375
+      },
+      "timing": [
+        {
+          "type": "event",
+          "name": "pointerdown",
+          "duration": 88,
+          "interaction": 4641
+        },
+        {
+          "type": "event",
+          "name": "pointerup",
+          "duration": 24,
+          "interaction": 4641
+        },
+        {
+          "type": "event",
+          "name": "click",
+          "duration": 24,
+          "interaction": 4641
+        }
+      ]
+    }
+  ],
+  "fieldINP": "NOT RUN (deferred until production)"
+}

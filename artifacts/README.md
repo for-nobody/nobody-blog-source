@@ -1,0 +1,20 @@
+# 验收证据
+
+`artifacts/<任务号>/` 保存随源仓库交付的精选证据。任务文档记录结论，精选目录提供可复现的报告、截图及路径索引。机器详情和运行日志保存在 `artifacts/runs/<任务号>/<run-id>/` 中。每次运行分配独立路径。`artifacts/tmp/` 用于临时处理，两个目录均由 Git 忽略。整个证据目录位于 Hexo 构建范围之外。
+
+在 `hexo-core/` 运行 `npm run clean`、`npm run build`、`npm test`、`npm run test:browser`、`npm run test:acceptance`。联合验收默认创建 `artifacts/runs/06C/<run-id>/`。设置 `THEME_EVIDENCE` 可指定新的专用目录，完整输出不可写进精选目录或网站发布目录。已启动的路径会保留标记，重试时用新的 run ID。浏览器夹具截图可用 `STAGE1_SCREENSHOTS` 指向同一 run 下预先建立的子目录。
+
+| 任务 | 精选证据 | 本机历史位置 |
+| --- | --- | --- |
+| 01、03 | 已归档任务的验收记录 | 原临时目录当前无截图 |
+| 04、05 | 已归档任务的验收记录 | `runs/04/legacy/`、`runs/05/legacy/` 保存可取的旧截图副本 |
+| 06A | [路由及资源](06A/final/routes.json)、[原图哈希](06A/final/original-assets.json)、[glass 启动](06A/final/glass-startup.json)、[rupture 启动](06A/final/rupture-startup.json) | `runs/06A/legacy/{baseline,final}/` |
+| 06B | [资源优化报告](06B/asset-optimization.json) | `runs/06B/legacy/`，内含 `asset-alpha.png` 及 `real-pages/` |
+| 06C | [功能](06C/functional.json)、[性能](06C/performance.json)、[发布清单](06C/publication.json)、[桌面](06C/pages/rupture-home-1440.png)、[手机](06C/pages/rupture-home-390.png) | `runs/06C/legacy/`，内含完整截图、录制帧、日志和网络清单 |
+| 06D | [整理索引与复验](06D/README.md) | `runs/06D/` 下对应的基线和最终 run |
+| 06E | [视觉审阅与性能复验](06E/README.md) | `runs/06E/` 下对应的基线和最终 run |
+| 06E-A | [二次完善、宽屏、Art-off 与实录](06E-A/README.md) | `runs/06E-A/` 下对应的基线和最终 run |
+| 06E-B | [三段入场、前后关键帧与性能](06E-B/README.md) | `runs/06E-B/` 下对应的基线和最终 run |
+| 06E-C | [首页原字距与三种候选](06E-C/README.md) | `runs/06E-C/` 下的候选截图、补测和最终 run |
+
+06D 保留已有精选文件的路径及字节。`runs/<任务号>/legacy/` 保存当前工作区可取得的历史文件。全量映射包括原位置、新位置、大小与哈希。[历史迁移清单](06D/migration-map.json)

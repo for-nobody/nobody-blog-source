@@ -1,6 +1,8 @@
 <main class="rupture-archive" data-article-archive>
-    <header class="rupture-page-heading rupture-archive-heading">
+    <header class="rupture-page-heading rupture-archive-heading" data-rupture-scene>
         <div class="rupture-archive-art" data-background aria-hidden="true"></div>
+        <%- partial('rupture/fragments') %>
+        <%- partial('rupture/entrance') %>
         <h1><%= archive.heading || '最新文章' %></h1>
         <% if (archive.heading) { %><a href="<%= archive.url %>">查看所有文章 <span aria-hidden="true">↗</span></a><% } %>
     </header>

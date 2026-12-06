@@ -1,0 +1,143 @@
+{
+  "audit": [
+    {
+      "file": "art_resources/rupture/originals/v1-Classical_Corruption/Surreal Glitch-Melt Marble Bust.png",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "art_resources/rupture/manifest.yml",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "art_resources/glass/originals/test/probe.png",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "art_resources/glass/prompts/probe.md",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "art_resources/glass/manifest.yml",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "artifacts/06Z/screenshots/probe.png",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "artifacts/06Z/report.json",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "hexo-core/package-lock.json",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-bust.webp",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": "tasks/completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md",
+      "ignored": false,
+      "rule": null
+    },
+    {
+      "file": ".env.example",
+      "ignored": false,
+      "rule": ".gitignore:8:!.env.example\t.env.example"
+    },
+    {
+      "file": "artifacts/runs/06Z/some-run/probe.json",
+      "ignored": true,
+      "rule": ".gitignore:2:/artifacts/runs/\tartifacts/runs/06Z/some-run/probe.json"
+    },
+    {
+      "file": "artifacts/tmp/probe.png",
+      "ignored": true,
+      "rule": ".gitignore:3:/artifacts/tmp/\tartifacts/tmp/probe.png"
+    },
+    {
+      "file": "hexo-core/db.json",
+      "ignored": true,
+      "rule": "hexo-core/.gitignore:1:/db.json\thexo-core/db.json"
+    },
+    {
+      "file": "hexo-core/public/index.html",
+      "ignored": true,
+      "rule": "hexo-core/.gitignore:4:/public/\thexo-core/public/index.html"
+    },
+    {
+      "file": "hexo-core/node_modules/hexo/package.json",
+      "ignored": true,
+      "rule": "hexo-core/.gitignore:3:/node_modules/\thexo-core/node_modules/hexo/package.json"
+    },
+    {
+      "file": "hexo-core/.deploy_git/index.html",
+      "ignored": true,
+      "rule": "hexo-core/.gitignore:5:/.deploy*/\thexo-core/.deploy_git/index.html"
+    },
+    {
+      "file": "hexo-core/_multiconfig.yml",
+      "ignored": true,
+      "rule": "hexo-core/.gitignore:6:/_multiconfig.yml\thexo-core/_multiconfig.yml"
+    },
+    {
+      "file": ".env",
+      "ignored": true,
+      "rule": ".gitignore:6:.env\t.env"
+    },
+    {
+      "file": "hexo-core/.env.local",
+      "ignored": true,
+      "rule": ".gitignore:7:.env.*\thexo-core/.env.local"
+    }
+  ],
+  "stagedOriginals": [
+    "art_resources/rupture/originals/v1-Classical_Corruption/Cyberpunk Chrome Marble Bust.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Glitched David_ Neon Marble Rupture.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Marble Bust Beneath the Segmented Sun.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Marble David in Neon Ruin.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Venus in a Cyberpunk Void.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Molten Marble David in Neon Shadows.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Neon Glitch Marble Bust (1).png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Neon Glitch Marble Bust.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Neon-Glitched Marble Bust.png",
+    "art_resources/rupture/originals/v1-Classical_Corruption/Surreal Glitch-Melt Marble Bust.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Chrome Shardburst with Neon Reflections.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Fractured Monolith_ Orange Core and Green Wireframe.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Glitched Neon Wireframe Sunset.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Glitching Chrome Orb with Neon Fractures.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Melting Chrome Cube with Neon Reflections.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Molten Chrome Blade Assemblage.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Molten Chrome and Blackmetal Shards.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Brutalist Ruins Beneath a Fragmented Sun.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Chrome Spiked Energy Sculpture.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Glitch Corruption Overlay.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Green CRT Glitch Texture.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Molten Chrome Sculpture.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon RGB Glitch Overlay.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Rupture Industrial Shard Cluster.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Wireframe Mountain Glitchscape.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Neon Wireframe Ruins in the Void.png",
+    "art_resources/rupture/originals/v2-Digital_Environment/Retro Glitch GUI Collage.png"
+  ],
+  "pathProtection": {
+    "rejectsSelected": true,
+    "rejectsPublic": true,
+    "rejectsReuse": true,
+    "explicitRun": "artifacts/runs/06D/final-20261205T215356988Z/evidence-probes/explicit-1796508061518",
+    "distinctDefaults": [
+      "artifacts/runs/06C/20261205T220101521Z-bc27e067-4189-4e8a-a725-321697151238",
+      "artifacts/runs/06C/20261205T220101528Z-1a4c4891-f7d2-4d12-930a-1c109ade2e74"
+    ]
+  }
+}

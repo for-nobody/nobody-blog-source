@@ -1,19 +1,32 @@
 <main class="rupture-home">
-    <section class="rupture-poster">
-        <div class="rupture-hero-art" data-background aria-hidden="true">
-            <div class="rupture-horizon"></div>
-            <div class="rupture-bust"></div>
-            <div class="rupture-signal"></div>
+    <section class="rupture-poster" data-rupture-scene>
+        <div class="rupture-hero-art" aria-hidden="true">
+            <div class="rupture-horizon" data-background aria-hidden="true"></div>
+            <div class="rupture-hero-rails rupture-hero-rails-rear"></div>
+            <div class="rupture-bust" data-background aria-hidden="true"></div>
+            <div class="rupture-hero-rails rupture-hero-rails-front"></div>
+            <div class="rupture-signal" data-background aria-hidden="true"></div>
+            <%- partial('rupture/fragments') %>
         </div>
+        <div class="rupture-ambient" data-background data-rupture-ambient aria-hidden="true"></div>
         <div class="rupture-poster-copy">
-            <h1><%= config.title %></h1>
+            <h1 class="rupture-wordmark">
+                <span class="rupture-wordmark-label"><%= config.title %></span>
+                <span class="rupture-wordmark-slices" aria-hidden="true">
+                    <span class="rupture-wordmark-slice" data-wordmark="<%= config.title %>"></span>
+                    <span class="rupture-wordmark-slice" data-wordmark="<%= config.title %>"></span>
+                    <span class="rupture-wordmark-slice" data-wordmark="<%= config.title %>"></span>
+                </span>
+            </h1>
             <div class="rupture-motto">
                 <% for (const line of motto) { %><p><%= line %></p><% } %>
             </div>
             <div class="rupture-actions">
                 <a class="rupture-button" href="<%= navigation.find(item => item.key === 'archive').url %>">浏览文章 <span aria-hidden="true">↗</span></a>
                 <a class="rupture-button rupture-button-secondary" href="<%= navigation.find(item => item.key === 'projects').url %>">项目 <span aria-hidden="true">↗</span></a>
+                <button type="button" class="rupture-replay" data-replay-entrance hidden aria-label="重播首页入场" title="重播首页入场"><span aria-hidden="true">↻</span></button>
             </div>
         </div>
+        <%- partial('rupture/entrance') %>
     </section>
 </main>

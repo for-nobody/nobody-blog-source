@@ -1,0 +1,1250 @@
+{
+  "baseline": "artifacts/runs/06E-B/baseline-20261206T001611908Z",
+  "final": "artifacts/runs/06E-B/final-20261206T002036659Z",
+  "visualDirectory": "artifacts/runs/06E-B/final-20261206T002036659Z/rupture-visual/",
+  "steps": [
+    {
+      "step": "clean",
+      "command": "npm.cmd run clean",
+      "seconds": 1.1,
+      "exit": 0
+    },
+    {
+      "step": "build",
+      "command": "npm.cmd run build",
+      "seconds": 1.26,
+      "exit": 0
+    },
+    {
+      "step": "static",
+      "command": "npm.cmd test",
+      "seconds": 9.25,
+      "exit": 0
+    },
+    {
+      "step": "visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "seconds": 35.61,
+      "exit": 0
+    },
+    {
+      "step": "browser",
+      "command": "npm.cmd run test:browser",
+      "seconds": 37.68,
+      "exit": 0
+    },
+    {
+      "step": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "seconds": 159.29,
+      "exit": 0
+    },
+    {
+      "exit": 0,
+      "step": "verify-art"
+    },
+    {
+      "exit": 0,
+      "step": "diff-check"
+    },
+    {
+      "exit": 0,
+      "step": "staged-check"
+    }
+  ],
+  "browser": "Chrome/158.0.8127.107",
+  "routes": 15,
+  "layoutChecks": 130,
+  "checkedLinks": 591,
+  "httpResponses": 1643,
+  "changedFiles": [
+    "2026/01/28/qt-01-first-project/index.html",
+    "2026/01/28/qt-02-ui-layout/index.html",
+    "2026/01/29/qt-03-second-window/index.html",
+    "2026/01/29/qt-04-packaging/index.html",
+    "2026/02/02/qt-05-persistence/index.html",
+    "2026/02/03/qt-06-media-resources/index.html",
+    "about/index.html",
+    "archives/2026/01/index.html",
+    "archives/2026/02/index.html",
+    "archives/2026/index.html",
+    "archives/index.html",
+    "categories/教程/index.html",
+    "index.html",
+    "projects/index.html",
+    "rupture/theme.css",
+    "rupture/theme.js",
+    "tags/Qt/index.html"
+  ],
+  "staticComparison": [
+    {
+      "image": "rupture-home-1440-static.png",
+      "page": "home",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "b8cabdbee8bcd0bc080a3877a764857e625e034ae278d7b4721383c7fb3b9061"
+    },
+    {
+      "image": "rupture-about-1440-static.png",
+      "page": "about",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+    },
+    {
+      "image": "rupture-archive-1440-static.png",
+      "page": "archive",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+    },
+    {
+      "image": "rupture-article-1440-static.png",
+      "page": "article",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "image": "rupture-projects-1440-static.png",
+      "page": "projects",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+    },
+    {
+      "image": "rupture-home-390-static.png",
+      "page": "home",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "bc39a07c177ecfad44cbb395d3bb343cb0ddcd38b5c314c328299eda9c2504ed"
+    },
+    {
+      "image": "rupture-about-390-static.png",
+      "page": "about",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+    },
+    {
+      "image": "rupture-archive-390-static.png",
+      "page": "archive",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+    },
+    {
+      "image": "rupture-article-390-static.png",
+      "page": "article",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "image": "rupture-projects-390-static.png",
+      "page": "projects",
+      "theme": "rupture",
+      "artOff": false,
+      "sha256": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+    },
+    {
+      "image": "rupture-home-1440-art-off.png",
+      "page": "home",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "b1d812297430d5380d5c8352fe7df33c3a8f96ee871a2916ecd25e43a593ace9"
+    },
+    {
+      "image": "rupture-about-1440-art-off.png",
+      "page": "about",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+    },
+    {
+      "image": "rupture-archive-1440-art-off.png",
+      "page": "archive",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+    },
+    {
+      "image": "rupture-article-1440-art-off.png",
+      "page": "article",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "image": "rupture-projects-1440-art-off.png",
+      "page": "projects",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+    },
+    {
+      "image": "rupture-home-390-art-off.png",
+      "page": "home",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "4a0582c2e17735c005c6a2288693a031b8b2c983cf12c22d10ec0916173ffe1d"
+    },
+    {
+      "image": "rupture-about-390-art-off.png",
+      "page": "about",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+    },
+    {
+      "image": "rupture-archive-390-art-off.png",
+      "page": "archive",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+    },
+    {
+      "image": "rupture-article-390-art-off.png",
+      "page": "article",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "image": "rupture-projects-390-art-off.png",
+      "page": "projects",
+      "theme": "rupture",
+      "artOff": true,
+      "sha256": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+    },
+    {
+      "image": "glass-home-1440-static.png",
+      "page": "home",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+    },
+    {
+      "image": "glass-about-1440-static.png",
+      "page": "about",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+    },
+    {
+      "image": "glass-archive-1440-static.png",
+      "page": "archive",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+    },
+    {
+      "image": "glass-article-1440-static.png",
+      "page": "article",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+    },
+    {
+      "image": "glass-projects-1440-static.png",
+      "page": "projects",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+    },
+    {
+      "image": "glass-home-390-static.png",
+      "page": "home",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+    },
+    {
+      "image": "glass-about-390-static.png",
+      "page": "about",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+    },
+    {
+      "image": "glass-archive-390-static.png",
+      "page": "archive",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+    },
+    {
+      "image": "glass-article-390-static.png",
+      "page": "article",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+    },
+    {
+      "image": "glass-projects-390-static.png",
+      "page": "projects",
+      "theme": "glass",
+      "artOff": false,
+      "sha256": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+    }
+  ],
+  "sequences": [
+    {
+      "profile": "desktop-cold",
+      "page": "home",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 29,
+      "firstVisibleAt": 22,
+      "cold": true,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          22,
+          339
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          122,
+          339
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          155,
+          489
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          239,
+          489
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-cold",
+      "page": "home",
+      "viewport": [
+        390,
+        844
+      ],
+      "frames": 40,
+      "firstVisibleAt": 30,
+      "cold": true,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          30,
+          314
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          97,
+          314
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          130,
+          464
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          214,
+          480
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "home",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 29,
+      "firstVisibleAt": 15,
+      "cold": false,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          15,
+          332
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          115,
+          332
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          148,
+          482
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          232,
+          498
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-reduced",
+      "page": "home",
+      "viewport": [
+        390,
+        844
+      ],
+      "frames": 1,
+      "firstVisibleAt": 24,
+      "cold": false,
+      "artOff": false,
+      "reduced": true,
+      "cut": null,
+      "seam": null,
+      "assembly": null,
+      "recovery": null,
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "tablet-cold",
+      "page": "home",
+      "viewport": [
+        768,
+        1024
+      ],
+      "frames": 39,
+      "firstVisibleAt": 34,
+      "cold": true,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          34,
+          334
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          117,
+          334
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          150,
+          484
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          234,
+          500
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "home-art-off",
+      "page": "home",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 31,
+      "firstVisibleAt": 32,
+      "cold": true,
+      "artOff": true,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          32,
+          298
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          82,
+          298
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          115,
+          449
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          199,
+          465
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "mobile-art-off",
+      "page": "home",
+      "viewport": [
+        390,
+        844
+      ],
+      "frames": 31,
+      "firstVisibleAt": 26,
+      "cold": true,
+      "artOff": true,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          26,
+          293
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          76,
+          293
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          109,
+          443
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          193,
+          459
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "wide-cold",
+      "page": "home",
+      "viewport": [
+        2560,
+        1440
+      ],
+      "frames": 16,
+      "firstVisibleAt": 38,
+      "cold": true,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          38,
+          322
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          205,
+          322
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          205,
+          488
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          450
+        ],
+        "recordedActive": [
+          322,
+          488
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "about-entry",
+      "page": "about",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 20,
+      "firstVisibleAt": 120,
+      "cold": false,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          264
+        ],
+        "recordedActive": [
+          120,
+          403
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          264
+        ],
+        "recordedActive": [
+          203,
+          403
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          253,
+          570
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          436
+        ],
+        "recordedActive": [
+          320,
+          570
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "projects-entry",
+      "page": "projects",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 21,
+      "firstVisibleAt": 14,
+      "cold": false,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          280
+        ],
+        "recordedActive": [
+          14,
+          314
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          280
+        ],
+        "recordedActive": [
+          114,
+          314
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          420
+        ],
+        "recordedActive": [
+          164,
+          464
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          410
+        ],
+        "recordedActive": [
+          231,
+          464
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "archive-entry",
+      "page": "archive",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 23,
+      "firstVisibleAt": 16,
+      "cold": false,
+      "artOff": false,
+      "reduced": false,
+      "cut": {
+        "configured": [
+          0,
+          232.00000000000003
+        ],
+        "recordedActive": [
+          16,
+          282
+        ]
+      },
+      "seam": {
+        "configured": [
+          42,
+          232
+        ],
+        "recordedActive": [
+          115,
+          282
+        ]
+      },
+      "assembly": {
+        "configured": [
+          70,
+          372
+        ],
+        "recordedActive": [
+          149,
+          432
+        ]
+      },
+      "recovery": {
+        "configured": [
+          160,
+          376
+        ],
+        "recordedActive": [
+          232,
+          432
+        ]
+      },
+      "settled": {
+        "heading": "none",
+        "entry": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "profile": "article-entry",
+      "page": "article",
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": 13,
+      "firstVisibleAt": 213,
+      "cold": false,
+      "artOff": false,
+      "reduced": false,
+      "cut": null,
+      "seam": null,
+      "assembly": {
+        "configured": [
+          60,
+          240
+        ],
+        "recordedActive": [
+          313,
+          480
+        ]
+      },
+      "recovery": null,
+      "settled": {
+        "heading": "none",
+        "entry": null,
+        "overflow": 0
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "mode": "hover-and-press",
+      "click": {
+        "x": 305.578125,
+        "y": 633.9375,
+        "width": 121.59375,
+        "height": 49,
+        "at": 31,
+        "hit": true,
+        "cadence": [
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-open-seam",
+          "rupture-idle-sun",
+          "rupture-idle-rgb",
+          "rupture-idle-fragments",
+          "rupture-idle-grid",
+          "rupture-idle-grid",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-assemble",
+          "rupture-space-cut",
+          "rupture-space-cut",
+          "rupture-signal-recover",
+          "rupture-signal-recover",
+          "rupture-idle-scan"
+        ]
+      },
+      "hover": [
+        "rgb(0, 255, 136)",
+        "polygon(0px 0px, calc(100% - 13.6px) 0px, 100% 48%, calc(100% - 13.6px) 100%, 0px 100%)"
+      ],
+      "active": {
+        "background": "rgb(255, 72, 0)",
+        "clip": "polygon(12px 0px, 100% 0px, 100% 100%, 0px 100%, 0px 12px)",
+        "transform": "matrix(1, 0, -0.0874887, 1, 2, 2)",
+        "signalOpacity": 0.8,
+        "entranceSettled": true,
+        "x": 305.578125,
+        "y": 633.9375
+      },
+      "timing": [
+        {
+          "type": "event",
+          "name": "pointerdown",
+          "duration": 72,
+          "interaction": 2119
+        },
+        {
+          "type": "event",
+          "name": "pointerup",
+          "duration": 96,
+          "interaction": 2119
+        },
+        {
+          "type": "event",
+          "name": "click",
+          "duration": 96,
+          "interaction": 2119
+        }
+      ]
+    },
+    {
+      "mode": "button-fill-and-return",
+      "defaultFace": {
+        "color": "rgb(32, 35, 38)",
+        "clip": "polygon(0px 0px, 100% 0px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0px 100%)",
+        "duration": "0.15s, 0.15s, 0.15s"
+      },
+      "greenFace": {
+        "color": "rgb(0, 255, 136)",
+        "clip": "polygon(0px 0px, calc(100% - 13.5943px) 0px, 100% calc(48.0219% - 0.00757029px), calc(100% - 13.6019px) 100%, 0px 100%)",
+        "duration": "0.12s"
+      },
+      "returned": {
+        "color": "rgb(32, 35, 38)",
+        "clip": "polygon(0px 0px, 100% 0px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0px 100%)",
+        "duration": "0.15s, 0.15s, 0.15s"
+      }
+    },
+    {
+      "mode": "ambient",
+      "still": {
+        "at": 85,
+        "sun": 0,
+        "rgb": "none"
+      },
+      "sun": {
+        "at": 6640,
+        "sun": 0.366131,
+        "rgb": "none"
+      },
+      "rgb": {
+        "at": 8882,
+        "sun": 0,
+        "rgb": "6.84525px -2.28175px"
+      },
+      "recovered": {
+        "at": 9363,
+        "sun": 0,
+        "rgb": "none"
+      }
+    },
+    {
+      "mode": "tab-visibility",
+      "paused": [
+        "paused",
+        0
+      ],
+      "later": [
+        "paused",
+        0
+      ],
+      "resumed": [
+        "running",
+        33.38799998161196
+      ]
+    },
+    {
+      "mode": "offscreen",
+      "forceScroll": 921,
+      "paused": true,
+      "resumed": true
+    },
+    {
+      "mode": "manual-pause",
+      "persisted": true,
+      "resumed": true
+    },
+    {
+      "mode": "project-card",
+      "rest": {
+        "rect": {
+          "x": 244.78125,
+          "y": 560.796875,
+          "width": 841.828125,
+          "height": 323.71875,
+          "top": 560.796875,
+          "right": 1086.609375,
+          "bottom": 884.515625,
+          "left": 244.78125
+        },
+        "clip": "polygon(0px 0px, 100% 0px, 100% 75%, 96% 100%, 11% 100%, 0px 88%)",
+        "transform": "none"
+      },
+      "hover": {
+        "rect": {
+          "x": 244.78125,
+          "y": 560.796875,
+          "width": 841.828125,
+          "height": 323.71875,
+          "top": 560.796875,
+          "right": 1086.609375,
+          "bottom": 884.515625,
+          "left": 244.78125
+        },
+        "clip": "polygon(0px 0px, 100% 0px, 100% 67%, 92% 100%, 6% 100%, 0px 84%)",
+        "transform": "matrix(1, 0, -0.0349208, 1, 5, 3)"
+      },
+      "restored": true
+    },
+    {
+      "mode": "mechanical-menu",
+      "duration": 180
+    },
+    {
+      "mode": "bfcache",
+      "sameDocument": true,
+      "persisted": true,
+      "origin": 1796516482850.2,
+      "settled": true,
+      "effects": 0,
+      "reasons": []
+    },
+    {
+      "mode": "asset-failure",
+      "heading": "nobody-lab",
+      "target": "/archives/",
+      "hit": true
+    },
+    {
+      "mode": "landscape",
+      "page": "home",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0,
+      "actionTop": 335.046875,
+      "actionBottom": 384.046875
+    },
+    {
+      "mode": "landscape",
+      "page": "about",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "archive",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "article",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    },
+    {
+      "mode": "landscape",
+      "page": "projects",
+      "nav": [
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 72,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 56,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "horizontalOverflow": 0
+    }
+  ],
+  "maintainerReview": "PENDING_REVIEW"
+}

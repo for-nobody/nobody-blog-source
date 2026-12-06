@@ -1,0 +1,2363 @@
+{
+  "baselineId": "baseline-20261205T214718638Z",
+  "finalId": "final-20261205T215356988Z",
+  "initial": {
+    "commands": [
+      {
+        "step": "clean",
+        "command": "npm.cmd run clean",
+        "seconds": 1.15,
+        "exit": 0
+      },
+      {
+        "step": "build",
+        "command": "npm.cmd run build",
+        "seconds": 1.25,
+        "exit": 0
+      },
+      {
+        "step": "static",
+        "command": "npm.cmd test",
+        "seconds": 8.81,
+        "exit": 0
+      },
+      {
+        "step": "browser-sandbox-attempt",
+        "command": "npm.cmd run test:browser",
+        "finding": "CDP Page.enable timed out in restricted environment",
+        "exit": 1
+      },
+      {
+        "step": "browser",
+        "command": "npm.cmd run test:browser",
+        "seconds": 43.53,
+        "exit": 0
+      },
+      {
+        "step": "acceptance",
+        "command": "npm.cmd run test:acceptance",
+        "seconds": 134.39,
+        "exit": 0
+      }
+    ],
+    "browser": "Chrome/158.0.8127.107",
+    "routes": 15,
+    "layouts": 120,
+    "activity": [
+      {
+        "theme": "rupture",
+        "visible": [
+          {
+            "at": 737,
+            "theme": "rupture"
+          },
+          {
+            "at": 754,
+            "theme": "rupture"
+          },
+          {
+            "at": 770,
+            "theme": "rupture"
+          },
+          {
+            "at": 787,
+            "theme": "rupture"
+          },
+          {
+            "at": 804,
+            "theme": "rupture"
+          }
+        ],
+        "requests": [
+          {
+            "path": "/core/base.css",
+            "transferBytes": 833
+          },
+          {
+            "path": "/rupture/theme.css",
+            "transferBytes": 22992
+          },
+          {
+            "path": "/rupture/theme.js",
+            "transferBytes": 1053
+          },
+          {
+            "path": "/core/site.js",
+            "transferBytes": 5417
+          },
+          {
+            "path": "/rupture/assets/hero-horizon-small.webp",
+            "transferBytes": 26478
+          }
+        ]
+      },
+      {
+        "theme": "glass",
+        "visible": [
+          {
+            "at": 994,
+            "theme": "glass"
+          },
+          {
+            "at": 1011,
+            "theme": "glass"
+          },
+          {
+            "at": 1027,
+            "theme": "glass"
+          },
+          {
+            "at": 1044,
+            "theme": "glass"
+          },
+          {
+            "at": 1061,
+            "theme": "glass"
+          }
+        ],
+        "requests": [
+          {
+            "path": "/core/base.css",
+            "transferBytes": 833
+          },
+          {
+            "path": "/glass/theme.css",
+            "transferBytes": 59553
+          },
+          {
+            "path": "/glass/theme.js",
+            "transferBytes": 3266
+          },
+          {
+            "path": "/core/site.js",
+            "transferBytes": 5417
+          },
+          {
+            "path": "/glass/motion.js",
+            "transferBytes": 18246
+          },
+          {
+            "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "transferBytes": 19159
+          }
+        ]
+      }
+    ],
+    "internalLinks": 591,
+    "local404s": 0,
+    "responses": 1552,
+    "performance": [
+      {
+        "profile": "mobile",
+        "scenario": "rupture-home",
+        "lcpMedian": 1364,
+        "clsMax": 0,
+        "artMaximum": 100448,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1364,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          },
+          {
+            "lcp": {
+              "at": 1388,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          },
+          {
+            "lcp": {
+              "at": 1352,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 252,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:55690/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 11084
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-projects",
+        "lcpMedian": 1704,
+        "clsMax": 0,
+        "artMaximum": 166972,
+        "maxEvent": 16,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1716,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 1704,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 1704,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 288,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-article",
+        "lcpMedian": 784,
+        "clsMax": 0,
+        "artMaximum": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1004,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 784,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 776,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 412,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43636
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "glass-projects",
+        "lcpMedian": 1432,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 0,
+        "maxEvent": 40,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1432,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125703
+          },
+          {
+            "lcp": {
+              "at": 1432,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125663
+          },
+          {
+            "lcp": {
+              "at": 1368,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125659
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 516,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-home",
+        "lcpMedian": 72,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 303768,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 76,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          },
+          {
+            "lcp": {
+              "at": 72,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          },
+          {
+            "lcp": {
+              "at": 68,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:55690/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 44,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55690/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 11084
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-projects",
+        "lcpMedian": 56,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 166972,
+        "maxEvent": 16,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 56,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 56,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 44,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 32,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55690/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-article",
+        "lcpMedian": 56,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 0,
+        "maxEvent": 248,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 152,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 52,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 56,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 28,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43636
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "glass-projects",
+        "lcpMedian": 72,
+        "clsMax": 0.005594405594405594,
+        "artMaximum": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 72,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0.005594405594405594,
+            "artBytes": 0,
+            "wireBytes": 400163
+          },
+          {
+            "lcp": {
+              "at": 80,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400155
+          },
+          {
+            "lcp": {
+              "at": 68,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400155
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 76,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      }
+    ]
+  },
+  "completed": {
+    "commands": [
+      {
+        "step": "clean",
+        "command": "npm.cmd run clean",
+        "seconds": 1.1,
+        "exit": 0
+      },
+      {
+        "step": "build",
+        "command": "npm.cmd run build",
+        "seconds": 1.27,
+        "exit": 0
+      },
+      {
+        "step": "static",
+        "command": "npm.cmd test",
+        "seconds": 8.95,
+        "exit": 0
+      },
+      {
+        "step": "browser",
+        "command": "npm.cmd run test:browser",
+        "seconds": 44.35,
+        "exit": 0
+      },
+      {
+        "step": "acceptance",
+        "command": "npm.cmd run test:acceptance",
+        "seconds": 136.96,
+        "exit": 0
+      },
+      {
+        "step": "comparison",
+        "command": "node artifacts/tmp/compare-06d.cjs <baseline-run> <final-run>",
+        "exit": 1
+      },
+      {
+        "step": "diff-check",
+        "command": "git diff --check",
+        "exit": 0
+      },
+      {
+        "step": "comparison-matched",
+        "command": "node artifacts/tmp/compare-06d.cjs <baseline-run> <final-run>",
+        "exit": 1
+      }
+    ],
+    "browser": "Chrome/158.0.8127.107",
+    "routes": 15,
+    "layouts": 120,
+    "activity": [
+      {
+        "theme": "rupture",
+        "visible": [
+          {
+            "at": 722,
+            "theme": "rupture"
+          },
+          {
+            "at": 738,
+            "theme": "rupture"
+          },
+          {
+            "at": 755,
+            "theme": "rupture"
+          },
+          {
+            "at": 772,
+            "theme": "rupture"
+          },
+          {
+            "at": 788,
+            "theme": "rupture"
+          }
+        ],
+        "requests": [
+          {
+            "path": "/core/base.css",
+            "transferBytes": 833
+          },
+          {
+            "path": "/rupture/theme.css",
+            "transferBytes": 22992
+          },
+          {
+            "path": "/rupture/theme.js",
+            "transferBytes": 1053
+          },
+          {
+            "path": "/core/site.js",
+            "transferBytes": 5417
+          },
+          {
+            "path": "/rupture/assets/hero-horizon-small.webp",
+            "transferBytes": 26478
+          },
+          {
+            "path": "/rupture/assets/hero-bust-small.webp",
+            "transferBytes": 73970
+          }
+        ]
+      },
+      {
+        "theme": "glass",
+        "visible": [
+          {
+            "at": 986,
+            "theme": "glass"
+          },
+          {
+            "at": 1002,
+            "theme": "glass"
+          },
+          {
+            "at": 1019,
+            "theme": "glass"
+          },
+          {
+            "at": 1036,
+            "theme": "glass"
+          },
+          {
+            "at": 1052,
+            "theme": "glass"
+          }
+        ],
+        "requests": [
+          {
+            "path": "/core/base.css",
+            "transferBytes": 833
+          },
+          {
+            "path": "/glass/theme.css",
+            "transferBytes": 59553
+          },
+          {
+            "path": "/glass/theme.js",
+            "transferBytes": 3266
+          },
+          {
+            "path": "/core/site.js",
+            "transferBytes": 5417
+          },
+          {
+            "path": "/glass/motion.js",
+            "transferBytes": 18246
+          },
+          {
+            "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+            "transferBytes": 19159
+          }
+        ]
+      }
+    ],
+    "internalLinks": 591,
+    "local404s": 0,
+    "responses": 1552,
+    "performance": [
+      {
+        "profile": "mobile",
+        "scenario": "rupture-home",
+        "lcpMedian": 1384,
+        "clsMax": 0,
+        "artMaximum": 100448,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1384,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          },
+          {
+            "lcp": {
+              "at": 1352,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          },
+          {
+            "lcp": {
+              "at": 1400,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "artBytes": 100448,
+            "wireBytes": 141276
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 252,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:50734/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 11084
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-projects",
+        "lcpMedian": 1752,
+        "clsMax": 0,
+        "artMaximum": 166972,
+        "maxEvent": 48,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1696,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 1752,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 1808,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 592,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-article",
+        "lcpMedian": 1172,
+        "clsMax": 0,
+        "artMaximum": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1520,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 1172,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 808,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 432,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43636
+        }
+      },
+      {
+        "profile": "mobile",
+        "scenario": "glass-projects",
+        "lcpMedian": 1424,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 0,
+        "maxEvent": 40,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1424,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125700
+          },
+          {
+            "lcp": {
+              "at": 1412,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125663
+          },
+          {
+            "lcp": {
+              "at": 1460,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125666
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 564,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-home",
+        "lcpMedian": 80,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 303768,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 80,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          },
+          {
+            "lcp": {
+              "at": 124,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          },
+          {
+            "lcp": {
+              "at": 52,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:50734/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 344519
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 44,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:50734/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 11084
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-projects",
+        "lcpMedian": 56,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 166972,
+        "maxEvent": 32,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 60,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 56,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          },
+          {
+            "lcp": {
+              "at": 40,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 166972,
+            "wireBytes": 216152
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 28,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:50734/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-article",
+        "lcpMedian": 60,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 0,
+        "maxEvent": 248,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 120,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 60,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          },
+          {
+            "lcp": {
+              "at": 48,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 73559
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 28,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43636
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "glass-projects",
+        "lcpMedian": 80,
+        "clsMax": 0.005594405594405594,
+        "artMaximum": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 80,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0.005594405594405594,
+            "artBytes": 0,
+            "wireBytes": 400157
+          },
+          {
+            "lcp": {
+              "at": 108,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400153
+          },
+          {
+            "lcp": {
+              "at": 68,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400163
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 72,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19333
+        }
+      }
+    ]
+  },
+  "initialScreenshotSampling": {
+    "browser": "Chrome/158.0.8127.107",
+    "DPR": 1,
+    "conditions": "Reduced motion, local system fonts, decorative external icon CDN blocked in both runs, scrollY=0, no pointer input, solution panel shown by click()",
+    "matrix": [
+      {
+        "theme": "rupture",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "about",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "archive",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "article",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "projects",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "about",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "archive",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "article",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": false
+      },
+      {
+        "theme": "glass",
+        "page": "projects",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "about",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "archive",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "article",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 260,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "projects",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "about",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "archive",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "article",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 264,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "projects",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "equalDomAndStyles": true
+      }
+    ]
+  },
+  "isolation": [
+    {
+      "exit": 0,
+      "name": "proposed npm ci --offline"
+    },
+    {
+      "exit": 0,
+      "name": "proposed build"
+    },
+    {
+      "exit": 0,
+      "name": "hexo-only build"
+    }
+  ],
+  "comparison": {
+    "browser": "Chrome/158.0.8127.107",
+    "DPR": 1,
+    "conditions": "Reduced motion, local system fonts, decorative external icon CDN blocked in both runs, browser scrollbars hidden in both runs, scrollY=0, no pointer input, solution panel shown by click(), 120 ms settle before sampling, visible/active controls compared",
+    "matrix": [
+      {
+        "theme": "rupture",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "about",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "archive",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "article",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "projects",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "about",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "archive",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "article",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "projects",
+        "width": 1440,
+        "height": 900,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "about",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "archive",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "article",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "rupture",
+        "page": "projects",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "about",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "archive",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "article",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      },
+      {
+        "theme": "glass",
+        "page": "projects",
+        "width": 390,
+        "height": 844,
+        "changedPixels": 0,
+        "maxGeometryDelta": 0,
+        "equalDomAndStyles": true
+      }
+    ],
+    "outline": [
+      {
+        "run": "baseline",
+        "attempt": 0,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 32,
+            "interactionId": 5945,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 32,
+            "interactionId": 5945,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 32,
+            "interactionId": 5945,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "baseline",
+        "attempt": 1,
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "events": [],
+        "scrollY": 0
+      },
+      {
+        "run": "baseline",
+        "attempt": 2,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 32,
+            "interactionId": 4771,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 32,
+            "interactionId": 4771,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 32,
+            "interactionId": 4771,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "baseline",
+        "attempt": 3,
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "events": [],
+        "scrollY": 0
+      },
+      {
+        "run": "baseline",
+        "attempt": 4,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 16,
+            "interactionId": 884,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 16,
+            "interactionId": 884,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 16,
+            "interactionId": 884,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "final",
+        "attempt": 0,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 24,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 32,
+            "interactionId": 6910,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 32,
+            "interactionId": 6910,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 32,
+            "interactionId": 6910,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "final",
+        "attempt": 1,
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "keydown",
+            "duration": 24,
+            "interactionId": 6724,
+            "properties": "event"
+          },
+          {
+            "name": "keypress",
+            "duration": 24,
+            "interactionId": 6724,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 24,
+            "interactionId": 6724,
+            "properties": "event"
+          },
+          {
+            "name": "keyup",
+            "duration": 24,
+            "interactionId": 6724,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "final",
+        "attempt": 2,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 16,
+            "interactionId": 2535,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 16,
+            "interactionId": 2535,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 16,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 16,
+            "interactionId": 2535,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      },
+      {
+        "run": "final",
+        "attempt": 3,
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "events": [],
+        "scrollY": 0
+      },
+      {
+        "run": "final",
+        "attempt": 4,
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "events": [
+          {
+            "name": "pointerover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerenter",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "mouseover",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerdown",
+            "duration": 32,
+            "interactionId": 6313,
+            "properties": "event"
+          },
+          {
+            "name": "mousedown",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "pointerup",
+            "duration": 32,
+            "interactionId": 6313,
+            "properties": "event"
+          },
+          {
+            "name": "mouseup",
+            "duration": 32,
+            "interactionId": 0,
+            "properties": "event"
+          },
+          {
+            "name": "click",
+            "duration": 32,
+            "interactionId": 6313,
+            "properties": "event"
+          }
+        ],
+        "scrollY": 0
+      }
+    ]
+  },
+  "semanticReportsEqual": true,
+  "glassHomeEntranceTiming": [
+    {
+      "width": 320,
+      "baseline": 252.8939208984375,
+      "final": 253.82891845703125
+    },
+    {
+      "width": 360,
+      "baseline": 266.8564453125,
+      "final": 266.8599853515625
+    },
+    {
+      "width": 390,
+      "baseline": 266.8603515625,
+      "final": 266.858154296875
+    },
+    {
+      "width": 680,
+      "baseline": 307.22802734375,
+      "final": 306.1004638671875
+    },
+    {
+      "width": 681,
+      "baseline": 306.479736328125,
+      "final": 306.47662353515625
+    },
+    {
+      "width": 720,
+      "baseline": 320.9130859375,
+      "final": 322.0955810546875
+    },
+    {
+      "width": 758,
+      "baseline": 338.7012939453125,
+      "final": 339.940185546875
+    },
+    {
+      "width": 989,
+      "baseline": 424.281494140625,
+      "final": 425.842041015625
+    },
+    {
+      "width": 990,
+      "baseline": 426.1997375488281,
+      "final": 423.140625
+    },
+    {
+      "width": 1430,
+      "baseline": 518.0625,
+      "final": 519.9044189453125
+    },
+    {
+      "width": 1910,
+      "baseline": 521.81201171875,
+      "final": 521.822509765625
+    }
+  ],
+  "realUserINP": "NOT RUN (deferred field metric)"
+}

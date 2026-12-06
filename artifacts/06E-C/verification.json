@@ -1,0 +1,6324 @@
+{
+  "reference": "artifacts/runs/06E-B/home-final-20261206T004324648Z/",
+  "candidates": "artifacts/runs/06E-C/variants-20261206T010332922Z/",
+  "breakpoints": "artifacts/runs/06E-C/widths-20261206T010429726Z/",
+  "final": "artifacts/runs/06E-C/final-20261206T011030153Z/",
+  "browser": "Chrome/158.0.8127.107",
+  "steps": [
+    {
+      "step": "clean",
+      "command": "npm.cmd run clean",
+      "seconds": 1.11,
+      "exit": 0
+    },
+    {
+      "step": "build",
+      "command": "npm.cmd run build",
+      "seconds": 1.25,
+      "exit": 0
+    },
+    {
+      "step": "static",
+      "command": "npm.cmd test",
+      "seconds": 8.94,
+      "exit": 0
+    },
+    {
+      "step": "visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "seconds": 35.61,
+      "exit": 0
+    },
+    {
+      "step": "browser",
+      "command": "npm.cmd run test:browser",
+      "seconds": 33.43,
+      "exit": 0
+    },
+    {
+      "step": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "seconds": 154.15,
+      "exit": 0
+    },
+    {
+      "exit": 0,
+      "step": "tracking"
+    },
+    {
+      "exit": 0,
+      "step": "verify-art"
+    },
+    {
+      "exit": 0,
+      "step": "diff-check"
+    },
+    {
+      "exit": 0,
+      "step": "staged-check"
+    }
+  ],
+  "comparison": [
+    {
+      "view": {
+        "key": "desktop",
+        "width": 1440,
+        "height": 900,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 112.32,
+          "letterSpacing": -9.88416,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 270.140625,
+            "width": 570.09375,
+            "height": 124.65625,
+            "top": 270.140625,
+            "right": 814.875,
+            "bottom": 394.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 246.140625,
+            "width": 570.09375,
+            "height": 159,
+            "top": 246.140625,
+            "right": 814.875,
+            "bottom": 405.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 819,
+            "commonRows": 103,
+            "minimum": 43,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 112.32,
+          "letterSpacing": -7.07616,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 270.140625,
+            "width": 598.171875,
+            "height": 124.65625,
+            "top": 270.140625,
+            "right": 842.953125,
+            "bottom": 394.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 246.140625,
+            "width": 598.171875,
+            "height": 159,
+            "top": 246.140625,
+            "right": 842.953125,
+            "bottom": 405.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 844,
+            "commonRows": 103,
+            "minimum": 18,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 112.32,
+          "letterSpacing": -6.51456,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 270.140625,
+            "width": 603.796875,
+            "height": 124.65625,
+            "top": 270.140625,
+            "right": 848.578125,
+            "bottom": 394.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 246.140625,
+            "width": 603.796875,
+            "height": 159,
+            "top": 246.140625,
+            "right": 848.578125,
+            "bottom": 405.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 850,
+            "commonRows": 103,
+            "minimum": 12,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 112.32,
+          "letterSpacing": -5.39136,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 270.140625,
+            "width": 615.015625,
+            "height": 124.65625,
+            "top": 270.140625,
+            "right": 859.796875,
+            "bottom": 394.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 246.140625,
+            "width": 615.015625,
+            "height": 159,
+            "top": 246.140625,
+            "right": 859.796875,
+            "bottom": 405.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 860,
+            "commonRows": 103,
+            "minimum": 2,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "original",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "112.32px",
+            "900",
+            "111.197px",
+            "-9.88416px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            224.78125,
+            280.06060791015625,
+            570.09375,
+            111.1875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-9.88416px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                570.09375,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-9.88416px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                570.09375,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-9.88416px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                570.09375,
+                124.65625
+              ]
+            }
+          ],
+          "signal": {
+            "left": 826.28125,
+            "right": 1114.28125
+          },
+          "animations": 3
+        },
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "112.32px",
+            "900",
+            "111.197px",
+            "-7.07616px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            224.78125,
+            280.06060791015625,
+            598.171875,
+            111.1875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            }
+          ],
+          "signal": {
+            "left": 826.28125,
+            "right": 1114.28125
+          },
+          "animations": 3
+        },
+        {
+          "option": "030",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "112.32px",
+            "900",
+            "111.197px",
+            "-6.51456px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            224.78125,
+            280.06060791015625,
+            603.796875,
+            111.1875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-6.51456px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                603.796875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-6.51456px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                603.796875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-6.51456px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                603.796875,
+                124.65625
+              ]
+            }
+          ],
+          "signal": {
+            "left": 826.28125,
+            "right": 1114.28125
+          },
+          "animations": 3
+        },
+        {
+          "option": "040",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "112.32px",
+            "900",
+            "111.197px",
+            "-5.39136px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            224.78125,
+            280.06060791015625,
+            615.015625,
+            111.1875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-5.39136px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                615.015625,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-5.39136px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                615.015625,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-5.39136px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                615.015625,
+                124.65625
+              ]
+            }
+          ],
+          "signal": {
+            "left": 826.28125,
+            "right": 1114.28125
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "tablet",
+        "width": 768,
+        "height": 1024,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 59.904,
+          "letterSpacing": -5.27155,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.61741px 1.4377px 0px",
+          "title": {
+            "x": 30.71875,
+            "y": 391.03125,
+            "width": 304.03125,
+            "height": 66.484375,
+            "top": 391.03125,
+            "right": 334.75,
+            "bottom": 457.515625,
+            "left": 30.71875
+          },
+          "text": {
+            "x": 30.71875,
+            "y": 378.03125,
+            "width": 304.03125,
+            "height": 85,
+            "top": 378.03125,
+            "right": 334.75,
+            "bottom": 463.03125,
+            "left": 30.71875
+          },
+          "lines": 1,
+          "width": 768,
+          "scrollWidth": 768,
+          "separation": {
+            "textRight": 337,
+            "commonRows": 56,
+            "minimum": 50,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 59.904,
+          "letterSpacing": -3.77395,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.61741px 1.4377px 0px",
+          "title": {
+            "x": 30.71875,
+            "y": 391.03125,
+            "width": 319,
+            "height": 66.484375,
+            "top": 391.03125,
+            "right": 349.71875,
+            "bottom": 457.515625,
+            "left": 30.71875
+          },
+          "text": {
+            "x": 30.71875,
+            "y": 378.03125,
+            "width": 319,
+            "height": 85,
+            "top": 378.03125,
+            "right": 349.71875,
+            "bottom": 463.03125,
+            "left": 30.71875
+          },
+          "lines": 1,
+          "width": 768,
+          "scrollWidth": 768,
+          "separation": {
+            "textRight": 350,
+            "commonRows": 56,
+            "minimum": 37,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 59.904,
+          "letterSpacing": -3.47443,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.61741px 1.4377px 0px",
+          "title": {
+            "x": 30.71875,
+            "y": 391.03125,
+            "width": 322,
+            "height": 66.484375,
+            "top": 391.03125,
+            "right": 352.71875,
+            "bottom": 457.515625,
+            "left": 30.71875
+          },
+          "text": {
+            "x": 30.71875,
+            "y": 378.03125,
+            "width": 322,
+            "height": 85,
+            "top": 378.03125,
+            "right": 352.71875,
+            "bottom": 463.03125,
+            "left": 30.71875
+          },
+          "lines": 1,
+          "width": 768,
+          "scrollWidth": 768,
+          "separation": {
+            "textRight": 353,
+            "commonRows": 56,
+            "minimum": 34,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 59.904,
+          "letterSpacing": -2.87539,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.61741px 1.4377px 0px",
+          "title": {
+            "x": 30.71875,
+            "y": 391.03125,
+            "width": 328,
+            "height": 66.484375,
+            "top": 391.03125,
+            "right": 358.71875,
+            "bottom": 457.515625,
+            "left": 30.71875
+          },
+          "text": {
+            "x": 30.71875,
+            "y": 378.03125,
+            "width": 328,
+            "height": 85,
+            "top": 378.03125,
+            "right": 358.71875,
+            "bottom": 463.03125,
+            "left": 30.71875
+          },
+          "lines": 1,
+          "width": 768,
+          "scrollWidth": 768,
+          "separation": {
+            "textRight": 358,
+            "commonRows": 56,
+            "minimum": 29,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "original",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "59.904px",
+            "900",
+            "59.305px",
+            "-5.27155px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            25.118743896484375,
+            398.0712585449219,
+            304.03125,
+            59.296875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-5.27155px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                304.03125,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-5.27155px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                304.03125,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-5.27155px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                304.03125,
+                66.484375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 291.859375,
+            "right": 568.328125
+          },
+          "animations": 3
+        },
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "59.904px",
+            "900",
+            "59.305px",
+            "-3.77395px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            25.118743896484375,
+            398.0712585449219,
+            319,
+            59.296875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 291.859375,
+            "right": 568.328125
+          },
+          "animations": 3
+        },
+        {
+          "option": "030",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "59.904px",
+            "900",
+            "59.305px",
+            "-3.47443px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            25.118743896484375,
+            398.0712585449219,
+            322,
+            59.296875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.47443px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                322,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.47443px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                322,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.47443px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                322,
+                66.484375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 291.859375,
+            "right": 568.328125
+          },
+          "animations": 3
+        },
+        {
+          "option": "040",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "59.904px",
+            "900",
+            "59.305px",
+            "-2.87539px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            25.118743896484375,
+            398.0712585449219,
+            328,
+            59.296875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-2.87539px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                328,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-2.87539px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                328,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-2.87539px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                328,
+                66.484375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 291.859375,
+            "right": 568.328125
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "phone",
+        "width": 390,
+        "height": 844,
+        "mobile": true,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 46.8,
+          "letterSpacing": -4.1184,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.2636px 1.1232px 0px",
+          "title": {
+            "x": 16,
+            "y": 165.40625,
+            "width": 237.546875,
+            "height": 51.9375,
+            "top": 165.40625,
+            "right": 253.546875,
+            "bottom": 217.34375,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 155.40625,
+            "width": 237.546875,
+            "height": 66,
+            "top": 155.40625,
+            "right": 253.546875,
+            "bottom": 221.40625,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 390,
+          "scrollWidth": 390,
+          "separation": {
+            "textRight": 255,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 46.8,
+          "letterSpacing": -2.9484,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.2636px 1.1232px 0px",
+          "title": {
+            "x": 16,
+            "y": 165.40625,
+            "width": 249.25,
+            "height": 51.9375,
+            "top": 165.40625,
+            "right": 265.25,
+            "bottom": 217.34375,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 155.40625,
+            "width": 249.25,
+            "height": 66,
+            "top": 155.40625,
+            "right": 265.25,
+            "bottom": 221.40625,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 390,
+          "scrollWidth": 390,
+          "separation": {
+            "textRight": 265,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 46.8,
+          "letterSpacing": -2.7144,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.2636px 1.1232px 0px",
+          "title": {
+            "x": 16,
+            "y": 165.40625,
+            "width": 251.578125,
+            "height": 51.9375,
+            "top": 165.40625,
+            "right": 267.578125,
+            "bottom": 217.34375,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 155.40625,
+            "width": 251.578125,
+            "height": 66,
+            "top": 155.40625,
+            "right": 267.578125,
+            "bottom": 221.40625,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 390,
+          "scrollWidth": 390,
+          "separation": {
+            "textRight": 267,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 46.8,
+          "letterSpacing": -2.2464,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.2636px 1.1232px 0px",
+          "title": {
+            "x": 16,
+            "y": 165.40625,
+            "width": 256.265625,
+            "height": 51.9375,
+            "top": 165.40625,
+            "right": 272.265625,
+            "bottom": 217.34375,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 155.40625,
+            "width": 256.265625,
+            "height": 66,
+            "top": 155.40625,
+            "right": 272.265625,
+            "bottom": 221.40625,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 390,
+          "scrollWidth": 390,
+          "separation": {
+            "textRight": 271,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "original",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "46.8px",
+            "900",
+            "46.332px",
+            "-4.1184px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            10.400001525878906,
+            172.44625854492188,
+            237.546875,
+            46.328125
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-4.1184px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                237.546875,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-4.1184px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                237.546875,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-4.1184px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                237.546875,
+                51.9375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 230.109375,
+            "right": 370.5
+          },
+          "animations": 3
+        },
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "46.8px",
+            "900",
+            "46.332px",
+            "-2.9484px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            10.400001525878906,
+            172.44625854492188,
+            249.25,
+            46.328125
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 230.109375,
+            "right": 370.5
+          },
+          "animations": 3
+        },
+        {
+          "option": "030",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "46.8px",
+            "900",
+            "46.332px",
+            "-2.7144px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            10.400001525878906,
+            172.44625854492188,
+            251.578125,
+            46.328125
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.7144px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                251.578125,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.7144px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                251.578125,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.7144px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                251.578125,
+                51.9375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 230.109375,
+            "right": 370.5
+          },
+          "animations": 3
+        },
+        {
+          "option": "040",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "46.8px",
+            "900",
+            "46.332px",
+            "-2.2464px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            10.400001525878906,
+            172.44625854492188,
+            256.265625,
+            46.328125
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.2464px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                256.265625,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.2464px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                256.265625,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.2464px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                256.265625,
+                51.9375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 230.109375,
+            "right": 370.5
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "small-phone",
+        "width": 320,
+        "height": 800,
+        "mobile": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 40.8,
+          "letterSpacing": -3.5904,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.1016px 0.9792px 0px",
+          "title": {
+            "x": 16,
+            "y": 162.78125,
+            "width": 207.09375,
+            "height": 45.265625,
+            "top": 162.78125,
+            "right": 223.09375,
+            "bottom": 208.046875,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 153.78125,
+            "width": 207.09375,
+            "height": 58,
+            "top": 153.78125,
+            "right": 223.09375,
+            "bottom": 211.78125,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 320,
+          "scrollWidth": 320,
+          "separation": {
+            "textRight": 224,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 40.8,
+          "letterSpacing": -2.5704,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.1016px 0.9792px 0px",
+          "title": {
+            "x": 16,
+            "y": 162.78125,
+            "width": 217.296875,
+            "height": 45.265625,
+            "top": 162.78125,
+            "right": 233.296875,
+            "bottom": 208.046875,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 153.78125,
+            "width": 217.296875,
+            "height": 58,
+            "top": 153.78125,
+            "right": 233.296875,
+            "bottom": 211.78125,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 320,
+          "scrollWidth": 320,
+          "separation": {
+            "textRight": 233,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 40.8,
+          "letterSpacing": -2.3664,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.1016px 0.9792px 0px",
+          "title": {
+            "x": 16,
+            "y": 162.78125,
+            "width": 219.328125,
+            "height": 45.265625,
+            "top": 162.78125,
+            "right": 235.328125,
+            "bottom": 208.046875,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 153.78125,
+            "width": 219.328125,
+            "height": 58,
+            "top": 153.78125,
+            "right": 235.328125,
+            "bottom": 211.78125,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 320,
+          "scrollWidth": 320,
+          "separation": {
+            "textRight": 235,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 40.8,
+          "letterSpacing": -1.9584,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.1016px 0.9792px 0px",
+          "title": {
+            "x": 16,
+            "y": 162.78125,
+            "width": 223.40625,
+            "height": 45.265625,
+            "top": 162.78125,
+            "right": 239.40625,
+            "bottom": 208.046875,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 153.78125,
+            "width": 223.40625,
+            "height": 58,
+            "top": 153.78125,
+            "right": 239.40625,
+            "bottom": 211.78125,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 320,
+          "scrollWidth": 320,
+          "separation": {
+            "textRight": 239,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "landscape",
+        "width": 844,
+        "height": 390,
+        "mobile": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 63.3,
+          "letterSpacing": -5.5704,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.7091px 1.5192px 0px",
+          "title": {
+            "x": 33.75,
+            "y": 165.078125,
+            "width": 321.296875,
+            "height": 70.25,
+            "top": 165.078125,
+            "right": 355.046875,
+            "bottom": 235.328125,
+            "left": 33.75
+          },
+          "text": {
+            "x": 33.75,
+            "y": 151.078125,
+            "width": 321.296875,
+            "height": 90,
+            "top": 151.078125,
+            "right": 355.046875,
+            "bottom": 241.078125,
+            "left": 33.75
+          },
+          "lines": 1,
+          "width": 844,
+          "scrollWidth": 844,
+          "separation": {
+            "textRight": 357,
+            "commonRows": 58,
+            "minimum": 270,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 63.3,
+          "letterSpacing": -3.9879,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.7091px 1.5192px 0px",
+          "title": {
+            "x": 33.75,
+            "y": 165.078125,
+            "width": 337.109375,
+            "height": 70.25,
+            "top": 165.078125,
+            "right": 370.859375,
+            "bottom": 235.328125,
+            "left": 33.75
+          },
+          "text": {
+            "x": 33.75,
+            "y": 151.078125,
+            "width": 337.109375,
+            "height": 90,
+            "top": 151.078125,
+            "right": 370.859375,
+            "bottom": 241.078125,
+            "left": 33.75
+          },
+          "lines": 1,
+          "width": 844,
+          "scrollWidth": 844,
+          "separation": {
+            "textRight": 371,
+            "commonRows": 58,
+            "minimum": 256,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 63.3,
+          "letterSpacing": -3.6714,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.7091px 1.5192px 0px",
+          "title": {
+            "x": 33.75,
+            "y": 165.078125,
+            "width": 340.28125,
+            "height": 70.25,
+            "top": 165.078125,
+            "right": 374.03125,
+            "bottom": 235.328125,
+            "left": 33.75
+          },
+          "text": {
+            "x": 33.75,
+            "y": 151.078125,
+            "width": 340.28125,
+            "height": 90,
+            "top": 151.078125,
+            "right": 374.03125,
+            "bottom": 241.078125,
+            "left": 33.75
+          },
+          "lines": 1,
+          "width": 844,
+          "scrollWidth": 844,
+          "separation": {
+            "textRight": 374,
+            "commonRows": 58,
+            "minimum": 253,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 63.3,
+          "letterSpacing": -3.0384,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.7091px 1.5192px 0px",
+          "title": {
+            "x": 33.75,
+            "y": 165.078125,
+            "width": 346.609375,
+            "height": 70.25,
+            "top": 165.078125,
+            "right": 380.359375,
+            "bottom": 235.328125,
+            "left": 33.75
+          },
+          "text": {
+            "x": 33.75,
+            "y": 151.078125,
+            "width": 346.609375,
+            "height": 90,
+            "top": 151.078125,
+            "right": 380.359375,
+            "bottom": 241.078125,
+            "left": 33.75
+          },
+          "lines": 1,
+          "width": 844,
+          "scrollWidth": 844,
+          "separation": {
+            "textRight": 380,
+            "commonRows": 58,
+            "minimum": 247,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "nav-breakpoint",
+        "width": 1000,
+        "height": 768
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 78,
+          "letterSpacing": -6.864,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.106px 1.872px 0px",
+          "title": {
+            "x": 200,
+            "y": 225.78125,
+            "width": 395.90625,
+            "height": 86.578125,
+            "top": 225.78125,
+            "right": 595.90625,
+            "bottom": 312.359375,
+            "left": 200
+          },
+          "text": {
+            "x": 200,
+            "y": 208.78125,
+            "width": 395.90625,
+            "height": 110,
+            "top": 208.78125,
+            "right": 595.90625,
+            "bottom": 318.78125,
+            "left": 200
+          },
+          "lines": 1,
+          "width": 1000,
+          "scrollWidth": 1000,
+          "separation": {
+            "textRight": 599,
+            "commonRows": 72,
+            "minimum": -16,
+            "overlapRows": 38
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 78,
+          "letterSpacing": -4.914,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.106px 1.872px 0px",
+          "title": {
+            "x": 200,
+            "y": 225.78125,
+            "width": 415.40625,
+            "height": 86.578125,
+            "top": 225.78125,
+            "right": 615.40625,
+            "bottom": 312.359375,
+            "left": 200
+          },
+          "text": {
+            "x": 200,
+            "y": 208.78125,
+            "width": 415.40625,
+            "height": 110,
+            "top": 208.78125,
+            "right": 615.40625,
+            "bottom": 318.78125,
+            "left": 200
+          },
+          "lines": 1,
+          "width": 1000,
+          "scrollWidth": 1000,
+          "separation": {
+            "textRight": 616,
+            "commonRows": 72,
+            "minimum": -33,
+            "overlapRows": 42
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 78,
+          "letterSpacing": -4.524,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.106px 1.872px 0px",
+          "title": {
+            "x": 200,
+            "y": 225.78125,
+            "width": 419.296875,
+            "height": 86.578125,
+            "top": 225.78125,
+            "right": 619.296875,
+            "bottom": 312.359375,
+            "left": 200
+          },
+          "text": {
+            "x": 200,
+            "y": 208.78125,
+            "width": 419.296875,
+            "height": 110,
+            "top": 208.78125,
+            "right": 619.296875,
+            "bottom": 318.78125,
+            "left": 200
+          },
+          "lines": 1,
+          "width": 1000,
+          "scrollWidth": 1000,
+          "separation": {
+            "textRight": 620,
+            "commonRows": 72,
+            "minimum": -37,
+            "overlapRows": 46
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 78,
+          "letterSpacing": -3.744,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.106px 1.872px 0px",
+          "title": {
+            "x": 200,
+            "y": 225.78125,
+            "width": 427.109375,
+            "height": 86.578125,
+            "top": 225.78125,
+            "right": 627.109375,
+            "bottom": 312.359375,
+            "left": 200
+          },
+          "text": {
+            "x": 200,
+            "y": 208.78125,
+            "width": 427.109375,
+            "height": 110,
+            "top": 208.78125,
+            "right": 627.109375,
+            "bottom": 318.78125,
+            "left": 200
+          },
+          "lines": 1,
+          "width": 1000,
+          "scrollWidth": 1000,
+          "separation": {
+            "textRight": 627,
+            "commonRows": 72,
+            "minimum": -44,
+            "overlapRows": 57
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "small-desktop",
+        "width": 1024,
+        "height": 768
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 79.872,
+          "letterSpacing": -7.02874,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.15654px 1.91693px 0px",
+          "title": {
+            "x": 200.953125,
+            "y": 223.34375,
+            "width": 405.390625,
+            "height": 88.640625,
+            "top": 223.34375,
+            "right": 606.34375,
+            "bottom": 311.984375,
+            "left": 200.953125
+          },
+          "text": {
+            "x": 200.953125,
+            "y": 206.34375,
+            "width": 405.390625,
+            "height": 113,
+            "top": 206.34375,
+            "right": 606.34375,
+            "bottom": 319.34375,
+            "left": 200.953125
+          },
+          "lines": 1,
+          "width": 1024,
+          "scrollWidth": 1024,
+          "separation": {
+            "textRight": 609,
+            "commonRows": 74,
+            "minimum": -13,
+            "overlapRows": 35
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 79.872,
+          "letterSpacing": -5.03194,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.15654px 1.91693px 0px",
+          "title": {
+            "x": 200.953125,
+            "y": 223.34375,
+            "width": 425.359375,
+            "height": 88.640625,
+            "top": 223.34375,
+            "right": 626.3125,
+            "bottom": 311.984375,
+            "left": 200.953125
+          },
+          "text": {
+            "x": 200.953125,
+            "y": 206.34375,
+            "width": 425.359375,
+            "height": 113,
+            "top": 206.34375,
+            "right": 626.3125,
+            "bottom": 319.34375,
+            "left": 200.953125
+          },
+          "lines": 1,
+          "width": 1024,
+          "scrollWidth": 1024,
+          "separation": {
+            "textRight": 627,
+            "commonRows": 74,
+            "minimum": -31,
+            "overlapRows": 43
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 79.872,
+          "letterSpacing": -4.63258,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.15654px 1.91693px 0px",
+          "title": {
+            "x": 200.953125,
+            "y": 223.34375,
+            "width": 429.359375,
+            "height": 88.640625,
+            "top": 223.34375,
+            "right": 630.3125,
+            "bottom": 311.984375,
+            "left": 200.953125
+          },
+          "text": {
+            "x": 200.953125,
+            "y": 206.34375,
+            "width": 429.359375,
+            "height": 113,
+            "top": 206.34375,
+            "right": 630.3125,
+            "bottom": 319.34375,
+            "left": 200.953125
+          },
+          "lines": 1,
+          "width": 1024,
+          "scrollWidth": 1024,
+          "separation": {
+            "textRight": 631,
+            "commonRows": 74,
+            "minimum": -35,
+            "overlapRows": 46
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 79.872,
+          "letterSpacing": -3.83386,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.15654px 1.91693px 0px",
+          "title": {
+            "x": 200.953125,
+            "y": 223.34375,
+            "width": 437.34375,
+            "height": 88.640625,
+            "top": 223.34375,
+            "right": 638.296875,
+            "bottom": 311.984375,
+            "left": 200.953125
+          },
+          "text": {
+            "x": 200.953125,
+            "y": 206.34375,
+            "width": 437.34375,
+            "height": 113,
+            "top": 206.34375,
+            "right": 638.296875,
+            "bottom": 319.34375,
+            "left": 200.953125
+          },
+          "lines": 1,
+          "width": 1024,
+          "scrollWidth": 1024,
+          "separation": {
+            "textRight": 638,
+            "commonRows": 74,
+            "minimum": -42,
+            "overlapRows": 58
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "wide-desktop",
+        "width": 1280,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 99.84,
+          "letterSpacing": -8.78592,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 227.0625,
+            "width": 506.75,
+            "height": 110.8125,
+            "top": 227.0625,
+            "right": 724.328125,
+            "bottom": 337.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 205.0625,
+            "width": 506.75,
+            "height": 141,
+            "top": 205.0625,
+            "right": 724.328125,
+            "bottom": 346.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 728,
+            "commonRows": 93,
+            "minimum": 53,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 99.84,
+          "letterSpacing": -6.28992,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 227.0625,
+            "width": 531.71875,
+            "height": 110.8125,
+            "top": 227.0625,
+            "right": 749.296875,
+            "bottom": 337.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 205.0625,
+            "width": 531.71875,
+            "height": 141,
+            "top": 205.0625,
+            "right": 749.296875,
+            "bottom": 346.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 751,
+            "commonRows": 93,
+            "minimum": 31,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 99.84,
+          "letterSpacing": -5.79072,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 227.0625,
+            "width": 536.703125,
+            "height": 110.8125,
+            "top": 227.0625,
+            "right": 754.28125,
+            "bottom": 337.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 205.0625,
+            "width": 536.703125,
+            "height": 141,
+            "top": 205.0625,
+            "right": 754.28125,
+            "bottom": 346.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 755,
+            "commonRows": 93,
+            "minimum": 26,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 99.84,
+          "letterSpacing": -4.79232,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 227.0625,
+            "width": 546.6875,
+            "height": 110.8125,
+            "top": 227.0625,
+            "right": 764.265625,
+            "bottom": 337.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 205.0625,
+            "width": 546.6875,
+            "height": 141,
+            "top": 205.0625,
+            "right": 764.265625,
+            "bottom": 346.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 764,
+            "commonRows": 93,
+            "minimum": 17,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "ultrawide",
+        "width": 2560,
+        "height": 1440
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 178.4,
+          "letterSpacing": -15.6992,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.8168px 4.2816px 0px",
+          "title": {
+            "x": 384,
+            "y": 503.46875,
+            "width": 905.484375,
+            "height": 198.015625,
+            "top": 503.46875,
+            "right": 1289.484375,
+            "bottom": 701.484375,
+            "left": 384
+          },
+          "text": {
+            "x": 384,
+            "y": 465.46875,
+            "width": 905.484375,
+            "height": 251,
+            "top": 465.46875,
+            "right": 1289.484375,
+            "bottom": 716.46875,
+            "left": 384
+          },
+          "lines": 1,
+          "width": 2560,
+          "scrollWidth": 2560,
+          "separation": {
+            "textRight": 1298,
+            "commonRows": 164,
+            "minimum": 302,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 178.4,
+          "letterSpacing": -11.2392,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.8168px 4.2816px 0px",
+          "title": {
+            "x": 384,
+            "y": 503.46875,
+            "width": 950.09375,
+            "height": 198.015625,
+            "top": 503.46875,
+            "right": 1334.09375,
+            "bottom": 701.484375,
+            "left": 384
+          },
+          "text": {
+            "x": 384,
+            "y": 465.46875,
+            "width": 950.09375,
+            "height": 251,
+            "top": 465.46875,
+            "right": 1334.09375,
+            "bottom": 716.46875,
+            "left": 384
+          },
+          "lines": 1,
+          "width": 2560,
+          "scrollWidth": 2560,
+          "separation": {
+            "textRight": 1338,
+            "commonRows": 164,
+            "minimum": 262,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 178.4,
+          "letterSpacing": -10.3472,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.8168px 4.2816px 0px",
+          "title": {
+            "x": 384,
+            "y": 503.46875,
+            "width": 959.015625,
+            "height": 198.015625,
+            "top": 503.46875,
+            "right": 1343.015625,
+            "bottom": 701.484375,
+            "left": 384
+          },
+          "text": {
+            "x": 384,
+            "y": 465.46875,
+            "width": 959.015625,
+            "height": 251,
+            "top": 465.46875,
+            "right": 1343.015625,
+            "bottom": 716.46875,
+            "left": 384
+          },
+          "lines": 1,
+          "width": 2560,
+          "scrollWidth": 2560,
+          "separation": {
+            "textRight": 1346,
+            "commonRows": 164,
+            "minimum": 254,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 178.4,
+          "letterSpacing": -8.5632,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.8168px 4.2816px 0px",
+          "title": {
+            "x": 384,
+            "y": 503.46875,
+            "width": 976.84375,
+            "height": 198.015625,
+            "top": 503.46875,
+            "right": 1360.84375,
+            "bottom": 701.484375,
+            "left": 384
+          },
+          "text": {
+            "x": 384,
+            "y": 465.46875,
+            "width": 976.84375,
+            "height": 251,
+            "top": 465.46875,
+            "right": 1360.84375,
+            "bottom": 716.46875,
+            "left": 384
+          },
+          "lines": 1,
+          "width": 2560,
+          "scrollWidth": 2560,
+          "separation": {
+            "textRight": 1362,
+            "commonRows": 164,
+            "minimum": 238,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    }
+  ],
+  "widthSampling": [
+    {
+      "view": {
+        "key": "width-681",
+        "width": 681,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 53.118,
+          "letterSpacing": -4.67438,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.43419px 1.27483px 0px",
+          "title": {
+            "x": 27.234375,
+            "y": 312.859375,
+            "width": 269.5625,
+            "height": 58.953125,
+            "top": 312.859375,
+            "right": 296.796875,
+            "bottom": 371.8125,
+            "left": 27.234375
+          },
+          "text": {
+            "x": 27.234375,
+            "y": 301.859375,
+            "width": 269.5625,
+            "height": 74,
+            "top": 301.859375,
+            "right": 296.796875,
+            "bottom": 375.859375,
+            "left": 27.234375
+          },
+          "lines": 1,
+          "width": 681,
+          "scrollWidth": 681,
+          "separation": {
+            "textRight": 298,
+            "commonRows": 49,
+            "minimum": 45,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 53.118,
+          "letterSpacing": -3.34643,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.43419px 1.27483px 0px",
+          "title": {
+            "x": 27.234375,
+            "y": 312.859375,
+            "width": 282.84375,
+            "height": 58.953125,
+            "top": 312.859375,
+            "right": 310.078125,
+            "bottom": 371.8125,
+            "left": 27.234375
+          },
+          "text": {
+            "x": 27.234375,
+            "y": 301.859375,
+            "width": 282.84375,
+            "height": 74,
+            "top": 301.859375,
+            "right": 310.078125,
+            "bottom": 375.859375,
+            "left": 27.234375
+          },
+          "lines": 1,
+          "width": 681,
+          "scrollWidth": 681,
+          "separation": {
+            "textRight": 310,
+            "commonRows": 49,
+            "minimum": 33,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 53.118,
+          "letterSpacing": -3.08084,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.43419px 1.27483px 0px",
+          "title": {
+            "x": 27.234375,
+            "y": 312.859375,
+            "width": 285.5,
+            "height": 58.953125,
+            "top": 312.859375,
+            "right": 312.734375,
+            "bottom": 371.8125,
+            "left": 27.234375
+          },
+          "text": {
+            "x": 27.234375,
+            "y": 301.859375,
+            "width": 285.5,
+            "height": 74,
+            "top": 301.859375,
+            "right": 312.734375,
+            "bottom": 375.859375,
+            "left": 27.234375
+          },
+          "lines": 1,
+          "width": 681,
+          "scrollWidth": 681,
+          "separation": {
+            "textRight": 313,
+            "commonRows": 49,
+            "minimum": 30,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 53.118,
+          "letterSpacing": -2.54966,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.43419px 1.27483px 0px",
+          "title": {
+            "x": 27.234375,
+            "y": 312.859375,
+            "width": 290.8125,
+            "height": 58.953125,
+            "top": 312.859375,
+            "right": 318.046875,
+            "bottom": 371.8125,
+            "left": 27.234375
+          },
+          "text": {
+            "x": 27.234375,
+            "y": 301.859375,
+            "width": 290.8125,
+            "height": 74,
+            "top": 301.859375,
+            "right": 318.046875,
+            "bottom": 375.859375,
+            "left": 27.234375
+          },
+          "lines": 1,
+          "width": 681,
+          "scrollWidth": 681,
+          "separation": {
+            "textRight": 318,
+            "commonRows": 49,
+            "minimum": 25,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-720",
+        "width": 720,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 56.16,
+          "letterSpacing": -4.94208,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.51632px 1.34784px 0px",
+          "title": {
+            "x": 28.796875,
+            "y": 309.6875,
+            "width": 285.046875,
+            "height": 62.328125,
+            "top": 309.6875,
+            "right": 313.84375,
+            "bottom": 372.015625,
+            "left": 28.796875
+          },
+          "text": {
+            "x": 28.796875,
+            "y": 297.6875,
+            "width": 285.046875,
+            "height": 79,
+            "top": 297.6875,
+            "right": 313.84375,
+            "bottom": 376.6875,
+            "left": 28.796875
+          },
+          "lines": 1,
+          "width": 720,
+          "scrollWidth": 720,
+          "separation": {
+            "textRight": 316,
+            "commonRows": 52,
+            "minimum": 47,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 56.16,
+          "letterSpacing": -3.53808,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.51632px 1.34784px 0px",
+          "title": {
+            "x": 28.796875,
+            "y": 309.6875,
+            "width": 299.09375,
+            "height": 62.328125,
+            "top": 309.6875,
+            "right": 327.890625,
+            "bottom": 372.015625,
+            "left": 28.796875
+          },
+          "text": {
+            "x": 28.796875,
+            "y": 297.6875,
+            "width": 299.09375,
+            "height": 79,
+            "top": 297.6875,
+            "right": 327.890625,
+            "bottom": 376.6875,
+            "left": 28.796875
+          },
+          "lines": 1,
+          "width": 720,
+          "scrollWidth": 720,
+          "separation": {
+            "textRight": 328,
+            "commonRows": 52,
+            "minimum": 35,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 56.16,
+          "letterSpacing": -3.25728,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.51632px 1.34784px 0px",
+          "title": {
+            "x": 28.796875,
+            "y": 309.6875,
+            "width": 301.90625,
+            "height": 62.328125,
+            "top": 309.6875,
+            "right": 330.703125,
+            "bottom": 372.015625,
+            "left": 28.796875
+          },
+          "text": {
+            "x": 28.796875,
+            "y": 297.6875,
+            "width": 301.90625,
+            "height": 79,
+            "top": 297.6875,
+            "right": 330.703125,
+            "bottom": 376.6875,
+            "left": 28.796875
+          },
+          "lines": 1,
+          "width": 720,
+          "scrollWidth": 720,
+          "separation": {
+            "textRight": 331,
+            "commonRows": 52,
+            "minimum": 32,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 56.16,
+          "letterSpacing": -2.69568,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.51632px 1.34784px 0px",
+          "title": {
+            "x": 28.796875,
+            "y": 309.6875,
+            "width": 307.515625,
+            "height": 62.328125,
+            "top": 309.6875,
+            "right": 336.3125,
+            "bottom": 372.015625,
+            "left": 28.796875
+          },
+          "text": {
+            "x": 28.796875,
+            "y": 297.6875,
+            "width": 307.515625,
+            "height": 79,
+            "top": 297.6875,
+            "right": 336.3125,
+            "bottom": 376.6875,
+            "left": 28.796875
+          },
+          "lines": 1,
+          "width": 720,
+          "scrollWidth": 720,
+          "separation": {
+            "textRight": 336,
+            "commonRows": 52,
+            "minimum": 27,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-999",
+        "width": 999,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 77.922,
+          "letterSpacing": -6.85714,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.10389px 1.87013px 0px",
+          "title": {
+            "x": 39.953125,
+            "y": 281.046875,
+            "width": 395.5,
+            "height": 86.484375,
+            "top": 281.046875,
+            "right": 435.453125,
+            "bottom": 367.53125,
+            "left": 39.953125
+          },
+          "text": {
+            "x": 39.953125,
+            "y": 264.046875,
+            "width": 395.5,
+            "height": 110,
+            "top": 264.046875,
+            "right": 435.453125,
+            "bottom": 374.046875,
+            "left": 39.953125
+          },
+          "lines": 1,
+          "width": 999,
+          "scrollWidth": 999,
+          "separation": {
+            "textRight": 438,
+            "commonRows": 72,
+            "minimum": 99,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 77.922,
+          "letterSpacing": -4.90909,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.10389px 1.87013px 0px",
+          "title": {
+            "x": 39.953125,
+            "y": 281.046875,
+            "width": 414.96875,
+            "height": 86.484375,
+            "top": 281.046875,
+            "right": 454.921875,
+            "bottom": 367.53125,
+            "left": 39.953125
+          },
+          "text": {
+            "x": 39.953125,
+            "y": 264.046875,
+            "width": 414.96875,
+            "height": 110,
+            "top": 264.046875,
+            "right": 454.921875,
+            "bottom": 374.046875,
+            "left": 39.953125
+          },
+          "lines": 1,
+          "width": 999,
+          "scrollWidth": 999,
+          "separation": {
+            "textRight": 456,
+            "commonRows": 72,
+            "minimum": 81,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 77.922,
+          "letterSpacing": -4.51948,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.10389px 1.87013px 0px",
+          "title": {
+            "x": 39.953125,
+            "y": 281.046875,
+            "width": 418.875,
+            "height": 86.484375,
+            "top": 281.046875,
+            "right": 458.828125,
+            "bottom": 367.53125,
+            "left": 39.953125
+          },
+          "text": {
+            "x": 39.953125,
+            "y": 264.046875,
+            "width": 418.875,
+            "height": 110,
+            "top": 264.046875,
+            "right": 458.828125,
+            "bottom": 374.046875,
+            "left": 39.953125
+          },
+          "lines": 1,
+          "width": 999,
+          "scrollWidth": 999,
+          "separation": {
+            "textRight": 459,
+            "commonRows": 72,
+            "minimum": 78,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 77.922,
+          "letterSpacing": -3.74026,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.10389px 1.87013px 0px",
+          "title": {
+            "x": 39.953125,
+            "y": 281.046875,
+            "width": 426.65625,
+            "height": 86.484375,
+            "top": 281.046875,
+            "right": 466.609375,
+            "bottom": 367.53125,
+            "left": 39.953125
+          },
+          "text": {
+            "x": 39.953125,
+            "y": 264.046875,
+            "width": 426.65625,
+            "height": 110,
+            "top": 264.046875,
+            "right": 466.609375,
+            "bottom": 374.046875,
+            "left": 39.953125
+          },
+          "lines": 1,
+          "width": 999,
+          "scrollWidth": 999,
+          "separation": {
+            "textRight": 467,
+            "commonRows": 72,
+            "minimum": 70,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1050",
+        "width": 1050,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 81.9,
+          "letterSpacing": -7.2072,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.2113px 1.9656px 0px",
+          "title": {
+            "x": 202,
+            "y": 237.03125,
+            "width": 415.703125,
+            "height": 90.890625,
+            "top": 237.03125,
+            "right": 617.703125,
+            "bottom": 327.921875,
+            "left": 202
+          },
+          "text": {
+            "x": 202,
+            "y": 220.03125,
+            "width": 415.703125,
+            "height": 115,
+            "top": 220.03125,
+            "right": 617.703125,
+            "bottom": 335.03125,
+            "left": 202
+          },
+          "lines": 1,
+          "width": 1050,
+          "scrollWidth": 1050,
+          "separation": {
+            "textRight": 621,
+            "commonRows": 76,
+            "minimum": -12,
+            "overlapRows": 32
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 81.9,
+          "letterSpacing": -5.1597,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.2113px 1.9656px 0px",
+          "title": {
+            "x": 202,
+            "y": 237.03125,
+            "width": 436.171875,
+            "height": 90.890625,
+            "top": 237.03125,
+            "right": 638.171875,
+            "bottom": 327.921875,
+            "left": 202
+          },
+          "text": {
+            "x": 202,
+            "y": 220.03125,
+            "width": 436.171875,
+            "height": 115,
+            "top": 220.03125,
+            "right": 638.171875,
+            "bottom": 335.03125,
+            "left": 202
+          },
+          "lines": 1,
+          "width": 1050,
+          "scrollWidth": 1050,
+          "separation": {
+            "textRight": 639,
+            "commonRows": 76,
+            "minimum": -30,
+            "overlapRows": 45
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 81.9,
+          "letterSpacing": -4.7502,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.2113px 1.9656px 0px",
+          "title": {
+            "x": 202,
+            "y": 237.03125,
+            "width": 440.265625,
+            "height": 90.890625,
+            "top": 237.03125,
+            "right": 642.265625,
+            "bottom": 327.921875,
+            "left": 202
+          },
+          "text": {
+            "x": 202,
+            "y": 220.03125,
+            "width": 440.265625,
+            "height": 115,
+            "top": 220.03125,
+            "right": 642.265625,
+            "bottom": 335.03125,
+            "left": 202
+          },
+          "lines": 1,
+          "width": 1050,
+          "scrollWidth": 1050,
+          "separation": {
+            "textRight": 643,
+            "commonRows": 76,
+            "minimum": -34,
+            "overlapRows": 45
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 81.9,
+          "letterSpacing": -3.9312,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.2113px 1.9656px 0px",
+          "title": {
+            "x": 202,
+            "y": 237.03125,
+            "width": 448.453125,
+            "height": 90.890625,
+            "top": 237.03125,
+            "right": 650.453125,
+            "bottom": 327.921875,
+            "left": 202
+          },
+          "text": {
+            "x": 202,
+            "y": 220.03125,
+            "width": 448.453125,
+            "height": 115,
+            "top": 220.03125,
+            "right": 650.453125,
+            "bottom": 335.03125,
+            "left": 202
+          },
+          "lines": 1,
+          "width": 1050,
+          "scrollWidth": 1050,
+          "separation": {
+            "textRight": 650,
+            "commonRows": 76,
+            "minimum": -41,
+            "overlapRows": 59
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1100",
+        "width": 1100,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 85.8,
+          "letterSpacing": -7.5504,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.3166px 2.0592px 0px",
+          "title": {
+            "x": 204,
+            "y": 234.859375,
+            "width": 435.484375,
+            "height": 95.21875,
+            "top": 234.859375,
+            "right": 639.484375,
+            "bottom": 330.078125,
+            "left": 204
+          },
+          "text": {
+            "x": 204,
+            "y": 215.859375,
+            "width": 435.484375,
+            "height": 121,
+            "top": 215.859375,
+            "right": 639.484375,
+            "bottom": 336.859375,
+            "left": 204
+          },
+          "lines": 1,
+          "width": 1100,
+          "scrollWidth": 1100,
+          "separation": {
+            "textRight": 643,
+            "commonRows": 80,
+            "minimum": -8,
+            "overlapRows": 36
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 85.8,
+          "letterSpacing": -5.4054,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.3166px 2.0592px 0px",
+          "title": {
+            "x": 204,
+            "y": 234.859375,
+            "width": 456.9375,
+            "height": 95.21875,
+            "top": 234.859375,
+            "right": 660.9375,
+            "bottom": 330.078125,
+            "left": 204
+          },
+          "text": {
+            "x": 204,
+            "y": 215.859375,
+            "width": 456.9375,
+            "height": 121,
+            "top": 215.859375,
+            "right": 660.9375,
+            "bottom": 336.859375,
+            "left": 204
+          },
+          "lines": 1,
+          "width": 1100,
+          "scrollWidth": 1100,
+          "separation": {
+            "textRight": 662,
+            "commonRows": 80,
+            "minimum": -27,
+            "overlapRows": 47
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 85.8,
+          "letterSpacing": -4.9764,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.3166px 2.0592px 0px",
+          "title": {
+            "x": 204,
+            "y": 234.859375,
+            "width": 461.234375,
+            "height": 95.21875,
+            "top": 234.859375,
+            "right": 665.234375,
+            "bottom": 330.078125,
+            "left": 204
+          },
+          "text": {
+            "x": 204,
+            "y": 215.859375,
+            "width": 461.234375,
+            "height": 121,
+            "top": 215.859375,
+            "right": 665.234375,
+            "bottom": 336.859375,
+            "left": 204
+          },
+          "lines": 1,
+          "width": 1100,
+          "scrollWidth": 1100,
+          "separation": {
+            "textRight": 666,
+            "commonRows": 80,
+            "minimum": -31,
+            "overlapRows": 47
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 85.8,
+          "letterSpacing": -4.1184,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.3166px 2.0592px 0px",
+          "title": {
+            "x": 204,
+            "y": 234.859375,
+            "width": 469.8125,
+            "height": 95.21875,
+            "top": 234.859375,
+            "right": 673.8125,
+            "bottom": 330.078125,
+            "left": 204
+          },
+          "text": {
+            "x": 204,
+            "y": 215.859375,
+            "width": 469.8125,
+            "height": 121,
+            "top": 215.859375,
+            "right": 673.8125,
+            "bottom": 336.859375,
+            "left": 204
+          },
+          "lines": 1,
+          "width": 1100,
+          "scrollWidth": 1100,
+          "separation": {
+            "textRight": 674,
+            "commonRows": 80,
+            "minimum": -39,
+            "overlapRows": 63
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1120",
+        "width": 1120,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 87.36,
+          "letterSpacing": -7.68768,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.35872px 2.09664px 0px",
+          "title": {
+            "x": 204.796875,
+            "y": 234,
+            "width": 443.40625,
+            "height": 96.953125,
+            "top": 234,
+            "right": 648.203125,
+            "bottom": 330.953125,
+            "left": 204.796875
+          },
+          "text": {
+            "x": 204.796875,
+            "y": 215,
+            "width": 443.40625,
+            "height": 123,
+            "top": 215,
+            "right": 648.203125,
+            "bottom": 338,
+            "left": 204.796875
+          },
+          "lines": 1,
+          "width": 1120,
+          "scrollWidth": 1120,
+          "separation": {
+            "textRight": 651,
+            "commonRows": 80,
+            "minimum": -5,
+            "overlapRows": 29
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 87.36,
+          "letterSpacing": -5.50368,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.35872px 2.09664px 0px",
+          "title": {
+            "x": 204.796875,
+            "y": 234,
+            "width": 465.25,
+            "height": 96.953125,
+            "top": 234,
+            "right": 670.046875,
+            "bottom": 330.953125,
+            "left": 204.796875
+          },
+          "text": {
+            "x": 204.796875,
+            "y": 215,
+            "width": 465.25,
+            "height": 123,
+            "top": 215,
+            "right": 670.046875,
+            "bottom": 338,
+            "left": 204.796875
+          },
+          "lines": 1,
+          "width": 1120,
+          "scrollWidth": 1120,
+          "separation": {
+            "textRight": 671,
+            "commonRows": 80,
+            "minimum": -24,
+            "overlapRows": 47
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 87.36,
+          "letterSpacing": -5.06688,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.35872px 2.09664px 0px",
+          "title": {
+            "x": 204.796875,
+            "y": 234,
+            "width": 469.625,
+            "height": 96.953125,
+            "top": 234,
+            "right": 674.421875,
+            "bottom": 330.953125,
+            "left": 204.796875
+          },
+          "text": {
+            "x": 204.796875,
+            "y": 215,
+            "width": 469.625,
+            "height": 123,
+            "top": 215,
+            "right": 674.421875,
+            "bottom": 338,
+            "left": 204.796875
+          },
+          "lines": 1,
+          "width": 1120,
+          "scrollWidth": 1120,
+          "separation": {
+            "textRight": 675,
+            "commonRows": 80,
+            "minimum": -28,
+            "overlapRows": 47
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 87.36,
+          "letterSpacing": -4.19328,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.35872px 2.09664px 0px",
+          "title": {
+            "x": 204.796875,
+            "y": 234,
+            "width": 478.359375,
+            "height": 96.953125,
+            "top": 234,
+            "right": 683.15625,
+            "bottom": 330.953125,
+            "left": 204.796875
+          },
+          "text": {
+            "x": 204.796875,
+            "y": 215,
+            "width": 478.359375,
+            "height": 123,
+            "top": 215,
+            "right": 683.15625,
+            "bottom": 338,
+            "left": 204.796875
+          },
+          "lines": 1,
+          "width": 1120,
+          "scrollWidth": 1120,
+          "separation": {
+            "textRight": 683,
+            "commonRows": 80,
+            "minimum": -36,
+            "overlapRows": 61
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1140",
+        "width": 1140,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 88.92,
+          "letterSpacing": -7.82496,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.40084px 2.13408px 0px",
+          "title": {
+            "x": 205.59375,
+            "y": 233.125,
+            "width": 451.328125,
+            "height": 98.6875,
+            "top": 233.125,
+            "right": 656.921875,
+            "bottom": 331.8125,
+            "left": 205.59375
+          },
+          "text": {
+            "x": 205.59375,
+            "y": 214.125,
+            "width": 451.328125,
+            "height": 126,
+            "top": 214.125,
+            "right": 656.921875,
+            "bottom": 340.125,
+            "left": 205.59375
+          },
+          "lines": 1,
+          "width": 1140,
+          "scrollWidth": 1140,
+          "separation": {
+            "textRight": 660,
+            "commonRows": 83,
+            "minimum": -4,
+            "overlapRows": 28
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 88.92,
+          "letterSpacing": -5.60196,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.40084px 2.13408px 0px",
+          "title": {
+            "x": 205.59375,
+            "y": 233.125,
+            "width": 473.5625,
+            "height": 98.6875,
+            "top": 233.125,
+            "right": 679.15625,
+            "bottom": 331.8125,
+            "left": 205.59375
+          },
+          "text": {
+            "x": 205.59375,
+            "y": 214.125,
+            "width": 473.5625,
+            "height": 126,
+            "top": 214.125,
+            "right": 679.15625,
+            "bottom": 340.125,
+            "left": 205.59375
+          },
+          "lines": 1,
+          "width": 1140,
+          "scrollWidth": 1140,
+          "separation": {
+            "textRight": 680,
+            "commonRows": 83,
+            "minimum": -24,
+            "overlapRows": 48
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 88.92,
+          "letterSpacing": -5.15736,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.40084px 2.13408px 0px",
+          "title": {
+            "x": 205.59375,
+            "y": 233.125,
+            "width": 478,
+            "height": 98.6875,
+            "top": 233.125,
+            "right": 683.59375,
+            "bottom": 331.8125,
+            "left": 205.59375
+          },
+          "text": {
+            "x": 205.59375,
+            "y": 214.125,
+            "width": 478,
+            "height": 126,
+            "top": 214.125,
+            "right": 683.59375,
+            "bottom": 340.125,
+            "left": 205.59375
+          },
+          "lines": 1,
+          "width": 1140,
+          "scrollWidth": 1140,
+          "separation": {
+            "textRight": 684,
+            "commonRows": 83,
+            "minimum": -28,
+            "overlapRows": 48
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 88.92,
+          "letterSpacing": -4.26816,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.40084px 2.13408px 0px",
+          "title": {
+            "x": 205.59375,
+            "y": 233.125,
+            "width": 486.890625,
+            "height": 98.6875,
+            "top": 233.125,
+            "right": 692.484375,
+            "bottom": 331.8125,
+            "left": 205.59375
+          },
+          "text": {
+            "x": 205.59375,
+            "y": 214.125,
+            "width": 486.890625,
+            "height": 126,
+            "top": 214.125,
+            "right": 692.484375,
+            "bottom": 340.125,
+            "left": 205.59375
+          },
+          "lines": 1,
+          "width": 1140,
+          "scrollWidth": 1140,
+          "separation": {
+            "textRight": 692,
+            "commonRows": 83,
+            "minimum": -36,
+            "overlapRows": 63
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1160",
+        "width": 1160,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 90.48,
+          "letterSpacing": -7.96224,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.44296px 2.17152px 0px",
+          "title": {
+            "x": 206.390625,
+            "y": 232.265625,
+            "width": 459.25,
+            "height": 100.421875,
+            "top": 232.265625,
+            "right": 665.640625,
+            "bottom": 332.6875,
+            "left": 206.390625
+          },
+          "text": {
+            "x": 206.390625,
+            "y": 212.265625,
+            "width": 459.25,
+            "height": 128,
+            "top": 212.265625,
+            "right": 665.640625,
+            "bottom": 340.265625,
+            "left": 206.390625
+          },
+          "lines": 1,
+          "width": 1160,
+          "scrollWidth": 1160,
+          "separation": {
+            "textRight": 669,
+            "commonRows": 83,
+            "minimum": -3,
+            "overlapRows": 12
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 90.48,
+          "letterSpacing": -5.70024,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.44296px 2.17152px 0px",
+          "title": {
+            "x": 206.390625,
+            "y": 232.265625,
+            "width": 481.859375,
+            "height": 100.421875,
+            "top": 232.265625,
+            "right": 688.25,
+            "bottom": 332.6875,
+            "left": 206.390625
+          },
+          "text": {
+            "x": 206.390625,
+            "y": 212.265625,
+            "width": 481.859375,
+            "height": 128,
+            "top": 212.265625,
+            "right": 688.25,
+            "bottom": 340.265625,
+            "left": 206.390625
+          },
+          "lines": 1,
+          "width": 1160,
+          "scrollWidth": 1160,
+          "separation": {
+            "textRight": 689,
+            "commonRows": 83,
+            "minimum": -23,
+            "overlapRows": 49
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 90.48,
+          "letterSpacing": -5.24784,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.44296px 2.17152px 0px",
+          "title": {
+            "x": 206.390625,
+            "y": 232.265625,
+            "width": 486.390625,
+            "height": 100.421875,
+            "top": 232.265625,
+            "right": 692.78125,
+            "bottom": 332.6875,
+            "left": 206.390625
+          },
+          "text": {
+            "x": 206.390625,
+            "y": 212.265625,
+            "width": 486.390625,
+            "height": 128,
+            "top": 212.265625,
+            "right": 692.78125,
+            "bottom": 340.265625,
+            "left": 206.390625
+          },
+          "lines": 1,
+          "width": 1160,
+          "scrollWidth": 1160,
+          "separation": {
+            "textRight": 693,
+            "commonRows": 83,
+            "minimum": -27,
+            "overlapRows": 49
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 90.48,
+          "letterSpacing": -4.34304,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.44296px 2.17152px 0px",
+          "title": {
+            "x": 206.390625,
+            "y": 232.265625,
+            "width": 495.4375,
+            "height": 100.421875,
+            "top": 232.265625,
+            "right": 701.828125,
+            "bottom": 332.6875,
+            "left": 206.390625
+          },
+          "text": {
+            "x": 206.390625,
+            "y": 212.265625,
+            "width": 495.4375,
+            "height": 128,
+            "top": 212.265625,
+            "right": 701.828125,
+            "bottom": 340.265625,
+            "left": 206.390625
+          },
+          "lines": 1,
+          "width": 1160,
+          "scrollWidth": 1160,
+          "separation": {
+            "textRight": 701,
+            "commonRows": 83,
+            "minimum": -35,
+            "overlapRows": 60
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1180",
+        "width": 1180,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 92.04,
+          "letterSpacing": -8.09952,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.48508px 2.20896px 0px",
+          "title": {
+            "x": 207.1875,
+            "y": 231.390625,
+            "width": 467.15625,
+            "height": 102.15625,
+            "top": 231.390625,
+            "right": 674.34375,
+            "bottom": 333.546875,
+            "left": 207.1875
+          },
+          "text": {
+            "x": 207.1875,
+            "y": 212.390625,
+            "width": 467.15625,
+            "height": 129,
+            "top": 212.390625,
+            "right": 674.34375,
+            "bottom": 341.390625,
+            "left": 207.1875
+          },
+          "lines": 1,
+          "width": 1180,
+          "scrollWidth": 1180,
+          "separation": {
+            "textRight": 678,
+            "commonRows": 85,
+            "minimum": 6,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 92.04,
+          "letterSpacing": -5.79852,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.48508px 2.20896px 0px",
+          "title": {
+            "x": 207.1875,
+            "y": 231.390625,
+            "width": 490.171875,
+            "height": 102.15625,
+            "top": 231.390625,
+            "right": 697.359375,
+            "bottom": 333.546875,
+            "left": 207.1875
+          },
+          "text": {
+            "x": 207.1875,
+            "y": 212.390625,
+            "width": 490.171875,
+            "height": 129,
+            "top": 212.390625,
+            "right": 697.359375,
+            "bottom": 341.390625,
+            "left": 207.1875
+          },
+          "lines": 1,
+          "width": 1180,
+          "scrollWidth": 1180,
+          "separation": {
+            "textRight": 699,
+            "commonRows": 85,
+            "minimum": -14,
+            "overlapRows": 48
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 92.04,
+          "letterSpacing": -5.33832,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.48508px 2.20896px 0px",
+          "title": {
+            "x": 207.1875,
+            "y": 231.390625,
+            "width": 494.78125,
+            "height": 102.15625,
+            "top": 231.390625,
+            "right": 701.96875,
+            "bottom": 333.546875,
+            "left": 207.1875
+          },
+          "text": {
+            "x": 207.1875,
+            "y": 212.390625,
+            "width": 494.78125,
+            "height": 129,
+            "top": 212.390625,
+            "right": 701.96875,
+            "bottom": 341.390625,
+            "left": 207.1875
+          },
+          "lines": 1,
+          "width": 1180,
+          "scrollWidth": 1180,
+          "separation": {
+            "textRight": 703,
+            "commonRows": 85,
+            "minimum": -19,
+            "overlapRows": 50
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 92.04,
+          "letterSpacing": -4.41792,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.48508px 2.20896px 0px",
+          "title": {
+            "x": 207.1875,
+            "y": 231.390625,
+            "width": 503.984375,
+            "height": 102.15625,
+            "top": 231.390625,
+            "right": 711.171875,
+            "bottom": 333.546875,
+            "left": 207.1875
+          },
+          "text": {
+            "x": 207.1875,
+            "y": 212.390625,
+            "width": 503.984375,
+            "height": 129,
+            "top": 212.390625,
+            "right": 711.171875,
+            "bottom": 341.390625,
+            "left": 207.1875
+          },
+          "lines": 1,
+          "width": 1180,
+          "scrollWidth": 1180,
+          "separation": {
+            "textRight": 711,
+            "commonRows": 85,
+            "minimum": -27,
+            "overlapRows": 50
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1200",
+        "width": 1200,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 93.6,
+          "letterSpacing": -8.2368,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.5272px 2.2464px 0px",
+          "title": {
+            "x": 208,
+            "y": 230.53125,
+            "width": 475.078125,
+            "height": 103.875,
+            "top": 230.53125,
+            "right": 683.078125,
+            "bottom": 334.40625,
+            "left": 208
+          },
+          "text": {
+            "x": 208,
+            "y": 210.53125,
+            "width": 475.078125,
+            "height": 132,
+            "top": 210.53125,
+            "right": 683.078125,
+            "bottom": 342.53125,
+            "left": 208
+          },
+          "lines": 1,
+          "width": 1200,
+          "scrollWidth": 1200,
+          "separation": {
+            "textRight": 687,
+            "commonRows": 87,
+            "minimum": 16,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 93.6,
+          "letterSpacing": -5.8968,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.5272px 2.2464px 0px",
+          "title": {
+            "x": 208,
+            "y": 230.53125,
+            "width": 498.484375,
+            "height": 103.875,
+            "top": 230.53125,
+            "right": 706.484375,
+            "bottom": 334.40625,
+            "left": 208
+          },
+          "text": {
+            "x": 208,
+            "y": 210.53125,
+            "width": 498.484375,
+            "height": 132,
+            "top": 210.53125,
+            "right": 706.484375,
+            "bottom": 342.53125,
+            "left": 208
+          },
+          "lines": 1,
+          "width": 1200,
+          "scrollWidth": 1200,
+          "separation": {
+            "textRight": 708,
+            "commonRows": 87,
+            "minimum": -5,
+            "overlapRows": 18
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 93.6,
+          "letterSpacing": -5.4288,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.5272px 2.2464px 0px",
+          "title": {
+            "x": 208,
+            "y": 230.53125,
+            "width": 503.15625,
+            "height": 103.875,
+            "top": 230.53125,
+            "right": 711.15625,
+            "bottom": 334.40625,
+            "left": 208
+          },
+          "text": {
+            "x": 208,
+            "y": 210.53125,
+            "width": 503.15625,
+            "height": 132,
+            "top": 210.53125,
+            "right": 711.15625,
+            "bottom": 342.53125,
+            "left": 208
+          },
+          "lines": 1,
+          "width": 1200,
+          "scrollWidth": 1200,
+          "separation": {
+            "textRight": 712,
+            "commonRows": 87,
+            "minimum": -10,
+            "overlapRows": 43
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 93.6,
+          "letterSpacing": -4.4928,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.5272px 2.2464px 0px",
+          "title": {
+            "x": 208,
+            "y": 230.53125,
+            "width": 512.515625,
+            "height": 103.875,
+            "top": 230.53125,
+            "right": 720.515625,
+            "bottom": 334.40625,
+            "left": 208
+          },
+          "text": {
+            "x": 208,
+            "y": 210.53125,
+            "width": 512.515625,
+            "height": 132,
+            "top": 210.53125,
+            "right": 720.515625,
+            "bottom": 342.53125,
+            "left": 208
+          },
+          "lines": 1,
+          "width": 1200,
+          "scrollWidth": 1200,
+          "separation": {
+            "textRight": 721,
+            "commonRows": 87,
+            "minimum": -18,
+            "overlapRows": 51
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "width-1220",
+        "width": 1220,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 95.16,
+          "letterSpacing": -8.37408,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.56932px 2.28384px 0px",
+          "title": {
+            "x": 208.796875,
+            "y": 229.671875,
+            "width": 483,
+            "height": 105.609375,
+            "top": 229.671875,
+            "right": 691.796875,
+            "bottom": 335.28125,
+            "left": 208.796875
+          },
+          "text": {
+            "x": 208.796875,
+            "y": 209.671875,
+            "width": 483,
+            "height": 134,
+            "top": 209.671875,
+            "right": 691.796875,
+            "bottom": 343.671875,
+            "left": 208.796875
+          },
+          "lines": 1,
+          "width": 1220,
+          "scrollWidth": 1220,
+          "separation": {
+            "textRight": 696,
+            "commonRows": 88,
+            "minimum": 27,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 95.16,
+          "letterSpacing": -5.99508,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.56932px 2.28384px 0px",
+          "title": {
+            "x": 208.796875,
+            "y": 229.671875,
+            "width": 506.78125,
+            "height": 105.609375,
+            "top": 229.671875,
+            "right": 715.578125,
+            "bottom": 335.28125,
+            "left": 208.796875
+          },
+          "text": {
+            "x": 208.796875,
+            "y": 209.671875,
+            "width": 506.78125,
+            "height": 134,
+            "top": 209.671875,
+            "right": 715.578125,
+            "bottom": 343.671875,
+            "left": 208.796875
+          },
+          "lines": 1,
+          "width": 1220,
+          "scrollWidth": 1220,
+          "separation": {
+            "textRight": 717,
+            "commonRows": 88,
+            "minimum": 6,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "030",
+            "add": 0.03,
+            "spacing": "-0.058em"
+          },
+          "size": 95.16,
+          "letterSpacing": -5.51928,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.56932px 2.28384px 0px",
+          "title": {
+            "x": 208.796875,
+            "y": 229.671875,
+            "width": 511.546875,
+            "height": 105.609375,
+            "top": 229.671875,
+            "right": 720.34375,
+            "bottom": 335.28125,
+            "left": 208.796875
+          },
+          "text": {
+            "x": 208.796875,
+            "y": 209.671875,
+            "width": 511.546875,
+            "height": 134,
+            "top": 209.671875,
+            "right": 720.34375,
+            "bottom": 343.671875,
+            "left": 208.796875
+          },
+          "lines": 1,
+          "width": 1220,
+          "scrollWidth": 1220,
+          "separation": {
+            "textRight": 721,
+            "commonRows": 88,
+            "minimum": 1,
+            "overlapRows": 0
+          }
+        },
+        {
+          "candidate": {
+            "key": "040",
+            "add": 0.04,
+            "spacing": "-0.048em"
+          },
+          "size": 95.16,
+          "letterSpacing": -4.56768,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.56932px 2.28384px 0px",
+          "title": {
+            "x": 208.796875,
+            "y": 229.671875,
+            "width": 521.0625,
+            "height": 105.609375,
+            "top": 229.671875,
+            "right": 729.859375,
+            "bottom": 335.28125,
+            "left": 208.796875
+          },
+          "text": {
+            "x": 208.796875,
+            "y": 209.671875,
+            "width": 521.0625,
+            "height": 134,
+            "top": 209.671875,
+            "right": 729.859375,
+            "bottom": 343.671875,
+            "left": 208.796875
+          },
+          "lines": 1,
+          "width": 1220,
+          "scrollWidth": 1220,
+          "separation": {
+            "textRight": 730,
+            "commonRows": 88,
+            "minimum": -7,
+            "overlapRows": 30
+          }
+        }
+      ],
+      "animated": []
+    }
+  ],
+  "applied": [
+    {
+      "view": {
+        "key": "desktop",
+        "width": 1440,
+        "height": 900,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 112.32,
+          "letterSpacing": -7.07616,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 270.140625,
+            "width": 598.171875,
+            "height": 124.65625,
+            "top": 270.140625,
+            "right": 842.953125,
+            "bottom": 394.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 246.140625,
+            "width": 598.171875,
+            "height": 159,
+            "top": 246.140625,
+            "right": 842.953125,
+            "bottom": 405.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 844,
+            "commonRows": 103,
+            "minimum": 18,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "112.32px",
+            "900",
+            "111.197px",
+            "-7.07616px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            224.78125,
+            280.06060791015625,
+            598.171875,
+            111.1875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "112.32px",
+                "900",
+                "111.197px",
+                "-7.07616px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                224.78125,
+                280.06060791015625,
+                598.171875,
+                124.65625
+              ]
+            }
+          ],
+          "signal": {
+            "left": 826.28125,
+            "right": 1114.28125
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "tablet",
+        "width": 768,
+        "height": 1024,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 59.904,
+          "letterSpacing": -3.77395,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.61741px 1.4377px 0px",
+          "title": {
+            "x": 30.71875,
+            "y": 391.03125,
+            "width": 319,
+            "height": 66.484375,
+            "top": 391.03125,
+            "right": 349.71875,
+            "bottom": 457.515625,
+            "left": 30.71875
+          },
+          "text": {
+            "x": 30.71875,
+            "y": 378.03125,
+            "width": 319,
+            "height": 85,
+            "top": 378.03125,
+            "right": 349.71875,
+            "bottom": 463.03125,
+            "left": 30.71875
+          },
+          "lines": 1,
+          "width": 768,
+          "scrollWidth": 768,
+          "separation": {
+            "textRight": 350,
+            "commonRows": 56,
+            "minimum": 37,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "59.904px",
+            "900",
+            "59.305px",
+            "-3.77395px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            25.118743896484375,
+            398.0712585449219,
+            319,
+            59.296875
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "59.904px",
+                "900",
+                "59.305px",
+                "-3.77395px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                25.118743896484375,
+                398.0712585449219,
+                319,
+                66.484375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 291.859375,
+            "right": 568.328125
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "phone",
+        "width": 390,
+        "height": 844,
+        "mobile": true,
+        "shot": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 46.8,
+          "letterSpacing": -2.9484,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.2636px 1.1232px 0px",
+          "title": {
+            "x": 16,
+            "y": 165.40625,
+            "width": 249.25,
+            "height": 51.9375,
+            "top": 165.40625,
+            "right": 265.25,
+            "bottom": 217.34375,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 155.40625,
+            "width": 249.25,
+            "height": 66,
+            "top": 155.40625,
+            "right": 265.25,
+            "bottom": 221.40625,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 390,
+          "scrollWidth": 390,
+          "separation": {
+            "textRight": 265,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": [
+        {
+          "option": "025",
+          "reference": [
+            "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+            "46.8px",
+            "900",
+            "46.332px",
+            "-2.9484px"
+          ],
+          "label": "nobody-lab",
+          "labelBox": [
+            10.400001525878906,
+            172.44625854492188,
+            249.25,
+            46.328125
+          ],
+          "slices": [
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            },
+            {
+              "style": [
+                "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+                "46.8px",
+                "900",
+                "46.332px",
+                "-2.9484px"
+              ],
+              "content": "\"nobody-lab\"",
+              "box": [
+                10.400001525878906,
+                172.44625854492188,
+                249.25,
+                51.9375
+              ]
+            }
+          ],
+          "signal": {
+            "left": 230.109375,
+            "right": 370.5
+          },
+          "animations": 3
+        }
+      ]
+    },
+    {
+      "view": {
+        "key": "small-phone",
+        "width": 320,
+        "height": 800,
+        "mobile": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 40.8,
+          "letterSpacing": -2.5704,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.1016px 0.9792px 0px",
+          "title": {
+            "x": 16,
+            "y": 162.78125,
+            "width": 217.296875,
+            "height": 45.265625,
+            "top": 162.78125,
+            "right": 233.296875,
+            "bottom": 208.046875,
+            "left": 16
+          },
+          "text": {
+            "x": 16,
+            "y": 153.78125,
+            "width": 217.296875,
+            "height": 58,
+            "top": 153.78125,
+            "right": 233.296875,
+            "bottom": 211.78125,
+            "left": 16
+          },
+          "lines": 1,
+          "width": 320,
+          "scrollWidth": 320,
+          "separation": {
+            "textRight": 233,
+            "commonRows": 0,
+            "minimum": null,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "landscape",
+        "width": 844,
+        "height": 390,
+        "mobile": true
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 63.3,
+          "letterSpacing": -3.9879,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 1.7091px 1.5192px 0px",
+          "title": {
+            "x": 33.75,
+            "y": 165.078125,
+            "width": 337.109375,
+            "height": 70.25,
+            "top": 165.078125,
+            "right": 370.859375,
+            "bottom": 235.328125,
+            "left": 33.75
+          },
+          "text": {
+            "x": 33.75,
+            "y": 151.078125,
+            "width": 337.109375,
+            "height": 90,
+            "top": 151.078125,
+            "right": 370.859375,
+            "bottom": 241.078125,
+            "left": 33.75
+          },
+          "lines": 1,
+          "width": 844,
+          "scrollWidth": 844,
+          "separation": {
+            "textRight": 371,
+            "commonRows": 58,
+            "minimum": 256,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "nav-breakpoint",
+        "width": 1000,
+        "height": 768
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 78,
+          "letterSpacing": -6.864,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.106px 1.872px 0px",
+          "title": {
+            "x": 200,
+            "y": 225.78125,
+            "width": 395.90625,
+            "height": 86.578125,
+            "top": 225.78125,
+            "right": 595.90625,
+            "bottom": 312.359375,
+            "left": 200
+          },
+          "text": {
+            "x": 200,
+            "y": 208.78125,
+            "width": 395.90625,
+            "height": 110,
+            "top": 208.78125,
+            "right": 595.90625,
+            "bottom": 318.78125,
+            "left": 200
+          },
+          "lines": 1,
+          "width": 1000,
+          "scrollWidth": 1000,
+          "separation": {
+            "textRight": 599,
+            "commonRows": 72,
+            "minimum": -16,
+            "overlapRows": 38
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "small-desktop",
+        "width": 1024,
+        "height": 768
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 79.872,
+          "letterSpacing": -7.02874,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.15654px 1.91693px 0px",
+          "title": {
+            "x": 200.953125,
+            "y": 223.34375,
+            "width": 405.390625,
+            "height": 88.640625,
+            "top": 223.34375,
+            "right": 606.34375,
+            "bottom": 311.984375,
+            "left": 200.953125
+          },
+          "text": {
+            "x": 200.953125,
+            "y": 206.34375,
+            "width": 405.390625,
+            "height": 113,
+            "top": 206.34375,
+            "right": 606.34375,
+            "bottom": 319.34375,
+            "left": 200.953125
+          },
+          "lines": 1,
+          "width": 1024,
+          "scrollWidth": 1024,
+          "separation": {
+            "textRight": 609,
+            "commonRows": 74,
+            "minimum": -13,
+            "overlapRows": 35
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "fallback-edge",
+        "width": 1279,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 99.762,
+          "letterSpacing": -8.77906,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69357px 2.39429px 0px",
+          "title": {
+            "x": 217.421875,
+            "y": 227.109375,
+            "width": 506.34375,
+            "height": 110.734375,
+            "top": 227.109375,
+            "right": 723.765625,
+            "bottom": 337.84375,
+            "left": 217.421875
+          },
+          "text": {
+            "x": 217.421875,
+            "y": 205.109375,
+            "width": 506.34375,
+            "height": 141,
+            "top": 205.109375,
+            "right": 723.765625,
+            "bottom": 346.109375,
+            "left": 217.421875
+          },
+          "lines": 1,
+          "width": 1279,
+          "scrollWidth": 1279,
+          "separation": {
+            "textRight": 728,
+            "commonRows": 93,
+            "minimum": 54,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "wide-desktop",
+        "width": 1280,
+        "height": 800
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 99.84,
+          "letterSpacing": -6.28992,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 227.0625,
+            "width": 531.71875,
+            "height": 110.8125,
+            "top": 227.0625,
+            "right": 749.296875,
+            "bottom": 337.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 205.0625,
+            "width": 531.71875,
+            "height": 141,
+            "top": 205.0625,
+            "right": 749.296875,
+            "bottom": 346.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 751,
+            "commonRows": 93,
+            "minimum": 31,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "wide-720",
+        "width": 1280,
+        "height": 720
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 99.84,
+          "letterSpacing": -6.28992,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 192.25,
+            "width": 531.71875,
+            "height": 110.8125,
+            "top": 192.25,
+            "right": 749.296875,
+            "bottom": 303.0625,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 170.25,
+            "width": 531.71875,
+            "height": 141,
+            "top": 170.25,
+            "right": 749.296875,
+            "bottom": 311.25,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 751,
+            "commonRows": 93,
+            "minimum": 81,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "wide-960",
+        "width": 1280,
+        "height": 960
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 99.84,
+          "letterSpacing": -8.78592,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.69568px 2.39616px 0px",
+          "title": {
+            "x": 217.578125,
+            "y": 307.0625,
+            "width": 506.75,
+            "height": 110.8125,
+            "top": 307.0625,
+            "right": 724.328125,
+            "bottom": 417.875,
+            "left": 217.578125
+          },
+          "text": {
+            "x": 217.578125,
+            "y": 285.0625,
+            "width": 506.75,
+            "height": 141,
+            "top": 285.0625,
+            "right": 724.328125,
+            "bottom": 426.0625,
+            "left": 217.578125
+          },
+          "lines": 1,
+          "width": 1280,
+          "scrollWidth": 1280,
+          "separation": {
+            "textRight": 728,
+            "commonRows": 93,
+            "minimum": -3,
+            "overlapRows": 12
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "laptop",
+        "width": 1366,
+        "height": 768
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 106.548,
+          "letterSpacing": -6.71252,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 2.8768px 2.55715px 0px",
+          "title": {
+            "x": 232.203125,
+            "y": 207.34375,
+            "width": 567.390625,
+            "height": 118.25,
+            "top": 207.34375,
+            "right": 799.59375,
+            "bottom": 325.59375,
+            "left": 232.203125
+          },
+          "text": {
+            "x": 232.203125,
+            "y": 184.34375,
+            "width": 567.390625,
+            "height": 150,
+            "top": 184.34375,
+            "right": 799.59375,
+            "bottom": 334.34375,
+            "left": 232.203125
+          },
+          "lines": 1,
+          "width": 1366,
+          "scrollWidth": 1366,
+          "separation": {
+            "textRight": 802,
+            "commonRows": 99,
+            "minimum": 90,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "tall-desktop",
+        "width": 1440,
+        "height": 1080
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "original",
+            "add": 0,
+            "spacing": "-0.088em"
+          },
+          "size": 112.32,
+          "letterSpacing": -9.88416,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.03264px 2.69568px 0px",
+          "title": {
+            "x": 244.78125,
+            "y": 360.140625,
+            "width": 570.09375,
+            "height": 124.65625,
+            "top": 360.140625,
+            "right": 814.875,
+            "bottom": 484.796875,
+            "left": 244.78125
+          },
+          "text": {
+            "x": 244.78125,
+            "y": 336.140625,
+            "width": 570.09375,
+            "height": 159,
+            "top": 336.140625,
+            "right": 814.875,
+            "bottom": 495.140625,
+            "left": 244.78125
+          },
+          "lines": 1,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "separation": {
+            "textRight": 819,
+            "commonRows": 103,
+            "minimum": -3,
+            "overlapRows": 13
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "scaled-desktop",
+        "width": 1536,
+        "height": 864
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 119.808,
+          "letterSpacing": -7.5479,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.23482px 2.87539px 0px",
+          "title": {
+            "x": 261.109375,
+            "y": 247.984375,
+            "width": 638,
+            "height": 132.984375,
+            "top": 247.984375,
+            "right": 899.109375,
+            "bottom": 380.96875,
+            "left": 261.109375
+          },
+          "text": {
+            "x": 261.109375,
+            "y": 221.984375,
+            "width": 638,
+            "height": 169,
+            "top": 221.984375,
+            "right": 899.109375,
+            "bottom": 390.984375,
+            "left": 261.109375
+          },
+          "lines": 1,
+          "width": 1536,
+          "scrollWidth": 1536,
+          "separation": {
+            "textRight": 901,
+            "commonRows": 112,
+            "minimum": 82,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "mid-desktop",
+        "width": 1600,
+        "height": 1000
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 124.8,
+          "letterSpacing": -7.8624,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 3.3696px 2.9952px 0px",
+          "title": {
+            "x": 272,
+            "y": 313.21875,
+            "width": 664.640625,
+            "height": 138.515625,
+            "top": 313.21875,
+            "right": 936.640625,
+            "bottom": 451.734375,
+            "left": 272
+          },
+          "text": {
+            "x": 272,
+            "y": 286.21875,
+            "width": 664.640625,
+            "height": 176,
+            "top": 286.21875,
+            "right": 936.640625,
+            "bottom": 462.21875,
+            "left": 272
+          },
+          "lines": 1,
+          "width": 1600,
+          "scrollWidth": 1600,
+          "separation": {
+            "textRight": 939,
+            "commonRows": 116,
+            "minimum": 10,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "full-hd",
+        "width": 1920,
+        "height": 1080
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 149.76,
+          "letterSpacing": -9.43488,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.04352px 3.59424px 0px",
+          "title": {
+            "x": 313.59375,
+            "y": 339.359375,
+            "width": 797.5,
+            "height": 166.234375,
+            "top": 339.359375,
+            "right": 1111.09375,
+            "bottom": 505.59375,
+            "left": 313.59375
+          },
+          "text": {
+            "x": 313.59375,
+            "y": 307.359375,
+            "width": 797.5,
+            "height": 211,
+            "top": 307.359375,
+            "right": 1111.09375,
+            "bottom": 518.359375,
+            "left": 313.59375
+          },
+          "lines": 1,
+          "width": 1920,
+          "scrollWidth": 1920,
+          "separation": {
+            "textRight": 1114,
+            "commonRows": 139,
+            "minimum": 94,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "full-hd-tall",
+        "width": 1920,
+        "height": 1200
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 149.76,
+          "letterSpacing": -9.43488,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.04352px 3.59424px 0px",
+          "title": {
+            "x": 313.59375,
+            "y": 399.359375,
+            "width": 797.5,
+            "height": 166.234375,
+            "top": 399.359375,
+            "right": 1111.09375,
+            "bottom": 565.59375,
+            "left": 313.59375
+          },
+          "text": {
+            "x": 313.59375,
+            "y": 367.359375,
+            "width": 797.5,
+            "height": 211,
+            "top": 367.359375,
+            "right": 1111.09375,
+            "bottom": 578.359375,
+            "left": 313.59375
+          },
+          "lines": 1,
+          "width": 1920,
+          "scrollWidth": 1920,
+          "separation": {
+            "textRight": 1114,
+            "commonRows": 139,
+            "minimum": 13,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "desktop-2k",
+        "width": 2048,
+        "height": 1152
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 159.744,
+          "letterSpacing": -10.0639,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.31309px 3.83386px 0px",
+          "title": {
+            "x": 330.234375,
+            "y": 369.828125,
+            "width": 850.71875,
+            "height": 177.296875,
+            "top": 369.828125,
+            "right": 1180.953125,
+            "bottom": 547.125,
+            "left": 330.234375
+          },
+          "text": {
+            "x": 330.234375,
+            "y": 335.828125,
+            "width": 850.71875,
+            "height": 225,
+            "top": 335.828125,
+            "right": 1180.953125,
+            "bottom": 560.828125,
+            "left": 330.234375
+          },
+          "lines": 1,
+          "width": 2048,
+          "scrollWidth": 2048,
+          "separation": {
+            "textRight": 1184,
+            "commonRows": 149,
+            "minimum": 102,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    },
+    {
+      "view": {
+        "key": "ultrawide",
+        "width": 2560,
+        "height": 1440
+      },
+      "variants": [
+        {
+          "candidate": {
+            "key": "025",
+            "add": 0.025,
+            "spacing": "-0.063em"
+          },
+          "size": 178.4,
+          "letterSpacing": -11.2392,
+          "fontFamily": "\"Arial Black\", \"Segoe UI Black\", system-ui, sans-serif",
+          "fontWeight": "900",
+          "textShadow": "rgb(188, 61, 24) 4.8168px 4.2816px 0px",
+          "title": {
+            "x": 384,
+            "y": 503.46875,
+            "width": 950.09375,
+            "height": 198.015625,
+            "top": 503.46875,
+            "right": 1334.09375,
+            "bottom": 701.484375,
+            "left": 384
+          },
+          "text": {
+            "x": 384,
+            "y": 465.46875,
+            "width": 950.09375,
+            "height": 251,
+            "top": 465.46875,
+            "right": 1334.09375,
+            "bottom": 716.46875,
+            "left": 384
+          },
+          "lines": 1,
+          "width": 2560,
+          "scrollWidth": 2560,
+          "separation": {
+            "textRight": 1338,
+            "commonRows": 164,
+            "minimum": 262,
+            "overlapRows": 0
+          }
+        }
+      ],
+      "animated": []
+    }
+  ],
+  "matchingPreviewScreens": [
+    {
+      "view": "desktop",
+      "sha256": "61aa1ff370a6db2dec5c139fd753d74aa97e9c15fac7a55534e5ad0b22ac0c50"
+    },
+    {
+      "view": "tablet",
+      "sha256": "1182ed823534faf07e73309244a068d3347d4bcae4938d15c6546e4503124b2e"
+    },
+    {
+      "view": "phone",
+      "sha256": "d1ab4ec8fc0435f9bf7eec48851741572172dab70570ab47ba4a9636ebf43e30"
+    }
+  ],
+  "otherPageScreens": [
+    {
+      "page": "about",
+      "theme": "rupture",
+      "image": "rupture-about-1440-static.png",
+      "sha256": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+    },
+    {
+      "page": "archive",
+      "theme": "rupture",
+      "image": "rupture-archive-1440-static.png",
+      "sha256": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+    },
+    {
+      "page": "article",
+      "theme": "rupture",
+      "image": "rupture-article-1440-static.png",
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "page": "projects",
+      "theme": "rupture",
+      "image": "rupture-projects-1440-static.png",
+      "sha256": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+    },
+    {
+      "page": "about",
+      "theme": "rupture",
+      "image": "rupture-about-390-static.png",
+      "sha256": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+    },
+    {
+      "page": "archive",
+      "theme": "rupture",
+      "image": "rupture-archive-390-static.png",
+      "sha256": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+    },
+    {
+      "page": "article",
+      "theme": "rupture",
+      "image": "rupture-article-390-static.png",
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "page": "projects",
+      "theme": "rupture",
+      "image": "rupture-projects-390-static.png",
+      "sha256": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+    },
+    {
+      "page": "about",
+      "theme": "rupture",
+      "image": "rupture-about-1440-art-off.png",
+      "sha256": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+    },
+    {
+      "page": "archive",
+      "theme": "rupture",
+      "image": "rupture-archive-1440-art-off.png",
+      "sha256": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+    },
+    {
+      "page": "article",
+      "theme": "rupture",
+      "image": "rupture-article-1440-art-off.png",
+      "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+    },
+    {
+      "page": "projects",
+      "theme": "rupture",
+      "image": "rupture-projects-1440-art-off.png",
+      "sha256": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+    },
+    {
+      "page": "about",
+      "theme": "rupture",
+      "image": "rupture-about-390-art-off.png",
+      "sha256": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+    },
+    {
+      "page": "archive",
+      "theme": "rupture",
+      "image": "rupture-archive-390-art-off.png",
+      "sha256": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+    },
+    {
+      "page": "article",
+      "theme": "rupture",
+      "image": "rupture-article-390-art-off.png",
+      "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+    },
+    {
+      "page": "projects",
+      "theme": "rupture",
+      "image": "rupture-projects-390-art-off.png",
+      "sha256": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+    },
+    {
+      "page": "home",
+      "theme": "glass",
+      "image": "glass-home-1440-static.png",
+      "sha256": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+    },
+    {
+      "page": "about",
+      "theme": "glass",
+      "image": "glass-about-1440-static.png",
+      "sha256": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+    },
+    {
+      "page": "archive",
+      "theme": "glass",
+      "image": "glass-archive-1440-static.png",
+      "sha256": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+    },
+    {
+      "page": "article",
+      "theme": "glass",
+      "image": "glass-article-1440-static.png",
+      "sha256": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+    },
+    {
+      "page": "projects",
+      "theme": "glass",
+      "image": "glass-projects-1440-static.png",
+      "sha256": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+    },
+    {
+      "page": "home",
+      "theme": "glass",
+      "image": "glass-home-390-static.png",
+      "sha256": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+    },
+    {
+      "page": "about",
+      "theme": "glass",
+      "image": "glass-about-390-static.png",
+      "sha256": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+    },
+    {
+      "page": "archive",
+      "theme": "glass",
+      "image": "glass-archive-390-static.png",
+      "sha256": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+    },
+    {
+      "page": "article",
+      "theme": "glass",
+      "image": "glass-article-390-static.png",
+      "sha256": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+    },
+    {
+      "page": "projects",
+      "theme": "glass",
+      "image": "glass-projects-390-static.png",
+      "sha256": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+    }
+  ],
+  "layouts": 130,
+  "routes": 15,
+  "links": 591,
+  "httpResponses": 1639,
+  "naturalRecordings": 12,
+  "preview": {
+    "letterSpacing": "-0.063em",
+    "retainOriginal": {
+      "narrowWidth": [
+        1000,
+        1280
+      ],
+      "narrowUpperBoundExclusive": true,
+      "minTallWidth": 1000,
+      "aspectRatioBelow": "8:5"
+    }
+  },
+  "performance": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "before": 1364,
+      "after": 1352,
+      "cls": 0.009478672985781991,
+      "maxEvent": 0,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1344,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 100448
+        },
+        {
+          "lcp": {
+            "at": 1352,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 100448
+        },
+        {
+          "lcp": {
+            "at": 1352,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 100448
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 288,
+          "element": "rupture-horizon",
+          "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon-small.webp"
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "before": 1944,
+      "after": 1936,
+      "cls": 0.009478672985781991,
+      "maxEvent": 24,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1936,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artwork": 166972
+        },
+        {
+          "lcp": {
+            "at": 1952,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 166972
+        },
+        {
+          "lcp": {
+            "at": 1928,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 166972
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 316,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "before": 1016,
+      "after": 968,
+      "cls": 0,
+      "maxEvent": 24,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1004,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 968,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 968,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artwork": 0
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 440,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "before": 1504,
+      "after": 1396,
+      "cls": 0.009478672985781991,
+      "maxEvent": 40,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1424,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 1368,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 1396,
+            "element": "projects-subtitle",
+            "url": null
+          },
+          "cls": 0.009478672985781991,
+          "artwork": 0
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 568,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "before": 104,
+      "after": 88,
+      "cls": 0.005555555555555556,
+      "maxEvent": 0,
+      "samples": [
+        {
+          "lcp": {
+            "at": 116,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "artwork": 303768
+        },
+        {
+          "lcp": {
+            "at": 84,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "artwork": 303768
+        },
+        {
+          "lcp": {
+            "at": 88,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "artwork": 303768
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 64,
+          "element": "rupture-horizon",
+          "url": "http://127.0.0.1:59603/rupture/assets/hero-horizon.webp"
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "before": 68,
+      "after": 56,
+      "cls": 0.005614035087719298,
+      "maxEvent": 24,
+      "samples": [
+        {
+          "lcp": {
+            "at": 48,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005555555555555556,
+          "artwork": 166972
+        },
+        {
+          "lcp": {
+            "at": 56,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005555555555555556,
+          "artwork": 166972
+        },
+        {
+          "lcp": {
+            "at": 60,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "artwork": 166972
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 44,
+          "element": "rupture-project-art",
+          "url": "http://127.0.0.1:59603/rupture/assets/project-shards.webp"
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "before": 64,
+      "after": 56,
+      "cls": 0.005614035087719298,
+      "maxEvent": 248,
+      "samples": [
+        {
+          "lcp": {
+            "at": 60,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 56,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 52,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "artwork": 0
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 44,
+          "element": "H1",
+          "url": null
+        },
+        "cls": 0
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "before": 128,
+      "after": 72,
+      "cls": 0.005594405594405594,
+      "maxEvent": 24,
+      "samples": [
+        {
+          "lcp": {
+            "at": 72,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 72,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artwork": 0
+        },
+        {
+          "lcp": {
+            "at": 104,
+            "element": "projects-big-title",
+            "url": null
+          },
+          "cls": 0.005594405594405594,
+          "artwork": 0
+        }
+      ],
+      "warm": {
+        "lcp": {
+          "at": 64,
+          "element": "H3",
+          "url": null
+        },
+        "cls": 0
+      }
+    }
+  ],
+  "articleOutlineRetake": {
+    "browser": "Chrome/158.0.8127.107",
+    "cases": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 3184
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 3184
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 3184
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": []
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 7407
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 7407
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 7407
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 9135
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 9135
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 9135
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 16,
+            "id": 9135
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 596
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 596
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 596
+          }
+        ]
+      }
+    ]
+  },
+  "maintainerReview": "PENDING_REVIEW"
+}

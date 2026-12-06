@@ -1,0 +1,669 @@
+version: 1
+theme: rupture
+originals:
+  - id: v1-cyberpunk-chrome-marble-bust
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Cyberpunk Chrome Marble Bust.png
+    sha256: 343eec34b942838b42cd0272af1ca7c7820190d1a4b1d32ebfe3294f25623410
+    bytes: 2345054
+    format: PNG
+    width: 1199
+    height: 1312
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-glitched-david-neon-marble-rupture
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Glitched David_ Neon Marble Rupture.png
+    sha256: 1b7120df264962cf372ccbd6dab16d2b197fd4e4ccb295166f576526474e0ffa
+    bytes: 1828397
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-glitched-marble-bust-beneath-the-segmented-sun
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Glitched Marble Bust Beneath the Segmented Sun.png
+    sha256: 4dd4cab13040f9623dfe92939253eded25e9a50590bf217580b5b8c376635a53
+    bytes: 2653454
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-glitched-marble-david-in-neon-ruin
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Glitched Marble David in Neon Ruin.png
+    sha256: 3e44c0b90f043d8065fa3b9871118b0d640871b5bd34ca993e4a888a4775f386
+    bytes: 2389499
+    format: PNG
+    width: 1199
+    height: 1312
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-glitched-venus-in-a-cyberpunk-void
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Glitched Venus in a Cyberpunk Void.png
+    sha256: 16d219efec02cf53c162e8ee914103f05bb507c29401ab612455438f69499263
+    bytes: 2551352
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-molten-marble-david-in-neon-shadows
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Molten Marble David in Neon Shadows.png
+    sha256: b4a19ccd4f9fd108ed0cf1f00a494b78b053cc5a4af13082978fddec111d9a93
+    bytes: 2772559
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-neon-glitch-marble-bust-1
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Neon Glitch Marble Bust (1).png
+    sha256: da5358248bb554c6d58c87d884469aa45db7a1ade1a2e8c50948026249317bbe
+    bytes: 2714734
+    format: PNG
+    width: 1448
+    height: 1086
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-neon-glitch-marble-bust
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Neon Glitch Marble Bust.png
+    sha256: 028ae94da5ddde44c3a06b09d29d9832ef9d4bf826cb0497c2d3444d9befd241
+    bytes: 1771558
+    format: PNG
+    width: 1199
+    height: 1312
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-neon-glitched-marble-bust
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Neon-Glitched Marble Bust.png
+    sha256: cbc7e29530b5f53873db07bea0d28d069b5a0a4ee10ac2c81164ab0989f9ca8b
+    bytes: 2008780
+    format: PNG
+    width: 1199
+    height: 1312
+    alpha:
+      channel: true
+      fullyTransparent: 731247
+      partiallyTransparent: 841660
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v1-surreal-glitch-melt-marble-bust
+    batch: v1-Classical_Corruption
+    path: originals/v1-Classical_Corruption/Surreal Glitch-Melt Marble Bust.png
+    sha256: ab8374ddffd917f01813f7e92e0bc21c5b53364c6201e6e3691427880dbba8d9
+    bytes: 1919973
+    format: PNG
+    width: 1164
+    height: 1351
+    alpha:
+      channel: true
+      fullyTransparent: 748018
+      partiallyTransparent: 824217
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/hero-bust.webp
+        use: 首页主体
+        format: WebP
+        width: 864
+        height: 1003
+        bytes: 179850
+        alpha: true
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.82
+      - path: rupture/assets/hero-bust-small.webp
+        use: 手机首页主体
+        format: WebP
+        width: 520
+        height: 604
+        bytes: 73670
+        alpha: true
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.82
+  - id: v2-chrome-shardburst-with-neon-reflections
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Chrome Shardburst with Neon Reflections.png
+    sha256: c7ec884bb11a8a23a04f363149bc05e2b0acc268966bc4fe5a154684acd396c2
+    bytes: 1319692
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 1060779
+      partiallyTransparent: 511115
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-fractured-monolith-orange-core-and-green-wireframe
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Fractured Monolith_ Orange Core and Green Wireframe.png
+    sha256: be5029f9019a77c0f63dacb7cd3a4432486ad1efc0966b5161e05f5f26bc0112
+    bytes: 2040674
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-glitched-neon-wireframe-sunset
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Glitched Neon Wireframe Sunset.png
+    sha256: 6a6bb6bb9a37b6da20b92425d777b6bbd13dd4b5a3f589cd8a71e5e05e5ef3cf
+    bytes: 1077870
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/hero-horizon.webp
+        use: 首页远景
+        format: WebP
+        width: 1440
+        height: 810
+        bytes: 66304
+        alpha: false
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.8
+      - path: rupture/assets/hero-horizon-small.webp
+        use: 手机首页远景
+        format: WebP
+        width: 760
+        height: 428
+        bytes: 26178
+        alpha: false
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.8
+  - id: v2-glitching-chrome-orb-with-neon-fractures
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Glitching Chrome Orb with Neon Fractures.png
+    sha256: 9f2f76ba3a5ca71d67418ac33a5bd40ca961d60b8669ec66a8a73411386ca6a3
+    bytes: 1876189
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 805624
+      partiallyTransparent: 766408
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/about-orb.webp
+        use: 关于页镀铬球体
+        format: WebP
+        width: 620
+        height: 620
+        bytes: 92772
+        alpha: true
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.84
+  - id: v2-melting-chrome-cube-with-neon-reflections
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Melting Chrome Cube with Neon Reflections.png
+    sha256: e572ca940ddc09849932d004ca823666022ccd3dfc5462cc8d2962b18aa11a88
+    bytes: 1426460
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 921974
+      partiallyTransparent: 650082
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-molten-chrome-blade-assemblage
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Molten Chrome Blade Assemblage.png
+    sha256: 94ea5d15897d85bb97f88014e8f13d3318a9becc9985eecfc4bde3e0d504b297
+    bytes: 2489681
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 800360
+      partiallyTransparent: 772504
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-molten-chrome-and-blackmetal-shards
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Molten Chrome and Blackmetal Shards.png
+    sha256: dadd4f29e8d79867a475ba796e02d16353683b12a57064645737d0cca644c47e
+    bytes: 2746159
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 670945
+      partiallyTransparent: 901919
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/project-shards.webp
+        use: 项目页金属碎片
+        format: WebP
+        width: 900
+        height: 600
+        bytes: 166672
+        alpha: true
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.83
+  - id: v2-neon-brutalist-ruins-beneath-a-fragmented-sun
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Brutalist Ruins Beneath a Fragmented Sun.png
+    sha256: 18bbbc048c9dbea0f3a1206b1204906e962abea9788a3b431691e8471df13e7a
+    bytes: 2314684
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-chrome-spiked-energy-sculpture
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Chrome Spiked Energy Sculpture.png
+    sha256: 0baa602624ea49f33fbe1d1cd8e074d415ca100f418a4a21747553011c2d80d6
+    bytes: 1660466
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 1150158
+      partiallyTransparent: 422706
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-glitch-corruption-overlay
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Glitch Corruption Overlay.png
+    sha256: 7dc366925d5d5370f6dca7aa27a2ce1a2bf9c8c2583fa5f760cb099069e74ddb
+    bytes: 1653100
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 1011315
+      partiallyTransparent: 561549
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-green-crt-glitch-texture
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Green CRT Glitch Texture.png
+    sha256: f1ad31d3b71b24af093cdc952b748e27b712dcf338c2a77f836e388b35395a9c
+    bytes: 2084210
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-molten-chrome-sculpture
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Molten Chrome Sculpture.png
+    sha256: a306596350a4bdea5b1a9eff27fbb3fc9edb7b3eca4649dfb54c32e56a809c51
+    bytes: 1999318
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: true
+      fullyTransparent: 821582
+      partiallyTransparent: 750160
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-rgb-glitch-overlay
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon RGB Glitch Overlay.png
+    sha256: 64089023cf59dfb011d68e0abfab5a52c0dbfdc0d925d2a9ec9aae1aa5646f25
+    bytes: 1619432
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 1027097
+      partiallyTransparent: 545767
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/hero-signal.webp
+        use: 首页局部信号条
+        format: WebP
+        width: 650
+        height: 433
+        bytes: 56714
+        alpha: true
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.72
+  - id: v2-neon-rupture-industrial-shard-cluster
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Rupture Industrial Shard Cluster.png
+    sha256: fcab8beec9ed12e44d43edfb21d55193107c472622684414cdc15875e20cced4
+    bytes: 1484402
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: true
+      fullyTransparent: 915713
+      partiallyTransparent: 655447
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-neon-wireframe-mountain-glitchscape
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Wireframe Mountain Glitchscape.png
+    sha256: 9bff8f1b85d0163537ce129a249746752d1b3958aed1868a7c10efd8cd2d26e1
+    bytes: 1044452
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/archive-terrain.webp
+        use: 归档页线框远景
+        format: WebP
+        width: 920
+        height: 518
+        bytes: 42186
+        alpha: false
+        method: Chrome Canvas resize and WebP encode
+        quality: 0.77
+  - id: v2-neon-wireframe-ruins-in-the-void
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Neon Wireframe Ruins in the Void.png
+    sha256: a2f866931ce24d13151afef6de002193beda5db5a9820bb44c73bbf3848ca1d6
+    bytes: 1231206
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: v2-retro-glitch-gui-collage
+    batch: v2-Digital_Environment
+    path: originals/v2-Digital_Environment/Retro Glitch GUI Collage.png
+    sha256: 42b6b2fa65f4ca20835e434e752990b52b522611bf71a9d48a648bce7b86309d
+    bytes: 2087726
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 698586
+      partiallyTransparent: 874278
+    source: Maintainer-provided AI-generated candidate PNG
+    provenance: C2PA OpenAI claim present; signature not verified
+    generatedAt: unknown
+    importedAt: '2026-12-06'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: false
+    derivatives: []

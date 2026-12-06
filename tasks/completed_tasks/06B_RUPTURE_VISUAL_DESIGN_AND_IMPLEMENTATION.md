@@ -2,7 +2,7 @@
 
 状态：`COMPLETED`\
 阶段：Stage 2.5 — 独立 UI 重设计 / B：rupture 设计与实施\
-前置：[06A 架构重构](./completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md) 已完成并通过验收\
+前置：[06A 架构重构](./06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md) 已完成并通过验收\
 后续：`06C_RUPTURE_INTEGRATED_ACCEPTANCE.md`
 
 ## 1. 目标、范围与设计权责
@@ -269,3 +269,7 @@ V2 — Digital Environment：
 ### 06C 联合复验补记
 
 联合验收将技能标签移至轮廓外侧，补全真实 Hexo 输出的 C++ 和 Bash 语言标签，并将移动端目录展开改为不移动正文的浮层。真实页面、触控、原锚点、焦点、代码块及性能均已复测，参见 [06C 联合验收](./06C_RUPTURE_INTEGRATED_ACCEPTANCE.md)。
+
+### 06D 证据位置补记
+
+选定的 `asset-optimization.json` 保留在 `artifacts/06B/`。原目录内的 `asset-alpha.png`、`real-pages/` 和其他本地输出移至 `artifacts/runs/06B/legacy/`，保留原文件名及字节。[06D 迁移清单](../../artifacts/06D/migration-map.json)

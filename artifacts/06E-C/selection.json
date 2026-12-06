@@ -1,0 +1,239 @@
+{
+  "final": "artifacts/runs/06E-C/chosen-final-20261206T022204771Z/",
+  "comparison": "artifacts/runs/06E-C/final-20261206T011030153Z/",
+  "browser": "Chrome/158.0.8127.107",
+  "letterSpacing": "-0.035em",
+  "viewports": [
+    {
+      "key": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 25,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": true
+    },
+    {
+      "key": "tablet",
+      "viewport": [
+        768,
+        1024
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 22,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": true
+    },
+    {
+      "key": "phone",
+      "viewport": [
+        390,
+        844
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": null,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": true
+    },
+    {
+      "key": "small-phone",
+      "viewport": [
+        320,
+        800
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": null,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "landscape",
+      "viewport": [
+        844,
+        390
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 240,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "nav-breakpoint",
+      "viewport": [
+        1000,
+        768
+      ],
+      "letterSpacing": "-0.088em",
+      "glyphToBustGap": -16,
+      "overlapRows": 38,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "small-desktop",
+      "viewport": [
+        1024,
+        768
+      ],
+      "letterSpacing": "-0.088em",
+      "glyphToBustGap": -13,
+      "overlapRows": 35,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "fallback-edge",
+      "viewport": [
+        1279,
+        800
+      ],
+      "letterSpacing": "-0.088em",
+      "glyphToBustGap": 54,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "wide-desktop",
+      "viewport": [
+        1280,
+        800
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 37,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "wide-720",
+      "viewport": [
+        1280,
+        720
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 56,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "wide-960",
+      "viewport": [
+        1280,
+        960
+      ],
+      "letterSpacing": "-0.088em",
+      "glyphToBustGap": -3,
+      "overlapRows": 12,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "laptop",
+      "viewport": [
+        1366,
+        768
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 63,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "tall-desktop",
+      "viewport": [
+        1440,
+        1080
+      ],
+      "letterSpacing": "-0.088em",
+      "glyphToBustGap": -3,
+      "overlapRows": 13,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "scaled-desktop",
+      "viewport": [
+        1536,
+        864
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 52,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "mid-desktop",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 18,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "full-hd",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 56,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "full-hd-tall",
+      "viewport": [
+        1920,
+        1200
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 17,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "desktop-2k",
+      "viewport": [
+        2048,
+        1152
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 62,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    },
+    {
+      "key": "ultrawide",
+      "viewport": [
+        2560,
+        1440
+      ],
+      "letterSpacing": "-0.035em",
+      "glyphToBustGap": 217,
+      "overlapRows": 0,
+      "lines": 1,
+      "letterSpacingAndSlicesChecked": false
+    }
+  ],
+  "siteCaptures": 30,
+  "naturalRecordings": 12,
+  "unchangedOtherPageAndGlassScreens": 26
+}

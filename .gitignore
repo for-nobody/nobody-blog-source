@@ -1,107 +1,23 @@
-# ================================
-# IDE — Visual Studio Code
-# ================================
+# Local acceptance runs and temporary processing
+/artifacts/runs/
+/artifacts/tmp/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.ai/
+.ai-assistant/
+
+# Editors and operating systems
 .vscode/
 *.code-workspace
 .history/
-
-# ================================
-# 操作系统自动生成文件
-# ================================
-
-## Windows
-Thumbs.db
-Thumbs.db:encryptable
-Desktop.ini
-ehthumbs.db
-$RECYCLE.BIN/
-*.cab
-*.msi
-*.msm
-*.msp
-*.lnk
-
-## macOS
 .DS_Store
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
-
-## Linux
-*~
-.directory
-
-# ================================
-# 临时文件 / 编辑器备份
-# ================================
+Thumbs.db
+Desktop.ini
 *.swp
 *.swo
-*~
-*.bak
 *.tmp
 *.temp
-
-# ================================
-# 压缩文件 / 构建产物
-# ================================
-*.zip
-*.tar.gz
-*.rar
-*.7z
-
-# ================================
-# 候选原图与验收证据
-# ================================
-/art_resources/rupture/
-/artifacts/*
-!/artifacts/06A/
-/artifacts/06A/*
-!/artifacts/06A/final/
-/artifacts/06A/final/*
-!/artifacts/06A/final/glass-startup.json
-!/artifacts/06A/final/original-assets.json
-!/artifacts/06A/final/routes.json
-!/artifacts/06A/final/rupture-startup.json
-!/artifacts/06B/
-/artifacts/06B/*
-!/artifacts/06B/asset-optimization.json
-!/artifacts/06C/
-/artifacts/06C/*
-!/artifacts/06C/functional.json
-!/artifacts/06C/outline-interactions.json
-!/artifacts/06C/performance.json
-!/artifacts/06C/protection.json
-!/artifacts/06C/publication.json
-!/artifacts/06C/pages/
-/artifacts/06C/pages/*
-!/artifacts/06C/pages/rupture-home-1440.png
-!/artifacts/06C/pages/rupture-home-390.png
-
-# ================================
-# Node / npm（若未来引入）
-# ================================
-node_modules/
-package-lock.json
-!/hexo-core/package-lock.json
-yarn.lock
-
-# ================================
-# 日志文件
-# ================================
-*.log
-npm-debug.log*
-
-# ================================
-# 环境变量 / 密钥
-# ================================
-.env
-.env.local
-.env.*.local
-
-# ================================
-# AI 辅助生成记录（可选）
-# ================================
-.ai/
-.ai-assistant/
+*~

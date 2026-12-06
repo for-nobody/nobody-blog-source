@@ -34,7 +34,7 @@ NN_SHORT_TASK_NAME.md
 | 状态 | 含义 | 存放位置 |
 |---|---|---|
 | `TODO` | 已制定要求，尚未开始实施 | `tasks/` |
-| `IN_PROGRESS` | 正在修改或测试 | `tasks/` |
+| `IN_PROGRESS` | 正在修改、测试或等待维护者完成任务明定的审阅 | `tasks/` |
 | `BLOCKED` | 存在未解决的阻塞问题或缺少关键验收能力 | `tasks/` |
 | `COMPLETED` | 实施完成，全部阻断性验收通过并有真实记录 | `tasks/completed_tasks/` |
 
@@ -67,7 +67,9 @@ Windows PowerShell 等环境使用对应的移动命令即可。归档后建议�
 
 **Stage 2 — 内容建设（已归档）** 已导入六篇 Qt 教程并完成技能星图和三类项目的收尾。InputFlow 由 `hexo-core/source/_data/projects.yml` 生成并展示在解决方案下。glass 与 acid 的旧外观记录保留于历史验收。 [Task 04 验收记录](./completed_tasks/04_BRANDING_AND_UI_FINALIZATION.md) · [Task 05 验收记录](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md)
 
-**Stage 2.5 — 双主题架构与 rupture（已归档）** [06A 架构迁移](./completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md)、[06B rupture 设计](./completed_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md) 和 [06C 联合验收](./completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md) 的阻断验收全部通过，证据在 `artifacts/` 各阶段目录。glass 重设计和彩蛋系统另立任务。glass 落地后共同设计正式主题切换与 404，404 保留「这里什么都没有喵。」和「The page you are looking for has been eaten by meow.」及返回首页入口。
+**Stage 2.5 — 双主题架构与 rupture** 已归档 06A 架构迁移、06B rupture 第一版、06C 联合验收、06D 资源和证据管理及 06E rupture 视觉强化。维护者于 2026-12-06 确认 06E 结项，入场动效、首页结构与标题字距三张子卡随母卡归档。[06A](./completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md) · [06B](./completed_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md) · [06C](./completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md) · [06D](./completed_tasks/06D_RESOURCE_AND_EVIDENCE_MANAGEMENT.md) · [06E](./completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [结项证据](../artifacts/06E/README.md)
+
+glass 重设计和彩蛋系统另立任务。glass 落地后共同设计正式主题切换与 404。404 保留「这里什么都没有喵。」和「The page you are looking for has been eaten by meow.」及返回首页入口。
 
 **Stage 3 — 部署上线（后续任务）** 原生产 Task 06/07 后移，编号待统一。生产阶段配置 `https://lab.for-nobody.com`、SEO、Sitemap、Robots，并通过 `for-nobody/for-nobody.github.io` 验收发布流程、DNS、HTTPS、404 与 InputFlow 详情站状态。 [发布交接](./completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md#5-readme-与下一阶段交接)
 
@@ -77,4 +79,5 @@ Windows PowerShell 等环境使用对应的移动命令即可。归档后建议�
 - **不虚报通过**：无法启动浏览器、访问外网或运行某种测试时应注明原因，保留 `NOT RUN`；不得用静态构建成功代替 UI 交互验收。
 - **不破坏用户数据**：不得擅自删除原始设计、现有文章、未提交工作；不得使用破坏性 Git 命令或私自部署。
 - **可追溯**：任务的约束、修复方式、测试证据和延期事项应在文档中闭环。任务完成后移动原文件而非删掉历史。
+- 每次验收建立独立的 `artifacts/runs/<任务号>/<run-id>/`。在任务文件中记录实际路径和运行结果，持久化的精选报告写到 `artifacts/<任务号>/`。等待维护者审阅的任务留在本目录。[证据规范](../artifacts/README.md)
 - **范围清晰**：不在当前阶段偷偷展开新需求。新增问题按严重程度纳入本任务缺陷记录，或拆成新的独立任务。

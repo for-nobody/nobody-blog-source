@@ -1,0 +1,3659 @@
+{
+  "baseline": "artifacts/runs/06E-B/final-20261206T002036659Z",
+  "current": "artifacts/runs/06E-B/home-final-20261206T004324648Z",
+  "protocol": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mobile": true,
+      "cpu": 4,
+      "network": {
+        "offline": false,
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750
+      }
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false,
+      "cpu": 1,
+      "network": {
+        "offline": false,
+        "latency": 0,
+        "downloadThroughput": -1,
+        "uploadThroughput": -1
+      }
+    }
+  ],
+  "cases": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "before": {
+        "lcpMedian": 1580,
+        "clsMax": 0,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1592,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "bytes": 172447,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          },
+          {
+            "lcp": {
+              "at": 1568,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "bytes": 172447,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          },
+          {
+            "lcp": {
+              "at": 1580,
+              "element": "rupture-bust",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-bust-small.webp"
+            },
+            "cls": 0,
+            "bytes": 172447,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 296,
+            "element": "rupture-bust",
+            "url": "http://127.0.0.1:65445/rupture/assets/hero-bust-small.webp"
+          },
+          "cls": 0,
+          "bytes": 11576,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 1364,
+        "clsMax": 0.009478672985781991,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1408,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0,
+            "bytes": 178813,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          },
+          {
+            "lcp": {
+              "at": 1364,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0,
+            "bytes": 178813,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          },
+          {
+            "lcp": {
+              "at": 1340,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 178813,
+            "artworkBytes": 100448,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 100269
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 324,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0,
+          "bytes": 12482,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "before": {
+        "lcpMedian": 1932,
+        "clsMax": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1932,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 7249
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 7249
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 7249
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 1932,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 770
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 770
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 770
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 1904,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 1023
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 1023
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 1023
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 324,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 7949
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 7949
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 7949
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 1944,
+        "clsMax": 0.009478672985781991,
+        "maxEvent": 40,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1940,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 40,
+                  "interaction": 4039
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 32,
+                  "interaction": 4039
+                },
+                {
+                  "name": "click",
+                  "duration": 32,
+                  "interaction": 4039
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 1984,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 7531
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 7531
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 7531
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 1944,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 16,
+                  "interaction": 7848
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 7848
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 7848
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 181,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 324,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 2280
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 2280
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 2280
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "before": {
+        "lcpMedian": 992,
+        "clsMax": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1260,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 1535
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 1535
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 1535
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 968,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 859,
+                "duration": 74
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 8223
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 8223
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 859,
+                  "duration": 74
+                }
+              ],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 992,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 882,
+                "duration": 74
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 16,
+                  "interaction": 792
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 792
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 792
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 882,
+                  "duration": 74
+                }
+              ],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  0,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 464,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 43675,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 8244
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 8244
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 8244
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 1016,
+        "clsMax": 0,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1316,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 9438
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 9438
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 9438
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1016,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 919,
+                "duration": 67
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 934
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 934
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 919,
+                  "duration": 67
+                }
+              ],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1004,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 904,
+                "duration": 68
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 6541
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 6541
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 6541
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 904,
+                  "duration": 68
+                }
+              ],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 452,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 43675,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 168
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 168
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 168
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "before": {
+        "lcpMedian": 1472,
+        "clsMax": 0.009478672985781991,
+        "maxEvent": 56,
+        "maxFrameGap": 50,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1384,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 125749,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 1012,
+                "duration": 50
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 32,
+                  "interaction": 2553
+                },
+                {
+                  "name": "keypress",
+                  "duration": 32,
+                  "interaction": 2553
+                },
+                {
+                  "name": "click",
+                  "duration": 32,
+                  "interaction": 2553
+                },
+                {
+                  "name": "keyup",
+                  "duration": 48,
+                  "interaction": 2553
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 1012,
+                  "duration": 50
+                }
+              ],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  50,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1516,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 126087,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 1357,
+                "duration": 83
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 32,
+                  "interaction": 2961
+                },
+                {
+                  "name": "keypress",
+                  "duration": 32,
+                  "interaction": 2961
+                },
+                {
+                  "name": "click",
+                  "duration": 32,
+                  "interaction": 2961
+                },
+                {
+                  "name": "keyup",
+                  "duration": 48,
+                  "interaction": 2961
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 1357,
+                  "duration": 83
+                }
+              ],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1472,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 126053,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 56,
+                  "interaction": 3958
+                },
+                {
+                  "name": "keypress",
+                  "duration": 56,
+                  "interaction": 3958
+                },
+                {
+                  "name": "click",
+                  "duration": 56,
+                  "interaction": 3958
+                },
+                {
+                  "name": "keyup",
+                  "duration": 48,
+                  "interaction": 3958
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  33,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 604,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [
+            {
+              "at": 480,
+              "duration": 70
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 48,
+                "interaction": 9261
+              },
+              {
+                "name": "keypress",
+                "duration": 48,
+                "interaction": 9261
+              },
+              {
+                "name": "click",
+                "duration": 48,
+                "interaction": 9261
+              },
+              {
+                "name": "keyup",
+                "duration": 40,
+                "interaction": 9261
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 480,
+                "duration": 70
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 253,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                50,
+                17,
+                33,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 1504,
+        "clsMax": 0.009478672985781991,
+        "maxEvent": 56,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1504,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 126089,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 40,
+                  "interaction": 2574
+                },
+                {
+                  "name": "keypress",
+                  "duration": 40,
+                  "interaction": 2574
+                },
+                {
+                  "name": "click",
+                  "duration": 40,
+                  "interaction": 2574
+                },
+                {
+                  "name": "keyup",
+                  "duration": 32,
+                  "interaction": 2574
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1472,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 126048,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 40,
+                  "interaction": 6131
+                },
+                {
+                  "name": "keypress",
+                  "duration": 40,
+                  "interaction": 6131
+                },
+                {
+                  "name": "click",
+                  "duration": 40,
+                  "interaction": 6131
+                },
+                {
+                  "name": "keyup",
+                  "duration": 56,
+                  "interaction": 6131
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  33,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  33,
+                  33,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 1548,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "bytes": 126054,
+            "artworkBytes": 0,
+            "longTasks": [
+              {
+                "at": 1383,
+                "duration": 60
+              }
+            ],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 32,
+                  "interaction": 6494
+                },
+                {
+                  "name": "keypress",
+                  "duration": 32,
+                  "interaction": 6494
+                },
+                {
+                  "name": "click",
+                  "duration": 32,
+                  "interaction": 6494
+                },
+                {
+                  "name": "keyup",
+                  "duration": 32,
+                  "interaction": 6494
+                }
+              ],
+              "laterLongTasks": [
+                {
+                  "at": 1383,
+                  "duration": 60
+                }
+              ],
+              "solution": "true",
+              "scroll": {
+                "distance": 253,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 612,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [
+            {
+              "at": 483,
+              "duration": 75
+            }
+          ],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 32,
+                "interaction": 7686
+              },
+              {
+                "name": "keypress",
+                "duration": 32,
+                "interaction": 7686
+              },
+              {
+                "name": "click",
+                "duration": 32,
+                "interaction": 7686
+              },
+              {
+                "name": "keyup",
+                "duration": 32,
+                "interaction": 7686
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 483,
+                "duration": 75
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 253,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                33,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "before": {
+        "lcpMedian": 100,
+        "clsMax": 0.005555555555555556,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 144,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0,
+            "bytes": 375690,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          },
+          {
+            "lcp": {
+              "at": 96,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 375690,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          },
+          {
+            "lcp": {
+              "at": 100,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:65445/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 375690,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 100,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:65445/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "bytes": 11576,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 104,
+        "clsMax": 0.005555555555555556,
+        "maxEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 132,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0,
+            "bytes": 382056,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          },
+          {
+            "lcp": {
+              "at": 104,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 382056,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          },
+          {
+            "lcp": {
+              "at": 100,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 382056,
+            "artworkBytes": 303768,
+            "longTasks": [],
+            "interaction": {
+              "events": [],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 0,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 303512
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 72,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:54325/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "bytes": 12482,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "before": {
+        "lcpMedian": 64,
+        "clsMax": 0.005614035087719298,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 56,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 6963
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 6963
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 6963
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 68,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005555555555555556,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 16,
+                  "interaction": 4086
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 4086
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 4086
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 64,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 247219,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 4545
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 4545
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 4545
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 44,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:65445/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 5089
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 5089
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 5089
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 68,
+        "clsMax": 0.005614035087719298,
+        "maxEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 68,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 5960
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 24,
+                  "interaction": 5960
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 5960
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 64,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 2838
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 2838
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 2838
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          },
+          {
+            "lcp": {
+              "at": 72,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 252679,
+            "artworkBytes": 166972,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 24,
+                  "interaction": 5731
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 16,
+                  "interaction": 5731
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 5731
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 155,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 166896
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 48,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:54325/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 6889
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 6889
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 6889
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "before": {
+        "lcpMedian": 48,
+        "clsMax": 0.005614035087719298,
+        "maxEvent": 248,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 164,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 1242
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 1242
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 1242
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 40,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 6427
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 6427
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 6427
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 48,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 104277,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 8101
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 8101
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 8101
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 40,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 43675,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 248,
+                "interaction": 879
+              },
+              {
+                "name": "pointerup",
+                "duration": 248,
+                "interaction": 879
+              },
+              {
+                "name": "click",
+                "duration": 248,
+                "interaction": 879
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 64,
+        "clsMax": 0.005614035087719298,
+        "maxEvent": 248,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 68,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 8122
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 8122
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 8122
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 64,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 6643
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 6643
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 6643
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 48,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 109737,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "pointerdown",
+                  "duration": 248,
+                  "interaction": 6347
+                },
+                {
+                  "name": "pointerup",
+                  "duration": 248,
+                  "interaction": 6347
+                },
+                {
+                  "name": "click",
+                  "duration": 248,
+                  "interaction": 6347
+                }
+              ],
+              "laterLongTasks": [],
+              "scroll": {
+                "distance": 880,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 40,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 43675,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerup",
+                "duration": 240,
+                "interaction": 9933
+              },
+              {
+                "name": "click",
+                "duration": 240,
+                "interaction": 9933
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "before": {
+        "lcpMedian": 96,
+        "clsMax": 0.005594405594405594,
+        "maxEvent": 24,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 80,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0.005594405594405594,
+            "bytes": 400254,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 24,
+                  "interaction": 2201
+                },
+                {
+                  "name": "keypress",
+                  "duration": 24,
+                  "interaction": 2201
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 2201
+                },
+                {
+                  "name": "keyup",
+                  "duration": 24,
+                  "interaction": 2201
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  33,
+                  33,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 96,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 400600,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 16,
+                  "interaction": 7110
+                },
+                {
+                  "name": "keypress",
+                  "duration": 16,
+                  "interaction": 7110
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 7110
+                },
+                {
+                  "name": "keyup",
+                  "duration": 16,
+                  "interaction": 7110
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 104,
+              "element": "H3",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 400552,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 16,
+                  "interaction": 2432
+                },
+                {
+                  "name": "keypress",
+                  "duration": 16,
+                  "interaction": 2432
+                },
+                {
+                  "name": "click",
+                  "duration": 16,
+                  "interaction": 2432
+                },
+                {
+                  "name": "keyup",
+                  "duration": 16,
+                  "interaction": 2432
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  33,
+                  17,
+                  17,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 96,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 16,
+                "interaction": 9378
+              },
+              {
+                "name": "keypress",
+                "duration": 16,
+                "interaction": 9378
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 9378
+              },
+              {
+                "name": "keyup",
+                "duration": 16,
+                "interaction": 9378
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 193,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      },
+      "after": {
+        "lcpMedian": 128,
+        "clsMax": 0,
+        "maxEvent": 40,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 240,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 400586,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 40,
+                  "interaction": 328
+                },
+                {
+                  "name": "keypress",
+                  "duration": 40,
+                  "interaction": 328
+                },
+                {
+                  "name": "click",
+                  "duration": 40,
+                  "interaction": 328
+                },
+                {
+                  "name": "keyup",
+                  "duration": 40,
+                  "interaction": 328
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  33,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 128,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 400549,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 32,
+                  "interaction": 2565
+                },
+                {
+                  "name": "keypress",
+                  "duration": 32,
+                  "interaction": 2565
+                },
+                {
+                  "name": "click",
+                  "duration": 32,
+                  "interaction": 2565
+                },
+                {
+                  "name": "keyup",
+                  "duration": 24,
+                  "interaction": 2565
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  17,
+                  17,
+                  17
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          },
+          {
+            "lcp": {
+              "at": 128,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "bytes": 400558,
+            "artworkBytes": 0,
+            "longTasks": [],
+            "interaction": {
+              "events": [
+                {
+                  "name": "keydown",
+                  "duration": 24,
+                  "interaction": 4616
+                },
+                {
+                  "name": "keypress",
+                  "duration": 24,
+                  "interaction": 4616
+                },
+                {
+                  "name": "click",
+                  "duration": 24,
+                  "interaction": 4616
+                },
+                {
+                  "name": "keyup",
+                  "duration": 24,
+                  "interaction": 4616
+                }
+              ],
+              "laterLongTasks": [],
+              "solution": "true",
+              "scroll": {
+                "distance": 193,
+                "gaps": [
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  33,
+                  17,
+                  17,
+                  17,
+                  33
+                ]
+              }
+            },
+            "artCdpBytes": 0
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 72,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "bytes": 19721,
+          "artworkBytes": 0,
+          "longTasks": [],
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 16,
+                "interaction": 1287
+              },
+              {
+                "name": "keypress",
+                "duration": 16,
+                "interaction": 1287
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 1287
+              },
+              {
+                "name": "keyup",
+                "duration": 16,
+                "interaction": 1287
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 193,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                33,
+                33,
+                17,
+                17
+              ]
+            }
+          },
+          "artCdpBytes": 0
+        }
+      }
+    }
+  ],
+  "articleOutlineRetake": {
+    "browser": "Chrome/158.0.8127.107",
+    "cases": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 7064
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 7064
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 7064
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 32,
+            "id": 3793
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 32,
+            "id": 3793
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 32,
+            "id": 3793
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 32,
+            "id": 3793
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 2963
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 2963
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 2963
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 277
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 277
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 277
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 16,
+            "id": 277
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 5104
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 5104
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 5104
+          }
+        ]
+      }
+    ]
+  },
+  "entranceInput": [
+    {
+      "type": "event",
+      "name": "pointerdown",
+      "duration": 48,
+      "interaction": 2880
+    },
+    {
+      "type": "event",
+      "name": "pointerup",
+      "duration": 16,
+      "interaction": 2880
+    },
+    {
+      "type": "event",
+      "name": "click",
+      "duration": 16,
+      "interaction": 2880
+    }
+  ],
+  "fieldINP": "NOT RUN (deferred until production)"
+}
