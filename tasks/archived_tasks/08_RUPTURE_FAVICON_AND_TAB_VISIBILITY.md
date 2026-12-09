@@ -1,9 +1,10 @@
 # Task 08 — Rupture Favicon 与浏览器标签页状态交互
 
-- **状态：`IN_PROGRESS`**
+- **状态：`COMPLETED`**
 - **制定日期：2026-12-09（Australia/Brisbane）**
-- **任务位置：** `tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md`
-- **前置任务：** [06D 资源与证据管理](./archived_tasks/06D_RESOURCE_AND_EVIDENCE_MANAGEMENT.md)、[06E Rupture 视觉强化](./archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md)、[07G-A Glass 失败结项与归档迁移](./archived_tasks/07G-A_GLASS_EXPERIMENT_FAILED_CLOSEOUT_AND_ARCHIVE_MIGRATION.md)
+- **结项日期：2026-12-09（Australia/Brisbane）**
+- **任务位置：** `tasks/archived_tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md`
+- **前置任务：** [06D 资源与证据管理](./06D_RESOURCE_AND_EVIDENCE_MANAGEMENT.md)、[06E Rupture 视觉强化](./06E_RUPTURE_VISUAL_REINFORCEMENT.md)、[07G-A Glass 失败结项与归档迁移](./07G-A_GLASS_EXPERIMENT_FAILED_CLOSEOUT_AND_ARCHIVE_MIGRATION.md)
 - **目标：** 使用维护者确认的 SVG 替换 Rupture 正式生产主题的旧 favicon，并实现基于页面可见性的观察者状态标题交互；完整接入已有美术资源、构建、发布及验收机制。
 
 ## 0. Codex 执行契约
@@ -213,22 +214,22 @@ git diff --check
 
 建议图标证据包括 SVG 源哈希、正式发布件哈希与格式/尺寸、透明区域、ICO 帧、实际 16/32/48 px 预览、浅/深色背景预览、页面 head 中链接与网络响应。标题证据包括各状态的真实 visibility/title/time、返回三秒时间线、快速切换、后台打开、不同路由和 BFCache；保存真实标签栏画面（若环境支持）。保存原始日志而非仅输出结论。所有证据不得包含秘密、私人路径或无关浏览器内容。
 
-以下为制定时的初始状态，Codex 须逐项回写，不能预先填 PASS。所有阻断项 PASS 且适用的维护者审阅完成，才能标记 `COMPLETED`。
+下表记录实际验收结果。所有阻断项 PASS 且适用的维护者审阅完成，才能标记 `COMPLETED`。
 
-| 验收编号 | 阻断验收要求 | 初始状态 | 证据/结果（执行时填写） |
+| 验收编号 | 阻断验收要求 | 状态 | 证据与结果 |
 | --- | --- | --- | --- |
-| 08-01 | 本地 SVG 唯一母版、原字节保护、v3 批次与真实哈希，A+B 及双切角/双三角标忠实 | PASS | 原图与正式 SVG 均为 1244 bytes，SHA-256 同开工。三档像素均核对双切角、绿色字标和双三角。[图标报告](../artifacts/08/asset-verification.json) |
-| 08-02 | SVG/PNG16/PNG32/ICO 发布资源完整、可解码、登记一致；16/32 像素预览及透明外缘通过 | PASS | 四种资源在真实浏览器解码。两个独立 PNG 与三个 ICO 帧逐像素匹配同尺寸 SVG，DPR 2 复验通过。[真实网络与像素结果](../artifacts/08/tab-states.json) · [尺寸预览](../artifacts/08/favicon-preview.png) |
-| 08-03 | Manifest、README、credits、verifier 显式支持新增格式，正反例通过，原资源库存完整 | PASS | Rupture 28 原件和 12 发布件，Glass 29 原件和 4 发布件。坏 XML、哈希、引用、尺寸、ICO 目录等独立夹具通过。[资产日志](../artifacts/runs/08/final-20261209T015440733Z/assets.log) · [用例日志](../artifacts/runs/08/final-20261209T015440733Z/unit.log) |
-| 08-04 | 正式所有路由、无 JS、子路径和回退场景使用新 favicon，缓存/网络检查通过；图标稳定（T01、T10、T13–14） | PASS | Chrome 首选请求 SVG。15 个路由、无 JS、主题故障、子路径和同 profile 旧图标升级通过。真实标签状态中的 href 一致。[标签及网络](../artifacts/08/tab-states.json) |
-| 08-05 | 三条精确标题、真实 visibility 状态机和三秒时间线通过（T01–03） | PASS | 同一 Chrome 的原生切页和桌面窗口还原等 11 次计量为 3001.7–3016.4 ms。可控时钟在 2999 ms 保留返回态、3000 ms 恢复。[时序](../artifacts/08/tab-states.json) · [验收汇总](../artifacts/08/verification.json) |
-| 08-06 | 快速切换、旧计时器取消、重复事件、后台打开、独立标签、焦点边界（T04–08） | PASS | 后台跨旧期限、快速切换及重复事件、失焦仍可见、Windows 最小化为 hidden 和窗口恢复均实测。移动系统切后台 NOT RUN。[桌面窗口原始记录](../artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json) |
-| 08-07 | 跨路由、刷新、历史/BFCache、静态标题及 SEO 元数据/无 JS 保护（T09–10、T12） | PASS | 两个方向的 Chrome BFCache 回归实测 `persisted: true`。逐页静态标题、所有 meta、正文、锚点及页面 HTML 语义对照通过。[发布对照](../artifacts/08/publication.json) · [前进/后退记录](../artifacts/08/tab-states.json) |
-| 08-08 | Glass 无新交互、旧图标保留；Console 与故障回退正常，正式 Rupture 无 Glass 专属请求（T11） | PASS | Chrome 实测切换、刷新、跨页、后台、返回及 CSS/JS/模板故障。Glass 与基线旧图标相同，Rupture 请求隔离。原连续性 12 个转场通过。[专项记录](../artifacts/08/tab-states.json) · [连续性](../artifacts/runs/08/final-20261209T015440733Z/continuity/continuity.json) |
-| 08-09 | 构建、自动化、真实浏览器、Rupture 视觉与联合回归通过；文章、导航、动效及受保护文件无意外变化 | PASS | 36 项 Node 测试、双主题 130 布局、725 个站内引用、2,747 个响应均通过。20 张 Rupture 冻结图逐张 SHA-256 相同，12 组启动序列通过。[视觉/命令证据](../artifacts/08/verification.json) |
-| 08-10 | 正式发布清单、路径白名单、资源及隐私隔离完整；无原图/证据/任务泄漏、无私自部署 | PASS | 57 个构建文件，新增四个图标和一个模块，现有产物只改 15 份 HTML 与 Rupture 入口。联验本地 404 为 0。[发布清单和哈希](../artifacts/08/publication.json) |
-| 08-11 | 维护者对实际浏览器图标视觉及标签页交互进行最终确认（见下） | NOT RUN | 待维护者审阅。真实标签栏截图工具不可用。已提供可审阅页面、1:1 图标、图标网络、原生可见性及返回计时。[打开审阅记录](../artifacts/08/README.md) |
-| 08-12 | 同卡回写实际实现、修改路径、命令、缺陷及证据；README/索引一致、diff 检查通过 | PASS | 本卡、根 README、任务和证据索引已更新，`git diff --check` 退出 0。[证据索引](../artifacts/08/README.md) |
+| 08-01 | 本地 SVG 唯一母版、原字节保护、v3 批次与真实哈希，A+B 及双切角/双三角标忠实 | PASS | 原图与正式 SVG 均为 1244 bytes，SHA-256 同开工。三档像素均核对双切角、绿色字标和双三角。[图标报告](../../artifacts/08/asset-verification.json) |
+| 08-02 | SVG/PNG16/PNG32/ICO 发布资源完整、可解码、登记一致；16/32 像素预览及透明外缘通过 | PASS | 四种资源在真实浏览器解码。两个独立 PNG 与三个 ICO 帧逐像素匹配同尺寸 SVG，DPR 2 复验通过。[真实网络与像素结果](../../artifacts/08/tab-states.json) · [尺寸预览](../../artifacts/08/favicon-preview.png) |
+| 08-03 | Manifest、README、credits、verifier 显式支持新增格式，正反例通过，原资源库存完整 | PASS | Rupture 28 原件和 12 发布件，Glass 29 原件和 4 发布件。坏 XML、哈希、引用、尺寸、ICO 目录等独立夹具通过。[资产日志](../../artifacts/runs/08/final-20261209T015440733Z/assets.log) · [用例日志](../../artifacts/runs/08/final-20261209T015440733Z/unit.log) |
+| 08-04 | 正式所有路由、无 JS、子路径和回退场景使用新 favicon，缓存/网络检查通过；图标稳定（T01、T10、T13–14） | PASS | Chrome 首选请求 SVG。15 个路由、无 JS、主题故障、子路径和同 profile 旧图标升级通过。真实标签状态中的 href 一致。[标签及网络](../../artifacts/08/tab-states.json) |
+| 08-05 | 三条精确标题、真实 visibility 状态机和三秒时间线通过（T01–03） | PASS | 同一 Chrome 的原生切页和桌面窗口还原等 11 次计量为 3001.7–3016.4 ms。可控时钟在 2999 ms 保留返回态、3000 ms 恢复。[时序](../../artifacts/08/tab-states.json) · [验收汇总](../../artifacts/08/verification.json) |
+| 08-06 | 快速切换、旧计时器取消、重复事件、后台打开、独立标签、焦点边界（T04–08） | PASS | 后台跨旧期限、快速切换及重复事件、失焦仍可见、Windows 最小化为 hidden 和窗口恢复均实测。移动系统切后台 NOT RUN。[桌面窗口原始记录](../../artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json) |
+| 08-07 | 跨路由、刷新、历史/BFCache、静态标题及 SEO 元数据/无 JS 保护（T09–10、T12） | PASS | 两个方向的 Chrome BFCache 回归实测 `persisted: true`。逐页静态标题、所有 meta、正文、锚点及页面 HTML 语义对照通过。[发布对照](../../artifacts/08/publication.json) · [前进/后退记录](../../artifacts/08/tab-states.json) |
+| 08-08 | Glass 无新交互、旧图标保留；Console 与故障回退正常，正式 Rupture 无 Glass 专属请求（T11） | PASS | Chrome 实测切换、刷新、跨页、后台、返回及 CSS/JS/模板故障。Glass 与基线旧图标相同，Rupture 请求隔离。原连续性 12 个转场通过。[专项记录](../../artifacts/08/tab-states.json) · [连续性](../../artifacts/runs/08/final-20261209T015440733Z/continuity/continuity.json) |
+| 08-09 | 构建、自动化、真实浏览器、Rupture 视觉与联合回归通过；文章、导航、动效及受保护文件无意外变化 | PASS | 36 项 Node 测试、双主题 130 布局、725 个站内引用、2,747 个响应均通过。20 张 Rupture 冻结图逐张 SHA-256 相同，12 组启动序列通过。[视觉/命令证据](../../artifacts/08/verification.json) |
+| 08-10 | 正式发布清单、路径白名单、资源及隐私隔离完整；无原图/证据/任务泄漏、无私自部署 | PASS | 57 个构建文件，新增四个图标和一个模块，现有产物只改 15 份 HTML 与 Rupture 入口。联验本地 404 为 0。[发布清单和哈希](../../artifacts/08/publication.json) |
+| 08-11 | 维护者对实际浏览器图标视觉及标签页交互进行最终确认（见下） | PASS | 2026-12-09 维护者确认已完成审阅并接受本任务卡结项。[审阅与验收证据](../../artifacts/08/README.md) |
+| 08-12 | 同卡回写实际实现、修改路径、命令、缺陷及证据；README/索引一致、diff 检查通过 | PASS | 本卡、根 README、任务和证据索引已更新，`git diff --check` 退出 0。[证据索引](../../artifacts/08/README.md) |
 
 08-11 是实际集成结果审阅，不是重新讨论设计。维护者已经批准 SVG 设计和三条文案，不需要再征询设计方案；但源图获批不能替代真实 16px 标签栏和交互验收。提供可供审阅的本地构建、图标对照、返回时序及复测步骤。若维护者尚未确认，保持 `IN_PROGRESS`，标明等待审阅的具体项目，不提前归档。若浏览器或关键验收缺失，记录 `NOT RUN`，按任务规则保留活动卡；补测通过后再结项。
 
@@ -244,32 +245,32 @@ git diff --check
 ### 9.1 开工环境与基线
 
 - 开工日期为 2026-12-09（Australia/Brisbane），Windows 11 Home China、Chrome 158.0.8127.108、Node 26.13.1、npm 11.20.0、Hexo 8.1.2。
-- 源分支 `main` 的 HEAD 为 `afdac5d00e5575ac74d927e5aad3efdfb69231c6`。开工时只有维护者 SVG 和本活动卡未跟踪。[开工路径与哈希](../artifacts/runs/08/opening-20261209T014456837Z/opening.json)
+- 源分支 `main` 的 HEAD 为 `afdac5d00e5575ac74d927e5aad3efdfb69231c6`。开工时只有维护者 SVG 和本活动卡未跟踪。[开工路径与哈希](../../artifacts/runs/08/opening-20261209T014456837Z/opening.json)
 - `art_resources/rupture/originals/v3-Brand_Identity/rupture-favicon.svg` 实测 1244 bytes，SHA-256 为 `00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06`，与参考完全一致。
-- 基线 clean/build 退出 0。旧 verifier 验证 Glass 后因新增 SVG 尚未登记而退出 1，报 Rupture 原图库存不符。真实正文在 Rupture、无 JS 和 Console Glass 中均使用紫底图标和原文章标题。[命令退出码](../artifacts/runs/08/opening-20261209T014456837Z/results.txt) · [浏览器基线](../artifacts/runs/08/opening-20261209T014456837Z/browser-opening.json)
-- 允许变更为四件正式图标、Rupture 主题入口和专用模块、共享 head 和主题挂载器、资产清单/校验工具、验证脚本及相关索引。旧 Rupture 30 张页面实拍和 12 组启动时序使用独立目录保存。[开工发布目录](../artifacts/runs/08/opening-20261209T014456837Z/public/) · [Rupture 基线实拍](../artifacts/runs/08/opening-20261209T014456837Z/rupture/rupture-visual/visual.json)
+- 基线 clean/build 退出 0。旧 verifier 验证 Glass 后因新增 SVG 尚未登记而退出 1，报 Rupture 原图库存不符。真实正文在 Rupture、无 JS 和 Console Glass 中均使用紫底图标和原文章标题。[命令退出码](../../artifacts/runs/08/opening-20261209T014456837Z/results.txt) · [浏览器基线](../../artifacts/runs/08/opening-20261209T014456837Z/browser-opening.json)
+- 允许变更为四件正式图标、Rupture 主题入口和专用模块、共享 head 和主题挂载器、资产清单/校验工具、验证脚本及相关索引。旧 Rupture 30 张页面实拍和 12 组启动时序使用独立目录保存。[开工发布目录](../../artifacts/runs/08/opening-20261209T014456837Z/public/) · [Rupture 基线实拍](../../artifacts/runs/08/opening-20261209T014456837Z/rupture/rupture-visual/visual.json)
 
 ### 9.2 实施记录
 
 | 事项 | 实际修改文件 / 实现方式 | 结果 / 证据 |
 | --- | --- | --- |
-| 母版登记、衍生件生成 | 保留 V3 原件。Chrome Canvas 栅格化 16/32/48 像素，ICO 写入三帧 PNG。正式 SVG 按字节复制。Git 属性保留母版及正式 SVG 的原始字节，发布目录纳入四个必需件 | [生成器](../art_resources/rupture/render-favicon.cjs) · [生成报告](../artifacts/runs/08/assets-20261209T014921038Z/asset-verification.json) |
-| SVG/PNG/ICO verifier 及反例 | 继续使用版本 1 清单。复用锁定的 Saxes 6.0.0 解析 XML、PNG 解码器核对 RGBA，解析 ICO 头、帧偏移和 PNG 帧及哈希 | [格式校验](../art_resources/favicon-formats.cjs) · [隔离夹具](../hexo-core/tests/rupture-favicon.test.cjs) |
-| Head、favicon 与主题回退 | 用 `url_for` 输出 ICO、16/32 PNG、最后声明 SVG。Glass 挂载成功时，活动链接集合换为开工旧图标。加载失败走默认 Rupture 图标 | [Head](../hexo-core/themes/nobody-lab/layout/layout.ejs) · [主题加载器](../hexo-core/themes/nobody-lab/layout/shared/theme-loader.ejs) |
-| 标题状态机与生命周期 | Rupture 入口在目录提前返回前启用专用模块。仅原生 visibilityState 控制状态，单次 3000 ms 计时，使用代际标识、pagehide/pageshow 与 BFCache 时间恢复 | [标题模块](../hexo-core/themes/nobody-lab/source/rupture/tab-identity.js) · [边界用例](../hexo-core/tests/rupture-tab-state.test.cjs) |
-| 发布、业务、视觉、SEO 回归 | 发布白名单准确纳入四条图标路径、核对清单与 credits。Glass 启动期间允许浏览器解析这四条静态默认图标。实际运行不加载非活动主题的脚本、样式与场景 | [联合测试](../hexo-core/tests/theme-acceptance.cjs) · [真实标签专项](../hexo-core/tests/rupture-tab-identity.cjs) |
-| 文档与索引更新 | 更新校验状态、资源来源及复验命令，保留 06E 与 07G-A 原事实 | [资源索引](../art_resources/rupture/README.md) · [审阅入口](../artifacts/08/README.md) |
+| 母版登记、衍生件生成 | 保留 V3 原件。Chrome Canvas 栅格化 16/32/48 像素，ICO 写入三帧 PNG。正式 SVG 按字节复制。Git 属性保留母版及正式 SVG 的原始字节，发布目录纳入四个必需件 | [生成器](../../art_resources/rupture/render-favicon.cjs) · [生成报告](../../artifacts/runs/08/assets-20261209T014921038Z/asset-verification.json) |
+| SVG/PNG/ICO verifier 及反例 | 继续使用版本 1 清单。复用锁定的 Saxes 6.0.0 解析 XML、PNG 解码器核对 RGBA，解析 ICO 头、帧偏移和 PNG 帧及哈希 | [格式校验](../../art_resources/favicon-formats.cjs) · [隔离夹具](../../hexo-core/tests/rupture-favicon.test.cjs) |
+| Head、favicon 与主题回退 | 用 `url_for` 输出 ICO、16/32 PNG、最后声明 SVG。Glass 挂载成功时，活动链接集合换为开工旧图标。加载失败走默认 Rupture 图标 | [Head](../../hexo-core/themes/nobody-lab/layout/layout.ejs) · [主题加载器](../../hexo-core/themes/nobody-lab/layout/shared/theme-loader.ejs) |
+| 标题状态机与生命周期 | Rupture 入口在目录提前返回前启用专用模块。仅原生 visibilityState 控制状态，单次 3000 ms 计时，使用代际标识、pagehide/pageshow 与 BFCache 时间恢复 | [标题模块](../../hexo-core/themes/nobody-lab/source/rupture/tab-identity.js) · [边界用例](../../hexo-core/tests/rupture-tab-state.test.cjs) |
+| 发布、业务、视觉、SEO 回归 | 发布白名单准确纳入四条图标路径、核对清单与 credits。Glass 启动期间允许浏览器解析这四条静态默认图标。实际运行不加载非活动主题的脚本、样式与场景 | [联合测试](../../hexo-core/tests/theme-acceptance.cjs) · [真实标签专项](../../hexo-core/tests/rupture-tab-identity.cjs) |
+| 文档与索引更新 | 更新校验状态、资源来源及复验命令，保留 06E 与 07G-A 原事实 | [资源索引](../../art_resources/rupture/README.md) · [审阅入口](../../artifacts/08/README.md) |
 
 ### 9.3 测试命令和真实结果
 
 | 执行时间 | 命令 / 测试用例 | 退出码 / PASS、FAIL 或 NOT RUN | 证据路径 / 说明 |
 | --- | --- | --- | --- |
-| 2026-12-09 | `npm.cmd --prefix hexo-core run clean`、`run build`、`test`、`node art_resources/verify.cjs` | 0 / 0 / 0 / 0 | [退出码](../artifacts/runs/08/final-20261209T015440733Z/results.txt) |
-| 2026-12-09 | `npm.cmd --prefix hexo-core run test:browser`、`run test:rupture-visual`、`run test:glass-continuity` | 0 / 0 / 0 | [基础及视觉回归](../artifacts/runs/08/final-20261209T015440733Z/browser-results.txt) |
-| 2026-12-09 | `npm.cmd --prefix hexo-core run test:acceptance` | 0，首轮 1 后复跑 | [联合验收](../artifacts/runs/08/joint-20261209T015952529Z/acceptance.log) |
-| 2026-12-09 | `npm.cmd --prefix hexo-core run test:rupture-tab-identity -- <证据目录> <开工 public> --headless` | 0 | 原生标签页 API，T01–T14 完整页类及功能，桌面窗口动作另用可见 Chrome。[退出码](../artifacts/runs/08/browser-20261209T020525807Z/results.txt) · [可见窗口记录](../artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json) |
-| 2026-12-09 | `node artifacts/tmp/outline-06e.cjs <目录报告>` | 0 | 联合组合脚本计时 264 ms，独立目录键鼠复验五次最高 16 ms。[复测](../artifacts/runs/08/joint-20261209T015952529Z/outline.json) |
-| 2026-12-09 | `git -c core.safecrlf=false diff --check` | 0 | 履约文件及完整发布清单见 [保护报告](../artifacts/08/publication.json) |
+| 2026-12-09 | `npm.cmd --prefix hexo-core run clean`、`run build`、`test`、`node art_resources/verify.cjs` | 0 / 0 / 0 / 0 | [退出码](../../artifacts/runs/08/final-20261209T015440733Z/results.txt) |
+| 2026-12-09 | `npm.cmd --prefix hexo-core run test:browser`、`run test:rupture-visual`、`run test:glass-continuity` | 0 / 0 / 0 | [基础及视觉回归](../../artifacts/runs/08/final-20261209T015440733Z/browser-results.txt) |
+| 2026-12-09 | `npm.cmd --prefix hexo-core run test:acceptance` | 0，首轮 1 后复跑 | [联合验收](../../artifacts/runs/08/joint-20261209T015952529Z/acceptance.log) |
+| 2026-12-09 | `npm.cmd --prefix hexo-core run test:rupture-tab-identity -- <证据目录> <开工 public> --headless` | 0 | 原生标签页 API，T01–T14 完整页类及功能，桌面窗口动作另用可见 Chrome。[退出码](../../artifacts/runs/08/browser-20261209T020525807Z/results.txt) · [可见窗口记录](../../artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json) |
+| 2026-12-09 | `node artifacts/tmp/outline-06e.cjs <目录报告>` | 0 | 联合组合脚本计时 264 ms，独立目录键鼠复验五次最高 16 ms。[复测](../../artifacts/runs/08/joint-20261209T015952529Z/outline.json) |
+| 2026-12-09 | `git -c core.safecrlf=false diff --check` | 0 | 履约文件及完整发布清单见 [保护报告](../../artifacts/08/publication.json) |
 
 将实际结果同时回写第 7 节各阻断项；记录时间线实测值、平台覆盖范围和无法验证的场景。
 
@@ -278,7 +279,8 @@ git diff --check
 - 原 SVG、颜色、几何和文案均按冻结要求实施。16 像素未切角处最外角为抗锯齿半透明，alpha 实测 24，两个实际切角 alpha 为 0。ICO 包含建议的三帧。四件图标均通过 Hexo 发布。
 - 首轮联合验收因隐藏 Glass 启动前读取默认静态 favicon 触发旧资源隔离断言。将兼容范围限定为四条静态图标 URL 后复跑通过。可见 Chrome 受桌面窗口遮挡时偶发首屏启动为后台，已保留完整日志。可见窗口成功实测真实失焦、最小化、BFCache 和返回时序。完整流程采用 Chrome 无窗口模式的原生多标签选择复测。重复事件测量使用原生事件时间戳，存储拒绝用例后更换文档以清理夹具。
 - 当前环境无独立移动设备应用切换和原生标签栏截图能力，两项记录 NOT RUN。提供 1:1 及放大像素报告、DPR 2 解码和可见 Chrome 实测。Rupture 运行态统一标题可能被执行 JS 的爬虫、历史记录或书签读取。真实公网 INP 留待发布。
-- 08-11 维护者最终审阅未确认。[本地审阅步骤与预览](../artifacts/08/README.md)
-- 最终发布为 57 文件，新增 5、修改 16、删除 0。工作树保留本轮源码、任务和精选证据，以及维护者原 SVG。本卡留在活动目录。当前仅提供回环审阅构建。[完整发布清单](../artifacts/08/publication.json)
+- 2026-12-09（Australia/Brisbane），维护者确认「维护者已审阅，接受此任务卡完成」，08-11 通过，并授权将结项归档提交到 GitHub 源码仓库。[本地审阅步骤与预览](../../artifacts/08/README.md)
+- 最终发布构建为 57 个文件，新增 5 个、修改 16 个、删除 0 个。正式部署仍属后续阶段。[完整发布清单](../../artifacts/08/publication.json)
+- 08-01 至 08-12 全部通过。本卡由活动目录移入 `tasks/archived_tasks/`，现行索引同步更新。原始运行和发布审计保留实施时记录。
 
-**当前结论：`IN_PROGRESS`。实施和复验见本节，维护者最终审阅仍待确认。**
+**结项结论：`COMPLETED`。维护者已接受实际集成结果，本卡已归档。**

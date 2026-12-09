@@ -85,7 +85,7 @@ Windows PowerShell 等环境使用对应的移动命令即可。归档后更新�
 
 Rupture 是唯一正式生产界面。Glass 保留为浏览器开发者控制台可进入的实验界面。原正式双主题切换及彩蛋入口从当前计划移除。自定义 404 仍待实施，保留「这里什么都没有喵。」和「The page you are looking for has been eaten by meow.」及返回首页入口。
 
-**Task 08 — Rupture favicon 与标签页状态** 正在验收。图标采用维护者批准的 V3 SVG，正式主题按浏览器可见性更新运行态标题。[活动任务](08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md)
+**Task 08 — Rupture favicon 与标签页状态（已归档）**。维护者于 2026-12-09 确认 08-11 通过。图标采用 V3 SVG，正式主题按浏览器可见性更新运行态标题。[归档任务](archived_tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md) · [验收证据](../artifacts/08/README.md)
 
 **Stage 3 — 部署上线（后续任务）** 原生产 Task 06/07 后移，编号待统一。生产阶段配置 `https://lab.for-nobody.com`、SEO、Sitemap、Robots，并通过 `for-nobody/for-nobody.github.io` 验收发布流程、DNS、HTTPS、404 与 InputFlow 详情站状态。 [发布交接](./archived_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md#5-readme-与下一阶段交接)
 

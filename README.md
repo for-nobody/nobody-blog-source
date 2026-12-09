@@ -28,7 +28,7 @@ npm run server
 
 Rupture 是唯一正式生产界面。Hexo 直接输出可读的 Rupture 页面，首次访问和关闭 JavaScript 时均显示 Rupture。Glass 光学实验以 `CLOSED — EXPERIMENT FAILED - ARCHIVED` 结项。实验模板、代码和衍生资源保留，继续共享文章、导航、项目与技能数据。[Glass 结项记录](artifacts/07G/experiment-closeout.md)
 
-Rupture 使用断裂小写 n 图标，SVG 为主版本，PNG 和 ICO 提供兼容尺寸。运行中的 Rupture 标签页在可见时显示 `nobody-lab`，进入后台后显示 `ERR_000 // NO OBSERVER`，切回时显示 `OBSERVER DETECTED`，三秒后恢复。图标在三个状态中保持相同。静态标题、分享标题和隐藏 Glass 继续使用原页面标题。执行 JavaScript 的历史记录、书签或搜索引擎可能读到运行态标题。[Task 08 实施记录](tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md)
+Rupture 使用断裂小写 n 图标，SVG 为主版本，PNG 和 ICO 提供兼容尺寸。运行中的 Rupture 标签页在可见时显示 `nobody-lab`，进入后台后显示 `ERR_000 // NO OBSERVER`，切回时显示 `OBSERVER DETECTED`，三秒后恢复。图标在三个状态中保持相同。静态标题、分享标题和隐藏 Glass 继续使用原页面标题。执行 JavaScript 的历史记录、书签或搜索引擎可能读到运行态标题。[Task 08 归档](tasks/archived_tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md)
 
 开发者可从浏览器控制台执行 `nobodyLabTheme.set('glass')` 查看实验，执行 `nobodyLabTheme.set('rupture')` 恢复正式界面。切换在同一 URL 重载，`nobodyLabTheme.get()` 返回当前界面。现有 `nobody-lab-ui` 有效偏好跨页和刷新保留。仅存在旧 `v2`、`v3` 或 `acid` 偏好时迁移到 Rupture。
 
