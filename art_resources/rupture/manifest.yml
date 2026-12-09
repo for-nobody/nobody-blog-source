@@ -667,3 +667,92 @@ originals:
     prompt: null
     adopted: false
     derivatives: []
+  - id: v3-rupture-favicon
+    batch: v3-Brand_Identity
+    path: originals/v3-Brand_Identity/rupture-favicon.svg
+    sha256: 00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06
+    bytes: 1244
+    format: SVG
+    viewBox:
+      - 0
+      - 0
+      - 100
+      - 100
+    alpha:
+      transparentExterior: true
+    source: Maintainer-provided SVG generated with ChatGPT
+    generatedAt: unknown
+    importedAt: '2026-12-09'
+    rights:
+      repositoryPublication: maintainer approved
+      independentReuseLicense: not declared
+    prompt: null
+    adopted: true
+    derivatives:
+      - path: rupture/assets/favicon.ico
+        format: ICO
+        bytes: 3778
+        sha256: fb4ceeeec7e2d1a242e2cfe272b29819cca9c3bf813f722330b3d17abeafa3e5
+        frames:
+          - width: 16
+            height: 16
+            alpha:
+              channel: true
+              fullyTransparent: 12
+              partiallyTransparent: 60
+            encoding: PNG
+            bytes: 672
+            sha256: 5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1
+          - width: 32
+            height: 32
+            alpha:
+              channel: true
+              fullyTransparent: 154
+              partiallyTransparent: 116
+            encoding: PNG
+            bytes: 1259
+            sha256: 7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452
+          - width: 48
+            height: 48
+            alpha:
+              channel: true
+              fullyTransparent: 352
+              partiallyTransparent: 106
+            encoding: PNG
+            bytes: 1793
+            sha256: ea421fe850eb58e507a27269a0cb344bdb00a93a56d1a34075643383efd7c133
+        purpose: Compatibility favicon
+      - path: rupture/assets/favicon-16.png
+        format: PNG
+        bytes: 672
+        sha256: 5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1
+        width: 16
+        height: 16
+        alpha:
+          channel: true
+          fullyTransparent: 12
+          partiallyTransparent: 60
+        purpose: Compatibility favicon at 16 pixels
+      - path: rupture/assets/favicon-32.png
+        format: PNG
+        bytes: 1259
+        sha256: 7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452
+        width: 32
+        height: 32
+        alpha:
+          channel: true
+          fullyTransparent: 154
+          partiallyTransparent: 116
+        purpose: Compatibility favicon at 32 pixels
+      - path: rupture/assets/favicon.svg
+        format: SVG
+        bytes: 1244
+        sha256: 00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06
+        viewBox:
+          - 0
+          - 0
+          - 100
+          - 100
+        alpha:
+          transparentExterior: true
+        purpose: Primary Rupture favicon

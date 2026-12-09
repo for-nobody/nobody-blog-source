@@ -1,0 +1,1512 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "rawNativeTabs": "artifacts/runs/08/browser-20261209T020525807Z/tab/tab-states.json",
+  "rawDesktopWindows": "artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json",
+  "checks": [
+    {
+      "id": "T01",
+      "nativeFaviconRequests": [
+        {
+          "path": "/rupture/assets/favicon.svg",
+          "type": "image/svg+xml",
+          "status": 200,
+          "destination": "image"
+        }
+      ],
+      "openingVisibility": "visible"
+    },
+    {
+      "id": "T02",
+      "after": 3860.7999999821186,
+      "visibility": "hidden"
+    },
+    {
+      "id": "T06",
+      "initiallyHidden": true,
+      "activeTabMaintained": true
+    },
+    {
+      "id": "T03"
+    },
+    {
+      "id": "T04",
+      "crossPriorDeadline": true
+    },
+    {
+      "id": "T05"
+    },
+    {
+      "id": "T07",
+      "unfocusedVisible": true
+    },
+    {
+      "id": "T08",
+      "minimized": "hidden",
+      "mobileAppSwitch": "NOT RUN"
+    },
+    {
+      "id": "T09",
+      "routes": [
+        "/",
+        "/about/",
+        "/archives/",
+        "/projects/",
+        "/archives/2026/",
+        "/categories/教程/",
+        "/tags/Qt/",
+        "/archives/2026/01/",
+        "/archives/2026/02/",
+        "/2026/01/28/qt-01-first-project/",
+        "/2026/01/28/qt-02-ui-layout/",
+        "/2026/01/29/qt-03-second-window/",
+        "/2026/01/29/qt-04-packaging/",
+        "/2026/02/02/qt-05-persistence/",
+        "/2026/02/03/qt-06-media-resources/"
+      ],
+      "realBFCacheBack": {
+        "event": "pageshow",
+        "persisted": true,
+        "at": 179.90000000596046,
+        "visible": "visible",
+        "title": "ERR_000 // NO OBSERVER"
+      },
+      "realBFCacheForward": {
+        "event": "pageshow",
+        "persisted": true,
+        "at": 3148,
+        "visible": "visible",
+        "title": "ERR_000 // NO OBSERVER"
+      }
+    },
+    {
+      "id": "T12",
+      "unchangedMetadataRoutes": 15
+    },
+    {
+      "id": "T10"
+    },
+    {
+      "id": "T11",
+      "consoleBothWays": true,
+      "visibilityPreservedStatic": true
+    },
+    {
+      "id": "T13",
+      "subpath": "/preview/blog",
+      "resourceFormats": 4,
+      "icoFrames": 3
+    },
+    {
+      "id": "T14",
+      "oldIcon": "purple data URI",
+      "upgradedIcon": "/rupture/assets/favicon.svg",
+      "sameBrowserProfile": true
+    }
+  ],
+  "timelines": [
+    {
+      "label": "background article first shown",
+      "elapsed": 3016.4000000059605,
+      "during": 2117,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 92,
+          "visible": "hidden",
+          "title": "1. QT初识-第一个项目 | nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 403.7000000178814,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 454.40000000596046,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 454.5,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 3470.800000011921,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    },
+    {
+      "label": "home returning after tab switch",
+      "elapsed": 3003.5,
+      "during": 2122.5,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 53,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 72.09999999403954,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 594.2999999821186,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 594.5,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 3867.7999999821186,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 3868,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 6871.299999982119,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    },
+    {
+      "label": "rapid switches and duplicate visible notifications",
+      "elapsed": 3002,
+      "during": 2325.5,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 53,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 72.09999999403954,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 594.2999999821186,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 594.5,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 3867.7999999821186,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 3868,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 6871.299999982119,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 6922.199999988079,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 6922.299999982119,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 6960.399999976158,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 6960.5,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 7430.5999999940395,
+          "visible": "hidden",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 7430.699999988079,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 10560.199999988079,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 10560.299999982119,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 10878.899999976158,
+          "visible": "hidden",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 10879.09999999404,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 11143.59999999404,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 11143.799999982119,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": false,
+          "at": 11354.09999999404,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 14145.59999999404,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    },
+    {
+      "label": "BFCache native return",
+      "elapsed": 3002.7000000178814,
+      "during": 2113,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 25.599999994039536,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 54.5,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "pagehide",
+          "persisted": true,
+          "at": 92.59999999403954,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 92.59999999403954,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 92.69999998807907,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 179.69999998807907,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "pageshow",
+          "persisted": true,
+          "at": 179.90000000596046,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 181,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 3182.4000000059605,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    },
+    {
+      "label": "BFCache forward",
+      "elapsed": 3007.7999999821186,
+      "during": 2127.699999988079,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 43.19999998807907,
+          "visible": "visible",
+          "title": "1. QT初识-第一个项目 | nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 53.900000005960464,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "pagehide",
+          "persisted": true,
+          "at": 97.2999999821186,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 97.2999999821186,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 97.40000000596046,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 3147.9000000059605,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "pageshow",
+          "persisted": true,
+          "at": 3148,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 3149.9000000059605,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 6155.699999988079,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    },
+    {
+      "label": "window restore",
+      "elapsed": 3010.4000000059605,
+      "during": 2144.5,
+      "events": [
+        {
+          "event": "pageshow",
+          "persisted": false,
+          "at": 22.80000001192093,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 44.599999994039536,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 616.5,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 616.5999999940395,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 3845.0999999940395,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 3845.300000011921,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 6851.199999988079,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 6885.9000000059605,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 6886,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 6901.4000000059605,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 6901.5,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 7366.300000011921,
+          "visible": "hidden",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 7366.4000000059605,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 10490,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 10490.09999999404,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 10816.59999999404,
+          "visible": "hidden",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 10816.800000011921,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 11096.5,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 11097,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": false,
+          "at": 11309.40000000596,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 14098.5,
+          "visible": "visible",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 14377.09999999404,
+          "visible": "hidden",
+          "title": "nobody-lab"
+        },
+        {
+          "event": "title",
+          "at": 14377.40000000596,
+          "visible": "hidden",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "visibilitychange",
+          "trusted": true,
+          "at": 14920.199999988079,
+          "visible": "visible",
+          "title": "ERR_000 // NO OBSERVER"
+        },
+        {
+          "event": "title",
+          "at": 14920.40000000596,
+          "visible": "visible",
+          "title": "OBSERVER DETECTED"
+        },
+        {
+          "event": "title",
+          "at": 17930.59999999404,
+          "visible": "visible",
+          "title": "nobody-lab"
+        }
+      ]
+    }
+  ],
+  "icons": {
+    "initial": [
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      }
+    ],
+    "decoded": {
+      "http": [
+        {
+          "url": "/rupture/assets/favicon.ico",
+          "mime": "image/x-icon",
+          "status": 200,
+          "width": 48,
+          "height": 48,
+          "pixelMatch": null
+        },
+        {
+          "url": "/rupture/assets/favicon-16.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon-32.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon.svg",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "width": 150,
+          "height": 150,
+          "pixelMatch": null
+        }
+      ],
+      "frames": [
+        {
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "pixelMatch": true
+        }
+      ],
+      "dpr": 1
+    },
+    "highDpi": {
+      "http": [
+        {
+          "url": "/rupture/assets/favicon.ico",
+          "mime": "image/x-icon",
+          "status": 200,
+          "width": 48,
+          "height": 48,
+          "pixelMatch": null
+        },
+        {
+          "url": "/rupture/assets/favicon-16.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon-32.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon.svg",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "width": 150,
+          "height": 150,
+          "pixelMatch": null
+        }
+      ],
+      "frames": [
+        {
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "pixelMatch": true
+        }
+      ],
+      "dpr": 2
+    },
+    "network": [
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/preview/blog/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/preview/blog/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/preview/blog/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/preview/blog/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon-16.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon-16.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon-32.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon-32.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon-16.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon-16.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon-32.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon-32.png",
+        "type": "image/png",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "empty"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      }
+    ]
+  },
+  "faults": [
+    {
+      "case": "no-js",
+      "title": "1. QT初识-第一个项目 | nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 71.30000001192093,
+      "origin": 1796781955082.9,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/rupture/theme.css",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": []
+    },
+    {
+      "case": "rupture-module-blocked",
+      "title": "1. QT初识-第一个项目 | nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 69.09999999403954,
+      "origin": 1796781955161.4,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": [
+        "/rupture/theme.js"
+      ]
+    },
+    {
+      "case": "invalid-preference",
+      "title": "nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 73,
+      "origin": 1796781955235.8,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/rupture/tab-identity.js",
+        "/core/site.js",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": []
+    },
+    {
+      "case": "storage-denied",
+      "title": "nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 73,
+      "origin": 1796781955314,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/core/site.js",
+        "/rupture/tab-identity.js",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": []
+    },
+    {
+      "case": "glass-css",
+      "title": "nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 73.2000000178814,
+      "origin": 1796781955470.1,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/glass/theme.css",
+        "/glass/theme.js",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/core/site.js",
+        "/glass/optics/events.js",
+        "/rupture/tab-identity.js",
+        "/glass/optics/world.js",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": [
+        "/glass/theme.css"
+      ]
+    },
+    {
+      "case": "glass-js",
+      "title": "nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 72.09999999403954,
+      "origin": 1796781955549.6,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/glass/theme.css",
+        "/glass/theme.js",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/core/site.js",
+        "/rupture/tab-identity.js",
+        "/rupture/assets/favicon.svg"
+      ],
+      "intercepted": [
+        "/glass/theme.js"
+      ]
+    },
+    {
+      "case": "glass-template",
+      "title": "nobody-lab",
+      "visibility": "visible",
+      "focus": true,
+      "time": 164.7999999821186,
+      "origin": 1796781955628.3,
+      "heading": "1. QT初识-第一个项目",
+      "icons": [
+        [
+          "/rupture/assets/favicon.ico",
+          "image/x-icon",
+          "16x16 32x32 48x48"
+        ],
+        [
+          "/rupture/assets/favicon-16.png",
+          "image/png",
+          "16x16"
+        ],
+        [
+          "/rupture/assets/favicon-32.png",
+          "image/png",
+          "32x32"
+        ],
+        [
+          "/rupture/assets/favicon.svg",
+          "image/svg+xml",
+          "any"
+        ]
+      ],
+      "metadata": [
+        "1. QT初识-第一个项目 | nobody-lab",
+        "1. QT初识-第一个项目 | nobody-lab"
+      ],
+      "assets": [
+        "/core/base.css",
+        "/glass/theme.css",
+        "/glass/theme.js",
+        "/glass/components/surfaces.css",
+        "/core/site.js",
+        "/glass/optics/events.js",
+        "/glass/optics/world.js",
+        "/rupture/assets/favicon.svg",
+        "/rupture/theme.css",
+        "/rupture/theme.js",
+        "/rupture/tab-identity.js"
+      ],
+      "intercepted": []
+    }
+  ],
+  "local404s": []
+}

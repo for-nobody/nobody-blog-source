@@ -1,0 +1,3 @@
+# Preserve the manifest hashes of the approved SVG and its published copy.
+/art_resources/rupture/originals/v3-Brand_Identity/rupture-favicon.svg -text
+/hexo-core/themes/nobody-lab/source/rupture/assets/favicon.svg -text

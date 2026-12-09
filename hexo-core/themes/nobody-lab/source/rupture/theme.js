@@ -1,4 +1,5 @@
 import { initializeSite } from '../core/site.js';
+import { initializeTabIdentity } from './tab-identity.js';
 
 function initializeMotion(shell) {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -73,6 +74,7 @@ function initializeMotion(shell) {
 export function initialize(root) {
     initializeSite(root);
     initializeMotion(root.querySelector('.rupture-shell'));
+    initializeTabIdentity();
     const outline = root.querySelector('[data-reading-outline]');
     if (!outline) return;
     const wide = matchMedia('(min-width: 1000px)');

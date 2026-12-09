@@ -35,7 +35,7 @@ function inspectPng(data) {
     if (name === 'IEND') ended = offset === data.length;
   }
   assert.ok(ended && compressed.length, 'Missing PNG data or incomplete container');
-  if (!alpha.channel && !transparent) return { width, height, alpha, chunks };
+  if (!alpha.channel && !transparent) return { width, height, alpha, chunks, colorType: type, bitDepth: depth };
 
   // Undo the filter independently on each Adam7 pass, or the whole image for a sequential PNG.
   const passes = interlace ? [[0, 0, 8, 8], [4, 0, 8, 8], [0, 4, 4, 8], [2, 0, 4, 4],
@@ -81,7 +81,7 @@ function inspectPng(data) {
     }
   }
   assert.equal(offset, decoded.length, 'Unexpected PNG image data');
-  return { width, height, alpha, chunks };
+  return { width, height, alpha, chunks, colorType: type, bitDepth: depth };
 }
 
 module.exports = { inspectPng };

@@ -6,6 +6,8 @@ const { openChromium, serve } = require('./chromium.cjs');
 const { checkConstellation, checkSkillMatrix } = require('./constellation.cjs');
 const { measurePerformance, recordFilmstrip } = require('./theme-performance.cjs');
 const { createEvidenceDirectory } = require('./evidence-directory.cjs');
+const { faviconFiles } = require('../../art_resources/favicon-formats.cjs');
+const { verifyLibrary } = require('../../art_resources/verify.cjs');
 
 const publicDir = path.resolve(__dirname, '../public');
 const base = 'http://127.0.0.1';
@@ -29,16 +31,21 @@ function publicationAudit() {
   const published = new Set(files);
   const pages = new Map();
   const ids = new Map();
+  const icons = faviconFiles.map(file => file.path).sort();
   let checkedLinks = 0;
-  assert.ok(files.every(name => name.endsWith('.html') || /^(?:core|glass|rupture)\/.+\.(?:css|js|webp)$/.test(name)));
+  assert.ok(files.every(name => name.endsWith('.html') || icons.includes(name) ||
+    /^(?:core|glass|rupture)\/.+\.(?:css|js|webp)$/.test(name)));
+  assert.deepEqual(files.filter(name => /\.(?:svg|png|ico)$/.test(name)), icons);
+  verifyLibrary(path.resolve(__dirname, '../../art_resources/rupture'), 'rupture', publicDir);
+  verifyLibrary(path.resolve(__dirname, '../../art_resources/glass'), 'glass', publicDir);
   const media = files.filter(name => name.endsWith('.webp'));
   assert.deepEqual(media.filter(name => name.startsWith('rupture/assets/')).map(name => path.basename(name)),
     ['about-orb.webp', 'archive-terrain.webp', 'hero-bust-small.webp', 'hero-bust.webp',
       'hero-horizon-small.webp', 'hero-horizon.webp', 'hero-signal.webp', 'project-shards.webp']);
   const credits = fs.readFileSync(path.join(__dirname, '../themes/nobody-lab/ASSET_CREDITS.md'), 'utf8');
   const index = [...credits.matchAll(/`\/((?:rupture|glass)\/assets\/[^\x60]+)` \| [^|]+ \| [^|]+ \| (\d+) \|/g)];
-  assert.equal(index.length, media.length);
-  assert.deepEqual(index.map(([, file]) => file).sort(), media);
+  assert.equal(index.length, media.length + icons.length);
+  assert.deepEqual(index.map(([, file]) => file).sort(), [...media, ...icons].sort());
   for (const [, file, bytes] of index) {
     assert.equal(fs.statSync(path.join(publicDir, file)).size, Number(bytes), file);
   }
@@ -67,6 +74,9 @@ function publicationAudit() {
     ids.set(file, new Set(both.flatMap(view => [...view.querySelectorAll('[id]')].map(element => element.id))));
     pages.set(route, [document, alternate]);
     assert.equal(document.querySelectorAll('head').length, 1, route);
+    assert.deepEqual([...document.querySelectorAll('head link[rel="icon"]')].map(link => [
+      new URL(link.href).pathname, link.type, link.getAttribute('sizes')
+    ]), faviconFiles.map(file => ['/' + file.path, file.type, file.sizes]), route);
   }
 
   function checkLink(href, route) {

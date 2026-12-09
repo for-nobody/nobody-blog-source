@@ -1,0 +1,644 @@
+{
+  "opening": "afdac5d00e5575ac74d927e5aad3efdfb69231c6",
+  "protectedPaths": 355,
+  "sourceModified": [
+    {
+      "file": "README.md",
+      "before": "c295029e4e9a73f11887294434f6e0f94bacfac481072ab83268cf035b008cc3",
+      "after": "957f3d1b756738ea1dce7bbd7caca94d131d50b20db6f97f543eb18a3d1cd86d"
+    },
+    {
+      "file": "art_resources/png.cjs",
+      "before": "57fdf7790244460b0500191d563c8df5ba8160008c90c3fe56bd0db1c27f401b",
+      "after": "10927ef2fa1ee5188c787b671f7b3cceee08683200aa8af1c1f9881bc579256b"
+    },
+    {
+      "file": "art_resources/rupture/README.md",
+      "before": "70b57f027246f7ca7ca685a39aac3353d0debb8b2d4297dc2b3ca72059a47af2",
+      "after": "881dcf19dba7def51d3bc1d8234cfffbb58fd86fd2cb56c41dfacf5f0f8686c7"
+    },
+    {
+      "file": "art_resources/rupture/manifest.yml",
+      "before": "e78c5ddf12c3319afab9e5cfa9eff091909c25bd416b4efc040716a61ac29a94",
+      "after": "483299eb8f9f22b5ccb07891cad033011eeb1c3fbbaf5407f5ccf833941bd51e"
+    },
+    {
+      "file": "art_resources/verify.cjs",
+      "before": "06c31b02a939824ddbd8edf888c3570f431f67e24442d627079f5e9b8400b3f0",
+      "after": "02b046bdcd2e06736b8507348533df3202b8c0a0b000c4e66b9a5ba839bf2010"
+    },
+    {
+      "file": "artifacts/README.md",
+      "before": "500fbee9f9931697ac59bfb7cdb7c5a0a1a9a1c223f44b072766e2bf1e200278",
+      "after": "13af8849ad8a218e9c97873cc3e9605782b254723066d3c3e63a4e96fb5fee29"
+    },
+    {
+      "file": "hexo-core/package.json",
+      "before": "5a212c9a6a08e187abfcb591ffa0792055209a320491ed2cb84067a9c19d12c9",
+      "after": "ccf5821ef1f399f996597f94f5b1ff4cde3465c631e5263473302fba9256bb32"
+    },
+    {
+      "file": "hexo-core/tests/chromium.cjs",
+      "before": "24ea8a5c5f26925b1b3f4b31c2f947d652513b0648222e8c7713b615aa81b8ce",
+      "after": "7e6898f05650448477f12a08be164b087091160c95e8c0952f6bab7b09b9c412"
+    },
+    {
+      "file": "hexo-core/tests/stage1-browser.cjs",
+      "before": "dadcd11e8ed1ff6c3945ad8dc5363f2474da5e6fb6ca202068ce938a22568987",
+      "after": "c999f5c19a52d2a156583df757a385fc441ff02db2922d657795bb42fc16fb4e"
+    },
+    {
+      "file": "hexo-core/tests/stage1.test.cjs",
+      "before": "e61c5d3832466f46ab48e858cee71d3d32e3a9c40a1e112a3b09b2caea0f1f14",
+      "after": "1b5f92766e9d3a4aef440c52c0d80daa7dee27c3554f7cd448ae6cb52b5622d0"
+    },
+    {
+      "file": "hexo-core/tests/theme-acceptance.cjs",
+      "before": "15f81fc269c74cef42f097eada59b5189486ad8eb388a0474cb3d2c0235e422a",
+      "after": "a3ad79e7144b1af025cc8baa432a7a34aaf2310864188de3354aa0d1c1dae573"
+    },
+    {
+      "file": "hexo-core/tests/theme-performance.cjs",
+      "before": "1a7e94cf6ee6cac7822f485fa2d964c51738a5db2838fc5743867caee6dc214a",
+      "after": "c21b3e066ab502792d825c60a524b160f42d62fe7be34efa00e79ca7edad3eaa"
+    },
+    {
+      "file": "hexo-core/themes/nobody-lab/ASSET_CREDITS.md",
+      "before": "020c58dbca331a9e3df24ed6ff27bdae9b201c1dbe69a9e4cf2c4de75234cf57",
+      "after": "c64edf1515fdb737d0d30fa3955b28a63592de46dacc5598cf5c6843d254ea22"
+    },
+    {
+      "file": "hexo-core/themes/nobody-lab/layout/layout.ejs",
+      "before": "22b19d45e817a4346daf01c8844a90844fda54b99e576730ad4e13292afabf4a",
+      "after": "25d87dce3a895a40960fb2f1d2149af24ca0b7d744244782dc80d1a8c24f30eb"
+    },
+    {
+      "file": "hexo-core/themes/nobody-lab/layout/shared/theme-loader.ejs",
+      "before": "a1787f4de0e65b0018aab6817f0936618f78ae6828492230ba0b3c4085c2582d",
+      "after": "fb9aeb93aa08d4238fe8cfcf166a175401b593aa5e112cac729b7334532482c9"
+    },
+    {
+      "file": "hexo-core/themes/nobody-lab/source/rupture/theme.js",
+      "before": "3ce82c4e895ca6d8972018ee83ef77f8773e4e5200277547b84a04a2393a168d",
+      "after": "1a8e4fe1653a059414e35193c3b18a8a4b34a5dbcf5231e0af0162717c24be42"
+    },
+    {
+      "file": "tasks/08_RUPTURE_FAVICON_AND_TAB_VISIBILITY.md",
+      "before": "c705655e6df4fe6328e7e70d92430a41619592f6bba807e5e8ccaf54bb6c5a9a",
+      "after": "1a34f5c35d157867525f238cc3e9c400380455c84b522101fbd0ec04c4a74a77"
+    },
+    {
+      "file": "tasks/README.md",
+      "before": "3d1a3cb91148f7c3f31aa9c78567c29cb6dbd8b32be24056565d07455c04ce4e",
+      "after": "30145ba75b102700da28eca8821c4c5dddb0f6d5cd426663eb0d3f793a202449"
+    }
+  ],
+  "sourceAdditions": [
+    ".gitattributes",
+    "art_resources/favicon-formats.cjs",
+    "art_resources/rupture/render-favicon.cjs",
+    "artifacts/08/README.md",
+    "artifacts/08/asset-verification.json",
+    "artifacts/08/favicon-preview.png",
+    "artifacts/08/publication.json",
+    "artifacts/08/tab-states.json",
+    "artifacts/08/verification.json",
+    "hexo-core/tests/rupture-favicon.test.cjs",
+    "hexo-core/tests/rupture-tab-identity.cjs",
+    "hexo-core/tests/rupture-tab-state.test.cjs",
+    "hexo-core/themes/nobody-lab/source/rupture/assets/favicon-16.png",
+    "hexo-core/themes/nobody-lab/source/rupture/assets/favicon-32.png",
+    "hexo-core/themes/nobody-lab/source/rupture/assets/favicon.ico",
+    "hexo-core/themes/nobody-lab/source/rupture/assets/favicon.svg",
+    "hexo-core/themes/nobody-lab/source/rupture/tab-identity.js"
+  ],
+  "sourceRemovals": [],
+  "public": {
+    "priorFiles": 52,
+    "currentFiles": 57,
+    "added": [
+      {
+        "file": "rupture/assets/favicon-16.png",
+        "sha256": "5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1"
+      },
+      {
+        "file": "rupture/assets/favicon-32.png",
+        "sha256": "7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452"
+      },
+      {
+        "file": "rupture/assets/favicon.ico",
+        "sha256": "fb4ceeeec7e2d1a242e2cfe272b29819cca9c3bf813f722330b3d17abeafa3e5"
+      },
+      {
+        "file": "rupture/assets/favicon.svg",
+        "sha256": "00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06"
+      },
+      {
+        "file": "rupture/tab-identity.js",
+        "sha256": "0a51fc3630235f58371303ecf28d362782054003610ed71fe7ebfc96b246818d"
+      }
+    ],
+    "changed": [
+      "2026/01/28/qt-01-first-project/index.html",
+      "2026/01/28/qt-02-ui-layout/index.html",
+      "2026/01/29/qt-03-second-window/index.html",
+      "2026/01/29/qt-04-packaging/index.html",
+      "2026/02/02/qt-05-persistence/index.html",
+      "2026/02/03/qt-06-media-resources/index.html",
+      "about/index.html",
+      "archives/2026/01/index.html",
+      "archives/2026/02/index.html",
+      "archives/2026/index.html",
+      "archives/index.html",
+      "categories/教程/index.html",
+      "index.html",
+      "projects/index.html",
+      "rupture/theme.js",
+      "tags/Qt/index.html"
+    ],
+    "removed": [],
+    "staticMetadataUnchanged": [
+      {
+        "file": "2026/01/28/qt-01-first-project/index.html",
+        "title": "1. QT初识-第一个项目 | nobody-lab",
+        "shaBefore": "6871e3961499cefd9589093f27b30724977c6277134035d357f088485bad8524",
+        "shaAfter": "85601483433781ab3a83dacc045999dc34a2bcc1dbb6dfd78b458e52eed3aab5",
+        "prose": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819"
+      },
+      {
+        "file": "2026/01/28/qt-02-ui-layout/index.html",
+        "title": "2. 项目UI布局初解 | nobody-lab",
+        "shaBefore": "55bf51032de44f6209f6bcaa5d0934e3258d988ce8267c2cefbd5ba0b37c9ac2",
+        "shaAfter": "e304c740b502065f6664f41fd506397fbab4c3ef3f9026e23840443acfbac949",
+        "prose": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b"
+      },
+      {
+        "file": "2026/01/29/qt-03-second-window/index.html",
+        "title": "3. 建造第二个窗口 | nobody-lab",
+        "shaBefore": "411131f5189f8539050fcea2282d17dee48092d2ac8d56a6cd6242b96278c00f",
+        "shaAfter": "3d4aeca5984505b28ab364b92f871313f1d7fe5a634fe295b3d2e9486db8c521",
+        "prose": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df"
+      },
+      {
+        "file": "2026/01/29/qt-04-packaging/index.html",
+        "title": "4. 项目的打包与发布 | nobody-lab",
+        "shaBefore": "6773d5577da46cddd52d6ece8947e268335cba1c657b3168601ee06318dc702c",
+        "shaAfter": "ea4be5e68074eeb51ac2eac08f03f2ba78c8375a02a833d7a06d01a55f8748cb",
+        "prose": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede"
+      },
+      {
+        "file": "2026/02/02/qt-05-persistence/index.html",
+        "title": "5. 数据持久化 | nobody-lab",
+        "shaBefore": "84d36773e1940b705be5ceb44d78d98c2bb77c3a0a52437f9f02c85fccde79a1",
+        "shaAfter": "88db986e59a8f037f5644f0a91e6f49ab39b409c392bf33e12574bb1cbfa6001",
+        "prose": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999"
+      },
+      {
+        "file": "2026/02/03/qt-06-media-resources/index.html",
+        "title": "6. 添加媒体文件 | nobody-lab",
+        "shaBefore": "74e7f2f09f9628236e754e47f8f1209d68ac28666440d01c87637a4cbe8f288c",
+        "shaAfter": "8559ba79d8ee8fa2358fd0c1de43d5b0dd8b5ed5a8b46a5e2d1246ca5df16f2c",
+        "prose": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d"
+      },
+      {
+        "file": "about/index.html",
+        "title": "关于我 | nobody-lab",
+        "shaBefore": "b0b0035e973a39a0c59d6b6046163cb1d60e79657ed9d885d11397f442f7d23c",
+        "shaAfter": "d68a6ec6db5f2246e5d9c0ad1c1954df2d554f922bb286e33208e699a534131f",
+        "prose": null
+      },
+      {
+        "file": "archives/2026/01/index.html",
+        "title": "文章 | nobody-lab",
+        "shaBefore": "7dc960fea5d045f1d79c998984391289aa63b37c4469498bcc781dfae6cc5c20",
+        "shaAfter": "5ba797076f9bda52f0ee792183a5e5c130d2e30645a86c59d134dd0bbbb22c9f",
+        "prose": null
+      },
+      {
+        "file": "archives/2026/02/index.html",
+        "title": "文章 | nobody-lab",
+        "shaBefore": "89291d1818d11081c51d9d3631fdf1b16c4c553d3b9338f17721536c873738d4",
+        "shaAfter": "039094798038cbe5ef4b2a772297c496a2628f7bc182ba60c2f6ebd1fdc448c3",
+        "prose": null
+      },
+      {
+        "file": "archives/2026/index.html",
+        "title": "文章 | nobody-lab",
+        "shaBefore": "a6a0f350e327d59435fd7bc333fe7d6df3a570707f550af0f6275911f20d708e",
+        "shaAfter": "676c878dad4a8bae324b8c653ce8472f7b44b2e626f04f99f9ceae2f9db1b6f9",
+        "prose": null
+      },
+      {
+        "file": "archives/index.html",
+        "title": "文章 | nobody-lab",
+        "shaBefore": "ebccf25abd8cf346ec08f375b495ba266d273833774481a4be41d4c451c2e83c",
+        "shaAfter": "db4476ee27f0c2ac50dba991fa09102fa91b03b1bf672c0df17218c01cf7037f",
+        "prose": null
+      },
+      {
+        "file": "categories/教程/index.html",
+        "title": "教程 | nobody-lab",
+        "shaBefore": "c8b24bee47e3c2b1647e209143954c89aa4d1b36d012450abab04d5d37a4e25d",
+        "shaAfter": "5a74b573c43eea2d9069b454483e242bdfd22a953c7148a2320f77d27ee0b923",
+        "prose": null
+      },
+      {
+        "file": "index.html",
+        "title": "nobody-lab",
+        "shaBefore": "b2a0949855b9b0579890951bf3672b0ccdebeda2e472136e7d071616f1a0aca6",
+        "shaAfter": "dda40a657040ebd4a0c7d25cdf158fd4d903d4d55d4aaa6aa0ef68915e6a96ad",
+        "prose": null
+      },
+      {
+        "file": "projects/index.html",
+        "title": "projects | nobody-lab",
+        "shaBefore": "e4792e35ca3a6542d2f222ffc0dfbaac0c9a6f62260dd027620dcfe0f366f79c",
+        "shaAfter": "c74b84a0ecacb387feb9da02a34ff0a57447d65ff09f2d7d7a391a08cba060d5",
+        "prose": null
+      },
+      {
+        "file": "tags/Qt/index.html",
+        "title": "Qt | nobody-lab",
+        "shaBefore": "ccf82758e8c17efa4476749029a1a61a906905d8c8cfdc8505e681bdc2d78551",
+        "shaAfter": "c8e8c721d44c6f22070d2085d9271026ab6ba6d32e8e4c3a30732ec204fa32c8",
+        "prose": null
+      }
+    ],
+    "routes": 15,
+    "unchangedContent": 6,
+    "payload": [
+      {
+        "file": "2026/01/28/qt-01-first-project/index.html",
+        "sha256": "85601483433781ab3a83dacc045999dc34a2bcc1dbb6dfd78b458e52eed3aab5",
+        "bytes": 54109
+      },
+      {
+        "file": "2026/01/28/qt-02-ui-layout/index.html",
+        "sha256": "e304c740b502065f6664f41fd506397fbab4c3ef3f9026e23840443acfbac949",
+        "bytes": 37061
+      },
+      {
+        "file": "2026/01/29/qt-03-second-window/index.html",
+        "sha256": "3d4aeca5984505b28ab364b92f871313f1d7fe5a634fe295b3d2e9486db8c521",
+        "bytes": 23843
+      },
+      {
+        "file": "2026/01/29/qt-04-packaging/index.html",
+        "sha256": "ea4be5e68074eeb51ac2eac08f03f2ba78c8375a02a833d7a06d01a55f8748cb",
+        "bytes": 18622
+      },
+      {
+        "file": "2026/02/02/qt-05-persistence/index.html",
+        "sha256": "88db986e59a8f037f5644f0a91e6f49ab39b409c392bf33e12574bb1cbfa6001",
+        "bytes": 39385
+      },
+      {
+        "file": "2026/02/03/qt-06-media-resources/index.html",
+        "sha256": "8559ba79d8ee8fa2358fd0c1de43d5b0dd8b5ed5a8b46a5e2d1246ca5df16f2c",
+        "bytes": 20322
+      },
+      {
+        "file": "about/index.html",
+        "sha256": "d68a6ec6db5f2246e5d9c0ad1c1954df2d554f922bb286e33208e699a534131f",
+        "bytes": 16915
+      },
+      {
+        "file": "archives/2026/01/index.html",
+        "sha256": "5ba797076f9bda52f0ee792183a5e5c130d2e30645a86c59d134dd0bbbb22c9f",
+        "bytes": 32845
+      },
+      {
+        "file": "archives/2026/02/index.html",
+        "sha256": "039094798038cbe5ef4b2a772297c496a2628f7bc182ba60c2f6ebd1fdc448c3",
+        "bytes": 26858
+      },
+      {
+        "file": "archives/2026/index.html",
+        "sha256": "676c878dad4a8bae324b8c653ce8472f7b44b2e626f04f99f9ceae2f9db1b6f9",
+        "bytes": 39076
+      },
+      {
+        "file": "archives/index.html",
+        "sha256": "db4476ee27f0c2ac50dba991fa09102fa91b03b1bf672c0df17218c01cf7037f",
+        "bytes": 38990
+      },
+      {
+        "file": "categories/教程/index.html",
+        "sha256": "5a74b573c43eea2d9069b454483e242bdfd22a953c7148a2320f77d27ee0b923",
+        "bytes": 39080
+      },
+      {
+        "file": "core/base.css",
+        "sha256": "d60d7647750328f99fe5966a187ebc1e50c566f042a8cdb7e82cf254bf688c53",
+        "bytes": 533
+      },
+      {
+        "file": "core/site.js",
+        "sha256": "84d88f5ac650dbfb2bcafd225bb48f0418d1517a20455e7970eb9a76948dade3",
+        "bytes": 5117
+      },
+      {
+        "file": "glass/assets/david-optical-smooth-bust-small.webp",
+        "sha256": "7683efd877180fc3568e351a440ed62f637e22e2e2b9380791388acbe4fcff28",
+        "bytes": 71936
+      },
+      {
+        "file": "glass/assets/david-optical-smooth-bust.webp",
+        "sha256": "11f4e8eff1e8680b7c225e1e8677f1f6ed110f2d40b7b93cce20137ab821e259",
+        "bytes": 253890
+      },
+      {
+        "file": "glass/assets/monumental-convex-lens-rim-small.webp",
+        "sha256": "73e6ef22dc85f8ca26e92ac6ba4b44abb70e25c610af4d8040d9736c806ff2a4",
+        "bytes": 59230
+      },
+      {
+        "file": "glass/assets/monumental-convex-lens-rim.webp",
+        "sha256": "286ce71afe0552d25787125666a1dc4439b61bdf5c1760b1b4bee160e1e43b7e",
+        "bytes": 175572
+      },
+      {
+        "file": "glass/components/catalog.js",
+        "sha256": "c0e4e90853612afa0b066a8c2a67517f086044ca77510e477f516204acc606f3",
+        "bytes": 3871
+      },
+      {
+        "file": "glass/components/color.js",
+        "sha256": "312a6396fbf52088462cb309b9678b049e22661274eb2334ec0fa6dc5753fe69",
+        "bytes": 2917
+      },
+      {
+        "file": "glass/components/paint.js",
+        "sha256": "a96072b3f5f8bafa1db89abe73f37ebcef5b79eee5e9003aa869616a589a0a68",
+        "bytes": 12460
+      },
+      {
+        "file": "glass/components/runtime.js",
+        "sha256": "9999d545225178b8a4f9a25d058f33e0487cf2a26bd42e473f36a4a311bf3f9c",
+        "bytes": 14886
+      },
+      {
+        "file": "glass/components/surfaces.css",
+        "sha256": "e4e23f0a46fe77a1d2ba507490614f562e896ff117be1deed275426ecad45a5c",
+        "bytes": 4864
+      },
+      {
+        "file": "glass/environment/field.js",
+        "sha256": "774f81c65b8c56de6e010a03fddd11ae0015ebdb98d9da644be4fcc9308cbd58",
+        "bytes": 9813
+      },
+      {
+        "file": "glass/environment/home.css",
+        "sha256": "ffc884fc804cf6c678f08565fdc9be34ab12d788399e0318f2772989edb5aedc",
+        "bytes": 4597
+      },
+      {
+        "file": "glass/environment/paint-worker.js",
+        "sha256": "418c831b10dd7e5ae934ad9693d6e0522d8d57f91a561fbf247d7a95c078d72e",
+        "bytes": 1046
+      },
+      {
+        "file": "glass/environment/painter.js",
+        "sha256": "3bc56c288bcfdeb19d42621f77934ebba257e71d390a769d2c01219328b756fd",
+        "bytes": 866
+      },
+      {
+        "file": "glass/environment/passage.js",
+        "sha256": "9d9fb06b87e00ec8609e782f900cddc3d7deacc753a6d34ae520ef64c31eead3",
+        "bytes": 7397
+      },
+      {
+        "file": "glass/environment/regions.js",
+        "sha256": "03b8204ed26c34f1b7dc0e0367326a9b6f16db1c3b9e9fbbce575e90aa89a937",
+        "bytes": 11939
+      },
+      {
+        "file": "glass/environment/render.js",
+        "sha256": "b311f32950bc3d8fbb52ada89d178cf36e2a19c2fe0be2a3412f96787d4f2b84",
+        "bytes": 8523
+      },
+      {
+        "file": "glass/environment/runtime.js",
+        "sha256": "5af9157d1a10ba2ff6df44378bc71c8360937cb85ea44751689150851852e966",
+        "bytes": 11861
+      },
+      {
+        "file": "glass/environment/sculpture.js",
+        "sha256": "4bff93f530d3082b02b934609f63dafdd70eeef19340aaa1421a8f2a933d9ec0",
+        "bytes": 7121
+      },
+      {
+        "file": "glass/environment/typography.js",
+        "sha256": "1383c96aa933e55c5cd01b8ce3bc492aabcdfad63408bacacc45de37db10fff2",
+        "bytes": 3308
+      },
+      {
+        "file": "glass/optics/events.js",
+        "sha256": "f1d44550a4a18e003de2a77872d4315338cfc4806e9860ebda4722652b58a89d",
+        "bytes": 11593
+      },
+      {
+        "file": "glass/optics/materials.js",
+        "sha256": "9e1e09f6ffbb5d5f07d0762e96ee25bb882ef6bd533c87b8e8ce4fd214fa8b9b",
+        "bytes": 2916
+      },
+      {
+        "file": "glass/optics/transport.js",
+        "sha256": "69784ceefcf25416adcdee7f772908f7d19e32747bf1c688c8aaa23868c6d17d",
+        "bytes": 960
+      },
+      {
+        "file": "glass/optics/world.js",
+        "sha256": "e656da9a2d84b5121d6ea45c6b13a36d12c4d2830006e33c6da6cbe17792d182",
+        "bytes": 9296
+      },
+      {
+        "file": "glass/theme.css",
+        "sha256": "f1df9ca85fd847a77cf716da35880def68a89bb0fe0a6cc25537313e92c09e7e",
+        "bytes": 20566
+      },
+      {
+        "file": "glass/theme.js",
+        "sha256": "9bcc3c75f329135903ebac403f89bbd13d4737c773eb753a3ded28a2978f2788",
+        "bytes": 2193
+      },
+      {
+        "file": "index.html",
+        "sha256": "dda40a657040ebd4a0c7d25cdf158fd4d903d4d55d4aaa6aa0ef68915e6a96ad",
+        "bytes": 14888
+      },
+      {
+        "file": "projects/index.html",
+        "sha256": "c74b84a0ecacb387feb9da02a34ff0a57447d65ff09f2d7d7a391a08cba060d5",
+        "bytes": 21501
+      },
+      {
+        "file": "rupture/assets/about-orb.webp",
+        "sha256": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72",
+        "bytes": 92772
+      },
+      {
+        "file": "rupture/assets/archive-terrain.webp",
+        "sha256": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432",
+        "bytes": 42186
+      },
+      {
+        "file": "rupture/assets/favicon-16.png",
+        "sha256": "5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1",
+        "bytes": 672
+      },
+      {
+        "file": "rupture/assets/favicon-32.png",
+        "sha256": "7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452",
+        "bytes": 1259
+      },
+      {
+        "file": "rupture/assets/favicon.ico",
+        "sha256": "fb4ceeeec7e2d1a242e2cfe272b29819cca9c3bf813f722330b3d17abeafa3e5",
+        "bytes": 3778
+      },
+      {
+        "file": "rupture/assets/favicon.svg",
+        "sha256": "00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06",
+        "bytes": 1244
+      },
+      {
+        "file": "rupture/assets/hero-bust-small.webp",
+        "sha256": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5",
+        "bytes": 73670
+      },
+      {
+        "file": "rupture/assets/hero-bust.webp",
+        "sha256": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9",
+        "bytes": 179850
+      },
+      {
+        "file": "rupture/assets/hero-horizon-small.webp",
+        "sha256": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928",
+        "bytes": 26178
+      },
+      {
+        "file": "rupture/assets/hero-horizon.webp",
+        "sha256": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6",
+        "bytes": 66304
+      },
+      {
+        "file": "rupture/assets/hero-signal.webp",
+        "sha256": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327",
+        "bytes": 56714
+      },
+      {
+        "file": "rupture/assets/project-shards.webp",
+        "sha256": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915",
+        "bytes": 166672
+      },
+      {
+        "file": "rupture/tab-identity.js",
+        "sha256": "0a51fc3630235f58371303ecf28d362782054003610ed71fe7ebfc96b246818d",
+        "bytes": 2025
+      },
+      {
+        "file": "rupture/theme.css",
+        "sha256": "6060fecc056bec6a14bda3d34fcc5f43dc760080e1b681ff3eb7983125f41ff2",
+        "bytes": 55713
+      },
+      {
+        "file": "rupture/theme.js",
+        "sha256": "1a8e4fe1653a059414e35193c3b18a8a4b34a5dbcf5231e0af0162717c24be42",
+        "bytes": 4290
+      },
+      {
+        "file": "tags/Qt/index.html",
+        "sha256": "c8e8c721d44c6f22070d2085d9271026ab6ba6d32e8e4c3a30732ec204fa32c8",
+        "bytes": 39060
+      }
+    ]
+  },
+  "rupture": {
+    "matchingOpeningScreenshots": 20,
+    "matchingFrozenScreenshots": 20,
+    "startupSequences": 12,
+    "frozen": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "sha256": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "sha256": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "sha256": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "sha256": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "sha256": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "sha256": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "sha256": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "sha256": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "sha256": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "sha256": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "sha256": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "sha256": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "sha256": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "sha256": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "sha256": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "sha256": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+      }
+    ]
+  }
+}

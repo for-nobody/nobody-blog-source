@@ -5,6 +5,7 @@ const path = require('node:path');
 const { test } = require('node:test');
 const { Script } = require('node:vm');
 const { JSDOM } = require('jsdom');
+const { faviconFiles } = require('../../art_resources/favicon-formats.cjs');
 const {
   buildFixture, page, testTitle, lastPost, singlePost, singlePostPath, expectedGroups, expectedArchiveOrder, project
 } = require('./site-fixture.cjs');
@@ -45,6 +46,11 @@ function inspectOutput(fixture) {
     assert.equal(active.querySelectorAll('[data-prose]').length, active.querySelectorAll('[data-prose-slot]').length);
     const bootstrap = document.querySelector('script[data-glass][data-rupture]');
     assert.doesNotThrow(() => new Script(bootstrap.textContent));
+    assert.deepEqual([...document.querySelectorAll('head link[rel="icon"]')].map(link => [
+      new URL(link.href).pathname, link.type, link.getAttribute('sizes')
+    ]), faviconFiles.map(file => [fixture.prefix + '/' + file.path, file.type, file.sizes]), route);
+    assert.equal(document.querySelector('meta[property="og:title"]').content, document.title, route);
+    assert.equal(document.querySelector('meta[name="twitter:title"]').content, document.title, route);
     const findLinks = view => [...view.querySelectorAll('a[href], link[href], script[src], img[src]')]
       .map(element => element.getAttribute('href') ?? element.getAttribute('src'));
     const links = findLinks(document).concat(findLinks(alternate),
@@ -67,7 +73,7 @@ function cardPathsFor(view) {
 }
 
 test('JS syntax and independent theme assets', () => {
-  for (const name of ['core/site.js', 'glass/theme.js', 'glass/environment/regions.js', 'rupture/theme.js']) {
+  for (const name of ['core/site.js', 'glass/theme.js', 'glass/environment/regions.js', 'rupture/theme.js', 'rupture/tab-identity.js']) {
     execFileSync(process.execPath, ['--check', path.join(project, 'themes/nobody-lab/source', name)]);
   }
   for (const name of ['core/base.css', 'glass/theme.css', 'rupture/theme.css']) {

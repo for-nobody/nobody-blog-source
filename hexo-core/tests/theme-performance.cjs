@@ -2,9 +2,11 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { setTimeout: delay } = require('node:timers/promises');
+const { faviconFiles } = require('../../art_resources/favicon-formats.cjs');
 
 const mobileNetwork = { offline: false, latency: 150, downloadThroughput: 200000, uploadThroughput: 93750 };
 const unthrottled = { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 };
+const staticIcons = new Set(faviconFiles.map(file => '/' + file.path));
 
 async function recordFilmstrip(browser, navigate, directory, theme) {
   const { send, evaluate, waitFor, on } = browser;
@@ -41,7 +43,8 @@ async function recordFilmstrip(browser, navigate, directory, theme) {
     assert.ok(selected.samples.every(sample => sample.theme === theme));
     assert.ok(selected.samples[0].at < 3000, JSON.stringify(selected.samples));
     const inactive = theme === 'glass' ? 'rupture' : 'glass';
-    assert.ok(!selected.requests.some(entry => entry.path.startsWith('/' + inactive + '/')));
+    assert.ok(!selected.requests.some(entry => entry.path.startsWith('/' + inactive + '/') && !staticIcons.has(entry.path)),
+      JSON.stringify(selected.requests));
     const frameDir = path.join(directory, 'filmstrip', theme);
     fs.mkdirSync(frameDir, { recursive: true });
     const published = [];

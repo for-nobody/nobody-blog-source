@@ -2,7 +2,7 @@
 
 原图由项目维护者提供并标注为 AI 生成。生成工具、时间和原始提示词未提供。本阶段使用权来自维护者对候选素材的明确授权。网站的源码及文章许可证沿用根目录声明，候选原图的独立许可、独占权及再授权范围未另行声明。
 
-所有采用的发布件位于 `source/rupture/assets/`，由 Chrome Canvas 按原比例缩放并编码为 WebP。桌面与手机选取对应尺寸，画面裁切、对比度和叠色由主题 CSS 控制。下列公开路径以站点根路径为例。
+所有采用的发布件位于 `source/rupture/assets/`。V1、V2 的 WebP 由 Chrome Canvas 按原比例缩放编码。桌面与手机选取对应尺寸，画面裁切、对比度和叠色由主题 CSS 控制。V3 favicon SVG 保留维护者提供的 ChatGPT 母版字节，PNG 与 ICO 由同一母版衍生。公开路径以站点根路径为例。
 
 | 原图批次 | 原始文件 | 发布路径 | 用于 | 尺寸 | 字节 | Alpha | 候选清单 ID |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -14,8 +14,12 @@
 | V2 | Glitching Chrome Orb with Neon Fractures.png | `/rupture/assets/about-orb.webp` | 关于页镀铬球体 | 620 × 620 | 92772 | 有 | `v2-glitching-chrome-orb-with-neon-fractures` |
 | V2 | Neon Wireframe Mountain Glitchscape.png | `/rupture/assets/archive-terrain.webp` | 文章索引页远景 | 920 × 518 | 42186 | 无 | `v2-neon-wireframe-mountain-glitchscape` |
 | V2 | Molten Chrome and Blackmetal Shards.png | `/rupture/assets/project-shards.webp` | 项目页展板 | 900 × 600 | 166672 | 有 | `v2-molten-chrome-and-blackmetal-shards` |
+| V3 | rupture-favicon.svg | `/rupture/assets/favicon.svg` | 正式浏览器图标 | 方形 viewBox | 1244 | 透明外缘 | `v3-rupture-favicon` |
+| V3 | rupture-favicon.svg | `/rupture/assets/favicon-16.png` | 16 像素兼容图标 | 16 × 16 | 672 | 有 | `v3-rupture-favicon` |
+| V3 | rupture-favicon.svg | `/rupture/assets/favicon-32.png` | 32 像素兼容图标 | 32 × 32 | 1259 | 有 | `v3-rupture-favicon` |
+| V3 | rupture-favicon.svg | `/rupture/assets/favicon.ico` | 多尺寸兼容图标 | 16 / 32 / 48 像素 | 3778 | 三帧 RGBA | `v3-rupture-favicon` |
 
-6 张原图生成 8 张发布件，另有 21 张候选原图。候选清单 ID 对应每张原图的新相对路径和全部衍生文件。所有图片采用非平铺合成。rupture 使用系统字体与 CSS 几何装饰。[候选清单](../../../art_resources/rupture/manifest.yml) · [06B 编码报告](../../../artifacts/06B/asset-optimization.json) · [历史合成证据位置](../../../artifacts/README.md)
+清单登记 28 个原图，其中 7 个已采用，共 12 个发布件。V3 的三个 ICO 帧均为同源 PNG，清单保留所有图标的 SHA-256、维度与透明信息。生成方式和授权见资源说明。[候选清单](../../../art_resources/rupture/manifest.yml) · [资源说明](../../../art_resources/rupture/README.md) · [06B 编码报告](../../../artifacts/06B/asset-optimization.json)
 
 ## 旧版 glass 图标
 

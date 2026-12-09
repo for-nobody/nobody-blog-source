@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">nobody-lab — rupture</title>
+  <defs>
+    <clipPath id="plate">
+      <path d="M4 4H78L96 22V96H22L4 78Z"/>
+    </clipPath>
+  </defs>
+  <!-- Rigid black plate: upper-right and lower-left chamfers. -->
+  <path d="M4 4H78L96 22V96H22L4 78Z" fill="#090A0B"/>
+  <g clip-path="url(#plate)">
+    <!-- Fractured lowercase n, retained from concept A. -->
+    <path d="M20 77V24H35V33L45 24H66L80 38V48L65 52V45L56 38H48L36 49V77Z" fill="#00FF88"/>
+    <path d="M65 62L80 58V77H65Z" fill="#00FF88"/>
+    <!-- Structural rupture and orange-red cutting edge. -->
+    <path d="M14 66L87 42L90 49L17 73Z" fill="#090A0B"/>
+    <path d="M45 56L91 41L93 46L47 61Z" fill="#FF4800"/>
+    <!-- Upper-left metal corner: a sharp, folded triangular insert. -->
+    <path d="M14 17H34L14 37Z" fill="#FF4800"/>
+    <path d="M14 17H34L29 22H19L14 37Z" fill="#FF7650"/>
+    <path d="M19 22L29 22L14 37Z" fill="#B52A00"/>
+    <!-- Lower-right counterpart, displaced outward from the n. -->
+    <path d="M73 87H91V69Z" fill="#FF4800"/>
+    <path d="M73 87L91 69V75L79 87Z" fill="#FF7650"/>
+    <path d="M79 87L91 75V87Z" fill="#B52A00"/>
+  </g>
+</svg>

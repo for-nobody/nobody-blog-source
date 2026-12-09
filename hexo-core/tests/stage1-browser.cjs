@@ -6,9 +6,11 @@ const { openChromium, serve } = require('./chromium.cjs');
 const { buildFixture, lastPost, singlePostPath, expectedGroups, expectedArchiveOrder } = require('./site-fixture.cjs');
 const { measureBackground } = require('./vortex.cjs');
 const { checkSkillMatrix } = require('./constellation.cjs');
+const { faviconFiles } = require('../../art_resources/favicon-formats.cjs');
 
 const prefix = '/preview/blog';
 const fixtures = [];
+const defaultIcons = new Set(faviconFiles.flatMap(file => ['/' + file.path, prefix + '/' + file.path]));
 let web;
 let browser;
 
@@ -228,7 +230,7 @@ async function run() {
   await assertRuptureOnly(await visit(singlePostPath, 'rupture'));
   await assertRuptureOnly(await visit('/', 'rupture'));
   const glassRequests = await chooseVersion('/', 'glass');
-  assert.ok(!glassRequests.some(url => url.includes('/rupture/')));
+  assert.ok(!glassRequests.some(url => url.includes('/rupture/') && !defaultIcons.has(url)));
   const afterEntry = await expectField('glass after entry');
   const previous = await evaluate(() => performance.timeOrigin);
   await send('Page.reload');
@@ -598,7 +600,7 @@ async function run() {
     assert.equal(state.anchors, 1);
     assert.ok(state.landing >= 0 && state.landing < 500, JSON.stringify(state));
     const inactive = version === 'glass' ? 'rupture' : 'glass';
-    assert.ok(!requests.some(path => path.startsWith(prefix + '/' + inactive + '/')), requests.join(', '));
+    assert.ok(!requests.some(path => path.startsWith(prefix + '/' + inactive + '/') && !defaultIcons.has(path)), requests.join(', '));
     if (process.env.STAGE1_SCREENSHOTS) {
       fs.writeFileSync(path.join(process.env.STAGE1_SCREENSHOTS, version + '-startup.json'), JSON.stringify({ ...state, requests }, null, 2));
     }

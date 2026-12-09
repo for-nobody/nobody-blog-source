@@ -18,21 +18,24 @@ async function until(read, label, ms = 8000) {
   throw new Error('Timed out: ' + label);
 }
 
-async function serve(fixtures, { cacheControl } = {}) {
+async function serve(fixtures, { cacheControl, onRequest } = {}) {
   const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
-    '.png': 'image/png', '.webp': 'image/webp' };
+    '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
   const failures = [];
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, 'http://127.0.0.1');
     const fixture = fixtures.find(({ prefix }) => url.pathname.startsWith(prefix + '/'));
     const relative = decodeURIComponent(url.pathname.slice(fixture.prefix.length));
     const file = path.resolve(fixture.publicDir, '.' + relative + (relative.endsWith('/') ? 'index.html' : ''));
+    const type = types[path.extname(file)] || 'application/octet-stream';
     if (file.startsWith(fixture.publicDir + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
-      res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
+      onRequest?.({ path: url.pathname, type, status: 200, destination: req.headers['sec-fetch-dest'] });
+      res.setHeader('Content-Type', type);
       if (cacheControl) res.setHeader('Cache-Control', cacheControl);
       fs.createReadStream(file).pipe(res);
     } else {
       failures.push(url.pathname);
+      onRequest?.({ path: url.pathname, status: 404 });
       res.writeHead(404).end();
     }
   });
@@ -48,7 +51,7 @@ async function serve(fixtures, { cacheControl } = {}) {
   };
 }
 
-async function openChromium(launchArgs = []) {
+async function openChromium(launchArgs = [], { headless = true } = {}) {
   const binary = process.env.CHROME_BIN || [
     'C:/Program Files/Google/Chrome/Application/chrome.exe',
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
@@ -58,9 +61,9 @@ async function openChromium(launchArgs = []) {
   assert.ok(binary, 'Set CHROME_BIN to an installed Chrome or Edge executable.');
   const profile = createTemporaryDirectory();
   const proc = spawn(binary, [
-    '--headless=new', '--no-first-run', '--disable-background-networking', '--disable-gpu',
+    ...(headless ? ['--headless=new'] : []), '--no-first-run', '--disable-background-networking', '--disable-gpu',
     '--remote-debugging-port=0', '--user-data-dir=' + profile, ...launchArgs, 'about:blank'
-  ], { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: true });
+  ], { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: headless });
   let launchError;
   let stderr = '';
   let socket;
@@ -155,8 +158,8 @@ async function openChromium(launchArgs = []) {
       return { send: sendToPage, evaluate, waitFor };
     }
 
-    async function openTab() {
-      const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
+    async function openTab(options = {}) {
+      const { targetId } = await send('Target.createTarget', { url: 'about:blank', ...options });
       const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
       return { ...pageCommands(sessionId), close: () => send('Target.closeTarget', { targetId }) };
     }

@@ -1,0 +1,314 @@
+{
+  "task": "08",
+  "status": "IN_PROGRESS",
+  "date": "2026-12-09",
+  "timezone": "Australia/Brisbane",
+  "maintainerReview": {
+    "id": "08-11",
+    "status": "NOT RUN",
+    "pending": "Actual browser tab-bar and final interaction review"
+  },
+  "opening": {
+    "head": "afdac5d00e5575ac74d927e5aad3efdfb69231c6",
+    "output": "artifacts/runs/08/opening-20261209T014456837Z/opening.json",
+    "browser": "artifacts/runs/08/opening-20261209T014456837Z/browser-opening.json",
+    "checks": {
+      "clean": 0,
+      "build": 0,
+      "assets": 1
+    }
+  },
+  "commands": [
+    {
+      "command": "npm.cmd --prefix hexo-core run clean",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/clean.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run build",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/build.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core test",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/unit.log"
+    },
+    {
+      "command": "node art_resources/verify.cjs",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/assets.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run test:browser",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/browser.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run test:rupture-visual",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/rupture.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run test:acceptance",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/joint-20261209T015952529Z/acceptance.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run test:glass-continuity -- <evidence>",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/final-20261209T015440733Z/glass-continuity.log"
+    },
+    {
+      "command": "npm.cmd --prefix hexo-core run test:rupture-tab-identity -- <evidence> <baseline> --headless",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/browser-20261209T020525807Z/tab.log"
+    },
+    {
+      "command": "node art_resources/rupture/render-favicon.cjs <evidence>",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/assets-20261209T014921038Z/asset-verification.json"
+    },
+    {
+      "command": "node artifacts/tmp/outline-06e.cjs <evidence>",
+      "exitCode": 0,
+      "evidence": "artifacts/runs/08/joint-20261209T015952529Z/outline.log"
+    }
+  ],
+  "assetEvidence": "artifacts/08/asset-verification.json",
+  "chrome": {
+    "version": "Chrome/158.0.8127.108",
+    "nativeTabs": "artifacts/runs/08/browser-20261209T020525807Z/tab/tab-states.json",
+    "desktopWindows": "artifacts/runs/08/browser-20261209T020318182Z/tab/tab-states.json",
+    "measuredMs": [
+      {
+        "label": "background article first shown",
+        "elapsed": 3016.4000000059605,
+        "during": 2117
+      },
+      {
+        "label": "home returning after tab switch",
+        "elapsed": 3003.5,
+        "during": 2122.5
+      },
+      {
+        "label": "rapid switches and duplicate visible notifications",
+        "elapsed": 3002,
+        "during": 2325.5
+      },
+      {
+        "label": "BFCache native return",
+        "elapsed": 3002.7000000178814,
+        "during": 2113
+      },
+      {
+        "label": "BFCache forward",
+        "elapsed": 3007.7999999821186,
+        "during": 2127.699999988079
+      },
+      {
+        "label": "background article first shown",
+        "elapsed": 3001.9000000059605,
+        "during": 2134.300000011921
+      },
+      {
+        "label": "home returning after tab switch",
+        "elapsed": 3006.0999999940395,
+        "during": 2109.0999999940395
+      },
+      {
+        "label": "rapid switches and duplicate visible notifications",
+        "elapsed": 3002,
+        "during": 2321.199999988079
+      },
+      {
+        "label": "window restore",
+        "elapsed": 3010.4000000059605,
+        "during": 2144.5
+      },
+      {
+        "label": "BFCache native return",
+        "elapsed": 3001.7000000178814,
+        "during": 2125.300000011921
+      },
+      {
+        "label": "BFCache forward",
+        "elapsed": 3011.2999999821186,
+        "during": 2113.0999999940395
+      }
+    ],
+    "initialRequests": [
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      }
+    ],
+    "desktopInitialRequests": [
+      {
+        "path": "/rupture/assets/favicon.svg",
+        "type": "image/svg+xml",
+        "status": 200,
+        "destination": "image"
+      },
+      {
+        "path": "/rupture/assets/favicon.ico",
+        "type": "image/x-icon",
+        "status": 200,
+        "destination": "image"
+      }
+    ],
+    "decoded": {
+      "http": [
+        {
+          "url": "/rupture/assets/favicon.ico",
+          "mime": "image/x-icon",
+          "status": 200,
+          "width": 48,
+          "height": 48,
+          "pixelMatch": null
+        },
+        {
+          "url": "/rupture/assets/favicon-16.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon-32.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon.svg",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "width": 150,
+          "height": 150,
+          "pixelMatch": null
+        }
+      ],
+      "frames": [
+        {
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "pixelMatch": true
+        }
+      ],
+      "dpr": 1
+    },
+    "highDpi": {
+      "http": [
+        {
+          "url": "/rupture/assets/favicon.ico",
+          "mime": "image/x-icon",
+          "status": 200,
+          "width": 48,
+          "height": 48,
+          "pixelMatch": null
+        },
+        {
+          "url": "/rupture/assets/favicon-16.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon-32.png",
+          "mime": "image/png",
+          "status": 200,
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "url": "/rupture/assets/favicon.svg",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "width": 150,
+          "height": 150,
+          "pixelMatch": null
+        }
+      ],
+      "frames": [
+        {
+          "width": 16,
+          "height": 16,
+          "pixelMatch": true
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pixelMatch": true
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "pixelMatch": true
+        }
+      ],
+      "dpr": 2
+    },
+    "windowChecks": [
+      {
+        "id": "T07",
+        "unfocusedVisible": true
+      },
+      {
+        "id": "T08",
+        "minimized": "hidden",
+        "mobileAppSwitch": "NOT RUN"
+      }
+    ],
+    "mobileAppSwitch": "NOT RUN (no mobile OS test session)",
+    "nativeTabBarScreenshot": "NOT RUN (window capture tool unavailable)"
+  },
+  "regression": {
+    "unitChecks": 36,
+    "routes": 15,
+    "layouts": 130,
+    "staticLinks": 725,
+    "httpResponses": 2747,
+    "local404s": 0,
+    "browserErrors": 0,
+    "publishedFiles": 57,
+    "protectedOpeningPaths": 355,
+    "frozenRuptureMatches": 20,
+    "beforeAfterRuptureMatches": 20,
+    "entrySequences": 12,
+    "combinedDesktopOutlineMs": 264,
+    "isolatedDesktopOutlineMs": 16,
+    "isolatedDesktopOutlineActions": 5
+  },
+  "previousAttempts": {
+    "baselineAssetExit": 1,
+    "initialJointExit": 1,
+    "notes": [
+      "The opening SVG was present before manifest changes.",
+      "The Glass filmstrip may see the static Rupture favicon before mounting. Only the four declared icon paths are allowed.",
+      "The headed run exercised Windows focus and minimize/restore before a test-only storage reset issue. The completed run used standard Chrome native tab switching in headless mode."
+    ]
+  },
+  "review": {
+    "url": "http://127.0.0.1:4080/",
+    "scope": "loopback-only Hexo static server"
+  }
+}
