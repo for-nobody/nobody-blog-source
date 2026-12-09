@@ -1,0 +1,394 @@
+{
+  "task": "07G-A",
+  "closeoutDate": "2026-12-09",
+  "timezone": "Australia/Brisbane",
+  "experiment": {
+    "status": "CLOSED — EXPERIMENT FAILED - ARCHIVED",
+    "finalVisualAcceptance": "FAIL",
+    "id": "07G-12",
+    "pastTechnicalPasses": 11,
+    "historicalVisualState": "NOT RUN",
+    "historicalTechnicalChecks": 19,
+    "historicalRun": "artifacts/runs/07G/final-20261208T093012166Z",
+    "motherCard": "tasks/archived_tasks/07G_GLASS_INTEGRATED_ACCEPTANCE_AND_VISUAL_REINFORCEMENT.md",
+    "evidence": "artifacts/07G/experiment-closeout.md"
+  },
+  "opening": {
+    "head": "2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881",
+    "branch": "main",
+    "upstream": "origin/main",
+    "sourceRemote": "https://github.com/for-nobody/nobody-blog-source.git",
+    "ruptureBaseline": "bf798379c59aa3ffc69d92bf59c77adf314440d2",
+    "environment": {
+      "os": "Windows 11 Home China",
+      "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+      "node": "v26.13.1",
+      "npm": "11.20.0",
+      "hexo": "8.1.2",
+      "browser": "Chrome/158.0.8127.108"
+    },
+    "oldArchiveCount": 20,
+    "stagedAtStart": 0,
+    "pathsHashed": 451,
+    "evidence": "artifacts/runs/07G-A/closeout-20261209T000817821Z/opening.json"
+  },
+  "scopes": {
+    "officialTheme": "rupture",
+    "hiddenTheme": "glass",
+    "entry": "nobodyLabTheme.set(\"glass\")",
+    "exit": "nobodyLabTheme.set(\"rupture\")",
+    "preferenceKey": "nobody-lab-ui",
+    "legacyValues": [
+      "v2",
+      "v3",
+      "acid"
+    ],
+    "legacyMigration": "rupture",
+    "existingPreference": "Preserve a valid current value; current Glass values have no provenance flag."
+  },
+  "commands": [
+    {
+      "step": "clean",
+      "exit": 0,
+      "seconds": 1.2,
+      "log": "artifacts/runs/07G-A/closeout-20261209T000817821Z/clean.log"
+    },
+    {
+      "step": "build",
+      "exit": 0,
+      "seconds": 1.31,
+      "log": "artifacts/runs/07G-A/closeout-20261209T000817821Z/build.log"
+    },
+    {
+      "step": "assets",
+      "exit": 0,
+      "seconds": 2.08,
+      "log": "artifacts/runs/07G-A/closeout-20261209T000817821Z/assets.log"
+    },
+    {
+      "step": "unit",
+      "exit": 0,
+      "seconds": 10.53,
+      "log": "artifacts/runs/07G-A/closeout-20261209T000817821Z/unit.log"
+    },
+    {
+      "step": "browser",
+      "exit": 0,
+      "seconds": 33.74,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/browser.log"
+    },
+    {
+      "step": "rupture-visual",
+      "exit": 0,
+      "seconds": 37.19,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/rupture-visual.log"
+    },
+    {
+      "step": "joint",
+      "exit": 0,
+      "seconds": 132.74,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/joint.log"
+    },
+    {
+      "step": "glass-continuity",
+      "exit": 0,
+      "seconds": 52.08,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/glass-continuity.log"
+    },
+    {
+      "step": "glass-visual",
+      "exit": 0,
+      "seconds": 35.28,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/glass-visual.log"
+    },
+    {
+      "step": "glass-optics",
+      "exit": 0,
+      "seconds": 38.83,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/glass-optics.log"
+    },
+    {
+      "step": "release",
+      "exit": 0,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/release.log"
+    },
+    {
+      "step": "outline",
+      "exit": 0,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/outline.log"
+    },
+    {
+      "step": "console-routes",
+      "exit": 0,
+      "log": "artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/console-routes.log"
+    }
+  ],
+  "browser": {
+    "fiveRealRoutes": [
+      "/",
+      "/about/",
+      "/archives/",
+      "/projects/",
+      "/2026/01/28/qt-01-first-project/?closeout=1"
+    ],
+    "realPageObservations": 16,
+    "ruptureObservations": 10,
+    "ruptureObservationsRequestingGlass": 0,
+    "realPageEvidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/console-routes.json",
+    "fixtures": "artifacts/runs/07G-A/verified-20261209T001536740Z/browser.log",
+    "combined": {
+      "layoutChecks": 130,
+      "routes": 15,
+      "staticLinks": 665,
+      "httpResponses": 2408,
+      "local404s": 0,
+      "networkErrors": 0,
+      "evidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/joint"
+    },
+    "rupture": {
+      "staticCaptures": 30,
+      "startupSequences": 12,
+      "baselineMatches": [
+        {
+          "image": "rupture-home-1440-static.png",
+          "sha256": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+        },
+        {
+          "image": "rupture-about-1440-static.png",
+          "sha256": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+        },
+        {
+          "image": "rupture-archive-1440-static.png",
+          "sha256": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+        },
+        {
+          "image": "rupture-article-1440-static.png",
+          "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+        },
+        {
+          "image": "rupture-projects-1440-static.png",
+          "sha256": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+        },
+        {
+          "image": "rupture-home-390-static.png",
+          "sha256": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+        },
+        {
+          "image": "rupture-about-390-static.png",
+          "sha256": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+        },
+        {
+          "image": "rupture-archive-390-static.png",
+          "sha256": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+        },
+        {
+          "image": "rupture-article-390-static.png",
+          "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+        },
+        {
+          "image": "rupture-projects-390-static.png",
+          "sha256": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+        },
+        {
+          "image": "rupture-home-1440-art-off.png",
+          "sha256": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+        },
+        {
+          "image": "rupture-about-1440-art-off.png",
+          "sha256": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+        },
+        {
+          "image": "rupture-archive-1440-art-off.png",
+          "sha256": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+        },
+        {
+          "image": "rupture-article-1440-art-off.png",
+          "sha256": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+        },
+        {
+          "image": "rupture-projects-1440-art-off.png",
+          "sha256": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+        },
+        {
+          "image": "rupture-home-390-art-off.png",
+          "sha256": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+        },
+        {
+          "image": "rupture-about-390-art-off.png",
+          "sha256": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+        },
+        {
+          "image": "rupture-archive-390-art-off.png",
+          "sha256": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+        },
+        {
+          "image": "rupture-article-390-art-off.png",
+          "sha256": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+        },
+        {
+          "image": "rupture-projects-390-art-off.png",
+          "sha256": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+        }
+      ],
+      "evidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/rupture/rupture-visual/visual.json",
+      "desktopOutlineCombinedMaxMs": 248,
+      "isolatedOutlineActions": 5,
+      "isolatedOutlineMaxMs": 16,
+      "isolatedOutlineEvidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/outline.json"
+    },
+    "glass": {
+      "routesAndControls": 90,
+      "captures": 72,
+      "continuitySamples": 12,
+      "expectedBlockedPassageCount": 1,
+      "opticsEvidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/field/scene.json",
+      "visualEvidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/visual/pages.json",
+      "continuityEvidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/continuity/continuity.json"
+    }
+  },
+  "publication": {
+    "files": 52,
+    "articleBodiesAndAnchors": 6,
+    "checkedFrozenPaths": 253,
+    "onlyGeneratedChange": "Legacy preference logic in inline loader on 15 documents",
+    "unchangedGeneratedAssets": 37,
+    "evidence": "artifacts/runs/07G-A/verified-20261209T001536740Z/publication-and-protection.json"
+  },
+  "assets": {
+    "glassOriginals": 29,
+    "glassDerivatives": 4,
+    "ruptureOriginals": 27,
+    "ruptureDerivatives": 8,
+    "originalMovesAndHashes": "artifacts/runs/07G-A/closeout-20261209T000817821Z/original-moves.json",
+    "preservedRawEvidence": 10
+  },
+  "archive": {
+    "originalArchiveCount": 20,
+    "countBeforeGovernanceCard": 21,
+    "locations": [
+      "tasks/archived_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md",
+      "tasks/archived_tasks/02_BACKGROUND_FIX_TEST_ISOLATION_AND_QT_IMPORT.md",
+      "tasks/archived_tasks/03_UPDATE_ABOUT_SKILLS.md",
+      "tasks/archived_tasks/04_BRANDING_AND_UI_FINALIZATION.md",
+      "tasks/archived_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md",
+      "tasks/archived_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md",
+      "tasks/archived_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md",
+      "tasks/archived_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md",
+      "tasks/archived_tasks/06D_RESOURCE_AND_EVIDENCE_MANAGEMENT.md",
+      "tasks/archived_tasks/06E-A.md",
+      "tasks/archived_tasks/06E-B.md",
+      "tasks/archived_tasks/06E-C.md",
+      "tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md",
+      "tasks/archived_tasks/07A_GLASS_DESIGN_BASELINE.md",
+      "tasks/archived_tasks/07B_GLASS_OPTICAL_PHYSICS_PROTOTYPE.md",
+      "tasks/archived_tasks/07C_GLASS_MATERIAL_COLOR_COMPONENT_SYSTEM.md",
+      "tasks/archived_tasks/07D_GLASS_ART_RESOURCES_AND_SPATIAL_ENVIRONMENT.md",
+      "tasks/archived_tasks/07E_GLASS_PAGE_UI_AND_OPTICAL_TYPOGRAPHY.md",
+      "tasks/archived_tasks/07F_GLASS_OPTICAL_EVENTS_AND_WORLD_CONTINUITY.md",
+      "tasks/archived_tasks/07G-A_GLASS_EXPERIMENT_FAILED_CLOSEOUT_AND_ARCHIVE_MIGRATION.md",
+      "tasks/archived_tasks/07G_GLASS_INTEGRATED_ACCEPTANCE_AND_VISUAL_REINFORCEMENT.md",
+      "tasks/archived_tasks/solution.md"
+    ],
+    "effectiveOldDependencies": 0,
+    "checkedMarkdownLinks": 108,
+    "oldLiteralReferences": 44,
+    "preCommitEvidence": "artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json",
+    "ignoredHistoricalScripts": [
+      "artifacts/tmp/07e-closeout.cjs",
+      "artifacts/tmp/07f-closeout.cjs",
+      "artifacts/tmp/closeout-06e.cjs",
+      "artifacts/tmp/report-06d.cjs"
+    ],
+    "finalCount": 22,
+    "finalPathAudit": "artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths-final.json"
+  },
+  "initialAttempts": {
+    "run": "artifacts/runs/07G-A/closeout-20261209T000817821Z",
+    "outcomes": [
+      {
+        "step": "browser",
+        "exit": 1,
+        "seconds": 13.42
+      },
+      {
+        "step": "rupture-visual",
+        "exit": 1,
+        "seconds": 11.21
+      },
+      {
+        "step": "joint",
+        "exit": 1,
+        "seconds": 11.58
+      },
+      {
+        "step": "glass-continuity",
+        "exit": 1,
+        "seconds": 11.23
+      },
+      {
+        "step": "glass-visual",
+        "exit": 1,
+        "seconds": 0.74
+      },
+      {
+        "step": "glass-optics",
+        "exit": 1,
+        "seconds": 0.74
+      }
+    ],
+    "diagnosis": [
+      "Chromium GPU worker denied by execution sandbox; original browser flags and thresholds used in rerun.",
+      "Two Glass runners originally accepted only prior task evidence paths; 07G-A added without changing visual assertions."
+    ],
+    "productionFieldINP": "NOT RUN — publication stage"
+  },
+  "governance": {
+    "status": "COMPLETED",
+    "card": "tasks/archived_tasks/07G-A_GLASS_EXPERIMENT_FAILED_CLOSEOUT_AND_ARCHIVE_MIGRATION.md",
+    "checks": [
+      {
+        "id": "07G-A-01",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-02",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-03",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-04",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-05",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-06",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-07",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-08",
+        "status": "PASS"
+      },
+      {
+        "id": "07G-A-09",
+        "status": "PASS"
+      }
+    ]
+  },
+  "preCommit": {
+    "workingTreeDiffCheckExit": 0,
+    "stagedPreflightDiffCheckExit": 0,
+    "artworkRenames": 29,
+    "trackedTaskRenames": 14,
+    "evidence": "artifacts/runs/07G-A/closeout-20261209T000817821Z/stage-scope-preflight.json"
+  }
+}

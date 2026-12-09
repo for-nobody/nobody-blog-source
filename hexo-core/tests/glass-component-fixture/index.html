@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Glass · 器件试板</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/glass/components/surfaces.css">
+    <link rel="stylesheet" href="/study/study.css">
+    <script type="module" src="/study/study.js"></script>
+</head>
+<body>
+<main id="bench">
+    <div class="field-art" data-scene-art aria-hidden="true"></div>
+    <header class="masthead">
+        <div class="wordmark"><span class="instrument-type">GLASS</span><h1>器件试板</h1></div>
+        <div class="panel-controls">
+            <label>光场
+                <select id="illuminant">
+                    <option value="cold">冷光</option>
+                    <option value="warm">暖光</option>
+                    <option value="spectrum">强多光谱</option>
+                    <option value="reflection">暗反射</option>
+                </select>
+            </label>
+            <button id="art-switch" type="button" aria-pressed="false">去美术</button>
+        </div>
+    </header>
+    <section aria-labelledby="controls">
+        <h2 id="controls">七类器件</h2>
+        <div class="assembly" data-optic="compound" data-optic-id="chassis" data-optic-receiver>
+            <span class="assembly-face" data-optic-view aria-hidden="true"></span>
+            <div class="control-grid">
+                <a class="interact" id="lens" href="#matrix" data-optic="lens" data-optic-id="lens">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">回到技能板</span>
+                </a>
+                <a class="interact" id="prism" href="/about/" aria-current="location" data-optic="prism" data-optic-id="prism">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">关于我</span>
+                </a>
+                <button class="interact" id="slab" type="button" aria-expanded="false" aria-controls="classifications" data-optic="slab" data-optic-id="slab">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">文章分类</span>
+                </button>
+                <button class="interact" id="polyhedral" type="button" aria-pressed="false" aria-controls="projects-panel" data-optic="polyhedral" data-optic-id="polyhedral">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">解决方案</span>
+                </button>
+                <a class="interact" id="sphere" href="https://github.com/for-nobody" data-optic="sphere" data-optic-id="sphere">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">GitHub</span>
+                </a>
+                <div class="interact" id="ring" data-optic="ring" data-optic-id="ring" data-optic-progress
+                    role="progressbar" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption" aria-hidden="true">阅读进度</span>
+                </div>
+                <button class="interact" id="disabled" type="button" disabled data-optic="slab" data-optic-id="disabled" data-optic-material="opal">
+                    <span class="device" data-optic-view aria-hidden="true"></span><span class="optic-caption">暂无项目</span>
+                </button>
+            </div>
+        </div>
+        <div class="native-panel" id="classifications" hidden><a href="/categories/教程/">教程</a></div>
+        <div class="native-panel" id="projects-panel" hidden><a href="/projects/">InputFlow</a></div>
+    </section>
+    <section aria-labelledby="materials-title">
+        <h2 id="materials-title">同一平板的六种材质</h2>
+        <div class="specimen-grid" id="materials"></div>
+    </section>
+    <section aria-labelledby="geometry-title">
+        <h2 id="geometry-title">透明玻璃的十种几何</h2>
+        <div class="specimen-grid" id="geometry"></div>
+    </section>
+    <section aria-labelledby="work-title">
+        <h2 id="work-title">加工试片</h2>
+        <div class="specimen-grid" id="fabrication"></div>
+    </section>
+    <section aria-labelledby="matrix" id="matrix-section">
+        <h2 id="matrix">蚀刻技能板</h2>
+        <!-- matrix -->
+    </section>
+    <section aria-labelledby="tokens-title">
+        <h2 id="tokens-title">功能色</h2>
+        <ul id="tokens" class="token-grid instrument-type"></ul>
+    </section>
+</main>
+</body>
+</html>

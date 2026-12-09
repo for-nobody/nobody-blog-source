@@ -1,0 +1,128 @@
+.home-main:has([data-optical-field]) {
+    --field-height: max(650px, 100svh);
+    position: relative;
+    isolation: isolate;
+    min-block-size: var(--field-height);
+    color: #142438;
+    background: #eaf0f7;
+}
+[data-optical-field] {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 66% 54%, #fff 6%, transparent 62%),
+        radial-gradient(ellipse at 91% 88%, #fff1df 3%, transparent 59%), #e4ebf8;
+}
+.field-display, .field-sculpture, .field-skin, .field-rim { position: absolute; }
+.field-display { width: 100%; height: 100%; inset: 0; }
+.field-sculpture {
+    --bust-width: min(36vw, var(--field-height) * .57);
+    --bust-centre-x: 73vw;
+    --bust-centre-y: calc(var(--field-height) * .51);
+    margin: 0;
+    left: 0;
+    top: 0;
+    width: var(--bust-width);
+    aspect-ratio: 3 / 4;
+    transform: translate3d(calc(var(--bust-centre-x) - var(--bust-width) / 2),
+        calc(var(--bust-centre-y) - var(--bust-width) * 2 / 3), 0);
+    will-change: transform;
+    z-index: 2;
+}
+.field-sculpture picture { display: contents; }
+.field-skin, .field-sculpture img { width: 100%; height: 100%; inset: 0; }
+.field-skin, .field-display { visibility: hidden; }
+:is([data-field-mode="live"], [data-field-mode="static"]) .field-display, [data-portrait-live] .field-skin { visibility: visible; }
+.field-rim {
+    --rim-width: max(121vw, var(--field-height) * 1.16);
+    --rim-centre: 26vw;
+    --rim-height: calc(var(--rim-width) * 941 / 1672);
+    width: var(--rim-width);
+    height: auto;
+    max-width: none;
+    left: 0;
+    top: 0;
+    transform: translate3d(calc(var(--rim-centre) - var(--rim-width) / 2),
+        calc(var(--field-height) * .03 - var(--rim-height) * .72), 0) rotate(173deg);
+    z-index: 1;
+    opacity: .92;
+    will-change: transform;
+}
+.field-types { position: absolute; inset: 0; width: 100%; height: 100%; }
+[data-title-spatial] { opacity: .84; }
+[data-title-projection] { opacity: .9; }
+.origin-copy {
+    position: absolute;
+    inset: 30% auto auto clamp(26px, 14vw, 21rem);
+    width: min(46vw, 54rem);
+}
+.origin-wordmark {
+    width: fit-content;
+    color: #122c41;
+    font: 670 clamp(2.5rem, 6.2vw, 8.6rem)/.93 var(--display);
+    letter-spacing: .005em;
+    white-space: nowrap;
+    text-shadow: 0 1px 0 white, 0 0 .35em #f5fbff, 0 0 .6em #f5fbff;
+}
+.origin-motto {
+    width: fit-content;
+    padding: .28rem .35rem .42rem .8rem;
+    margin-block-start: 1rem;
+    border-inline-start: 2px solid #7391a5;
+    color: #16415b;
+    background: linear-gradient(90deg, #f6fcfff6, #f6fcffe3 74%, #f6fcff1a);
+    font: 615 clamp(.82rem, 1.22vw, 1.12rem)/1.6 var(--heading);
+    letter-spacing: .055em;
+}
+.origin-motto p { margin-block: 0 .16rem; }
+.field-controls {
+    position: absolute;
+    inset: auto auto clamp(132px, 17%, 195px) clamp(1rem, 7.5vw, 11rem);
+    display: flex;
+    gap: clamp(7px, 1.8vw, 24px);
+    align-items: center;
+    color: #233e55;
+    font: 660 .78rem/1.3 var(--instrument);
+}
+.field-controls label, .field-controls button {
+    min-height: 44px;
+    padding: 0 9px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #18364f;
+    background: #f3f8ff;
+    border: 1px solid #68869c;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+.field-controls button:disabled { display: none; }
+.field-controls button[aria-pressed="true"] { color: white; background: #22486c; }
+.field-controls input { width: clamp(48px, 8vw, 122px); min-height: 44px; accent-color: #234d76; }
+
+@media (min-width: 1800px) {
+    .origin-copy { inset-inline-start: 17vw; }
+}
+@media (max-width: 950px) {
+    .origin-copy { inset-inline-start: 8vw; }
+}
+@media (max-width: 680px) {
+    .home-main:has([data-optical-field]) { --field-height: max(704px, 100svh); }
+    .origin-copy { inset: 21% 12px auto clamp(16px, 6vw, 42px); width: auto; }
+    .origin-wordmark { font-size: clamp(2.3rem, 12vw, 4.35rem); }
+    .origin-motto { font-size: .74rem; margin-block-start: .65rem; }
+    .field-sculpture {
+        --bust-width: min(70vw, var(--field-height) * .45);
+        --bust-centre-x: 66vw;
+        --bust-centre-y: calc(var(--field-height) * .47);
+    }
+    .field-controls { left: clamp(13px, 5.5vw, 30px); bottom: 103px; }
+    .field-rim { --rim-width: max(160vw, var(--field-height) * 1.16); --rim-centre: 35vw; }
+}
+@media (min-width: 681px) and (max-height: 540px) {
+    .home-main:has([data-optical-field]) { --field-height: max(435px, 100svh); }
+    .origin-copy { inset-block-start: 24%; }
+    .field-controls { inset: auto 1rem 14px auto; }
+}

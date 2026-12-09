@@ -1,0 +1,747 @@
+version: 1
+theme: glass
+originals:
+  - id: david-optical-faceted
+    batch: 01_classical_sculptures
+    path: originals/01_classical_sculptures/david-optical-faceted.png
+    sha256: 337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f
+    bytes: 2296199
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: true
+      fullyTransparent: 563325
+      partiallyTransparent: 1009075
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: david-optical-light-study
+    batch: 01_classical_sculptures
+    path: originals/01_classical_sculptures/david-optical-light-study.png
+    sha256: 4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b
+    bytes: 2571001
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: david-optical-primary
+    batch: 01_classical_sculptures
+    path: originals/01_classical_sculptures/david-optical-primary.png
+    sha256: 35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6
+    bytes: 2342690
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: true
+      fullyTransparent: 568380
+      partiallyTransparent: 1004031
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: david-optical-smooth
+    batch: 01_classical_sculptures
+    path: originals/01_classical_sculptures/david-optical-smooth.png
+    sha256: d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6
+    bytes: 1954341
+    format: PNG
+    width: 1086
+    height: 1448
+    alpha:
+      channel: true
+      fullyTransparent: 626859
+      partiallyTransparent: 945443
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: true
+    derivatives:
+      - width: 426
+        height: 568
+        alpha:
+          channel: true
+          fullyTransparent: 97018
+          partiallyTransparent: 144950
+        path: glass/assets/david-optical-smooth-bust-small.webp
+        bytes: 71936
+        sha256: 7683efd877180fc3568e351a440ed62f637e22e2e2b9380791388acbe4fcff28
+        format: WebP
+        processing: Chromium Canvas, full original extent, high-quality resize, WebP quality 0.86, encoder omits source metadata
+        use: Home portrait silhouette and base texture
+      - width: 850
+        height: 1133
+        alpha:
+          channel: true
+          fullyTransparent: 383004
+          partiallyTransparent: 580039
+        path: glass/assets/david-optical-smooth-bust.webp
+        bytes: 253890
+        sha256: 11f4e8eff1e8680b7c225e1e8677f1f6ed110f2d40b7b93cce20137ab821e259
+        format: WebP
+        processing: Chromium Canvas, full original extent, high-quality resize, WebP quality 0.88, encoder omits source metadata
+        use: Home portrait silhouette and base texture
+  - id: monumental-convex-lens
+    batch: 02_monumental_structures
+    path: originals/02_monumental_structures/monumental-convex-lens.png
+    sha256: e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16
+    bytes: 2114621
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: true
+      fullyTransparent: 244062
+      partiallyTransparent: 1329172
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: true
+    derivatives:
+      - width: 680
+        height: 383
+        alpha:
+          channel: true
+          fullyTransparent: 41228
+          partiallyTransparent: 219212
+        path: glass/assets/monumental-convex-lens-rim-small.webp
+        bytes: 59230
+        sha256: 73e6ef22dc85f8ca26e92ac6ba4b44abb70e25c610af4d8040d9736c806ff2a4
+        format: WebP
+        processing: Chromium Canvas, full original extent, high-quality resize, WebP quality 0.83, encoder omits source metadata
+        use: Home monumental lens surface texture
+      - width: 1240
+        height: 698
+        alpha:
+          channel: true
+          fullyTransparent: 133926
+          partiallyTransparent: 731593
+        path: glass/assets/monumental-convex-lens-rim.webp
+        bytes: 175572
+        sha256: 286ce71afe0552d25787125666a1dc4439b61bdf5c1760b1b4bee160e1e43b7e
+        format: WebP
+        processing: Chromium Canvas, full original extent, high-quality resize, WebP quality 0.86, encoder omits source metadata
+        use: Home monumental lens surface texture
+  - id: monumental-irregular-slab
+    batch: 02_monumental_structures
+    path: originals/02_monumental_structures/monumental-irregular-slab.png
+    sha256: 56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa
+    bytes: 2066684
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: true
+      fullyTransparent: 378247
+      partiallyTransparent: 1194858
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: monumental-optical-ring
+    batch: 02_monumental_structures
+    path: originals/02_monumental_structures/monumental-optical-ring.png
+    sha256: 95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5
+    bytes: 2538741
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 382676
+      partiallyTransparent: 1190188
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: monumental-prism
+    batch: 02_monumental_structures
+    path: originals/02_monumental_structures/monumental-prism.png
+    sha256: 14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9
+    bytes: 1857505
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: true
+      fullyTransparent: 488878
+      partiallyTransparent: 1083932
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-concave-lens
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-concave-lens.png
+    sha256: 04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f
+    bytes: 1244419
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 895031
+      partiallyTransparent: 677243
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-convex-lens
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-convex-lens.png
+    sha256: 1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f
+    bytes: 1270131
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 809682
+      partiallyTransparent: 762620
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-freeform
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-freeform.png
+    sha256: 86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864
+    bytes: 2285055
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 714657
+      partiallyTransparent: 858207
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-polyhedron
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-polyhedron.png
+    sha256: 4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684
+    bytes: 1728599
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 683487
+      partiallyTransparent: 888844
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-sphere
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-sphere.png
+    sha256: 338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace
+    bytes: 1799394
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 488278
+      partiallyTransparent: 1084089
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: optical-triangular-prism
+    batch: 03_optical_elements
+    path: originals/03_optical_elements/optical-triangular-prism.png
+    sha256: f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88
+    bytes: 1104949
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: true
+      fullyTransparent: 919434
+      partiallyTransparent: 652885
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: compound-navigation-study
+    batch: 04_compound_installations
+    path: originals/04_compound_installations/compound-navigation-study.png
+    sha256: c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3
+    bytes: 2250066
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 753146
+      partiallyTransparent: 819718
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: compound-optical-chain
+    batch: 04_compound_installations
+    path: originals/04_compound_installations/compound-optical-chain.png
+    sha256: 37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7
+    bytes: 2106937
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: compound-optical-network
+    batch: 04_compound_installations
+    path: originals/04_compound_installations/compound-optical-network.png.png
+    sha256: dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc
+    bytes: 2282202
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: etched-skill-matrix-base
+    batch: 05_materials_and_fabrication
+    path: originals/05_materials_and_fabrication/etched-skill-matrix-base.png
+    sha256: fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae
+    bytes: 2414959
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: true
+      fullyTransparent: 311902
+      partiallyTransparent: 1260962
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: glass-engraving-detail
+    batch: 05_materials_and_fabrication
+    path: originals/05_materials_and_fabrication/glass-engraving-detail.png
+    sha256: 9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da
+    bytes: 2580568
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: glass-fabrication-library
+    batch: 05_materials_and_fabrication
+    path: originals/05_materials_and_fabrication/glass-fabrication-library.png
+    sha256: 99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94
+    bytes: 2101025
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: glass-material-library
+    batch: 05_materials_and_fabrication
+    path: originals/05_materials_and_fabrication/glass-material-library.png
+    sha256: 879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8
+    bytes: 1854411
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: caustics-complex-spectral
+    batch: 06_optical_effects
+    path: originals/06_optical_effects/caustics-complex-spectral.png
+    sha256: d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba
+    bytes: 1789035
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: caustics-curved-focus
+    batch: 06_optical_effects
+    path: originals/06_optical_effects/caustics-curved-focus.png
+    sha256: 70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a
+    bytes: 1674036
+    format: PNG
+    width: 1254
+    height: 1254
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: diffusion-frosted-optics
+    batch: 06_optical_effects
+    path: originals/06_optical_effects/diffusion-frosted-optics.png
+    sha256: 6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8
+    bytes: 2443884
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: dispersion-spectral-projection
+    batch: 06_optical_effects
+    path: originals/06_optical_effects/dispersion-spectral-projection.png
+    sha256: 82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd
+    bytes: 2247674
+    format: PNG
+    width: 1536
+    height: 1024
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: environment-hero-composition-study
+    batch: 07_environments
+    path: originals/07_environments/environment-hero-composition-study.png
+    sha256: d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19
+    bytes: 2434135
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: environment-hero-composition-study-another-version
+    batch: 07_environments
+    path: originals/07_environments/environment-hero-composition-study_another-version.png
+    sha256: d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a
+    bytes: 2345783
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: environment-infinite-optical-world
+    batch: 07_environments
+    path: originals/07_environments/environment-infinite-optical-world.png
+    sha256: e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f
+    bytes: 2323280
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []
+  - id: environment-surreal-optical-dream
+    batch: 07_environments
+    path: originals/07_environments/environment-surreal-optical-dream.png
+    sha256: 3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa
+    bytes: 2403320
+    format: PNG
+    width: 1672
+    height: 941
+    alpha:
+      channel: false
+      fullyTransparent: 0
+      partiallyTransparent: 0
+    source: Maintainer-provided ChatGPT-generated candidate PNG
+    provenance: PNG caBX container present; signature not verified
+    generatedAt: unknown
+    generationModel: unknown
+    importedAt: '2026-12-07'
+    rights:
+      repositoryPublication: maintainer-provided for project use
+      independentReuseLicense: unknown
+      sublicensing: unknown
+    prompt: null
+    adopted: false
+    derivatives: []

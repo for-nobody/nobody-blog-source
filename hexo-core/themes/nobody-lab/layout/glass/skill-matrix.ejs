@@ -1,0 +1,12 @@
+<div class="optic-matrix" data-skill-matrix data-optic="compound" data-optic-id="skill-board"
+    data-optic-geometry="slab" data-optic-material="clear" data-optic-work="bevel facet groove etch laminate" data-optic-receiver>
+    <span data-optic-view aria-hidden="true"></span>
+    <ul aria-label="技能矩阵">
+        <% for (const { id, label, mark } of skills) { %>
+            <li data-skill="<%= id %>" tabindex="0">
+                <span class="optic-skill-symbol" aria-hidden="true"><%= mark || Array.from(label)[0] %></span>
+                <span class="node-label"><%= label %></span>
+            </li>
+        <% } %>
+    </ul>
+</div>

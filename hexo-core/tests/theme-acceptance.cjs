@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { JSDOM } = require('jsdom');
 const { openChromium, serve } = require('./chromium.cjs');
-const { checkConstellation } = require('./constellation.cjs');
+const { checkConstellation, checkSkillMatrix } = require('./constellation.cjs');
 const { measurePerformance, recordFilmstrip } = require('./theme-performance.cjs');
 const { createEvidenceDirectory } = require('./evidence-directory.cjs');
 
@@ -32,12 +32,13 @@ function publicationAudit() {
   let checkedLinks = 0;
   assert.ok(files.every(name => name.endsWith('.html') || /^(?:core|glass|rupture)\/.+\.(?:css|js|webp)$/.test(name)));
   const media = files.filter(name => name.endsWith('.webp'));
-  assert.deepEqual(media.map(name => path.basename(name)),
+  assert.deepEqual(media.filter(name => name.startsWith('rupture/assets/')).map(name => path.basename(name)),
     ['about-orb.webp', 'archive-terrain.webp', 'hero-bust-small.webp', 'hero-bust.webp',
       'hero-horizon-small.webp', 'hero-horizon.webp', 'hero-signal.webp', 'project-shards.webp']);
   const credits = fs.readFileSync(path.join(__dirname, '../themes/nobody-lab/ASSET_CREDITS.md'), 'utf8');
-  const index = [...credits.matchAll(/`\/(rupture\/assets\/[^\x60]+)` \| [^|]+ \| [^|]+ \| (\d+) \|/g)];
+  const index = [...credits.matchAll(/`\/((?:rupture|glass)\/assets\/[^\x60]+)` \| [^|]+ \| [^|]+ \| (\d+) \|/g)];
   assert.equal(index.length, media.length);
+  assert.deepEqual(index.map(([, file]) => file).sort(), media);
   for (const [, file, bytes] of index) {
     assert.equal(fs.statSync(path.join(publicDir, file)).size, Number(bytes), file);
   }
@@ -84,6 +85,9 @@ function publicationAudit() {
       for (const node of view.querySelectorAll('a[href], link[href], script[src], img[src]')) {
         const href = node.getAttribute('href') || node.getAttribute('src');
         checkLink(href, route);
+      }
+      for (const node of view.querySelectorAll('img[srcset], source[srcset]')) {
+        for (const candidate of node.getAttribute('srcset').split(',')) checkLink(candidate.trim().split(/\s+/, 1)[0], route);
       }
     }
     const script = views[0].querySelector('script[data-glass][data-rupture]');
@@ -166,16 +170,10 @@ async function run() {
     return point;
   }
 
-  async function showProject(theme) {
+  async function showProject() {
     const selector = '[data-project-toggle][data-category="solution"]';
-    // Desktop glass intentionally docks its category buttons at the edge until they receive focus.
-    if (theme === 'glass') {
-      await evaluate(selector => document.querySelector(selector).focus(), selector);
-      await send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', text: '\r', windowsVirtualKeyCode: 13 });
-      await send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Enter', windowsVirtualKeyCode: 13 });
-    } else await click(selector);
-    await waitFor(() => !document.querySelector('.project-card').closest('section').inert &&
-      !document.querySelector('.circle-reveal-overlay:is(.expanding, .collapsing)'), [], 'InputFlow visible');
+    await click(selector);
+    await waitFor(() => !document.querySelector('.project-card').closest('section').inert, [], 'InputFlow visible');
   }
 
   async function verifyLayout(theme, name, width, height) {
@@ -241,9 +239,9 @@ async function run() {
           return {
             title: root.querySelector('h1').textContent.replace(/\s+/g, '').trim(),
             posts: archive,
-            motto: [...root.querySelectorAll('.rupture-motto p, .intro-block-motto p')].map(node => node.textContent.trim()),
-            profile: root.querySelector('.rupture-profile .rupture-panel p, .text-card p')?.textContent.trim(),
-            profileLink: root.querySelector('.rupture-profile a, .social-pills a')?.href,
+            motto: [...root.querySelectorAll('.rupture-motto p, .origin-motto p')].map(node => node.textContent.trim()),
+            profile: root.querySelector('.rupture-profile .rupture-panel p, .profile-inscription > p')?.textContent.trim(),
+            profileLink: root.querySelector('.rupture-profile a, [data-optic-id="profile-link"]')?.href,
             article: prose ? {
               html: prose.innerHTML, headings: [...prose.querySelectorAll('[id]')].map(node => node.id),
               date: root.querySelector('header time[datetime]').dateTime,
@@ -300,9 +298,12 @@ async function run() {
           if (name === 'about') {
             assert.deepEqual(await evaluate(() => [...document.querySelectorAll('.node-label')].map(node => node.textContent)), labels);
             if ([1440, 390].includes(width)) {
-              await evaluate(() => document.querySelector('.constellation-map')
-                .scrollIntoView({ block: 'center', behavior: 'instant' }));
-              await checkConstellation(evaluate, width === 1440, theme + ' geometry ' + width);
+              const target = theme === 'glass' ? '[data-skill-matrix]' : '.constellation-map';
+              await evaluate(target => document.querySelector(target).scrollIntoView({ block: 'center', behavior: 'instant' }), target);
+              if (theme === 'glass') {
+                await waitFor(() => document.querySelector('[data-skill-matrix][data-optic-ready]'), [], 'skill matrix materials');
+                await checkSkillMatrix(evaluate, theme + ' geometry ' + width);
+              } else await checkConstellation(evaluate, width === 1440, theme + ' geometry ' + width);
               await capture(theme + '-skills-' + width);
               await evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
             }
@@ -371,20 +372,24 @@ async function run() {
         Object.defineProperty(document, 'hidden', { configurable: true, value: true });
         document.dispatchEvent(new Event('visibilitychange'));
         const inactive = document.documentElement.hasAttribute('data-inactive');
-        const image = document.querySelector('.vortex-ring') || document.querySelector('[data-background]');
+        const field = document.querySelector('[data-optical-field]');
+        const image = field?.querySelector('canvas') || document.querySelector('[data-background]');
         const playState = getComputedStyle(image).animationPlayState;
         const frames = () => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         await frames();
         const animation = image.getAnimations()[0];
-        const before = animation?.currentTime;
+        const pixelStamp = () => [...image.getContext('2d').getImageData(2, 15, 6, 36).data].join();
+        const before = field ? pixelStamp() : animation?.currentTime;
         await frames();
-        const after = animation?.currentTime;
+        const after = field ? pixelStamp() : animation?.currentTime;
         delete document.hidden;
         document.dispatchEvent(new Event('visibilitychange'));
-        return { inactive, playState, restored: !document.documentElement.hasAttribute('data-inactive'), before, after };
+        return { inactive, playState, restored: !document.documentElement.hasAttribute('data-inactive'),
+          before: field ? before.length : before, after: field ? after.length : after, unchanged: before === after, field: !!field };
       });
-      assert.ok(hidden.inactive && hidden.playState === 'paused' && hidden.restored);
-      if (theme === 'glass') assert.ok(Number.isFinite(hidden.before) && hidden.before === hidden.after);
+      assert.ok(hidden.inactive && hidden.restored);
+      if (theme === 'rupture') assert.equal(hidden.playState, 'paused');
+      if (theme === 'glass') assert.ok(hidden.field && hidden.before > 0 && hidden.unchanged);
       visibility.push({ theme, ...hidden });
     }
     inputs.push({ visibility, colorPairs });

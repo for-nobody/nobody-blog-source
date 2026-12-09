@@ -6,6 +6,6 @@
 - 原图只可新增或经维护者确认后删除。删除前检查引用并在主题说明中留记录。压缩、裁切、抠图、调色或清理元数据均输出为独立衍生文件。需要替换原始素材时，添加新文件或批次。
 - 将已取得并允许公开的提示词原文放入 `<theme>/prompts/`，再从清单引用。缺少原文时将 `prompt` 留为 `null`，未知信息保留 `unknown`。
 - 采用原图时，将优化后的正式资源保存到主题内，更新候选清单和发布资源索引。核对实际展示尺寸、透明边缘及传输预算。
-- 在 `hexo-core/` 安装锁定依赖后，从仓库根目录运行 `node art_resources/verify.cjs`。校验覆盖原图清单和哈希、重复项、路径以及衍生文件的存在与字节数。
+- 在 `hexo-core/` 安装锁定依赖后，从仓库根目录运行 `node art_resources/verify.cjs`。校验覆盖原图和发布目录的完整清单、哈希、重复项、路径、PNG 像素透明度和衍生件字节数。glass 发布件另校验 SHA-256。
 
-候选原图使用普通 Git 对象。rupture 首次纳入的 27 张 PNG 合计 53,111,081 字节，历史长期保留原图，因此应避免另行跟踪原始 ZIP 和重复副本。[rupture 资源说明](rupture/README.md) · [glass 资源说明](glass/README.md)
+候选原图使用普通 Git 对象。rupture 的 27 张 PNG 合计 53,111,081 字节，glass 七批 29 张 PNG 合计 60,425,644 字节。历史长期保留原图，应避免另行跟踪原始 ZIP 和重复副本。[rupture 资源说明](rupture/README.md) · [glass 资源说明](glass/README.md)

@@ -90,4 +90,30 @@ async function checkConstellation(evaluate, showPolygon, label) {
   return maxOffset;
 }
 
-module.exports = { checkConstellation };
+async function checkSkillMatrix(evaluate, label) {
+  const result = await evaluate(() => {
+    const plate = document.querySelector('[data-skill-matrix]');
+    const box = plate.getBoundingClientRect();
+    const nodes = [...plate.querySelectorAll('[data-skill]')].map(item => {
+      const rect = item.getBoundingClientRect();
+      return {
+        id: item.dataset.skill, left: rect.left - box.left, top: rect.top - box.top,
+        right: rect.right - box.left, bottom: rect.bottom - box.top,
+        x: parseFloat(item.style.getPropertyValue('--mark-x')), y: parseFloat(item.style.getPropertyValue('--mark-y'))
+      };
+    });
+    return { width: box.width, height: box.height, nodes, surfaces: plate.querySelectorAll('canvas[aria-hidden="true"]').length };
+  });
+  assert.equal(result.surfaces, 1, label + ' single skill surface');
+  assert.equal(result.nodes.length, 7, label);
+  for (const [index, node] of result.nodes.entries()) {
+    assert.ok(node.left >= 0 && node.top >= 0 && node.right <= result.width && node.bottom <= result.height,
+      label + ' skill outside plate: ' + JSON.stringify(node));
+    assert.ok(Math.hypot((node.left + node.right) / 2 - node.x, (node.top + node.bottom) / 2 - node.y) < 1, label + ' engraved anchor');
+    assert.ok(!result.nodes.slice(index + 1).some(other => node.left < other.right && node.right > other.left &&
+      node.top < other.bottom && node.bottom > other.top), label + ' overlapping skill ' + node.id);
+  }
+  return result.nodes;
+}
+
+module.exports = { checkConstellation, checkSkillMatrix };

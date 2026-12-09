@@ -10,7 +10,10 @@
     "test": "node --test tests/stage1.test.cjs",
     "test:browser": "node tests/stage1-browser.cjs",
     "test:acceptance": "node tests/theme-acceptance.cjs",
-    "test:rupture-visual": "node tests/rupture-visual.cjs"
+    "test:rupture-visual": "node tests/rupture-visual.cjs",
+    "test:glass-visual": "node tests/glass-pages.cjs",
+    "test:glass-optics": "node tests/glass-environment.cjs",
+    "test:glass-continuity": "node tests/glass-continuity.cjs"
   },
   "hexo": {
     "version": "8.1.2"

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glass 光学原型</title>
+  <link rel="stylesheet" href="/prototype.css">
+  <link rel="preload" as="image" href="/calibration.svg">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <main data-prototype>
+    <header class="intro">
+      <div><h1>Glass 光学原型</h1><p>改变光源或器件，观察接收面。</p></div>
+      <nav aria-label="原型页面"><a href="/index.html">光场</a><a href="/quiet.html">阅读区</a></nav>
+    </header>
+    <section class="instrument" aria-label="光学实验">
+      <div class="controls" role="group" aria-label="光场控制">
+        <label>入射强度 <input id="intensity" type="range" min="0" max="1.5" step=".05" value="1" disabled></label>
+        <label>入射角 <input id="direction" type="range" min="-.22" max=".22" step=".01" value="0" disabled></label>
+        <label>观察角 <input id="view" type="range" min="0" max="1.65" step=".05" value="0" disabled></label>
+        <button id="pause" type="button" aria-pressed="false" disabled>暂停光场</button>
+        <button id="occlude" type="button" aria-pressed="false" disabled>遮挡棱镜</button>
+        <button id="diverge" type="button" aria-pressed="false" disabled>切换主透镜曲率</button>
+      </div>
+      <div class="scene" aria-describedby="optical-path">
+        <div class="fallback">
+          <div class="static-path" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <canvas aria-hidden="true" hidden></canvas>
+        <div class="targets"></div>
+      </div>
+      <p class="scene-caption" id="optical-path">准直光 → 透镜 → 棱镜 → 玻璃球 → 磨砂接收面</p>
+      <output class="status" aria-live="polite">静态光路可用</output>
+    </section>
+    <article class="reading" aria-labelledby="read-title">
+      <h2 id="read-title">静稳阅读区</h2>
+      <p>这段文字可以选择和复制。光学表面与命中区使用独立图层，移动器件时这一阅读面保持稳定。</p>
+      <a href="#read-title">定位到阅读标题</a>
+    </article>
+    <footer><a href="/index.html">返回光场</a></footer>
+  </main>
+</body>
+</html>

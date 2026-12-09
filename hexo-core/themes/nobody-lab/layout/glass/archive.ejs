@@ -1,59 +1,30 @@
-<%
-    const { categories, articles, url: archiveUrl, heading, pagination } = archive;
-    const positions = { tech: '68% 48%', life: '14% 30%', thought: '82% 20%', tutorial: '32% 12%' };
-    const illustrations = [
-        ['card-size-lg', '', '#667eea, #764ba2', 'fa-laptop-code'],
-        ['card-size-md', 'card-offset-right', '#f093fb, #f5576c', 'fa-camera-retro'],
-        ['card-size-sm', '', '#4facfe, #00f2fe', 'fa-brain'],
-        ['card-size-md', '', '#a18cd1, #fbc2eb', 'fa-graduation-cap'],
-        ['card-size-sm', 'card-offset-left', '#fa709a, #fee140', 'fa-cloud'],
-        ['card-size-lg', '', '#5ee7df, #b490ca', 'fa-book-open']
-    ];
-%>
-<main class="articles-main" data-article-archive>
-    <header class="articles-header">
-        <div class="articles-title-block">
-            <h1 class="articles-big-title">
-                <% if (heading) { %>
-                    <span class="art-title-main"><%= heading %></span>
-                <% } else { %>
-                    <span class="art-title-pre">最新</span>
-                    <span class="art-title-main">文章</span>
-                <% } %>
-            </h1>
-            <% if (heading) { %>
-                <a href="<%= archiveUrl %>">查看所有文章</a>
-            <% } else { %>
-                <p class="articles-subtitle">探索技术深度，分享生活温度</p>
-            <% } %>
-        </div>
+<% const { categories, articles, url: archiveUrl, heading, pagination } = archive; %>
+<main class="scene-shell articles-main" data-scene="archive" data-article-archive>
+    <header class="scene-heading archive-heading" data-scene-anchor="archive-prism">
+        <h1><%= heading || '最新文章' %></h1>
+        <% if (heading) { %>
+            <a class="back-link" href="<%= archiveUrl %>">查看所有文章</a>
+        <% } else { %>
+            <p>探索技术深度，分享生活温度</p>
+        <% } %>
     </header>
 
     <% if (articles.length) { %>
-        <section class="articles-tree-container" data-archive-tree id="articlesTree" aria-label="树状文章分类" hidden>
-            <svg class="tree-svg" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-                <path class="tree-trunk" d="M 120 720 Q 280 530, 430 380 Q 520 290, 600 180"/>
-                <path class="tree-branch" data-branch="tech" d="M 365 495 Q 480 450, 600 435"/>
-                <path class="tree-branch" data-branch="life" d="M 435 380 Q 340 310, 220 275"/>
-                <path class="tree-branch" data-branch="thought" d="M 525 260 Q 640 210, 750 195"/>
-                <path class="tree-branch" data-branch="tutorial" d="M 575 195 Q 500 130, 390 105"/>
-                <circle class="tree-node tree-node-root" cx="120" cy="720" r="4"/>
-                <circle class="tree-node tree-node-tip" cx="600" cy="180" r="3"/>
-            </svg>
+        <section class="archive-tree" data-archive-tree id="articlesTree" aria-label="树状文章分类" hidden>
             <% for (const category of categories.filter(category => category.tree)) { %>
-                <% const [x, y] = positions[category.key].split(" "); %>
-                <div class="tree-category" data-archive-branch data-category="<%= category.key %>" style="--btn-x:<%= x %>;--btn-y:<%= y %>">
-                    <button type="button" class="btn-glass tree-tag-btn" data-tree-toggle data-category="<%= category.key %>"
-                        aria-expanded="false" aria-controls="droplet-<%= category.key %>">
-                        <i class="fas <%= category.icon %>" aria-hidden="true"></i> <%= category.label %>
+                <div class="tree-category" data-archive-branch data-category="<%= category.key %>">
+                    <button type="button" class="glass-action" data-tree-toggle data-category="<%= category.key %>" data-optic="prism"
+                        data-optic-motion=".56" aria-expanded="false" aria-controls="droplet-<%= category.key %>">
+                        <span class="optic-stone" data-optic-view aria-hidden="true"></span>
+                        <span class="optic-caption"><%= category.label %></span>
                     </button>
-                    <div class="tree-droplet glass-card" id="droplet-<%= category.key %>" hidden>
+                    <div class="archive-branch-panel" id="droplet-<%= category.key %>" hidden>
                         <% const posts = articles.filter(article => article.groups.includes(category.key)); %>
                         <% if (posts.length) { %>
-                            <ul class="droplet-articles">
+                            <ul>
                                 <% for (const article of posts) { %>
-                                    <li class="droplet-article">
-                                        <a class="droplet-title" href="<%= url_for(article.post.path) %>"><%= article.post.title %></a>
+                                    <li>
+                                        <a href="<%= url_for(article.post.path) %>" data-optical-entry="quiet"><%= article.post.title %></a>
                                         <time datetime="<%= article.date %>"><%= article.date %></time>
                                     </li>
                                 <% } %>
@@ -68,42 +39,34 @@
 
         <div class="archive-filters" data-archive-filters role="group" aria-label="筛选本页文章" hidden>
             <% for (const category of categories) { %>
-                <button type="button" class="btn-glass filter-pill"
-                    data-filter="<%= category.key %>" aria-controls="articleCards"
-                    aria-pressed="<%= category.key === 'all' %>">
-                    <i class="fas <%= category.icon %>" aria-hidden="true"></i> <%= category.label %>
+                <button type="button" class="glass-action" data-optic="slab" data-optic-material="tinted-frosted" data-optic-motion=".45"
+                    data-filter="<%= category.key %>" aria-controls="articleCards" aria-pressed="<%= category.key === 'all' %>">
+                    <span class="optic-stone" data-optic-view aria-hidden="true"></span>
+                    <span class="optic-caption"><%= category.label %></span>
                 </button>
             <% } %>
         </div>
-        <p class="archive-empty" role="status" data-filter-empty hidden>本页没有符合此分类的文章。</p>
+        <p class="scene-empty" role="status" data-filter-empty hidden>本页没有符合此分类的文章。</p>
 
-        <div class="articles-waterfall" id="articleCards">
-            <% articles.forEach(({ post, groups, names, summary, date }, index) => {
-                const [size, offset, gradient, icon] = illustrations[index % illustrations.length];
-            %>
-                <article data-archive-item class="article-card-waterfall <%= size %> <%= offset %>" data-category="<%= groups.join(' ') %>">
-                    <div class="card-glass-surface">
-                        <div class="card-glass-image" style="--card-gradient: linear-gradient(135deg, <%= gradient %>);" aria-hidden="true">
-                            <i class="fas <%= icon %>"></i>
-                        </div>
-                        <div class="card-glass-body">
-                            <span class="card-glass-category"><%= names.join('、') || '未分类' %></span>
-                            <div class="card-glass-meta">
-                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
-                                <time datetime="<%= date %>"><%= date %></time>
-                            </div>
-                            <h2><a href="<%= url_for(post.path) %>"><%= post.title %></a></h2>
-                            <p><%= summary %></p>
-                            <a href="<%= url_for(post.path) %>" class="card-glass-link" aria-label="阅读全文：<%= post.title %>">
-                                阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                            </a>
-                        </div>
+        <div class="archive-slices" id="articleCards">
+            <% articles.forEach(({ post, groups, names, summary, date }, index) => { %>
+                <article data-archive-item class="archive-slice" data-layer="<%= index % 3 %>" data-category="<%= groups.join(' ') %>"
+                    data-scene-anchor="archive-slab" data-optic="slab" data-optic-material="<%= ['clear','tinted','dichroic'][index % 3] %>"
+                    data-optic-work="bevel laminate coat">
+                    <span class="slice-optic" data-optic-view aria-hidden="true"></span>
+                    <time datetime="<%= date %>"><%= date %></time>
+                    <div class="slice-body">
+                        <h2><a href="<%= url_for(post.path) %>" data-optical-entry="quiet"><%= post.title %></a></h2>
+                        <p class="slice-taxonomy"><%= names.join('、') || '未分类' %><% if (post.tags?.length) { %>
+                            · <%= post.tags.toArray().map(tag => tag.name).join('、') %><% } %></p>
+                        <p class="slice-summary"><%= summary %></p>
+                        <a class="slice-more" href="<%= url_for(post.path) %>" data-optical-entry="quiet" aria-label="阅读全文：<%= post.title %>">阅读全文 <span aria-hidden="true">↗</span></a>
                     </div>
                 </article>
             <% }); %>
         </div>
     <% } else { %>
-        <p class="archive-empty" role="status">暂无文章。</p>
+        <p class="scene-empty" data-archive-empty role="status">暂无文章。</p>
     <% } %>
 
     <%- partial('shared/pagination', { pagination }) %>

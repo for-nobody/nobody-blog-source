@@ -1,0 +1,234 @@
+[
+  {
+    "id": "david-optical-faceted",
+    "from": "art_resources/glass/01_classical_sculptures/david-optical-faceted.png",
+    "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-faceted.png",
+    "sha256": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f",
+    "bytes": 2296199,
+    "sha256After": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f"
+  },
+  {
+    "id": "david-optical-light-study",
+    "from": "art_resources/glass/01_classical_sculptures/david-optical-light-study.png",
+    "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-light-study.png",
+    "sha256": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b",
+    "bytes": 2571001,
+    "sha256After": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b"
+  },
+  {
+    "id": "david-optical-primary",
+    "from": "art_resources/glass/01_classical_sculptures/david-optical-primary.png",
+    "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-primary.png",
+    "sha256": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6",
+    "bytes": 2342690,
+    "sha256After": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6"
+  },
+  {
+    "id": "david-optical-smooth",
+    "from": "art_resources/glass/01_classical_sculptures/david-optical-smooth.png",
+    "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-smooth.png",
+    "sha256": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6",
+    "bytes": 1954341,
+    "sha256After": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6"
+  },
+  {
+    "id": "monumental-convex-lens",
+    "from": "art_resources/glass/02_monumental_structures/monumental-convex-lens.png",
+    "to": "art_resources/glass/originals/02_monumental_structures/monumental-convex-lens.png",
+    "sha256": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16",
+    "bytes": 2114621,
+    "sha256After": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16"
+  },
+  {
+    "id": "monumental-irregular-slab",
+    "from": "art_resources/glass/02_monumental_structures/monumental-irregular-slab.png",
+    "to": "art_resources/glass/originals/02_monumental_structures/monumental-irregular-slab.png",
+    "sha256": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa",
+    "bytes": 2066684,
+    "sha256After": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa"
+  },
+  {
+    "id": "monumental-optical-ring",
+    "from": "art_resources/glass/02_monumental_structures/monumental-optical-ring.png",
+    "to": "art_resources/glass/originals/02_monumental_structures/monumental-optical-ring.png",
+    "sha256": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5",
+    "bytes": 2538741,
+    "sha256After": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5"
+  },
+  {
+    "id": "monumental-prism",
+    "from": "art_resources/glass/02_monumental_structures/monumental-prism.png",
+    "to": "art_resources/glass/originals/02_monumental_structures/monumental-prism.png",
+    "sha256": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9",
+    "bytes": 1857505,
+    "sha256After": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9"
+  },
+  {
+    "id": "optical-concave-lens",
+    "from": "art_resources/glass/03_optical_elements/optical-concave-lens.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-concave-lens.png",
+    "sha256": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f",
+    "bytes": 1244419,
+    "sha256After": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f"
+  },
+  {
+    "id": "optical-convex-lens",
+    "from": "art_resources/glass/03_optical_elements/optical-convex-lens.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-convex-lens.png",
+    "sha256": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f",
+    "bytes": 1270131,
+    "sha256After": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f"
+  },
+  {
+    "id": "optical-freeform",
+    "from": "art_resources/glass/03_optical_elements/optical-freeform.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-freeform.png",
+    "sha256": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864",
+    "bytes": 2285055,
+    "sha256After": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864"
+  },
+  {
+    "id": "optical-polyhedron",
+    "from": "art_resources/glass/03_optical_elements/optical-polyhedron.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-polyhedron.png",
+    "sha256": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684",
+    "bytes": 1728599,
+    "sha256After": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684"
+  },
+  {
+    "id": "optical-sphere",
+    "from": "art_resources/glass/03_optical_elements/optical-sphere.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-sphere.png",
+    "sha256": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace",
+    "bytes": 1799394,
+    "sha256After": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace"
+  },
+  {
+    "id": "optical-triangular-prism",
+    "from": "art_resources/glass/03_optical_elements/optical-triangular-prism.png",
+    "to": "art_resources/glass/originals/03_optical_elements/optical-triangular-prism.png",
+    "sha256": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88",
+    "bytes": 1104949,
+    "sha256After": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88"
+  },
+  {
+    "id": "compound-navigation-study",
+    "from": "art_resources/glass/04_compound_installations/compound-navigation-study.png",
+    "to": "art_resources/glass/originals/04_compound_installations/compound-navigation-study.png",
+    "sha256": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3",
+    "bytes": 2250066,
+    "sha256After": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3"
+  },
+  {
+    "id": "compound-optical-chain",
+    "from": "art_resources/glass/04_compound_installations/compound-optical-chain.png",
+    "to": "art_resources/glass/originals/04_compound_installations/compound-optical-chain.png",
+    "sha256": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7",
+    "bytes": 2106937,
+    "sha256After": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7"
+  },
+  {
+    "id": "compound-optical-network",
+    "from": "art_resources/glass/04_compound_installations/compound-optical-network.png.png",
+    "to": "art_resources/glass/originals/04_compound_installations/compound-optical-network.png.png",
+    "sha256": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc",
+    "bytes": 2282202,
+    "sha256After": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc"
+  },
+  {
+    "id": "etched-skill-matrix-base",
+    "from": "art_resources/glass/05_materials_and_fabrication/etched-skill-matrix-base.png",
+    "to": "art_resources/glass/originals/05_materials_and_fabrication/etched-skill-matrix-base.png",
+    "sha256": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae",
+    "bytes": 2414959,
+    "sha256After": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae"
+  },
+  {
+    "id": "glass-engraving-detail",
+    "from": "art_resources/glass/05_materials_and_fabrication/glass-engraving-detail.png",
+    "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-engraving-detail.png",
+    "sha256": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da",
+    "bytes": 2580568,
+    "sha256After": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da"
+  },
+  {
+    "id": "glass-fabrication-library",
+    "from": "art_resources/glass/05_materials_and_fabrication/glass-fabrication-library.png",
+    "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-fabrication-library.png",
+    "sha256": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94",
+    "bytes": 2101025,
+    "sha256After": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94"
+  },
+  {
+    "id": "glass-material-library",
+    "from": "art_resources/glass/05_materials_and_fabrication/glass-material-library.png",
+    "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-material-library.png",
+    "sha256": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8",
+    "bytes": 1854411,
+    "sha256After": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8"
+  },
+  {
+    "id": "caustics-complex-spectral",
+    "from": "art_resources/glass/06_optical_effects/caustics-complex-spectral.png",
+    "to": "art_resources/glass/originals/06_optical_effects/caustics-complex-spectral.png",
+    "sha256": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba",
+    "bytes": 1789035,
+    "sha256After": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba"
+  },
+  {
+    "id": "caustics-curved-focus",
+    "from": "art_resources/glass/06_optical_effects/caustics-curved-focus.png",
+    "to": "art_resources/glass/originals/06_optical_effects/caustics-curved-focus.png",
+    "sha256": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a",
+    "bytes": 1674036,
+    "sha256After": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a"
+  },
+  {
+    "id": "diffusion-frosted-optics",
+    "from": "art_resources/glass/06_optical_effects/diffusion-frosted-optics.png",
+    "to": "art_resources/glass/originals/06_optical_effects/diffusion-frosted-optics.png",
+    "sha256": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8",
+    "bytes": 2443884,
+    "sha256After": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8"
+  },
+  {
+    "id": "dispersion-spectral-projection",
+    "from": "art_resources/glass/06_optical_effects/dispersion-spectral-projection.png",
+    "to": "art_resources/glass/originals/06_optical_effects/dispersion-spectral-projection.png",
+    "sha256": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd",
+    "bytes": 2247674,
+    "sha256After": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd"
+  },
+  {
+    "id": "environment-hero-composition-study",
+    "from": "art_resources/glass/07_environments/environment-hero-composition-study.png",
+    "to": "art_resources/glass/originals/07_environments/environment-hero-composition-study.png",
+    "sha256": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19",
+    "bytes": 2434135,
+    "sha256After": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19"
+  },
+  {
+    "id": "environment-hero-composition-study-another-version",
+    "from": "art_resources/glass/07_environments/environment-hero-composition-study_another-version.png",
+    "to": "art_resources/glass/originals/07_environments/environment-hero-composition-study_another-version.png",
+    "sha256": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a",
+    "bytes": 2345783,
+    "sha256After": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a"
+  },
+  {
+    "id": "environment-infinite-optical-world",
+    "from": "art_resources/glass/07_environments/environment-infinite-optical-world.png",
+    "to": "art_resources/glass/originals/07_environments/environment-infinite-optical-world.png",
+    "sha256": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f",
+    "bytes": 2323280,
+    "sha256After": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f"
+  },
+  {
+    "id": "environment-surreal-optical-dream",
+    "from": "art_resources/glass/07_environments/environment-surreal-optical-dream.png",
+    "to": "art_resources/glass/originals/07_environments/environment-surreal-optical-dream.png",
+    "sha256": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa",
+    "bytes": 2403320,
+    "sha256After": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa"
+  }
+]

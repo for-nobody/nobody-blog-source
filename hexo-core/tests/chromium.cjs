@@ -48,7 +48,7 @@ async function serve(fixtures, { cacheControl } = {}) {
   };
 }
 
-async function openChromium() {
+async function openChromium(launchArgs = []) {
   const binary = process.env.CHROME_BIN || [
     'C:/Program Files/Google/Chrome/Application/chrome.exe',
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
@@ -59,7 +59,7 @@ async function openChromium() {
   const profile = createTemporaryDirectory();
   const proc = spawn(binary, [
     '--headless=new', '--no-first-run', '--disable-background-networking', '--disable-gpu',
-    '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'
+    '--remote-debugging-port=0', '--user-data-dir=' + profile, ...launchArgs, 'about:blank'
   ], { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: true });
   let launchError;
   let stderr = '';

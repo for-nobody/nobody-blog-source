@@ -14,4 +14,4 @@
 
 基线使用 `artifacts/runs/06E-B/final-20261206T002036659Z/`。本轮完整帧、资源网络和对照原片在 `artifacts/runs/06E-B/home-final-20261206T004324648Z/`。静态复拍可在 `hexo-core/` 执行 `npm run build`，设置 `RUPTURE_EVIDENCE` 为独立路径后运行 `npm run test:rupture-visual`。联合复验使用 `npm run test:acceptance` 并通过 `THEME_EVIDENCE` 指定独立输出目录。
 
-[验收与像素计数](verification.json) · [性能测量](performance.json) · [06E-B 归档](../../../tasks/completed_tasks/06E-B.md)
+[验收与像素计数](verification.json) · [性能测量](performance.json) · [06E-B 归档](../../../tasks/archived_tasks/06E-B.md)

@@ -1,0 +1,2021 @@
+{
+  "scene": [
+    {
+      "overflow": 0,
+      "heading": {
+        "left": 22.390625,
+        "right": 212.6875
+      },
+      "width": 320,
+      "nav": [
+        {
+          "width": 67.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 77.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 65.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 65.484375,
+          "height": 44,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "overflow": 0,
+      "heading": {
+        "left": 101.265625,
+        "right": 336.53125
+      },
+      "width": 844,
+      "nav": [
+        {
+          "width": 90.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 100.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 88.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 88.484375,
+          "height": 44,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "overflow": 0,
+      "heading": {
+        "left": 92.15625,
+        "right": 306.234375
+      },
+      "width": 768,
+      "nav": [
+        {
+          "width": 90.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 100.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 88.484375,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "width": 88.484375,
+          "height": 44,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "overflow": 0,
+      "heading": {
+        "left": 304,
+        "right": 796.71875
+      },
+      "width": 2560,
+      "nav": [
+        {
+          "width": 134.46875,
+          "height": 59,
+          "hit": true
+        },
+        {
+          "width": 134.46875,
+          "height": 57,
+          "hit": true
+        },
+        {
+          "width": 134.46875,
+          "height": 57,
+          "hit": true
+        },
+        {
+          "width": 134.46875,
+          "height": 57,
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "cold": [
+    {
+      "profile": "desktop",
+      "sample": 0,
+      "lcp": 84,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 61.80000000447035,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.700000000000045,
+      "paintP95": 32.69999999552965,
+      "artBytes": 570866,
+      "totalResourceTransfer": 676778,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 36,
+          "end": 43
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 37,
+          "end": 43
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 37,
+          "end": 46
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 37,
+          "end": 45
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 44,
+          "end": 50
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 46,
+          "end": 50
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 54,
+          "end": 389
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 57,
+          "end": 62
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 57,
+          "end": 63
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 57,
+          "end": 63
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 57,
+          "end": 70
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 65,
+          "end": 76
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 65,
+          "end": 74
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 65,
+          "end": 75
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 65,
+          "end": 75
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 65,
+          "end": 76
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 66,
+          "end": 76
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 66,
+          "end": 80
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 66,
+          "end": 80
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 77,
+          "end": 85
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 84,
+          "end": 87
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 114,
+          "end": 101
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 115,
+          "end": 119
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 121,
+          "end": 126
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 121,
+          "end": 126
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 121,
+          "end": 127
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 127,
+          "end": 132
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 127,
+          "end": 133
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 128,
+          "end": 134
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 134,
+          "end": 137
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "sample": 1,
+      "lcp": 60,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 37,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.700000000000045,
+      "paintP95": 28.299999997019768,
+      "artBytes": 570866,
+      "totalResourceTransfer": 676778,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 7,
+          "end": 10
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 13,
+          "end": 19
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 14,
+          "end": 21
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 14,
+          "end": 22
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 14,
+          "end": 22
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 22,
+          "end": 25
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 28,
+          "end": 67
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 31,
+          "end": 37
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 32,
+          "end": 37
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 32,
+          "end": 37
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 32,
+          "end": 40
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 40,
+          "end": 48
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 40,
+          "end": 49
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 40,
+          "end": 50
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 41,
+          "end": 51
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 41,
+          "end": 51
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 41,
+          "end": 51
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 41,
+          "end": 54
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 41,
+          "end": 54
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 51,
+          "end": 56
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 51,
+          "end": 56
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 91,
+          "end": 72
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 92,
+          "end": 95
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 96,
+          "end": 101
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 96,
+          "end": 102
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 96,
+          "end": 102
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 104,
+          "end": 109
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 104,
+          "end": 109
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 104,
+          "end": 110
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 112,
+          "end": 115
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "sample": 2,
+      "lcp": 60,
+      "cls": 0,
+      "longTasks": [],
+      "shifts": [],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.799999999999955,
+      "paintP95": 31.80000000447035,
+      "artBytes": 570866,
+      "totalResourceTransfer": 676778,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 8,
+          "end": 11
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 13,
+          "end": 21
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 14,
+          "end": 20
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 14,
+          "end": 21
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 14,
+          "end": 21
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 25,
+          "end": 28
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 30,
+          "end": 33
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 35,
+          "end": 249
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 37,
+          "end": 43
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 37,
+          "end": 43
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 37,
+          "end": 43
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 37,
+          "end": 48
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 45,
+          "end": 52
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 45,
+          "end": 52
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 45,
+          "end": 53
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 45,
+          "end": 53
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 45,
+          "end": 54
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 45,
+          "end": 54
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 45,
+          "end": 56
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 45,
+          "end": 57
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 56,
+          "end": 60
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 58,
+          "end": 61
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 73,
+          "end": 69
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 73,
+          "end": 76
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 77,
+          "end": 82
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 77,
+          "end": 82
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 77,
+          "end": 83
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 84,
+          "end": 87
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 84,
+          "end": 87
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 84,
+          "end": 88
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 89,
+          "end": 92
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 0,
+      "lcp": 1604,
+      "cls": 0.009478672985781991,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 1513.6000000014901,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 33.40000000000009,
+      "paintP95": 81.19999999552965,
+      "artBytes": 272570,
+      "totalResourceTransfer": 378482,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 244,
+          "end": 430
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 446,
+          "end": 1354
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 453,
+          "end": 1290
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 454,
+          "end": 725
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 457,
+          "end": 695
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 698,
+          "end": 944
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 1295,
+          "end": 1495
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 1524,
+          "end": 2046
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 1558,
+          "end": 2022
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 1560,
+          "end": 2093
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 1560,
+          "end": 2014
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1561,
+          "end": 2685
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 2020,
+          "end": 2421
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2021,
+          "end": 2203
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2021,
+          "end": 2358
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 2026,
+          "end": 2406
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2027,
+          "end": 2374
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2028,
+          "end": 2468
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 2028,
+          "end": 2593
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 2029,
+          "end": 2779
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2206,
+          "end": 2748
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2378,
+          "end": 2608
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2976,
+          "end": 2938
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2977,
+          "end": 2980
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2980,
+          "end": 2984
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2980,
+          "end": 2985
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2980,
+          "end": 2990
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2986,
+          "end": 2997
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 2986,
+          "end": 2998
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 2991,
+          "end": 2998
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2999,
+          "end": 3002
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 1,
+      "lcp": 1484,
+      "cls": 0.009478672985781991,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 1423.5999999940395,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 50,
+      "paintP95": 99,
+      "artBytes": 272570,
+      "totalResourceTransfer": 378482,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 182,
+          "end": 355
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 365,
+          "end": 1288
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 370,
+          "end": 1210
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 371,
+          "end": 650
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 372,
+          "end": 618
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 622,
+          "end": 868
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 1213,
+          "end": 1413
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 1430,
+          "end": 1975
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 1444,
+          "end": 1912
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 1446,
+          "end": 1990
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 1447,
+          "end": 1881
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1447,
+          "end": 2628
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 1884,
+          "end": 2272
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 1884,
+          "end": 2067
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 1884,
+          "end": 2190
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 1915,
+          "end": 2283
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 1915,
+          "end": 2269
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 1916,
+          "end": 2330
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 1916,
+          "end": 2407
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 1916,
+          "end": 2669
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2070,
+          "end": 2622
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2271,
+          "end": 2469
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2814,
+          "end": 2808
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2815,
+          "end": 2817
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2818,
+          "end": 2820
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2818,
+          "end": 2820
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2818,
+          "end": 2821
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2822,
+          "end": 2824
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 2822,
+          "end": 2825
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 2822,
+          "end": 2825
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2826,
+          "end": 2828
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 2,
+      "lcp": 1500,
+      "cls": 0.009478672985781991,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 1446.5,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 33.40000000000009,
+      "paintP95": 69.10000000149012,
+      "artBytes": 272570,
+      "totalResourceTransfer": 378482,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 216,
+          "end": 379
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 392,
+          "end": 1297
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 59596,
+          "bytes": 59296,
+          "initiator": "link",
+          "start": 397,
+          "end": 1235
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 5544,
+          "bytes": 5244,
+          "initiator": "link",
+          "start": 399,
+          "end": 672
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 3953,
+          "bytes": 3653,
+          "initiator": "script",
+          "start": 400,
+          "end": 657
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 660,
+          "end": 906
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 6421,
+          "bytes": 6121,
+          "initiator": "css",
+          "start": 1237,
+          "end": 1439
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transfer": 19159,
+          "bytes": 18859,
+          "initiator": "link",
+          "start": 1453,
+          "end": 2049
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 12977,
+          "bytes": 12677,
+          "initiator": "script",
+          "start": 1467,
+          "end": 1916
+        },
+        {
+          "path": "/glass/motion.js",
+          "transfer": 16954,
+          "bytes": 16654,
+          "initiator": "script",
+          "start": 1468,
+          "end": 2002
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 11504,
+          "bytes": 11204,
+          "initiator": "script",
+          "start": 1470,
+          "end": 1910
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1470,
+          "end": 2718
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 1912,
+          "end": 2299
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 1913,
+          "end": 2099
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 1913,
+          "end": 2221
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 1918,
+          "end": 2267
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 1919,
+          "end": 2267
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 1919,
+          "end": 2331
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 1920,
+          "end": 2454
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12711,
+          "bytes": 12411,
+          "initiator": "script",
+          "start": 1920,
+          "end": 2687
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2102,
+          "end": 2609
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2271,
+          "end": 2486
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2806,
+          "end": 2796
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2806,
+          "end": 2808
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2809,
+          "end": 2811
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8816,
+          "bytes": 8516,
+          "initiator": "script",
+          "start": 2809,
+          "end": 2812
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2809,
+          "end": 2812
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 8238,
+          "bytes": 7938,
+          "initiator": "script",
+          "start": 2813,
+          "end": 2815
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2813,
+          "end": 2815
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 9254,
+          "bytes": 8954,
+          "initiator": "script",
+          "start": 2813,
+          "end": 2816
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2816,
+          "end": 2818
+        }
+      ]
+    }
+  ],
+  "worktree": {
+    "head": "2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881",
+    "trackedBefore": 272,
+    "byteIdentical": 219,
+    "changes": [
+      "hexo-core/themes/nobody-lab/layout/glass/home.ejs",
+      "hexo-core/themes/nobody-lab/layout/glass/shell.ejs",
+      "hexo-core/themes/nobody-lab/source/glass/motion.js",
+      "hexo-core/themes/nobody-lab/source/glass/theme.js",
+      "hexo-core/themes/nobody-lab/layout/shared/theme-loader.ejs",
+      "art_resources/glass/01_classical_sculptures/david-optical-faceted.png",
+      "art_resources/glass/01_classical_sculptures/david-optical-light-study.png",
+      "art_resources/glass/01_classical_sculptures/david-optical-primary.png",
+      "art_resources/glass/01_classical_sculptures/david-optical-smooth.png",
+      "art_resources/glass/02_monumental_structures/monumental-convex-lens.png",
+      "art_resources/glass/02_monumental_structures/monumental-irregular-slab.png",
+      "art_resources/glass/02_monumental_structures/monumental-optical-ring.png",
+      "art_resources/glass/02_monumental_structures/monumental-prism.png",
+      "art_resources/glass/03_optical_elements/optical-concave-lens.png",
+      "art_resources/glass/03_optical_elements/optical-convex-lens.png",
+      "art_resources/glass/03_optical_elements/optical-freeform.png",
+      "art_resources/glass/03_optical_elements/optical-polyhedron.png",
+      "art_resources/glass/03_optical_elements/optical-sphere.png",
+      "art_resources/glass/03_optical_elements/optical-triangular-prism.png",
+      "art_resources/glass/04_compound_installations/compound-navigation-study.png",
+      "art_resources/glass/04_compound_installations/compound-optical-chain.png",
+      "art_resources/glass/04_compound_installations/compound-optical-network.png.png",
+      "art_resources/glass/05_materials_and_fabrication/etched-skill-matrix-base.png",
+      "art_resources/glass/05_materials_and_fabrication/glass-engraving-detail.png",
+      "art_resources/glass/05_materials_and_fabrication/glass-fabrication-library.png",
+      "art_resources/glass/05_materials_and_fabrication/glass-material-library.png",
+      "art_resources/glass/06_optical_effects/caustics-complex-spectral.png",
+      "art_resources/glass/06_optical_effects/caustics-curved-focus.png",
+      "art_resources/glass/06_optical_effects/diffusion-frosted-optics.png",
+      "art_resources/glass/06_optical_effects/dispersion-spectral-projection.png",
+      "art_resources/glass/07_environments/environment-hero-composition-study.png",
+      "art_resources/glass/07_environments/environment-hero-composition-study_another-version.png",
+      "art_resources/glass/07_environments/environment-infinite-optical-world.png",
+      "art_resources/glass/07_environments/environment-surreal-optical-dream.png",
+      "art_resources/glass/README.md",
+      "hexo-core/themes/nobody-lab/ASSET_CREDITS.md",
+      "hexo-core/public/index.html",
+      "hexo-core/public/about/index.html",
+      "hexo-core/public/archives/index.html",
+      "hexo-core/public/glass/motion.js",
+      "hexo-core/public/glass/theme.js",
+      "hexo-core/public/projects/index.html",
+      "hexo-core/public/archives/2026/index.html",
+      "hexo-core/public/categories/教程/index.html",
+      "hexo-core/public/tags/Qt/index.html",
+      "hexo-core/public/archives/2026/01/index.html",
+      "hexo-core/public/archives/2026/02/index.html",
+      "hexo-core/public/2026/01/28/qt-01-first-project/index.html",
+      "hexo-core/public/2026/01/28/qt-02-ui-layout/index.html",
+      "hexo-core/public/2026/01/29/qt-03-second-window/index.html",
+      "hexo-core/public/2026/01/29/qt-04-packaging/index.html",
+      "hexo-core/public/2026/02/02/qt-05-persistence/index.html",
+      "hexo-core/public/2026/02/03/qt-06-media-resources/index.html"
+    ]
+  },
+  "rupture": {
+    "checks": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "reference": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "actual": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "reference": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "actual": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "reference": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "actual": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "reference": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "reference": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "actual": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "reference": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "actual": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "reference": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "actual": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "reference": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "actual": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "reference": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "reference": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "actual": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "reference": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "actual": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "reference": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "actual": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "reference": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "actual": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "reference": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "reference": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "actual": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "reference": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "actual": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "reference": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "actual": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "reference": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "actual": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "reference": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "reference": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "actual": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+      }
+    ],
+    "startup": [
+      {
+        "profile": "desktop-cold",
+        "frames": 21
+      },
+      {
+        "profile": "mobile-cold",
+        "frames": 37
+      },
+      {
+        "profile": "desktop-warm",
+        "frames": 22
+      },
+      {
+        "profile": "mobile-reduced",
+        "frames": 1
+      },
+      {
+        "profile": "tablet-cold",
+        "frames": 34
+      },
+      {
+        "profile": "home-art-off",
+        "frames": 31
+      },
+      {
+        "profile": "mobile-art-off",
+        "frames": 32
+      },
+      {
+        "profile": "wide-cold",
+        "frames": 14
+      },
+      {
+        "profile": "about-entry",
+        "frames": 19
+      },
+      {
+        "profile": "projects-entry",
+        "frames": 23
+      },
+      {
+        "profile": "archive-entry",
+        "frames": 21
+      },
+      {
+        "profile": "article-entry",
+        "frames": 12
+      }
+    ],
+    "countStartup": 12
+  },
+  "articles": [
+    {
+      "route": "/2026/01/28/qt-01-first-project/",
+      "sha256": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819",
+      "anchorCount": 34,
+      "match": true
+    },
+    {
+      "route": "/2026/01/28/qt-02-ui-layout/",
+      "sha256": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b",
+      "anchorCount": 17,
+      "match": true
+    },
+    {
+      "route": "/2026/01/29/qt-03-second-window/",
+      "sha256": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df",
+      "anchorCount": 4,
+      "match": true
+    },
+    {
+      "route": "/2026/01/29/qt-04-packaging/",
+      "sha256": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede",
+      "anchorCount": 5,
+      "match": true
+    },
+    {
+      "route": "/2026/02/02/qt-05-persistence/",
+      "sha256": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999",
+      "anchorCount": 10,
+      "match": true
+    },
+    {
+      "route": "/2026/02/03/qt-06-media-resources/",
+      "sha256": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d",
+      "anchorCount": 3,
+      "match": true
+    }
+  ],
+  "networkSummary": {
+    "responses": 2499,
+    "errors": 0,
+    "local404s": 0,
+    "performance": 8
+  }
+}

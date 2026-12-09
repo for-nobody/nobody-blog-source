@@ -1,6 +1,6 @@
 # 06E rupture 审阅与证据
 
-维护者于 2026-12-06（Australia/Brisbane）确认预览完成，06E 母卡和三张子卡已归档。定稿字距为 `-0.035em`。[06E 母卡](../../tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [06E-A 入场](../06E-A/README.md) · [06E-B 首页结构](../06E-B/README.md) · [06E-C 字距定稿](../06E-C/README.md) · [结项复验](closeout.json)
+维护者于 2026-12-06（Australia/Brisbane）确认预览完成，06E 母卡和三张子卡已归档。定稿字距为 `-0.035em`。[06E 母卡](../../tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [06E-A 入场](../06E-A/README.md) · [06E-B 首页结构](../06E-B/README.md) · [06E-C 字距定稿](../06E-C/README.md) · [结项复验](closeout.json)
 
 ## 首轮审阅历史
 

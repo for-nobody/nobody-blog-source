@@ -1,0 +1,281 @@
+{
+  "openingPaths": 368,
+  "unchanged": 271,
+  "recordedMoves": 29,
+  "routes": [
+    "/2026/01/28/qt-01-first-project/",
+    "/2026/01/28/qt-02-ui-layout/",
+    "/2026/01/29/qt-03-second-window/",
+    "/2026/01/29/qt-04-packaging/",
+    "/2026/02/02/qt-05-persistence/",
+    "/2026/02/03/qt-06-media-resources/",
+    "/about/",
+    "/archives/2026/01/",
+    "/archives/2026/02/",
+    "/archives/2026/",
+    "/archives/",
+    "/categories/教程/",
+    "/",
+    "/projects/",
+    "/tags/Qt/"
+  ],
+  "links": 665,
+  "files": 52,
+  "responses": 2402,
+  "bodies": [
+    {
+      "route": "/2026/01/28/qt-01-first-project/",
+      "hash": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819",
+      "anchors": [
+        "零-前提",
+        "QT-UI的分类",
+        "信号与槽-Signals-Slots",
+        "文件总览",
+        "CMakeLists-txt-施工蓝图",
+        "main-cpp-启动开关",
+        "test-h-test-cpp-大脑与逻辑",
+        "test-ui-视觉设计",
+        "一-创建",
+        "Step-1",
+        "Step-2",
+        "Step-3：",
+        "detail选择：",
+        "Step-4：",
+        "1-应该勾选哪一个？",
+        "2-状态图标代表什么？",
+        "Step-5：",
+        "二-设计：点击按钮以改变文字内容",
+        "动手实现第一个功能：点击按钮弹窗",
+        "第一步：设计-UI",
+        "第二步：关联信号与槽（核心步骤）",
+        "第三步：编写逻辑",
+        "第四步：运行你的项目",
+        "常见小问题",
+        "写在之后：",
+        "核心灵魂：信号与槽-Signals-Slots",
+        "对象树-Object-Tree",
+        "布局管理器-Layouts",
+        "三-设计-输入文本并点击按钮以显示输入内容",
+        "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+        "第一步：在-UI-界面添加输入框",
+        "第二步：编写联动代码",
+        "第三步：理解背后的知识点",
+        "进阶一个小功能：尝试一边输入，label标签跟着变化"
+      ]
+    },
+    {
+      "route": "/2026/01/28/qt-02-ui-layout/",
+      "hash": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b",
+      "anchors": [
+        "三种基本布局",
+        "开始",
+        "第一步：打破原有的“死板”位置",
+        "第二步：组合局部布局",
+        "第三步：使用弹簧-Spacer",
+        "其他的理论",
+        "布局的核心属性",
+        "为什么要在代码外做布局？",
+        "继续",
+        "限制控件的尺寸-Size-Constraints",
+        "给界面更换风格：样式表-Qt-Style-Sheets",
+        "小练习",
+        "题目",
+        "解答",
+        "1-Label-的美化（黄色背景-边框）",
+        "2-限制按钮高度",
+        "3-窗口背景色"
+      ]
+    },
+    {
+      "route": "/2026/01/29/qt-03-second-window/",
+      "hash": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df",
+      "anchors": [
+        "步骤-1：创建第二个窗口类",
+        "步骤-2：设计第二个窗口",
+        "步骤-3：在主窗口中弹出新窗口",
+        "补充："
+      ]
+    },
+    {
+      "route": "/2026/01/29/qt-04-packaging/",
+      "hash": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede",
+      "anchors": [
+        "前言",
+        "官方打包神器：windeployqt",
+        "如何实现单文件的打包-静态打包",
+        "方法-A：静态编译（硬核但彻底）",
+        "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+      ]
+    },
+    {
+      "route": "/2026/02/02/qt-05-persistence/",
+      "hash": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999",
+      "anchors": [
+        "1-核心逻辑",
+        "2-代码实现",
+        "3-原理-它是怎么工作的？",
+        "4-例子-让程序自动记住窗口大小",
+        "第一步：在构造函数中“恢复”大小",
+        "第二步：在关闭窗口时“保存”大小",
+        "补充：",
+        "5-例子-让程序记住窗口的位置-Position-Persistence",
+        "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+        "第二步：修改-closeEvent（关闭前保存位置）"
+      ]
+    },
+    {
+      "route": "/2026/02/03/qt-06-media-resources/",
+      "hash": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d",
+      "anchors": [
+        "步骤-1：创建资源文件",
+        "步骤-2：添加图片",
+        "步骤-3：在代码中显示图片"
+      ]
+    }
+  ],
+  "rupture": {
+    "images": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "archived": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "prior": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "actual": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "match": true
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "archived": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "prior": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "actual": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "archived": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "prior": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "actual": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "match": true
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "archived": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "prior": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "archived": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "prior": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "actual": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "match": true
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "archived": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "prior": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "actual": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "match": true
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "archived": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "prior": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "actual": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "archived": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "prior": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "actual": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "match": true
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "archived": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "prior": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "archived": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "prior": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "actual": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "match": true
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "archived": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "prior": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "actual": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "match": true
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "archived": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "prior": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "actual": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "archived": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "prior": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "actual": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "match": true
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "archived": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "prior": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "archived": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "prior": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "actual": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "match": true
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "archived": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "prior": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "actual": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "match": true
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "archived": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "prior": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "actual": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "archived": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "prior": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "actual": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "match": true
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "archived": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "prior": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "archived": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "prior": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "actual": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "match": true
+      }
+    ],
+    "startupSequences": 12
+  }
+}

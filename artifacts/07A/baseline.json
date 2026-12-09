@@ -1,0 +1,4659 @@
+{
+  "initialRun": "baseline-20261207T052147649Z",
+  "browserRun": "browser-retry-20261207T052359241Z",
+  "browser": "Chrome/158.0.8127.108",
+  "checks": [
+    {
+      "name": "ci",
+      "command": "npm.cmd ci --offline --no-audit --no-fund --logs-max=0",
+      "startedUtc": "2026-12-07T05:22:02.2194642Z",
+      "finishedUtc": "2026-12-07T05:22:13.4862583Z",
+      "exitCode": 0,
+      "log": "logs/ci.log"
+    },
+    {
+      "name": "clean",
+      "command": "npm.cmd run clean",
+      "startedUtc": "2026-12-07T05:22:13.5443234Z",
+      "finishedUtc": "2026-12-07T05:22:15.2184122Z",
+      "exitCode": 0,
+      "log": "logs/clean.log"
+    },
+    {
+      "name": "build",
+      "command": "npm.cmd run build",
+      "startedUtc": "2026-12-07T05:22:15.2204106Z",
+      "finishedUtc": "2026-12-07T05:22:17.0024493Z",
+      "exitCode": 0,
+      "log": "logs/build.log"
+    },
+    {
+      "name": "static",
+      "command": "npm.cmd test",
+      "startedUtc": "2026-12-07T05:22:17.0034513Z",
+      "finishedUtc": "2026-12-07T05:22:28.9814309Z",
+      "exitCode": 0,
+      "log": "logs/static.log"
+    },
+    {
+      "name": "browser",
+      "command": "npm.cmd run test:browser",
+      "startedUtc": "2026-12-07T05:24:28.0881022Z",
+      "finishedUtc": "2026-12-07T05:25:19.3993603Z",
+      "exitCode": 0,
+      "log": "logs/browser.log"
+    },
+    {
+      "name": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "startedUtc": "2026-12-07T05:25:19.4436156Z",
+      "finishedUtc": "2026-12-07T05:27:57.1379085Z",
+      "exitCode": 0,
+      "log": "logs/acceptance.log"
+    },
+    {
+      "name": "rupture-visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "startedUtc": "2026-12-07T05:27:57.1399132Z",
+      "finishedUtc": "2026-12-07T05:28:34.2216052Z",
+      "exitCode": 0,
+      "log": "logs/rupture-visual.log"
+    },
+    {
+      "name": "page-matrix",
+      "command": "node tests/glass-baseline.cjs",
+      "startedUtc": "2026-12-07T05:28:53.6357186Z",
+      "finishedUtc": "2026-12-07T05:29:52.5268427Z",
+      "exitCode": 0,
+      "log": "logs/page-matrix.log"
+    },
+    {
+      "name": "asset-verifier",
+      "command": "node art_resources/verify.cjs",
+      "startedUtc": "2026-12-07T05:29:44.7298750Z",
+      "finishedUtc": "2026-12-07T05:29:44.9902306Z",
+      "exitCode": 0,
+      "log": "logs/asset-verifier.log"
+    }
+  ],
+  "initialBrowserFailures": [
+    {
+      "name": "browser",
+      "command": "npm.cmd run test:browser",
+      "startedUtc": "2026-12-07T05:23:02.9501747Z",
+      "finishedUtc": "2026-12-07T05:23:17.5471508Z",
+      "exitCode": 1,
+      "log": "logs/browser.log"
+    },
+    {
+      "name": "acceptance",
+      "command": "npm.cmd run test:acceptance",
+      "startedUtc": "2026-12-07T05:23:17.5815050Z",
+      "finishedUtc": "2026-12-07T05:23:29.4836862Z",
+      "exitCode": 1,
+      "log": "logs/acceptance.log"
+    },
+    {
+      "name": "rupture-visual",
+      "command": "npm.cmd run test:rupture-visual",
+      "startedUtc": "2026-12-07T05:23:29.4856879Z",
+      "finishedUtc": "2026-12-07T05:23:41.0153800Z",
+      "exitCode": 1,
+      "log": "logs/rupture-visual.log"
+    }
+  ],
+  "publication": {
+    "files": [
+      "2026/01/28/qt-01-first-project/index.html",
+      "2026/01/28/qt-02-ui-layout/index.html",
+      "2026/01/29/qt-03-second-window/index.html",
+      "2026/01/29/qt-04-packaging/index.html",
+      "2026/02/02/qt-05-persistence/index.html",
+      "2026/02/03/qt-06-media-resources/index.html",
+      "about/index.html",
+      "archives/2026/01/index.html",
+      "archives/2026/02/index.html",
+      "archives/2026/index.html",
+      "archives/index.html",
+      "categories/教程/index.html",
+      "core/base.css",
+      "core/site.js",
+      "glass/motion.js",
+      "glass/theme.css",
+      "glass/theme.js",
+      "index.html",
+      "projects/index.html",
+      "rupture/assets/about-orb.webp",
+      "rupture/assets/archive-terrain.webp",
+      "rupture/assets/hero-bust-small.webp",
+      "rupture/assets/hero-bust.webp",
+      "rupture/assets/hero-horizon-small.webp",
+      "rupture/assets/hero-horizon.webp",
+      "rupture/assets/hero-signal.webp",
+      "rupture/assets/project-shards.webp",
+      "rupture/theme.css",
+      "rupture/theme.js",
+      "tags/Qt/index.html"
+    ],
+    "routes": [
+      "/2026/01/28/qt-01-first-project/",
+      "/2026/01/28/qt-02-ui-layout/",
+      "/2026/01/29/qt-03-second-window/",
+      "/2026/01/29/qt-04-packaging/",
+      "/2026/02/02/qt-05-persistence/",
+      "/2026/02/03/qt-06-media-resources/",
+      "/about/",
+      "/archives/2026/01/",
+      "/archives/2026/02/",
+      "/archives/2026/",
+      "/archives/",
+      "/categories/教程/",
+      "/",
+      "/projects/",
+      "/tags/Qt/"
+    ],
+    "articles": [
+      "/2026/01/28/qt-01-first-project/",
+      "/2026/01/28/qt-02-ui-layout/",
+      "/2026/01/29/qt-03-second-window/",
+      "/2026/01/29/qt-04-packaging/",
+      "/2026/02/02/qt-05-persistence/",
+      "/2026/02/03/qt-06-media-resources/"
+    ],
+    "checkedLinks": 591
+  },
+  "activeDocuments": {
+    "rupture": [
+      {
+        "route": "/",
+        "theme": "rupture",
+        "heading": "nobody-lab",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": "page"
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "heading": "1.QT初识-第一个项目",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "零-前提",
+          "QT-UI的分类",
+          "信号与槽-Signals-Slots",
+          "文件总览",
+          "CMakeLists-txt-施工蓝图",
+          "main-cpp-启动开关",
+          "test-h-test-cpp-大脑与逻辑",
+          "test-ui-视觉设计",
+          "一-创建",
+          "Step-1",
+          "Step-2",
+          "Step-3：",
+          "detail选择：",
+          "Step-4：",
+          "1-应该勾选哪一个？",
+          "2-状态图标代表什么？",
+          "Step-5：",
+          "二-设计：点击按钮以改变文字内容",
+          "动手实现第一个功能：点击按钮弹窗",
+          "第一步：设计-UI",
+          "第二步：关联信号与槽（核心步骤）",
+          "第三步：编写逻辑",
+          "第四步：运行你的项目",
+          "常见小问题",
+          "写在之后：",
+          "核心灵魂：信号与槽-Signals-Slots",
+          "对象树-Object-Tree",
+          "布局管理器-Layouts",
+          "三-设计-输入文本并点击按钮以显示输入内容",
+          "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+          "第一步：在-UI-界面添加输入框",
+          "第二步：编写联动代码",
+          "第三步：理解背后的知识点",
+          "进阶一个小功能：尝试一边输入，label标签跟着变化"
+        ],
+        "article": {
+          "anchors": [
+            "零-前提",
+            "QT-UI的分类",
+            "信号与槽-Signals-Slots",
+            "文件总览",
+            "CMakeLists-txt-施工蓝图",
+            "main-cpp-启动开关",
+            "test-h-test-cpp-大脑与逻辑",
+            "test-ui-视觉设计",
+            "一-创建",
+            "Step-1",
+            "Step-2",
+            "Step-3：",
+            "detail选择：",
+            "Step-4：",
+            "1-应该勾选哪一个？",
+            "2-状态图标代表什么？",
+            "Step-5：",
+            "二-设计：点击按钮以改变文字内容",
+            "动手实现第一个功能：点击按钮弹窗",
+            "第一步：设计-UI",
+            "第二步：关联信号与槽（核心步骤）",
+            "第三步：编写逻辑",
+            "第四步：运行你的项目",
+            "常见小问题",
+            "写在之后：",
+            "核心灵魂：信号与槽-Signals-Slots",
+            "对象树-Object-Tree",
+            "布局管理器-Layouts",
+            "三-设计-输入文本并点击按钮以显示输入内容",
+            "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+            "第一步：在-UI-界面添加输入框",
+            "第二步：编写联动代码",
+            "第三步：理解背后的知识点",
+            "进阶一个小功能：尝试一边输入，label标签跟着变化"
+          ],
+          "links": [
+            "#零-前提",
+            "#QT-UI的分类",
+            "#信号与槽-Signals-Slots",
+            "#文件总览",
+            "#CMakeLists-txt-施工蓝图",
+            "#main-cpp-启动开关",
+            "#test-h-test-cpp-大脑与逻辑",
+            "#test-ui-视觉设计",
+            "#一-创建",
+            "#Step-1",
+            "#Step-2",
+            "#Step-3：",
+            "#detail选择：",
+            "#Step-4：",
+            "#1-应该勾选哪一个？",
+            "#2-状态图标代表什么？",
+            "#Step-5：",
+            "#二-设计：点击按钮以改变文字内容",
+            "#动手实现第一个功能：点击按钮弹窗",
+            "#第一步：设计-UI",
+            "#第二步：关联信号与槽（核心步骤）",
+            "#第三步：编写逻辑",
+            "#第四步：运行你的项目",
+            "#常见小问题",
+            "#写在之后：",
+            "#核心灵魂：信号与槽-Signals-Slots",
+            "#对象树-Object-Tree",
+            "#布局管理器-Layouts",
+            "#三-设计-输入文本并点击按钮以显示输入内容",
+            "#为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+            "#第一步：在-UI-界面添加输入框",
+            "#第二步：编写联动代码",
+            "#第三步：理解背后的知识点",
+            "#进阶一个小功能：尝试一边输入，label标签跟着变化"
+          ],
+          "images": [],
+          "codeBlocks": 10,
+          "sha256": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819"
+        },
+        "outline": [
+          "#%E9%9B%B6-%E5%89%8D%E6%8F%90",
+          "#QT-UI%E7%9A%84%E5%88%86%E7%B1%BB",
+          "#%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+          "#%E6%96%87%E4%BB%B6%E6%80%BB%E8%A7%88",
+          "#CMakeLists-txt-%E6%96%BD%E5%B7%A5%E8%93%9D%E5%9B%BE",
+          "#main-cpp-%E5%90%AF%E5%8A%A8%E5%BC%80%E5%85%B3",
+          "#test-h-test-cpp-%E5%A4%A7%E8%84%91%E4%B8%8E%E9%80%BB%E8%BE%91",
+          "#test-ui-%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1",
+          "#%E4%B8%80-%E5%88%9B%E5%BB%BA",
+          "#Step-1",
+          "#Step-2",
+          "#Step-3%EF%BC%9A",
+          "#detail%E9%80%89%E6%8B%A9%EF%BC%9A",
+          "#Step-4%EF%BC%9A",
+          "#1-%E5%BA%94%E8%AF%A5%E5%8B%BE%E9%80%89%E5%93%AA%E4%B8%80%E4%B8%AA%EF%BC%9F",
+          "#2-%E7%8A%B6%E6%80%81%E5%9B%BE%E6%A0%87%E4%BB%A3%E8%A1%A8%E4%BB%80%E4%B9%88%EF%BC%9F",
+          "#Step-5%EF%BC%9A",
+          "#%E4%BA%8C-%E8%AE%BE%E8%AE%A1%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%94%B9%E5%8F%98%E6%96%87%E5%AD%97%E5%86%85%E5%AE%B9",
+          "#%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E5%BC%B9%E7%AA%97",
+          "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E8%AE%BE%E8%AE%A1-UI",
+          "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E5%85%B3%E8%81%94%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD%EF%BC%88%E6%A0%B8%E5%BF%83%E6%AD%A5%E9%AA%A4%EF%BC%89",
+          "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E9%80%BB%E8%BE%91",
+          "#%E7%AC%AC%E5%9B%9B%E6%AD%A5%EF%BC%9A%E8%BF%90%E8%A1%8C%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE",
+          "#%E5%B8%B8%E8%A7%81%E5%B0%8F%E9%97%AE%E9%A2%98",
+          "#%E5%86%99%E5%9C%A8%E4%B9%8B%E5%90%8E%EF%BC%9A",
+          "#%E6%A0%B8%E5%BF%83%E7%81%B5%E9%AD%82%EF%BC%9A%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD-Signals-Slots",
+          "#%E5%AF%B9%E8%B1%A1%E6%A0%91-Object-Tree",
+          "#%E5%B8%83%E5%B1%80%E7%AE%A1%E7%90%86%E5%99%A8-Layouts",
+          "#%E4%B8%89-%E8%AE%BE%E8%AE%A1-%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%E5%B9%B6%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E4%BB%A5%E6%98%BE%E7%A4%BA%E8%BE%93%E5%85%A5%E5%86%85%E5%AE%B9",
+          "#%E4%B8%BA%E5%AE%83%E6%B7%BB%E5%8A%A0%E4%B8%80%E4%B8%AA%E5%8A%9F%E8%83%BD%EF%BC%9A%E8%AE%A9%E4%BD%A0%E8%BE%93%E5%85%A5%E4%B8%80%E6%AE%B5%E6%96%87%E6%9C%AC%EF%BC%8C%E6%8C%89%E4%B8%8B%E6%8C%89%E9%92%AE%EF%BC%8C%E5%9C%A8label%E6%A0%87%E7%AD%BE%E4%B8%8A%E6%98%BE%E7%A4%BA%E5%86%85%E5%AE%B9",
+          "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%9C%A8-UI-%E7%95%8C%E9%9D%A2%E6%B7%BB%E5%8A%A0%E8%BE%93%E5%85%A5%E6%A1%86",
+          "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E7%BC%96%E5%86%99%E8%81%94%E5%8A%A8%E4%BB%A3%E7%A0%81",
+          "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E7%90%86%E8%A7%A3%E8%83%8C%E5%90%8E%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9",
+          "#%E8%BF%9B%E9%98%B6%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%8A%9F%E8%83%BD%EF%BC%9A%E5%B0%9D%E8%AF%95%E4%B8%80%E8%BE%B9%E8%BE%93%E5%85%A5%EF%BC%8Clabel%E6%A0%87%E7%AD%BE%E8%B7%9F%E7%9D%80%E5%8F%98%E5%8C%96"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/28/qt-02-ui-layout/",
+        "theme": "rupture",
+        "heading": "2.项目UI布局初解",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "三种基本布局",
+          "开始",
+          "第一步：打破原有的“死板”位置",
+          "第二步：组合局部布局",
+          "第三步：使用弹簧-Spacer",
+          "其他的理论",
+          "布局的核心属性",
+          "为什么要在代码外做布局？",
+          "继续",
+          "限制控件的尺寸-Size-Constraints",
+          "给界面更换风格：样式表-Qt-Style-Sheets",
+          "小练习",
+          "题目",
+          "解答",
+          "1-Label-的美化（黄色背景-边框）",
+          "2-限制按钮高度",
+          "3-窗口背景色"
+        ],
+        "article": {
+          "anchors": [
+            "三种基本布局",
+            "开始",
+            "第一步：打破原有的“死板”位置",
+            "第二步：组合局部布局",
+            "第三步：使用弹簧-Spacer",
+            "其他的理论",
+            "布局的核心属性",
+            "为什么要在代码外做布局？",
+            "继续",
+            "限制控件的尺寸-Size-Constraints",
+            "给界面更换风格：样式表-Qt-Style-Sheets",
+            "小练习",
+            "题目",
+            "解答",
+            "1-Label-的美化（黄色背景-边框）",
+            "2-限制按钮高度",
+            "3-窗口背景色"
+          ],
+          "links": [
+            "#三种基本布局",
+            "#开始",
+            "#第一步：打破原有的“死板”位置",
+            "#第二步：组合局部布局",
+            "#第三步：使用弹簧-Spacer",
+            "#其他的理论",
+            "#布局的核心属性",
+            "#为什么要在代码外做布局？",
+            "#继续",
+            "#限制控件的尺寸-Size-Constraints",
+            "#给界面更换风格：样式表-Qt-Style-Sheets",
+            "#小练习",
+            "#题目",
+            "#解答",
+            "#1-Label-的美化（黄色背景-边框）",
+            "#2-限制按钮高度",
+            "#3-窗口背景色"
+          ],
+          "images": [],
+          "codeBlocks": 12,
+          "sha256": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b"
+        },
+        "outline": [
+          "#%E4%B8%89%E7%A7%8D%E5%9F%BA%E6%9C%AC%E5%B8%83%E5%B1%80",
+          "#%E5%BC%80%E5%A7%8B",
+          "#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E6%89%93%E7%A0%B4%E5%8E%9F%E6%9C%89%E7%9A%84%E2%80%9C%E6%AD%BB%E6%9D%BF%E2%80%9D%E4%BD%8D%E7%BD%AE",
+          "#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E7%BB%84%E5%90%88%E5%B1%80%E9%83%A8%E5%B8%83%E5%B1%80",
+          "#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E4%BD%BF%E7%94%A8%E5%BC%B9%E7%B0%A7-Spacer",
+          "#%E5%85%B6%E4%BB%96%E7%9A%84%E7%90%86%E8%AE%BA",
+          "#%E5%B8%83%E5%B1%80%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B1%9E%E6%80%A7",
+          "#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%A4%96%E5%81%9A%E5%B8%83%E5%B1%80%EF%BC%9F",
+          "#%E7%BB%A7%E7%BB%AD",
+          "#%E9%99%90%E5%88%B6%E6%8E%A7%E4%BB%B6%E7%9A%84%E5%B0%BA%E5%AF%B8-Size-Constraints",
+          "#%E7%BB%99%E7%95%8C%E9%9D%A2%E6%9B%B4%E6%8D%A2%E9%A3%8E%E6%A0%BC%EF%BC%9A%E6%A0%B7%E5%BC%8F%E8%A1%A8-Qt-Style-Sheets",
+          "#%E5%B0%8F%E7%BB%83%E4%B9%A0",
+          "#%E9%A2%98%E7%9B%AE",
+          "#%E8%A7%A3%E7%AD%94"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/29/qt-03-second-window/",
+        "theme": "rupture",
+        "heading": "3.建造第二个窗口",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "步骤-1：创建第二个窗口类",
+          "步骤-2：设计第二个窗口",
+          "步骤-3：在主窗口中弹出新窗口",
+          "补充："
+        ],
+        "article": {
+          "anchors": [
+            "步骤-1：创建第二个窗口类",
+            "步骤-2：设计第二个窗口",
+            "步骤-3：在主窗口中弹出新窗口",
+            "补充："
+          ],
+          "links": [
+            "#步骤-1：创建第二个窗口类",
+            "#步骤-2：设计第二个窗口",
+            "#步骤-3：在主窗口中弹出新窗口",
+            "#补充："
+          ],
+          "images": [],
+          "codeBlocks": 14,
+          "sha256": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df"
+        },
+        "outline": [
+          "#%E6%AD%A5%E9%AA%A4-1%EF%BC%9A%E5%88%9B%E5%BB%BA%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%AA%97%E5%8F%A3%E7%B1%BB",
+          "#%E6%AD%A5%E9%AA%A4-2%EF%BC%9A%E8%AE%BE%E8%AE%A1%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%AA%97%E5%8F%A3",
+          "#%E6%AD%A5%E9%AA%A4-3%EF%BC%9A%E5%9C%A8%E4%B8%BB%E7%AA%97%E5%8F%A3%E4%B8%AD%E5%BC%B9%E5%87%BA%E6%96%B0%E7%AA%97%E5%8F%A3",
+          "#%E8%A1%A5%E5%85%85%EF%BC%9A"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/29/qt-04-packaging/",
+        "theme": "rupture",
+        "heading": "4.项目的打包与发布",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "前言",
+          "官方打包神器：windeployqt",
+          "如何实现单文件的打包-静态打包",
+          "方法-A：静态编译（硬核但彻底）",
+          "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+        ],
+        "article": {
+          "anchors": [
+            "前言",
+            "官方打包神器：windeployqt",
+            "如何实现单文件的打包-静态打包",
+            "方法-A：静态编译（硬核但彻底）",
+            "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+          ],
+          "links": [
+            "#前言",
+            "#官方打包神器：windeployqt",
+            "#如何实现单文件的打包-静态打包",
+            "#方法-A：静态编译（硬核但彻底）",
+            "#方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+          ],
+          "images": [],
+          "codeBlocks": 2,
+          "sha256": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede"
+        },
+        "outline": [
+          "#%E5%89%8D%E8%A8%80",
+          "#%E5%AE%98%E6%96%B9%E6%89%93%E5%8C%85%E7%A5%9E%E5%99%A8%EF%BC%9Awindeployqt",
+          "#%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E5%8D%95%E6%96%87%E4%BB%B6%E7%9A%84%E6%89%93%E5%8C%85-%E9%9D%99%E6%80%81%E6%89%93%E5%8C%85"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/02/02/qt-05-persistence/",
+        "theme": "rupture",
+        "heading": "5.数据持久化",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "1-核心逻辑",
+          "2-代码实现",
+          "3-原理-它是怎么工作的？",
+          "4-例子-让程序自动记住窗口大小",
+          "第一步：在构造函数中“恢复”大小",
+          "第二步：在关闭窗口时“保存”大小",
+          "补充：",
+          "5-例子-让程序记住窗口的位置-Position-Persistence",
+          "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+          "第二步：修改-closeEvent（关闭前保存位置）"
+        ],
+        "article": {
+          "anchors": [
+            "1-核心逻辑",
+            "2-代码实现",
+            "3-原理-它是怎么工作的？",
+            "4-例子-让程序自动记住窗口大小",
+            "第一步：在构造函数中“恢复”大小",
+            "第二步：在关闭窗口时“保存”大小",
+            "补充：",
+            "5-例子-让程序记住窗口的位置-Position-Persistence",
+            "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+            "第二步：修改-closeEvent（关闭前保存位置）"
+          ],
+          "links": [
+            "#1-核心逻辑",
+            "#2-代码实现",
+            "#3-原理-它是怎么工作的？",
+            "#4-例子-让程序自动记住窗口大小",
+            "#第一步：在构造函数中“恢复”大小",
+            "#第二步：在关闭窗口时“保存”大小",
+            "#补充：",
+            "#5-例子-让程序记住窗口的位置-Position-Persistence",
+            "#第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+            "#第二步：修改-closeEvent（关闭前保存位置）"
+          ],
+          "images": [],
+          "codeBlocks": 16,
+          "sha256": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999"
+        },
+        "outline": [
+          "#1-%E6%A0%B8%E5%BF%83%E9%80%BB%E8%BE%91",
+          "#2-%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B0",
+          "#3-%E5%8E%9F%E7%90%86-%E5%AE%83%E6%98%AF%E6%80%8E%E4%B9%88%E5%B7%A5%E4%BD%9C%E7%9A%84%EF%BC%9F",
+          "#4-%E4%BE%8B%E5%AD%90-%E8%AE%A9%E7%A8%8B%E5%BA%8F%E8%87%AA%E5%8A%A8%E8%AE%B0%E4%BD%8F%E7%AA%97%E5%8F%A3%E5%A4%A7%E5%B0%8F",
+          "#5-%E4%BE%8B%E5%AD%90-%E8%AE%A9%E7%A8%8B%E5%BA%8F%E8%AE%B0%E4%BD%8F%E7%AA%97%E5%8F%A3%E7%9A%84%E4%BD%8D%E7%BD%AE-Position-Persistence"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/02/03/qt-06-media-resources/",
+        "theme": "rupture",
+        "heading": "6.添加媒体文件",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "步骤-1：创建资源文件",
+          "步骤-2：添加图片",
+          "步骤-3：在代码中显示图片"
+        ],
+        "article": {
+          "anchors": [
+            "步骤-1：创建资源文件",
+            "步骤-2：添加图片",
+            "步骤-3：在代码中显示图片"
+          ],
+          "links": [
+            "#步骤-1：创建资源文件",
+            "#步骤-2：添加图片",
+            "#步骤-3：在代码中显示图片"
+          ],
+          "images": [],
+          "codeBlocks": 4,
+          "sha256": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d"
+        },
+        "outline": [
+          "#%E6%AD%A5%E9%AA%A4-1%EF%BC%9A%E5%88%9B%E5%BB%BA%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6",
+          "#%E6%AD%A5%E9%AA%A4-2%EF%BC%9A%E6%B7%BB%E5%8A%A0%E5%9B%BE%E7%89%87",
+          "#%E6%AD%A5%E9%AA%A4-3%EF%BC%9A%E5%9C%A8%E4%BB%A3%E7%A0%81%E4%B8%AD%E6%98%BE%E7%A4%BA%E5%9B%BE%E7%89%87"
+        ],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/about/",
+        "theme": "rupture",
+        "heading": "关于我",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": "page"
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [],
+        "article": null,
+        "outline": [],
+        "skills": [
+          "QT",
+          "React",
+          "Node.js",
+          "Docker",
+          "数据库",
+          "NGINX",
+          "Python"
+        ],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/",
+        "theme": "rupture",
+        "heading": "最新文章",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "page"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/",
+        "theme": "rupture",
+        "heading": "2026",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/01/",
+        "theme": "rupture",
+        "heading": "2026/1",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/02/",
+        "theme": "rupture",
+        "heading": "2026/2",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/categories/教程/",
+        "theme": "rupture",
+        "heading": "教程",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/projects/",
+        "theme": "rupture",
+        "heading": "我的项目",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": "page"
+          }
+        ],
+        "anchors": [
+          "project-default",
+          "project-cpp",
+          "project-title-cpp",
+          "project-algorithm",
+          "project-title-algorithm",
+          "project-solution",
+          "project-title-solution",
+          "showcase-input-flow-title",
+          "showcase-input-flow-status"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [
+          "InputFlow"
+        ],
+        "overflow": 0
+      },
+      {
+        "route": "/tags/Qt/",
+        "theme": "rupture",
+        "heading": "Qt",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "branch-tech",
+          "branch-life",
+          "branch-thought",
+          "branch-tutorial",
+          "article-index"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      }
+    ],
+    "glass": [
+      {
+        "route": "/",
+        "theme": "glass",
+        "heading": "nobody-lab",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": "page"
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "heading": "1.QT初识-第一个项目",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "零-前提",
+          "QT-UI的分类",
+          "信号与槽-Signals-Slots",
+          "文件总览",
+          "CMakeLists-txt-施工蓝图",
+          "main-cpp-启动开关",
+          "test-h-test-cpp-大脑与逻辑",
+          "test-ui-视觉设计",
+          "一-创建",
+          "Step-1",
+          "Step-2",
+          "Step-3：",
+          "detail选择：",
+          "Step-4：",
+          "1-应该勾选哪一个？",
+          "2-状态图标代表什么？",
+          "Step-5：",
+          "二-设计：点击按钮以改变文字内容",
+          "动手实现第一个功能：点击按钮弹窗",
+          "第一步：设计-UI",
+          "第二步：关联信号与槽（核心步骤）",
+          "第三步：编写逻辑",
+          "第四步：运行你的项目",
+          "常见小问题",
+          "写在之后：",
+          "核心灵魂：信号与槽-Signals-Slots",
+          "对象树-Object-Tree",
+          "布局管理器-Layouts",
+          "三-设计-输入文本并点击按钮以显示输入内容",
+          "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+          "第一步：在-UI-界面添加输入框",
+          "第二步：编写联动代码",
+          "第三步：理解背后的知识点",
+          "进阶一个小功能：尝试一边输入，label标签跟着变化"
+        ],
+        "article": {
+          "anchors": [
+            "零-前提",
+            "QT-UI的分类",
+            "信号与槽-Signals-Slots",
+            "文件总览",
+            "CMakeLists-txt-施工蓝图",
+            "main-cpp-启动开关",
+            "test-h-test-cpp-大脑与逻辑",
+            "test-ui-视觉设计",
+            "一-创建",
+            "Step-1",
+            "Step-2",
+            "Step-3：",
+            "detail选择：",
+            "Step-4：",
+            "1-应该勾选哪一个？",
+            "2-状态图标代表什么？",
+            "Step-5：",
+            "二-设计：点击按钮以改变文字内容",
+            "动手实现第一个功能：点击按钮弹窗",
+            "第一步：设计-UI",
+            "第二步：关联信号与槽（核心步骤）",
+            "第三步：编写逻辑",
+            "第四步：运行你的项目",
+            "常见小问题",
+            "写在之后：",
+            "核心灵魂：信号与槽-Signals-Slots",
+            "对象树-Object-Tree",
+            "布局管理器-Layouts",
+            "三-设计-输入文本并点击按钮以显示输入内容",
+            "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+            "第一步：在-UI-界面添加输入框",
+            "第二步：编写联动代码",
+            "第三步：理解背后的知识点",
+            "进阶一个小功能：尝试一边输入，label标签跟着变化"
+          ],
+          "links": [
+            "#零-前提",
+            "#QT-UI的分类",
+            "#信号与槽-Signals-Slots",
+            "#文件总览",
+            "#CMakeLists-txt-施工蓝图",
+            "#main-cpp-启动开关",
+            "#test-h-test-cpp-大脑与逻辑",
+            "#test-ui-视觉设计",
+            "#一-创建",
+            "#Step-1",
+            "#Step-2",
+            "#Step-3：",
+            "#detail选择：",
+            "#Step-4：",
+            "#1-应该勾选哪一个？",
+            "#2-状态图标代表什么？",
+            "#Step-5：",
+            "#二-设计：点击按钮以改变文字内容",
+            "#动手实现第一个功能：点击按钮弹窗",
+            "#第一步：设计-UI",
+            "#第二步：关联信号与槽（核心步骤）",
+            "#第三步：编写逻辑",
+            "#第四步：运行你的项目",
+            "#常见小问题",
+            "#写在之后：",
+            "#核心灵魂：信号与槽-Signals-Slots",
+            "#对象树-Object-Tree",
+            "#布局管理器-Layouts",
+            "#三-设计-输入文本并点击按钮以显示输入内容",
+            "#为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+            "#第一步：在-UI-界面添加输入框",
+            "#第二步：编写联动代码",
+            "#第三步：理解背后的知识点",
+            "#进阶一个小功能：尝试一边输入，label标签跟着变化"
+          ],
+          "images": [],
+          "codeBlocks": 10,
+          "sha256": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/28/qt-02-ui-layout/",
+        "theme": "glass",
+        "heading": "2.项目UI布局初解",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "三种基本布局",
+          "开始",
+          "第一步：打破原有的“死板”位置",
+          "第二步：组合局部布局",
+          "第三步：使用弹簧-Spacer",
+          "其他的理论",
+          "布局的核心属性",
+          "为什么要在代码外做布局？",
+          "继续",
+          "限制控件的尺寸-Size-Constraints",
+          "给界面更换风格：样式表-Qt-Style-Sheets",
+          "小练习",
+          "题目",
+          "解答",
+          "1-Label-的美化（黄色背景-边框）",
+          "2-限制按钮高度",
+          "3-窗口背景色"
+        ],
+        "article": {
+          "anchors": [
+            "三种基本布局",
+            "开始",
+            "第一步：打破原有的“死板”位置",
+            "第二步：组合局部布局",
+            "第三步：使用弹簧-Spacer",
+            "其他的理论",
+            "布局的核心属性",
+            "为什么要在代码外做布局？",
+            "继续",
+            "限制控件的尺寸-Size-Constraints",
+            "给界面更换风格：样式表-Qt-Style-Sheets",
+            "小练习",
+            "题目",
+            "解答",
+            "1-Label-的美化（黄色背景-边框）",
+            "2-限制按钮高度",
+            "3-窗口背景色"
+          ],
+          "links": [
+            "#三种基本布局",
+            "#开始",
+            "#第一步：打破原有的“死板”位置",
+            "#第二步：组合局部布局",
+            "#第三步：使用弹簧-Spacer",
+            "#其他的理论",
+            "#布局的核心属性",
+            "#为什么要在代码外做布局？",
+            "#继续",
+            "#限制控件的尺寸-Size-Constraints",
+            "#给界面更换风格：样式表-Qt-Style-Sheets",
+            "#小练习",
+            "#题目",
+            "#解答",
+            "#1-Label-的美化（黄色背景-边框）",
+            "#2-限制按钮高度",
+            "#3-窗口背景色"
+          ],
+          "images": [],
+          "codeBlocks": 12,
+          "sha256": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/01/29/qt-03-second-window/",
+        "theme": "glass",
+        "heading": "3.建造第二个窗口",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "步骤-1：创建第二个窗口类",
+          "步骤-2：设计第二个窗口",
+          "步骤-3：在主窗口中弹出新窗口",
+          "补充："
+        ],
+        "article": {
+          "anchors": [
+            "步骤-1：创建第二个窗口类",
+            "步骤-2：设计第二个窗口",
+            "步骤-3：在主窗口中弹出新窗口",
+            "补充："
+          ],
+          "links": [
+            "#步骤-1：创建第二个窗口类",
+            "#步骤-2：设计第二个窗口",
+            "#步骤-3：在主窗口中弹出新窗口",
+            "#补充："
+          ],
+          "images": [],
+          "codeBlocks": 14,
+          "sha256": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 268
+      },
+      {
+        "route": "/2026/01/29/qt-04-packaging/",
+        "theme": "glass",
+        "heading": "4.项目的打包与发布",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "前言",
+          "官方打包神器：windeployqt",
+          "如何实现单文件的打包-静态打包",
+          "方法-A：静态编译（硬核但彻底）",
+          "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+        ],
+        "article": {
+          "anchors": [
+            "前言",
+            "官方打包神器：windeployqt",
+            "如何实现单文件的打包-静态打包",
+            "方法-A：静态编译（硬核但彻底）",
+            "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+          ],
+          "links": [
+            "#前言",
+            "#官方打包神器：windeployqt",
+            "#如何实现单文件的打包-静态打包",
+            "#方法-A：静态编译（硬核但彻底）",
+            "#方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+          ],
+          "images": [],
+          "codeBlocks": 2,
+          "sha256": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/02/02/qt-05-persistence/",
+        "theme": "glass",
+        "heading": "5.数据持久化",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "1-核心逻辑",
+          "2-代码实现",
+          "3-原理-它是怎么工作的？",
+          "4-例子-让程序自动记住窗口大小",
+          "第一步：在构造函数中“恢复”大小",
+          "第二步：在关闭窗口时“保存”大小",
+          "补充：",
+          "5-例子-让程序记住窗口的位置-Position-Persistence",
+          "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+          "第二步：修改-closeEvent（关闭前保存位置）"
+        ],
+        "article": {
+          "anchors": [
+            "1-核心逻辑",
+            "2-代码实现",
+            "3-原理-它是怎么工作的？",
+            "4-例子-让程序自动记住窗口大小",
+            "第一步：在构造函数中“恢复”大小",
+            "第二步：在关闭窗口时“保存”大小",
+            "补充：",
+            "5-例子-让程序记住窗口的位置-Position-Persistence",
+            "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+            "第二步：修改-closeEvent（关闭前保存位置）"
+          ],
+          "links": [
+            "#1-核心逻辑",
+            "#2-代码实现",
+            "#3-原理-它是怎么工作的？",
+            "#4-例子-让程序自动记住窗口大小",
+            "#第一步：在构造函数中“恢复”大小",
+            "#第二步：在关闭窗口时“保存”大小",
+            "#补充：",
+            "#5-例子-让程序记住窗口的位置-Position-Persistence",
+            "#第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+            "#第二步：修改-closeEvent（关闭前保存位置）"
+          ],
+          "images": [],
+          "codeBlocks": 16,
+          "sha256": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/2026/02/03/qt-06-media-resources/",
+        "theme": "glass",
+        "heading": "6.添加媒体文件",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "步骤-1：创建资源文件",
+          "步骤-2：添加图片",
+          "步骤-3：在代码中显示图片"
+        ],
+        "article": {
+          "anchors": [
+            "步骤-1：创建资源文件",
+            "步骤-2：添加图片",
+            "步骤-3：在代码中显示图片"
+          ],
+          "links": [
+            "#步骤-1：创建资源文件",
+            "#步骤-2：添加图片",
+            "#步骤-3：在代码中显示图片"
+          ],
+          "images": [],
+          "codeBlocks": 4,
+          "sha256": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d"
+        },
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/about/",
+        "theme": "glass",
+        "heading": "关于我",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": "page"
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [
+          "QT",
+          "React",
+          "Node.js",
+          "Docker",
+          "数据库",
+          "NGINX",
+          "Python"
+        ],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/",
+        "theme": "glass",
+        "heading": "最新文章",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "page"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/",
+        "theme": "glass",
+        "heading": "2026",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/01/",
+        "theme": "glass",
+        "heading": "2026/1",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/archives/2026/02/",
+        "theme": "glass",
+        "heading": "2026/2",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/categories/教程/",
+        "theme": "glass",
+        "heading": "教程",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      },
+      {
+        "route": "/projects/",
+        "theme": "glass",
+        "heading": "我的项目",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": null
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": "page"
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "projectTagSidebar",
+          "projectsContentArea",
+          "panel-default",
+          "panel-cpp",
+          "category-cpp",
+          "panel-algorithm",
+          "category-algorithm",
+          "panel-solution",
+          "category-solution",
+          "showcase-input-flow-title",
+          "showcase-input-flow-status",
+          "circleRevealOverlay"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [
+          "InputFlow"
+        ],
+        "overflow": 0
+      },
+      {
+        "route": "/tags/Qt/",
+        "theme": "glass",
+        "heading": "Qt",
+        "navigation": [
+          {
+            "path": "/",
+            "label": "首页",
+            "current": null
+          },
+          {
+            "path": "/about/",
+            "label": "关于我",
+            "current": null
+          },
+          {
+            "path": "/archives/",
+            "label": "文章",
+            "current": "location"
+          },
+          {
+            "path": "/projects/",
+            "label": "项目",
+            "current": null
+          }
+        ],
+        "anchors": [
+          "progress-bar",
+          "articlesTree",
+          "droplet-tech",
+          "droplet-life",
+          "droplet-thought",
+          "droplet-tutorial",
+          "articleCards"
+        ],
+        "article": null,
+        "outline": [],
+        "skills": [],
+        "projects": [],
+        "overflow": 0
+      }
+    ]
+  },
+  "startup": [
+    {
+      "theme": "rupture",
+      "frames": [
+        {
+          "timestamp": 23,
+          "path": "filmstrip/rupture/00023.jpg"
+        },
+        {
+          "timestamp": 39,
+          "path": "filmstrip/rupture/00039.jpg"
+        },
+        {
+          "timestamp": 56,
+          "path": "filmstrip/rupture/00056.jpg"
+        },
+        {
+          "timestamp": 73,
+          "path": "filmstrip/rupture/00073.jpg"
+        },
+        {
+          "timestamp": 89,
+          "path": "filmstrip/rupture/00089.jpg"
+        },
+        {
+          "timestamp": 106,
+          "path": "filmstrip/rupture/00106.jpg"
+        },
+        {
+          "timestamp": 123,
+          "path": "filmstrip/rupture/00123.jpg"
+        },
+        {
+          "timestamp": 139,
+          "path": "filmstrip/rupture/00139.jpg"
+        },
+        {
+          "timestamp": 156,
+          "path": "filmstrip/rupture/00156.jpg"
+        },
+        {
+          "timestamp": 173,
+          "path": "filmstrip/rupture/00173.jpg"
+        },
+        {
+          "timestamp": 389,
+          "path": "filmstrip/rupture/00389.jpg"
+        },
+        {
+          "timestamp": 906,
+          "path": "filmstrip/rupture/00906.jpg"
+        },
+        {
+          "timestamp": 923,
+          "path": "filmstrip/rupture/00923.jpg"
+        },
+        {
+          "timestamp": 939,
+          "path": "filmstrip/rupture/00939.jpg"
+        },
+        {
+          "timestamp": 956,
+          "path": "filmstrip/rupture/00956.jpg"
+        },
+        {
+          "timestamp": 973,
+          "path": "filmstrip/rupture/00973.jpg"
+        },
+        {
+          "timestamp": 989,
+          "path": "filmstrip/rupture/00989.jpg"
+        },
+        {
+          "timestamp": 1006,
+          "path": "filmstrip/rupture/01006.jpg"
+        },
+        {
+          "timestamp": 1023,
+          "path": "filmstrip/rupture/01023.jpg"
+        },
+        {
+          "timestamp": 1039,
+          "path": "filmstrip/rupture/01039.jpg"
+        },
+        {
+          "timestamp": 1056,
+          "path": "filmstrip/rupture/01056.jpg"
+        },
+        {
+          "timestamp": 1073,
+          "path": "filmstrip/rupture/01073.jpg"
+        },
+        {
+          "timestamp": 1089,
+          "path": "filmstrip/rupture/01089.jpg"
+        },
+        {
+          "timestamp": 1106,
+          "path": "filmstrip/rupture/01106.jpg"
+        },
+        {
+          "timestamp": 1123,
+          "path": "filmstrip/rupture/01123.jpg"
+        },
+        {
+          "timestamp": 1139,
+          "path": "filmstrip/rupture/01139.jpg"
+        },
+        {
+          "timestamp": 1156,
+          "path": "filmstrip/rupture/01156.jpg"
+        },
+        {
+          "timestamp": 1173,
+          "path": "filmstrip/rupture/01173.jpg"
+        },
+        {
+          "timestamp": 1189,
+          "path": "filmstrip/rupture/01189.jpg"
+        },
+        {
+          "timestamp": 1206,
+          "path": "filmstrip/rupture/01206.jpg"
+        },
+        {
+          "timestamp": 1223,
+          "path": "filmstrip/rupture/01223.jpg"
+        },
+        {
+          "timestamp": 1239,
+          "path": "filmstrip/rupture/01239.jpg"
+        },
+        {
+          "timestamp": 1256,
+          "path": "filmstrip/rupture/01256.jpg"
+        },
+        {
+          "timestamp": 1273,
+          "path": "filmstrip/rupture/01273.jpg"
+        },
+        {
+          "timestamp": 1289,
+          "path": "filmstrip/rupture/01289.jpg"
+        },
+        {
+          "timestamp": 1306,
+          "path": "filmstrip/rupture/01306.jpg"
+        },
+        {
+          "timestamp": 1323,
+          "path": "filmstrip/rupture/01323.jpg"
+        },
+        {
+          "timestamp": 1339,
+          "path": "filmstrip/rupture/01339.jpg"
+        },
+        {
+          "timestamp": 1356,
+          "path": "filmstrip/rupture/01356.jpg"
+        },
+        {
+          "timestamp": 1373,
+          "path": "filmstrip/rupture/01373.jpg"
+        },
+        {
+          "timestamp": 1473,
+          "path": "filmstrip/rupture/01473.jpg"
+        },
+        {
+          "timestamp": 1489,
+          "path": "filmstrip/rupture/01489.jpg"
+        },
+        {
+          "timestamp": 1539,
+          "path": "filmstrip/rupture/01539.jpg"
+        },
+        {
+          "timestamp": 1556,
+          "path": "filmstrip/rupture/01556.jpg"
+        },
+        {
+          "timestamp": 1623,
+          "path": "filmstrip/rupture/01623.jpg"
+        },
+        {
+          "timestamp": 1639,
+          "path": "filmstrip/rupture/01639.jpg"
+        },
+        {
+          "timestamp": 1656,
+          "path": "filmstrip/rupture/01656.jpg"
+        },
+        {
+          "timestamp": 1706,
+          "path": "filmstrip/rupture/01706.jpg"
+        },
+        {
+          "timestamp": 1756,
+          "path": "filmstrip/rupture/01756.jpg"
+        },
+        {
+          "timestamp": 1773,
+          "path": "filmstrip/rupture/01773.jpg"
+        },
+        {
+          "timestamp": 1806,
+          "path": "filmstrip/rupture/01806.jpg"
+        },
+        {
+          "timestamp": 1823,
+          "path": "filmstrip/rupture/01823.jpg"
+        },
+        {
+          "timestamp": 1873,
+          "path": "filmstrip/rupture/01873.jpg"
+        },
+        {
+          "timestamp": 1889,
+          "path": "filmstrip/rupture/01889.jpg"
+        }
+      ],
+      "visible": [
+        {
+          "at": 873,
+          "theme": "rupture"
+        },
+        {
+          "at": 889,
+          "theme": "rupture"
+        },
+        {
+          "at": 906,
+          "theme": "rupture"
+        },
+        {
+          "at": 923,
+          "theme": "rupture"
+        },
+        {
+          "at": 939,
+          "theme": "rupture"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transferBytes": 833
+        },
+        {
+          "path": "/rupture/theme.css",
+          "transferBytes": 56013
+        },
+        {
+          "path": "/rupture/theme.js",
+          "transferBytes": 4502
+        },
+        {
+          "path": "/core/site.js",
+          "transferBytes": 5417
+        },
+        {
+          "path": "/rupture/assets/hero-horizon-small.webp",
+          "transferBytes": 26478
+        },
+        {
+          "path": "/rupture/assets/hero-bust-small.webp",
+          "transferBytes": 73970
+        }
+      ]
+    },
+    {
+      "theme": "glass",
+      "frames": [
+        {
+          "timestamp": 25,
+          "path": "filmstrip/glass/00025.jpg"
+        },
+        {
+          "timestamp": 75,
+          "path": "filmstrip/glass/00075.jpg"
+        },
+        {
+          "timestamp": 109,
+          "path": "filmstrip/glass/00109.jpg"
+        },
+        {
+          "timestamp": 142,
+          "path": "filmstrip/glass/00142.jpg"
+        },
+        {
+          "timestamp": 159,
+          "path": "filmstrip/glass/00159.jpg"
+        },
+        {
+          "timestamp": 175,
+          "path": "filmstrip/glass/00175.jpg"
+        },
+        {
+          "timestamp": 392,
+          "path": "filmstrip/glass/00392.jpg"
+        },
+        {
+          "timestamp": 1025,
+          "path": "filmstrip/glass/01025.jpg"
+        },
+        {
+          "timestamp": 1042,
+          "path": "filmstrip/glass/01042.jpg"
+        },
+        {
+          "timestamp": 1059,
+          "path": "filmstrip/glass/01059.jpg"
+        },
+        {
+          "timestamp": 1075,
+          "path": "filmstrip/glass/01075.jpg"
+        },
+        {
+          "timestamp": 1092,
+          "path": "filmstrip/glass/01092.jpg"
+        },
+        {
+          "timestamp": 1109,
+          "path": "filmstrip/glass/01109.jpg"
+        },
+        {
+          "timestamp": 1125,
+          "path": "filmstrip/glass/01125.jpg"
+        },
+        {
+          "timestamp": 1142,
+          "path": "filmstrip/glass/01142.jpg"
+        },
+        {
+          "timestamp": 1159,
+          "path": "filmstrip/glass/01159.jpg"
+        },
+        {
+          "timestamp": 1175,
+          "path": "filmstrip/glass/01175.jpg"
+        },
+        {
+          "timestamp": 1192,
+          "path": "filmstrip/glass/01192.jpg"
+        },
+        {
+          "timestamp": 1209,
+          "path": "filmstrip/glass/01209.jpg"
+        },
+        {
+          "timestamp": 1225,
+          "path": "filmstrip/glass/01225.jpg"
+        },
+        {
+          "timestamp": 1242,
+          "path": "filmstrip/glass/01242.jpg"
+        },
+        {
+          "timestamp": 1259,
+          "path": "filmstrip/glass/01259.jpg"
+        },
+        {
+          "timestamp": 1275,
+          "path": "filmstrip/glass/01275.jpg"
+        },
+        {
+          "timestamp": 1292,
+          "path": "filmstrip/glass/01292.jpg"
+        },
+        {
+          "timestamp": 1309,
+          "path": "filmstrip/glass/01309.jpg"
+        },
+        {
+          "timestamp": 1325,
+          "path": "filmstrip/glass/01325.jpg"
+        },
+        {
+          "timestamp": 1342,
+          "path": "filmstrip/glass/01342.jpg"
+        },
+        {
+          "timestamp": 1359,
+          "path": "filmstrip/glass/01359.jpg"
+        },
+        {
+          "timestamp": 1375,
+          "path": "filmstrip/glass/01375.jpg"
+        },
+        {
+          "timestamp": 1392,
+          "path": "filmstrip/glass/01392.jpg"
+        },
+        {
+          "timestamp": 1409,
+          "path": "filmstrip/glass/01409.jpg"
+        },
+        {
+          "timestamp": 1425,
+          "path": "filmstrip/glass/01425.jpg"
+        },
+        {
+          "timestamp": 1442,
+          "path": "filmstrip/glass/01442.jpg"
+        },
+        {
+          "timestamp": 1459,
+          "path": "filmstrip/glass/01459.jpg"
+        },
+        {
+          "timestamp": 1475,
+          "path": "filmstrip/glass/01475.jpg"
+        },
+        {
+          "timestamp": 1492,
+          "path": "filmstrip/glass/01492.jpg"
+        },
+        {
+          "timestamp": 1509,
+          "path": "filmstrip/glass/01509.jpg"
+        },
+        {
+          "timestamp": 1525,
+          "path": "filmstrip/glass/01525.jpg"
+        },
+        {
+          "timestamp": 1542,
+          "path": "filmstrip/glass/01542.jpg"
+        },
+        {
+          "timestamp": 1559,
+          "path": "filmstrip/glass/01559.jpg"
+        },
+        {
+          "timestamp": 1575,
+          "path": "filmstrip/glass/01575.jpg"
+        },
+        {
+          "timestamp": 1592,
+          "path": "filmstrip/glass/01592.jpg"
+        },
+        {
+          "timestamp": 1609,
+          "path": "filmstrip/glass/01609.jpg"
+        },
+        {
+          "timestamp": 1625,
+          "path": "filmstrip/glass/01625.jpg"
+        },
+        {
+          "timestamp": 1642,
+          "path": "filmstrip/glass/01642.jpg"
+        },
+        {
+          "timestamp": 1659,
+          "path": "filmstrip/glass/01659.jpg"
+        },
+        {
+          "timestamp": 1675,
+          "path": "filmstrip/glass/01675.jpg"
+        },
+        {
+          "timestamp": 1692,
+          "path": "filmstrip/glass/01692.jpg"
+        },
+        {
+          "timestamp": 1709,
+          "path": "filmstrip/glass/01709.jpg"
+        },
+        {
+          "timestamp": 1725,
+          "path": "filmstrip/glass/01725.jpg"
+        },
+        {
+          "timestamp": 1742,
+          "path": "filmstrip/glass/01742.jpg"
+        },
+        {
+          "timestamp": 1759,
+          "path": "filmstrip/glass/01759.jpg"
+        },
+        {
+          "timestamp": 1775,
+          "path": "filmstrip/glass/01775.jpg"
+        },
+        {
+          "timestamp": 1792,
+          "path": "filmstrip/glass/01792.jpg"
+        }
+      ],
+      "visible": [
+        {
+          "at": 992,
+          "theme": "glass"
+        },
+        {
+          "at": 1009,
+          "theme": "glass"
+        },
+        {
+          "at": 1025,
+          "theme": "glass"
+        },
+        {
+          "at": 1042,
+          "theme": "glass"
+        },
+        {
+          "at": 1059,
+          "theme": "glass"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transferBytes": 833
+        },
+        {
+          "path": "/glass/theme.css",
+          "transferBytes": 59553
+        },
+        {
+          "path": "/glass/theme.js",
+          "transferBytes": 3266
+        },
+        {
+          "path": "/core/site.js",
+          "transferBytes": 5417
+        },
+        {
+          "path": "/glass/motion.js",
+          "transferBytes": 18246
+        },
+        {
+          "path": "/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+          "transferBytes": 19159
+        }
+      ]
+    }
+  ],
+  "network": {
+    "fixtureResponses": 775,
+    "fixture404s": 0,
+    "jointResponses": 1638,
+    "joint404s": 0,
+    "jointNetworkErrors": 0,
+    "controlledCaptureBlocks": {
+      "iconCdn": 55,
+      "ruptureArt": 0
+    }
+  },
+  "layoutChecks": 130,
+  "visual": {
+    "screenshotCount": 80,
+    "settings": {
+      "seed": 20261207,
+      "siteAnimationsContinue": true,
+      "sampleDelayMs": 900,
+      "dpr": 1,
+      "modes": [
+        {
+          "name": "normal",
+          "reduced": false,
+          "artOff": false
+        },
+        {
+          "name": "static",
+          "reduced": true,
+          "artOff": false
+        },
+        {
+          "name": "art-off-normal",
+          "reduced": false,
+          "artOff": true
+        },
+        {
+          "name": "art-off-static",
+          "reduced": true,
+          "artOff": true
+        }
+      ]
+    },
+    "snapshots": [
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/rupture-home-1440-normal.png",
+        "sampledAt": 1066.199999999255,
+        "elapsedSinceFontsAndPanel": 908.7999999998137,
+        "animations": 6,
+        "decorationVisible": 6,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/rupture-about-1440-normal.png",
+        "sampledAt": 985.0999999996275,
+        "elapsedSinceFontsAndPanel": 909.7000000001863,
+        "animations": 1,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/rupture-archive-1440-normal.png",
+        "sampledAt": 988.7999999998137,
+        "elapsedSinceFontsAndPanel": 907.0999999996275,
+        "animations": 1,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/rupture-article-1440-normal.png",
+        "sampledAt": 1033.5,
+        "elapsedSinceFontsAndPanel": 910.7999999998137,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/rupture-projects-1440-normal.png",
+        "sampledAt": 981.6999999992549,
+        "elapsedSinceFontsAndPanel": 902.5,
+        "animations": 2,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/rupture-home-390-normal.png",
+        "sampledAt": 980.1000000005588,
+        "elapsedSinceFontsAndPanel": 913.1000000005588,
+        "animations": 5,
+        "decorationVisible": 5,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/rupture-about-390-normal.png",
+        "sampledAt": 982.5,
+        "elapsedSinceFontsAndPanel": 915.3999999994412,
+        "animations": 1,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/rupture-archive-390-normal.png",
+        "sampledAt": 986.3999999994412,
+        "elapsedSinceFontsAndPanel": 905.0999999996275,
+        "animations": 1,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/rupture-article-390-normal.png",
+        "sampledAt": 1031,
+        "elapsedSinceFontsAndPanel": 917.2000000001863,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/rupture-projects-390-normal.png",
+        "sampledAt": 999.7999999998137,
+        "elapsedSinceFontsAndPanel": 907,
+        "animations": 2,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/rupture-home-1440-static.png",
+        "sampledAt": 89.20000000018626,
+        "elapsedSinceFontsAndPanel": 13.5,
+        "animations": 0,
+        "decorationVisible": 6,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/rupture-about-1440-static.png",
+        "sampledAt": 89.90000000037253,
+        "elapsedSinceFontsAndPanel": 12.599999999627471,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/rupture-archive-1440-static.png",
+        "sampledAt": 92.8999999994412,
+        "elapsedSinceFontsAndPanel": 9.799999999813735,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/rupture-article-1440-static.png",
+        "sampledAt": 118.5,
+        "elapsedSinceFontsAndPanel": 6.300000000745058,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/rupture-projects-1440-static.png",
+        "sampledAt": 98.3999999994412,
+        "elapsedSinceFontsAndPanel": 13.899999999441206,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/rupture-home-390-static.png",
+        "sampledAt": 85.6000000005588,
+        "elapsedSinceFontsAndPanel": 12,
+        "animations": 0,
+        "decorationVisible": 5,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/rupture-about-390-static.png",
+        "sampledAt": 73.40000000037253,
+        "elapsedSinceFontsAndPanel": 5.099999999627471,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/rupture-archive-390-static.png",
+        "sampledAt": 83.70000000018626,
+        "elapsedSinceFontsAndPanel": 11.700000000186265,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/rupture-article-390-static.png",
+        "sampledAt": 80.29999999981374,
+        "elapsedSinceFontsAndPanel": 3.900000000372529,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/rupture-projects-390-static.png",
+        "sampledAt": 81.8999999994412,
+        "elapsedSinceFontsAndPanel": 10,
+        "animations": 0,
+        "decorationVisible": 2,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-home-1440-art-off-normal.png",
+        "sampledAt": 996.4000000003725,
+        "elapsedSinceFontsAndPanel": 915.2000000001863,
+        "animations": 1,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-about-1440-art-off-normal.png",
+        "sampledAt": 986.9000000003725,
+        "elapsedSinceFontsAndPanel": 916.9000000003725,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-archive-1440-art-off-normal.png",
+        "sampledAt": 975.0999999996275,
+        "elapsedSinceFontsAndPanel": 907.0999999996275,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-article-1440-art-off-normal.png",
+        "sampledAt": 983.2999999998137,
+        "elapsedSinceFontsAndPanel": 909.0999999996275,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-projects-1440-art-off-normal.png",
+        "sampledAt": 997.0999999996275,
+        "elapsedSinceFontsAndPanel": 914.7999999998137,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-home-390-art-off-normal.png",
+        "sampledAt": 981.5,
+        "elapsedSinceFontsAndPanel": 908.5,
+        "animations": 1,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-about-390-art-off-normal.png",
+        "sampledAt": 986.9000000003725,
+        "elapsedSinceFontsAndPanel": 912.1000000005588,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-archive-390-art-off-normal.png",
+        "sampledAt": 974.5999999996275,
+        "elapsedSinceFontsAndPanel": 904.8999999994412,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-article-390-art-off-normal.png",
+        "sampledAt": 984.2999999998137,
+        "elapsedSinceFontsAndPanel": 908.8999999994412,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/rupture-projects-390-art-off-normal.png",
+        "sampledAt": 984.7000000001863,
+        "elapsedSinceFontsAndPanel": 913.1000000005588,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/rupture-home-1440-art-off-static.png",
+        "sampledAt": 76.8999999994412,
+        "elapsedSinceFontsAndPanel": 6.599999999627471,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/rupture-about-1440-art-off-static.png",
+        "sampledAt": 87.1000000005588,
+        "elapsedSinceFontsAndPanel": 15.299999999813735,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/rupture-archive-1440-art-off-static.png",
+        "sampledAt": 79.19999999925494,
+        "elapsedSinceFontsAndPanel": 11.299999999813735,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/rupture-article-1440-art-off-static.png",
+        "sampledAt": 82,
+        "elapsedSinceFontsAndPanel": 5.8999999994412065,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/rupture-projects-1440-art-off-static.png",
+        "sampledAt": 97.09999999962747,
+        "elapsedSinceFontsAndPanel": 13.900000000372529,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/rupture-home-390-art-off-static.png",
+        "sampledAt": 83.5,
+        "elapsedSinceFontsAndPanel": 11.799999999813735,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/rupture-about-390-art-off-static.png",
+        "sampledAt": 84.79999999981374,
+        "elapsedSinceFontsAndPanel": 4.699999999254942,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/rupture-archive-390-art-off-static.png",
+        "sampledAt": 87.09999999962747,
+        "elapsedSinceFontsAndPanel": 14.700000000186265,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/rupture-article-390-art-off-static.png",
+        "sampledAt": 81.79999999981374,
+        "elapsedSinceFontsAndPanel": 9.900000000372529,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 34
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "rupture",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/rupture-projects-390-art-off-static.png",
+        "sampledAt": 80.5,
+        "elapsedSinceFontsAndPanel": 1.2999999998137355,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/glass-home-1440-normal.png",
+        "sampledAt": 993.2999999998137,
+        "elapsedSinceFontsAndPanel": 910.5999999996275,
+        "animations": 93,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/glass-about-1440-normal.png",
+        "sampledAt": 976.1999999992549,
+        "elapsedSinceFontsAndPanel": 901.3999999994412,
+        "animations": 98,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/glass-archive-1440-normal.png",
+        "sampledAt": 987.2999999998137,
+        "elapsedSinceFontsAndPanel": 914.9000000003725,
+        "animations": 98,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/glass-article-1440-normal.png",
+        "sampledAt": 1018.3999999994412,
+        "elapsedSinceFontsAndPanel": 909,
+        "animations": 87,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "normal",
+        "file": "pages/glass-projects-1440-normal.png",
+        "sampledAt": 1292.2999999998137,
+        "elapsedSinceFontsAndPanel": 902.7999999998137,
+        "animations": 96,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/glass-home-390-normal.png",
+        "sampledAt": 1000.2000000001863,
+        "elapsedSinceFontsAndPanel": 910.1000000005588,
+        "animations": 53,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/glass-about-390-normal.png",
+        "sampledAt": 985.7000000001863,
+        "elapsedSinceFontsAndPanel": 908.5999999996275,
+        "animations": 58,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/glass-archive-390-normal.png",
+        "sampledAt": 980.2999999998137,
+        "elapsedSinceFontsAndPanel": 905.2000000001863,
+        "animations": 53,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/glass-article-390-normal.png",
+        "sampledAt": 1000.3999999994412,
+        "elapsedSinceFontsAndPanel": 916.7000000001863,
+        "animations": 47,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "normal",
+        "file": "pages/glass-projects-390-normal.png",
+        "sampledAt": 1303.3999999994412,
+        "elapsedSinceFontsAndPanel": 913.2999999998137,
+        "animations": 56,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/glass-home-1440-static.png",
+        "sampledAt": 93.09999999962747,
+        "elapsedSinceFontsAndPanel": 2.8999999994412065,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/glass-about-1440-static.png",
+        "sampledAt": 93.90000000037253,
+        "elapsedSinceFontsAndPanel": 14.100000000558794,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/glass-archive-1440-static.png",
+        "sampledAt": 107.5,
+        "elapsedSinceFontsAndPanel": 17.399999999441206,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/glass-article-1440-static.png",
+        "sampledAt": 96.1000000005588,
+        "elapsedSinceFontsAndPanel": 6.7000000001862645,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "static",
+        "file": "pages/glass-projects-1440-static.png",
+        "sampledAt": 90.5,
+        "elapsedSinceFontsAndPanel": 12.400000000372529,
+        "animations": 43,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/glass-home-390-static.png",
+        "sampledAt": 103.79999999981374,
+        "elapsedSinceFontsAndPanel": 15.599999999627471,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/glass-about-390-static.png",
+        "sampledAt": 88.6000000005588,
+        "elapsedSinceFontsAndPanel": 14.5,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/glass-archive-390-static.png",
+        "sampledAt": 101.5,
+        "elapsedSinceFontsAndPanel": 13.799999999813735,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/glass-article-390-static.png",
+        "sampledAt": 107.3999999994412,
+        "elapsedSinceFontsAndPanel": 14.799999999813735,
+        "animations": 0,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "static",
+        "file": "pages/glass-projects-390-static.png",
+        "sampledAt": 97.80000000074506,
+        "elapsedSinceFontsAndPanel": 13.200000000186265,
+        "animations": 1,
+        "decorationVisible": 1,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/glass-home-1440-art-off-normal.png",
+        "sampledAt": 995.3999999994412,
+        "elapsedSinceFontsAndPanel": 915.5999999996275,
+        "animations": 8,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/glass-about-1440-art-off-normal.png",
+        "sampledAt": 988.9000000003725,
+        "elapsedSinceFontsAndPanel": 914.6000000005588,
+        "animations": 13,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/glass-archive-1440-art-off-normal.png",
+        "sampledAt": 973.6000000005588,
+        "elapsedSinceFontsAndPanel": 906.7000000001863,
+        "animations": 13,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/glass-article-1440-art-off-normal.png",
+        "sampledAt": 1010.6000000005588,
+        "elapsedSinceFontsAndPanel": 916.2000000001863,
+        "animations": 2,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-normal",
+        "file": "pages/glass-projects-1440-art-off-normal.png",
+        "sampledAt": 1304.2999999998137,
+        "elapsedSinceFontsAndPanel": 912.7999999998137,
+        "animations": 11,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/glass-home-390-art-off-normal.png",
+        "sampledAt": 992.2000000001863,
+        "elapsedSinceFontsAndPanel": 909.6000000005588,
+        "animations": 8,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/glass-about-390-art-off-normal.png",
+        "sampledAt": 998.7999999998137,
+        "elapsedSinceFontsAndPanel": 914.2000000001863,
+        "animations": 13,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/glass-archive-390-art-off-normal.png",
+        "sampledAt": 977.2999999998137,
+        "elapsedSinceFontsAndPanel": 905.2000000001863,
+        "animations": 8,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/glass-article-390-art-off-normal.png",
+        "sampledAt": 985.6000000005588,
+        "elapsedSinceFontsAndPanel": 909.5,
+        "animations": 2,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-normal",
+        "file": "pages/glass-projects-390-art-off-normal.png",
+        "sampledAt": 1293.0999999996275,
+        "elapsedSinceFontsAndPanel": 910.5,
+        "animations": 11,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/glass-home-1440-art-off-static.png",
+        "sampledAt": 89.79999999981374,
+        "elapsedSinceFontsAndPanel": 11.799999999813735,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/glass-about-1440-art-off-static.png",
+        "sampledAt": 76,
+        "elapsedSinceFontsAndPanel": 4.7000000001862645,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/glass-archive-1440-art-off-static.png",
+        "sampledAt": 94.19999999925494,
+        "elapsedSinceFontsAndPanel": 16.899999999441206,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/glass-article-1440-art-off-static.png",
+        "sampledAt": 96.29999999981374,
+        "elapsedSinceFontsAndPanel": 11.299999999813735,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 1440,
+        "height": 900,
+        "mode": "art-off-static",
+        "file": "pages/glass-projects-1440-art-off-static.png",
+        "sampledAt": 92.1000000005588,
+        "elapsedSinceFontsAndPanel": 11.100000000558794,
+        "animations": 1,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "home",
+        "route": "/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/glass-home-390-art-off-static.png",
+        "sampledAt": 84.79999999981374,
+        "elapsedSinceFontsAndPanel": 2.900000000372529,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/glass-about-390-art-off-static.png",
+        "sampledAt": 80.3999999994412,
+        "elapsedSinceFontsAndPanel": 10.399999999441206,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "archive",
+        "route": "/archives/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/glass-archive-390-art-off-static.png",
+        "sampledAt": 80.59999999962747,
+        "elapsedSinceFontsAndPanel": 4.599999999627471,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "article",
+        "route": "/2026/01/28/qt-01-first-project/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/glass-article-390-art-off-static.png",
+        "sampledAt": 100.69999999925494,
+        "elapsedSinceFontsAndPanel": 17.699999999254942,
+        "animations": 0,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      },
+      {
+        "name": "projects",
+        "route": "/projects/",
+        "theme": "glass",
+        "width": 390,
+        "height": 844,
+        "mode": "art-off-static",
+        "file": "pages/glass-projects-390-art-off-static.png",
+        "sampledAt": 85,
+        "elapsedSinceFontsAndPanel": 7.7999999998137355,
+        "animations": 1,
+        "decorationVisible": 0,
+        "outlineLinks": 0
+      }
+    ],
+    "ruptureStartupSequenceCount": 12,
+    "ruptureStartup": [
+      {
+        "profile": "desktop-cold",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "cold": true,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 22,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "mobile-cold",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "cold": true,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 49,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "desktop-warm",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "cold": false,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 1,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "mobile-reduced",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "cold": false,
+        "reduced": true,
+        "artOff": false,
+        "visibleAt": 25,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "tablet-cold",
+        "page": "home",
+        "width": 768,
+        "height": 1024,
+        "cold": true,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 30,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "home-art-off",
+        "page": "home",
+        "width": 1440,
+        "height": 900,
+        "cold": true,
+        "reduced": false,
+        "artOff": true,
+        "visibleAt": 15,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "mobile-art-off",
+        "page": "home",
+        "width": 390,
+        "height": 844,
+        "cold": true,
+        "reduced": false,
+        "artOff": true,
+        "visibleAt": 34,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "wide-cold",
+        "page": "home",
+        "width": 2560,
+        "height": 1440,
+        "cold": true,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 36,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "about-entry",
+        "page": "about",
+        "width": 1440,
+        "height": 900,
+        "cold": false,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 23,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "projects-entry",
+        "page": "projects",
+        "width": 1440,
+        "height": 900,
+        "cold": false,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 5,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "archive-entry",
+        "page": "archive",
+        "width": 1440,
+        "height": 900,
+        "cold": false,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 2,
+        "settled": {
+          "heading": "none",
+          "entry": "none",
+          "overflow": 0
+        }
+      },
+      {
+        "profile": "article-entry",
+        "page": "article",
+        "width": 1440,
+        "height": 900,
+        "cold": false,
+        "reduced": false,
+        "artOff": false,
+        "visibleAt": 11,
+        "settled": {
+          "heading": "none",
+          "entry": null,
+          "overflow": 0
+        }
+      }
+    ],
+    "referenceComparison": {
+      "historical": "artifacts/runs/06E/closeout-20261206T023008943Z/rupture-visual",
+      "comparisons": [
+        {
+          "image": "rupture-home-1440-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+          "baseline": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+        },
+        {
+          "image": "rupture-about-1440-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+          "baseline": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+        },
+        {
+          "image": "rupture-archive-1440-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+          "baseline": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+        },
+        {
+          "image": "rupture-article-1440-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+          "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+        },
+        {
+          "image": "rupture-projects-1440-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+          "baseline": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+        },
+        {
+          "image": "rupture-home-390-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+          "baseline": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+        },
+        {
+          "image": "rupture-about-390-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+          "baseline": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+        },
+        {
+          "image": "rupture-archive-390-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+          "baseline": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+        },
+        {
+          "image": "rupture-article-390-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+          "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+        },
+        {
+          "image": "rupture-projects-390-static.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+          "baseline": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+        },
+        {
+          "image": "rupture-home-1440-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+          "baseline": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+        },
+        {
+          "image": "rupture-about-1440-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+          "baseline": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+        },
+        {
+          "image": "rupture-archive-1440-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+          "baseline": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+        },
+        {
+          "image": "rupture-article-1440-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+          "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+        },
+        {
+          "image": "rupture-projects-1440-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+          "baseline": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+        },
+        {
+          "image": "rupture-home-390-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+          "baseline": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+        },
+        {
+          "image": "rupture-about-390-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+          "baseline": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+        },
+        {
+          "image": "rupture-archive-390-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+          "baseline": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+        },
+        {
+          "image": "rupture-article-390-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+          "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+        },
+        {
+          "image": "rupture-projects-390-art-off.png",
+          "theme": "rupture",
+          "matches": true,
+          "final": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+          "baseline": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+        },
+        {
+          "image": "glass-home-1440-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f",
+          "baseline": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+        },
+        {
+          "image": "glass-about-1440-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1",
+          "baseline": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+        },
+        {
+          "image": "glass-archive-1440-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010",
+          "baseline": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+        },
+        {
+          "image": "glass-article-1440-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477",
+          "baseline": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+        },
+        {
+          "image": "glass-projects-1440-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4",
+          "baseline": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+        },
+        {
+          "image": "glass-home-390-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c",
+          "baseline": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+        },
+        {
+          "image": "glass-about-390-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2",
+          "baseline": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+        },
+        {
+          "image": "glass-archive-390-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c",
+          "baseline": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+        },
+        {
+          "image": "glass-article-390-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7",
+          "baseline": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+        },
+        {
+          "image": "glass-projects-390-static.png",
+          "theme": "glass",
+          "matches": true,
+          "final": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af",
+          "baseline": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+        }
+      ]
+    }
+  },
+  "performance": {
+    "profiles": [
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "mobile": true,
+        "cpu": 4,
+        "network": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 200000,
+          "uploadThroughput": 93750
+        }
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "mobile": false,
+        "cpu": 1,
+        "network": {
+          "offline": false,
+          "latency": 0,
+          "downloadThroughput": -1,
+          "uploadThroughput": -1
+        }
+      }
+    ],
+    "cases": [
+      {
+        "profile": "mobile",
+        "scenario": "rupture-home",
+        "lcpMedian": 1360,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 100448,
+        "maxEvent": 0,
+        "typicalColdEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1360,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 100448,
+            "wireBytes": 179145
+          },
+          {
+            "lcp": {
+              "at": 1352,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 100448,
+            "wireBytes": 179145
+          },
+          {
+            "lcp": {
+              "at": 1368,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon-small.webp"
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 100448,
+            "wireBytes": 179145
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 320,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 12482
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-projects",
+        "lcpMedian": 1960,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 166972,
+        "maxEvent": 24,
+        "typicalColdEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1972,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          },
+          {
+            "lcp": {
+              "at": 1960,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          },
+          {
+            "lcp": {
+              "at": 1952,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 328,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19721
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-article",
+        "lcpMedian": 1092,
+        "clsMax": 0,
+        "artMaximum": 0,
+        "maxEvent": 40,
+        "typicalColdEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1296,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 110069
+          },
+          {
+            "lcp": {
+              "at": 1052,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 110069
+          },
+          {
+            "lcp": {
+              "at": 1092,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 110069
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 440,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43675
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "glass-projects",
+        "lcpMedian": 1448,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 0,
+        "maxEvent": 32,
+        "typicalColdEvent": 32,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 1444,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 125750
+          },
+          {
+            "lcp": {
+              "at": 1472,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 126089
+          },
+          {
+            "lcp": {
+              "at": 1448,
+              "element": "projects-subtitle",
+              "url": null
+            },
+            "cls": 0.009478672985781991,
+            "artBytes": 0,
+            "wireBytes": 126055
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 560,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19721
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-home",
+        "lcpMedian": 96,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 303768,
+        "maxEvent": 0,
+        "typicalColdEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 132,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0,
+            "artBytes": 303768,
+            "wireBytes": 382388
+          },
+          {
+            "lcp": {
+              "at": 96,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 382388
+          },
+          {
+            "lcp": {
+              "at": 88,
+              "element": "rupture-horizon",
+              "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon.webp"
+            },
+            "cls": 0.005555555555555556,
+            "artBytes": 303768,
+            "wireBytes": 382388
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 72,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:64594/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 12482
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-projects",
+        "lcpMedian": 72,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 166972,
+        "maxEvent": 16,
+        "typicalColdEvent": 16,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 68,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          },
+          {
+            "lcp": {
+              "at": 72,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          },
+          {
+            "lcp": {
+              "at": 76,
+              "element": "rupture-project-art",
+              "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 166972,
+            "wireBytes": 253011
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 60,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:64594/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19721
+        },
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-article",
+        "lcpMedian": 52,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 0,
+        "maxEvent": 248,
+        "typicalColdEvent": 248,
+        "maxFrameGap": 17,
+        "cold": [
+          {
+            "lcp": {
+              "at": 52,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 110069
+          },
+          {
+            "lcp": {
+              "at": 48,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 110069
+          },
+          {
+            "lcp": {
+              "at": 56,
+              "element": "H1",
+              "url": null
+            },
+            "cls": 0.005614035087719298,
+            "artBytes": 0,
+            "wireBytes": 110069
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 36,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43675
+        },
+        "warmRepeat": {
+          "lcp": {
+            "at": 32,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 43675
+        }
+      },
+      {
+        "profile": "desktop",
+        "scenario": "glass-projects",
+        "lcpMedian": 148,
+        "clsMax": 0.005594405594405594,
+        "artMaximum": 0,
+        "maxEvent": 24,
+        "typicalColdEvent": 24,
+        "maxFrameGap": 33,
+        "cold": [
+          {
+            "lcp": {
+              "at": 140,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0.005594405594405594,
+            "artBytes": 0,
+            "wireBytes": 400553
+          },
+          {
+            "lcp": {
+              "at": 152,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400543
+          },
+          {
+            "lcp": {
+              "at": 148,
+              "element": "projects-big-title",
+              "url": null
+            },
+            "cls": 0,
+            "artBytes": 0,
+            "wireBytes": 400545
+          }
+        ],
+        "warm": {
+          "lcp": {
+            "at": 96,
+            "element": "H3",
+            "url": null
+          },
+          "cls": 0,
+          "artBytes": 0,
+          "wireBytes": 19721
+        },
+        "warmRepeat": null
+      }
+    ],
+    "isolatedOutline": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 3392
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 3392
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 3392
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 5754
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 5754
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 5754
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 16,
+            "id": 5754
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 6855
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 6855
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 6855
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 6468
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 6468
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 6468
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 3746
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 3746
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 3746
+          }
+        ]
+      }
+    ],
+    "maxIsolatedOutlineEventMs": 16
+  }
+}

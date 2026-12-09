@@ -1,0 +1,84 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "backgrounds": [
+    "#fff8e6",
+    "#e5edfc",
+    "#ffffff",
+    "spectrum",
+    "#142331"
+  ],
+  "derivatives": [
+    {
+      "id": "david-optical-smooth",
+      "role": "bust-small",
+      "quality": 0.86,
+      "width": 426,
+      "height": 568,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 97018,
+        "partiallyTransparent": 144950
+      },
+      "maxAlphaDelta": 0,
+      "meanPremultipliedError": 1.9624977040171168,
+      "path": "glass/assets/david-optical-smooth-bust-small.webp",
+      "bytes": 71936,
+      "sha256": "7683efd877180fc3568e351a440ed62f637e22e2e2b9380791388acbe4fcff28",
+      "format": "WebP"
+    },
+    {
+      "id": "david-optical-smooth",
+      "role": "bust",
+      "quality": 0.88,
+      "width": 850,
+      "height": 1133,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 383004,
+        "partiallyTransparent": 580039
+      },
+      "maxAlphaDelta": 0,
+      "meanPremultipliedError": 1.433785634068242,
+      "path": "glass/assets/david-optical-smooth-bust.webp",
+      "bytes": 253890,
+      "sha256": "11f4e8eff1e8680b7c225e1e8677f1f6ed110f2d40b7b93cce20137ab821e259",
+      "format": "WebP"
+    },
+    {
+      "id": "monumental-convex-lens",
+      "role": "rim-small",
+      "quality": 0.83,
+      "width": 680,
+      "height": 383,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 41228,
+        "partiallyTransparent": 219212
+      },
+      "maxAlphaDelta": 0,
+      "meanPremultipliedError": 2.8940285017932403,
+      "path": "glass/assets/monumental-convex-lens-rim-small.webp",
+      "bytes": 59230,
+      "sha256": "73e6ef22dc85f8ca26e92ac6ba4b44abb70e25c610af4d8040d9736c806ff2a4",
+      "format": "WebP"
+    },
+    {
+      "id": "monumental-convex-lens",
+      "role": "rim",
+      "quality": 0.86,
+      "width": 1240,
+      "height": 698,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 133926,
+        "partiallyTransparent": 731593
+      },
+      "maxAlphaDelta": 0,
+      "meanPremultipliedError": 2.2229265945423164,
+      "path": "glass/assets/monumental-convex-lens-rim.webp",
+      "bytes": 175572,
+      "sha256": "286ce71afe0552d25787125666a1dc4439b61bdf5c1760b1b4bee160e1e43b7e",
+      "format": "WebP"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+:root { color-scheme: light; background: #dfeaf2; color: #162b3b; font: 16px/1.5 system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+    isolation: isolate;
+    position: relative;
+    max-width: 1376px;
+    margin: auto;
+    min-height: 100vh;
+    padding: clamp(14px, 3vw, 44px);
+    background: rgb(var(--light-ambient, 226 237 245));
+}
+[hidden] { display: none !important; }
+h1, h2, p, figure { margin: 0; }
+h1 { font: 620 clamp(2.2rem, 5vw, 4.4rem)/1 Georgia, 'Songti SC', serif; letter-spacing: -.035em; }
+h2 { font: 690 clamp(1.06rem, 2.2vw, 1.45rem)/1.2 system-ui, sans-serif; margin-bottom: 12px; }
+section { margin: 32px 0; }
+button, select { font: inherit; }
+a { color: var(--optic-link); }
+.instrument-type { font: 620 .82rem/1.4 ui-monospace, Consolas, monospace; letter-spacing: .075em; }
+.masthead { display: flex; gap: 14px; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; }
+.wordmark, section > h2 {
+    width: fit-content;
+    padding: 2px 7px;
+    color: var(--optic-ink);
+    background: color-mix(in srgb, var(--optic-surface) 96%, transparent);
+}
+.panel-controls { display: flex; gap: 10px; align-items: center; padding: 7px; background: #f5fbfe; }
+.panel-controls :is(button,select) { border: 1px solid var(--optic-outline); min-height: 44px; color: var(--optic-ink); background: #fbfdff; }
+.field-art {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(133deg, transparent 0 126px, #80b5d85e 128px 148px, transparent 150px 237px),
+        radial-gradient(ellipse at 25% 20%, #fbffff, transparent 52%),
+        radial-gradient(ellipse at 75% 30%, rgb(var(--light-rim, 108 152 180) / .48), transparent 58%);
+}
+[data-appearance="spectrum"] .field-art {
+    background: repeating-linear-gradient(110deg, #ee54ab6e 0, #ff9e476e 90px, transparent 170px, #3bc7d06e 260px, #416ed16e 331px, transparent 410px);
+}
+[data-appearance="reflection"] .field-art {
+    background: repeating-linear-gradient(131deg, rgb(var(--light-dark, 24 42 62)) 0 101px, transparent 105px 302px);
+}
+[data-art="off"] .field-art { display: none; }
+.assembly { position: relative; padding: 10px; isolation: isolate; }
+.assembly-face { position: absolute; z-index: -1; inset: 0; }
+.control-grid, .specimen-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 129px), 1fr));
+    gap: clamp(4px, 1vw, 14px);
+}
+.interact {
+    position: relative;
+    display: grid;
+    grid-template-rows: auto auto;
+    justify-items: center;
+    place-content: center;
+    gap: 3px;
+    border: 0;
+    padding: 6px;
+    min-height: 118px;
+    color: var(--optic-ink);
+    background: transparent;
+    text-align: center;
+    font-weight: 720;
+    text-decoration: none;
+    touch-action: manipulation;
+}
+.interact[aria-pressed="true"]::after, .interact[aria-expanded="true"]::after {
+    position: absolute;
+    content: '';
+    top: 9px;
+    left: 11px;
+    inline-size: 9px;
+    block-size: 9px;
+    background: var(--optic-selected);
+    border: 1px solid var(--optic-focus-base);
+    rotate: 45deg;
+}
+.interact:disabled { cursor: not-allowed; }
+.interact .device { width: 80px; height: 65px; }
+.native-panel { padding: 12px; background: #f6fbfe; }
+.native-panel a { display: inline-grid; align-items: center; min-height: 44px; }
+.sample { min-width: 0; text-align: center; padding-block: 6px; }
+.sample .device { display: block; width: min(100%, 124px); height: 90px; margin-inline: auto; }
+.sample figcaption { display: inline-block; background: #f0f8fb; color: var(--optic-ink); padding: 1px 6px; font-size: .8rem; }
+.token-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 154px), 1fr)); gap: 4px; padding: 0; }
+.token-grid li { padding: 8px; min-height: 44px; overflow-wrap: anywhere; }
+.token-grid strong { display: block; }
+@media (max-width: 460px) {
+    .panel-controls { max-width: 100%; }
+    .interact { min-height: 101px; }
+    .interact .device { width: 70px; height: 55px; }
+    .optic-matrix { min-height: 342px; }
+}

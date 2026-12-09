@@ -1,36 +1,45 @@
-<nav class="glass-nav-vertical" aria-label="主导航">
-    <% for (const item of navigation) { %>
-        <a href="<%= item.url %>" class="nav-btn-glass<%= item.current ? ' active' : '' %>"<% if (item.current) { %> aria-current="<%= item.current %>"<% } %>>
-            <span class="nav-btn-icon" aria-hidden="true"><i class="fas <%= item.icon %>"></i></span>
-            <span class="nav-btn-label"><%= item.label %></span>
+<%
+    const regions = { home: 'origin', about: 'observatory', archive: 'archive', post: 'quiet', projects: 'exhibition', page: 'quiet' };
+    const navOptics = {
+        home: ['lens', 'clear', 'bevel'],
+        about: ['prism', 'flint', 'facet bevel'],
+        archive: ['slab', 'tinted-frosted', 'bevel laminate'],
+        projects: ['polyhedral', 'dichroic', 'facet coat']
+    };
+%>
+<nav class="glass-navigation" data-region-nav="<%= regions[type] %>" data-optic="compound" data-optic-id="primary-navigation"
+    data-optic-material="tinted-frosted" data-optic-work="bevel groove laminate" data-navigation-etch aria-label="主导航">
+    <span class="optic-base" data-optic-view aria-hidden="true"></span>
+    <% for (const item of navigation) {
+        const [shape, material, work] = navOptics[item.key]; %>
+        <a href="<%= item.url %>" data-optic="<%= shape %>" data-optic-id="nav-<%= item.key %>" data-optic-material="<%= material %>"
+            data-optic-work="<%= work %>" data-optic-motion=".68" data-optical-entry="<%= regions[item.key] %>"<% if (item.current) { %> aria-current="<%= item.current %>"<% } %>>
+            <span class="optic-stone" data-optic-view aria-hidden="true"></span>
+            <span class="optic-caption engraved-label"><%= item.label %></span>
         </a>
     <% } %>
 </nav>
 
-<div id="progress-bar" data-reading-progress aria-hidden="true"></div>
-<div class="vortex-bg" data-background aria-hidden="true">
-    <div class="vortex-ring ring-a"></div>
-    <div class="vortex-ring ring-b"></div>
-    <div class="vortex-ring ring-c"></div>
-    <div class="vortex-ring ring-d"></div>
-    <div class="vortex-core"></div>
-    <div class="vortex-particles" data-particles></div>
-</div>
+<div data-reading-progress aria-hidden="true"></div>
+<% if (type === 'post') { %>
+    <div class="optic-reading-ring" data-optic="ring" data-optic-id="reading-ring" data-optic-progress
+        role="progressbar" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span data-optic-view aria-hidden="true"></span>
+    </div>
+<% } %>
+<% if (type !== 'home') { %>
+    <div class="region-field" data-region-field="<%= regions[type] %>" data-background aria-hidden="true">
+        <canvas></canvas>
+    </div>
+<% } %>
 
 <%- content %>
 
-<footer class="footer-minimal">
-    <div class="footer-symbol">
-        <span class="symbol-circle"></span>
-        <span class="symbol-text"><%= config.title %></span>
-        <span class="symbol-circle"></span>
-    </div>
+<footer class="glass-footer">
     <p class="footer-copy">&copy; 2026 <%= config.title %></p>
     <% if (config.social?.github) { %>
-        <div class="footer-social-mini">
-            <a href="<%= config.social.github %>" aria-label="GitHub" title="GitHub">
-                <i class="fab fa-github" aria-hidden="true"></i>
-            </a>
-        </div>
+        <a class="glass-action" href="<%= config.social.github %>" data-optic="sphere" data-optic-id="footer-github">
+            <span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">GitHub</span>
+        </a>
     <% } %>
 </footer>

@@ -1,4 +1,8 @@
-<main class="about-main post-main">
-    <h1 class="about-big-title post-title"><%= page.title || config.title %></h1>
-    <div class="post-content glass-card" data-prose-slot></div>
+<main class="scene-shell reading-main" data-scene="quiet">
+    <article class="reading-article">
+        <header class="scene-heading reading-heading" data-scene-anchor="reading-slab">
+            <h1><%= page.title || config.title %></h1>
+        </header>
+        <div class="reading-space"><div class="post-content reading-slab" data-prose-slot></div></div>
+    </article>
 </main>

@@ -17,6 +17,19 @@
 
 6 张原图生成 8 张发布件，另有 21 张候选原图。候选清单 ID 对应每张原图的新相对路径和全部衍生文件。所有图片采用非平铺合成。rupture 使用系统字体与 CSS 几何装饰。[候选清单](../../../art_resources/rupture/manifest.yml) · [06B 编码报告](../../../artifacts/06B/asset-optimization.json) · [历史合成证据位置](../../../artifacts/README.md)
 
-## 既有 glass 图标
+## 旧版 glass 图标
 
-glass 保留 CDN 上的 Font Awesome Free 6.5.0。该版本的代码采用 MIT，网页字体采用 SIL OFL 1.1，SVG/JS 图标采用 CC BY 4.0。现行主题沿用原有的 CDN 文件及其中的归属声明。 [Font Awesome Free 6.5.0 许可](https://github.com/FortAwesome/Font-Awesome/blob/6.5.0/LICENSE.txt)
+旧版 glass 使用 CDN 上的 Font Awesome Free 6.5.0。该版本的代码采用 MIT，网页字体采用 SIL OFL 1.1，SVG/JS 图标采用 CC BY 4.0。07E 的 Glass 使用原生字形和本地程序几何，实际页面没有图标 CDN 请求。[Font Awesome Free 6.5.0 许可](https://github.com/FortAwesome/Font-Awesome/blob/6.5.0/LICENSE.txt)
+
+## glass 首页美术资源
+
+维护者使用 ChatGPT 生成并提供原图供项目使用。生成型号、生成时间、独立复用许可和再授权范围未知。下列文件由 Chromium Canvas 按原始尺寸比例缩放后编码为 WebP，去除衍生件源元数据。桌面和移动浏览器按显示宽度与 DPR 选取变体。页面上的实时光路、折射、反射和接收面由本地代码计算。
+
+| 原图批次 | 原始文件 | 发布路径 | 用于 | 尺寸 | 字节 | Alpha | 候选清单 ID |
+| --- | --- | --- | --- | --- | ---: | --- | --- |
+| 01 | david-optical-smooth.png | `/glass/assets/david-optical-smooth-bust-small.webp` | 雕塑形体与局部光学底图 | 426 × 568 | 71936 | 有 | `david-optical-smooth` |
+| 01 | david-optical-smooth.png | `/glass/assets/david-optical-smooth-bust.webp` | 雕塑形体与局部光学底图 | 850 × 1133 | 253890 | 有 | `david-optical-smooth` |
+| 02 | monumental-convex-lens.png | `/glass/assets/monumental-convex-lens-rim-small.webp` | 巨型透镜侧壁与边缘 | 680 × 383 | 59230 | 有 | `monumental-convex-lens` |
+| 02 | monumental-convex-lens.png | `/glass/assets/monumental-convex-lens-rim.webp` | 巨型透镜侧壁与边缘 | 1240 × 698 | 175572 | 有 | `monumental-convex-lens` |
+
+[glass 候选清单](../../../art_resources/glass/manifest.yml)

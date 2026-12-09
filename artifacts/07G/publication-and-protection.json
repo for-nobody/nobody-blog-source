@@ -1,0 +1,576 @@
+{
+  "frozenPaths": 281,
+  "registeredPreviousPaths": 29,
+  "routes": [
+    "/2026/01/28/qt-01-first-project/",
+    "/2026/01/28/qt-02-ui-layout/",
+    "/2026/01/29/qt-03-second-window/",
+    "/2026/01/29/qt-04-packaging/",
+    "/2026/02/02/qt-05-persistence/",
+    "/2026/02/03/qt-06-media-resources/",
+    "/about/",
+    "/archives/2026/01/",
+    "/archives/2026/02/",
+    "/archives/2026/",
+    "/archives/",
+    "/categories/教程/",
+    "/",
+    "/projects/",
+    "/tags/Qt/"
+  ],
+  "checkedLinks": 665,
+  "network": {
+    "responses": 2408,
+    "errors": 0,
+    "local404s": 0
+  },
+  "brandAudit": {
+    "scannedDefinitions": 35,
+    "generatedTemplates": 15,
+    "violations": 0
+  },
+  "prose": [
+    {
+      "route": "/2026/01/28/qt-01-first-project/",
+      "sha": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819",
+      "anchors": [
+        "零-前提",
+        "QT-UI的分类",
+        "信号与槽-Signals-Slots",
+        "文件总览",
+        "CMakeLists-txt-施工蓝图",
+        "main-cpp-启动开关",
+        "test-h-test-cpp-大脑与逻辑",
+        "test-ui-视觉设计",
+        "一-创建",
+        "Step-1",
+        "Step-2",
+        "Step-3：",
+        "detail选择：",
+        "Step-4：",
+        "1-应该勾选哪一个？",
+        "2-状态图标代表什么？",
+        "Step-5：",
+        "二-设计：点击按钮以改变文字内容",
+        "动手实现第一个功能：点击按钮弹窗",
+        "第一步：设计-UI",
+        "第二步：关联信号与槽（核心步骤）",
+        "第三步：编写逻辑",
+        "第四步：运行你的项目",
+        "常见小问题",
+        "写在之后：",
+        "核心灵魂：信号与槽-Signals-Slots",
+        "对象树-Object-Tree",
+        "布局管理器-Layouts",
+        "三-设计-输入文本并点击按钮以显示输入内容",
+        "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+        "第一步：在-UI-界面添加输入框",
+        "第二步：编写联动代码",
+        "第三步：理解背后的知识点",
+        "进阶一个小功能：尝试一边输入，label标签跟着变化"
+      ],
+      "images": 0
+    },
+    {
+      "route": "/2026/01/28/qt-02-ui-layout/",
+      "sha": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b",
+      "anchors": [
+        "三种基本布局",
+        "开始",
+        "第一步：打破原有的“死板”位置",
+        "第二步：组合局部布局",
+        "第三步：使用弹簧-Spacer",
+        "其他的理论",
+        "布局的核心属性",
+        "为什么要在代码外做布局？",
+        "继续",
+        "限制控件的尺寸-Size-Constraints",
+        "给界面更换风格：样式表-Qt-Style-Sheets",
+        "小练习",
+        "题目",
+        "解答",
+        "1-Label-的美化（黄色背景-边框）",
+        "2-限制按钮高度",
+        "3-窗口背景色"
+      ],
+      "images": 0
+    },
+    {
+      "route": "/2026/01/29/qt-03-second-window/",
+      "sha": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df",
+      "anchors": [
+        "步骤-1：创建第二个窗口类",
+        "步骤-2：设计第二个窗口",
+        "步骤-3：在主窗口中弹出新窗口",
+        "补充："
+      ],
+      "images": 0
+    },
+    {
+      "route": "/2026/01/29/qt-04-packaging/",
+      "sha": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede",
+      "anchors": [
+        "前言",
+        "官方打包神器：windeployqt",
+        "如何实现单文件的打包-静态打包",
+        "方法-A：静态编译（硬核但彻底）",
+        "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+      ],
+      "images": 0
+    },
+    {
+      "route": "/2026/02/02/qt-05-persistence/",
+      "sha": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999",
+      "anchors": [
+        "1-核心逻辑",
+        "2-代码实现",
+        "3-原理-它是怎么工作的？",
+        "4-例子-让程序自动记住窗口大小",
+        "第一步：在构造函数中“恢复”大小",
+        "第二步：在关闭窗口时“保存”大小",
+        "补充：",
+        "5-例子-让程序记住窗口的位置-Position-Persistence",
+        "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+        "第二步：修改-closeEvent（关闭前保存位置）"
+      ],
+      "images": 0
+    },
+    {
+      "route": "/2026/02/03/qt-06-media-resources/",
+      "sha": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d",
+      "anchors": [
+        "步骤-1：创建资源文件",
+        "步骤-2：添加图片",
+        "步骤-3：在代码中显示图片"
+      ],
+      "images": 0
+    }
+  ],
+  "rupture": {
+    "startupSequences": 12,
+    "reference": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "baseline": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "current": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "baseline": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "current": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "baseline": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "current": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "current": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "baseline": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "current": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "baseline": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "current": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "baseline": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "current": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "baseline": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "current": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "current": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "baseline": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "current": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "baseline": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "current": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "baseline": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "current": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "baseline": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "current": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "current": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "baseline": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "current": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "baseline": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "current": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "baseline": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "current": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "baseline": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "current": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "current": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "theme": "rupture",
+        "matches": true,
+        "final": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "baseline": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "current": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+      }
+    ]
+  },
+  "payload": [
+    {
+      "file": "2026/01/28/qt-01-first-project/index.html",
+      "bytes": 53592,
+      "sha": "3a5a458397109079afc13cc81e16b31480527eae891cfa1f606904b6886e0d24"
+    },
+    {
+      "file": "2026/01/28/qt-02-ui-layout/index.html",
+      "bytes": 36544,
+      "sha": "9ea9c8f4afae14d0ca4b5298a8ec4565ad43e9593a83d1f6c5f111f5098bbbfd"
+    },
+    {
+      "file": "2026/01/29/qt-03-second-window/index.html",
+      "bytes": 23326,
+      "sha": "78ed38db99c641a489a51e0bdd37caa264eb7a332ece14feef711bfe916039bb"
+    },
+    {
+      "file": "2026/01/29/qt-04-packaging/index.html",
+      "bytes": 18105,
+      "sha": "3f219625833ebc75c766b17703ebca91a85949c497c4987d6ec3cfadb74eb231"
+    },
+    {
+      "file": "2026/02/02/qt-05-persistence/index.html",
+      "bytes": 38868,
+      "sha": "764cfa4afe4e223646125a39f667e81901a55e814044db393f6033d7c064f8ba"
+    },
+    {
+      "file": "2026/02/03/qt-06-media-resources/index.html",
+      "bytes": 19805,
+      "sha": "289b5a48894be68a6f18a524e0933fa3cbaae3206e7c8f1e5ff8e6098d320765"
+    },
+    {
+      "file": "about/index.html",
+      "bytes": 16398,
+      "sha": "60d1237e902de7e83342ebe6efe3de79460c09bd47c7686ce9a19df2f5625d15"
+    },
+    {
+      "file": "archives/2026/01/index.html",
+      "bytes": 32328,
+      "sha": "cdb4adf1299d1c4ba0e4e43231cd1949fc9c1f24a8f8863f5f7e9ff017d16df9"
+    },
+    {
+      "file": "archives/2026/02/index.html",
+      "bytes": 26341,
+      "sha": "9033a7aa42ad0c4833b4b692dc9c910b2fa48ca8dded40a3e92fb6d036db3cce"
+    },
+    {
+      "file": "archives/2026/index.html",
+      "bytes": 38559,
+      "sha": "85746c46a132b65910d84aec6af03be18f099b295e3d655edcd6abb05ec0ea36"
+    },
+    {
+      "file": "archives/index.html",
+      "bytes": 38473,
+      "sha": "a16de5177e5b20aaa2dc170c8d3da734967eba7a1f0b0e9927873ceeaa6ffc15"
+    },
+    {
+      "file": "categories/教程/index.html",
+      "bytes": 38563,
+      "sha": "5e095307beb9005a1bc69ccc3c32f87068178a7feb08602de9aa2d3e6aec471e"
+    },
+    {
+      "file": "core/base.css",
+      "bytes": 533,
+      "sha": "d60d7647750328f99fe5966a187ebc1e50c566f042a8cdb7e82cf254bf688c53"
+    },
+    {
+      "file": "core/site.js",
+      "bytes": 5117,
+      "sha": "84d88f5ac650dbfb2bcafd225bb48f0418d1517a20455e7970eb9a76948dade3"
+    },
+    {
+      "file": "glass/assets/david-optical-smooth-bust-small.webp",
+      "bytes": 71936,
+      "sha": "7683efd877180fc3568e351a440ed62f637e22e2e2b9380791388acbe4fcff28"
+    },
+    {
+      "file": "glass/assets/david-optical-smooth-bust.webp",
+      "bytes": 253890,
+      "sha": "11f4e8eff1e8680b7c225e1e8677f1f6ed110f2d40b7b93cce20137ab821e259"
+    },
+    {
+      "file": "glass/assets/monumental-convex-lens-rim-small.webp",
+      "bytes": 59230,
+      "sha": "73e6ef22dc85f8ca26e92ac6ba4b44abb70e25c610af4d8040d9736c806ff2a4"
+    },
+    {
+      "file": "glass/assets/monumental-convex-lens-rim.webp",
+      "bytes": 175572,
+      "sha": "286ce71afe0552d25787125666a1dc4439b61bdf5c1760b1b4bee160e1e43b7e"
+    },
+    {
+      "file": "glass/components/catalog.js",
+      "bytes": 3871,
+      "sha": "c0e4e90853612afa0b066a8c2a67517f086044ca77510e477f516204acc606f3"
+    },
+    {
+      "file": "glass/components/color.js",
+      "bytes": 2917,
+      "sha": "312a6396fbf52088462cb309b9678b049e22661274eb2334ec0fa6dc5753fe69"
+    },
+    {
+      "file": "glass/components/paint.js",
+      "bytes": 12460,
+      "sha": "a96072b3f5f8bafa1db89abe73f37ebcef5b79eee5e9003aa869616a589a0a68"
+    },
+    {
+      "file": "glass/components/runtime.js",
+      "bytes": 14886,
+      "sha": "9999d545225178b8a4f9a25d058f33e0487cf2a26bd42e473f36a4a311bf3f9c"
+    },
+    {
+      "file": "glass/components/surfaces.css",
+      "bytes": 4864,
+      "sha": "e4e23f0a46fe77a1d2ba507490614f562e896ff117be1deed275426ecad45a5c"
+    },
+    {
+      "file": "glass/environment/field.js",
+      "bytes": 9813,
+      "sha": "774f81c65b8c56de6e010a03fddd11ae0015ebdb98d9da644be4fcc9308cbd58"
+    },
+    {
+      "file": "glass/environment/home.css",
+      "bytes": 4597,
+      "sha": "ffc884fc804cf6c678f08565fdc9be34ab12d788399e0318f2772989edb5aedc"
+    },
+    {
+      "file": "glass/environment/paint-worker.js",
+      "bytes": 1046,
+      "sha": "418c831b10dd7e5ae934ad9693d6e0522d8d57f91a561fbf247d7a95c078d72e"
+    },
+    {
+      "file": "glass/environment/painter.js",
+      "bytes": 866,
+      "sha": "3bc56c288bcfdeb19d42621f77934ebba257e71d390a769d2c01219328b756fd"
+    },
+    {
+      "file": "glass/environment/passage.js",
+      "bytes": 7397,
+      "sha": "9d9fb06b87e00ec8609e782f900cddc3d7deacc753a6d34ae520ef64c31eead3"
+    },
+    {
+      "file": "glass/environment/regions.js",
+      "bytes": 11939,
+      "sha": "03b8204ed26c34f1b7dc0e0367326a9b6f16db1c3b9e9fbbce575e90aa89a937"
+    },
+    {
+      "file": "glass/environment/render.js",
+      "bytes": 8523,
+      "sha": "b311f32950bc3d8fbb52ada89d178cf36e2a19c2fe0be2a3412f96787d4f2b84"
+    },
+    {
+      "file": "glass/environment/runtime.js",
+      "bytes": 11861,
+      "sha": "5af9157d1a10ba2ff6df44378bc71c8360937cb85ea44751689150851852e966"
+    },
+    {
+      "file": "glass/environment/sculpture.js",
+      "bytes": 7121,
+      "sha": "4bff93f530d3082b02b934609f63dafdd70eeef19340aaa1421a8f2a933d9ec0"
+    },
+    {
+      "file": "glass/environment/typography.js",
+      "bytes": 3308,
+      "sha": "1383c96aa933e55c5cd01b8ce3bc492aabcdfad63408bacacc45de37db10fff2"
+    },
+    {
+      "file": "glass/optics/events.js",
+      "bytes": 11593,
+      "sha": "f1d44550a4a18e003de2a77872d4315338cfc4806e9860ebda4722652b58a89d"
+    },
+    {
+      "file": "glass/optics/materials.js",
+      "bytes": 2916,
+      "sha": "9e1e09f6ffbb5d5f07d0762e96ee25bb882ef6bd533c87b8e8ce4fd214fa8b9b"
+    },
+    {
+      "file": "glass/optics/transport.js",
+      "bytes": 960,
+      "sha": "69784ceefcf25416adcdee7f772908f7d19e32747bf1c688c8aaa23868c6d17d"
+    },
+    {
+      "file": "glass/optics/world.js",
+      "bytes": 9296,
+      "sha": "e656da9a2d84b5121d6ea45c6b13a36d12c4d2830006e33c6da6cbe17792d182"
+    },
+    {
+      "file": "glass/theme.css",
+      "bytes": 20566,
+      "sha": "f1df9ca85fd847a77cf716da35880def68a89bb0fe0a6cc25537313e92c09e7e"
+    },
+    {
+      "file": "glass/theme.js",
+      "bytes": 2193,
+      "sha": "9bcc3c75f329135903ebac403f89bbd13d4737c773eb753a3ded28a2978f2788"
+    },
+    {
+      "file": "index.html",
+      "bytes": 14371,
+      "sha": "634879f1de9a111610bb2886126540cc03e0b21015688926db6f47faad1eea61"
+    },
+    {
+      "file": "projects/index.html",
+      "bytes": 20984,
+      "sha": "5ec7bfd8267f5f742267a4f168de39a1c071c2be00c678bbd15509e64ac8985b"
+    },
+    {
+      "file": "rupture/assets/about-orb.webp",
+      "bytes": 92772,
+      "sha": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72"
+    },
+    {
+      "file": "rupture/assets/archive-terrain.webp",
+      "bytes": 42186,
+      "sha": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432"
+    },
+    {
+      "file": "rupture/assets/hero-bust-small.webp",
+      "bytes": 73670,
+      "sha": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5"
+    },
+    {
+      "file": "rupture/assets/hero-bust.webp",
+      "bytes": 179850,
+      "sha": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9"
+    },
+    {
+      "file": "rupture/assets/hero-horizon-small.webp",
+      "bytes": 26178,
+      "sha": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928"
+    },
+    {
+      "file": "rupture/assets/hero-horizon.webp",
+      "bytes": 66304,
+      "sha": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6"
+    },
+    {
+      "file": "rupture/assets/hero-signal.webp",
+      "bytes": 56714,
+      "sha": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327"
+    },
+    {
+      "file": "rupture/assets/project-shards.webp",
+      "bytes": 166672,
+      "sha": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915"
+    },
+    {
+      "file": "rupture/theme.css",
+      "bytes": 55713,
+      "sha": "6060fecc056bec6a14bda3d34fcc5f43dc760080e1b681ff3eb7983125f41ff2"
+    },
+    {
+      "file": "rupture/theme.js",
+      "bytes": 4202,
+      "sha": "3ce82c4e895ca6d8972018ee83ef77f8773e4e5200277547b84a04a2393a168d"
+    },
+    {
+      "file": "tags/Qt/index.html",
+      "bytes": 38543,
+      "sha": "69620488a0e1febb96d59595d4920af104fdf87b34eb0f3329c21f475adbd1da"
+    }
+  ]
+}

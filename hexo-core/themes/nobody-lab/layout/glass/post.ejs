@@ -1,9 +1,23 @@
-<main class="about-main post-main">
-    <article>
-        <header class="about-staggered-title">
-            <h1 class="about-big-title post-title"><%= page.title %></h1>
+<main class="scene-shell reading-main" data-scene="quiet">
+    <article class="reading-article">
+        <header class="scene-heading reading-heading" data-scene-anchor="reading-slab">
+            <a class="glass-action back-link" href="<%= navigation.find(item => item.key === 'archive').url %>" data-optic="prism" data-optical-entry="archive">
+                <span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">文章归档</span>
+            </a>
+            <h1><%= page.title %></h1>
             <%- partial('shared/post-meta', { published, taxonomies }) %>
         </header>
-        <div class="post-content glass-card" data-prose-slot></div>
+        <% const outline = toc(page.content, { min_depth: 2, max_depth: 4, list_number: false, class: 'reading-toc' }); %>
+        <div class="reading-space">
+            <% if (outline) { %>
+                <details class="reading-contents" data-reading-outline>
+                    <summary data-optic="slab" data-optic-material="opal">
+                        <span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">目录</span>
+                    </summary>
+                    <nav aria-label="文章目录"><%- outline %></nav>
+                </details>
+            <% } %>
+            <div class="post-content reading-slab" data-prose-slot></div>
+        </div>
     </article>
 </main>

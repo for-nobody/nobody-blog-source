@@ -1,22 +1,31 @@
-<main class="home-main">
-    <div class="intro-container">
-        <div class="corner-tag corner-tl">nobody</div>
-        <div class="corner-tag corner-br">lab</div>
-
-        <div class="intro-asymmetry">
-            <div class="intro-block intro-block-logo">
-                <h1 class="logo-glitch"><%= config.title %></h1>
-            </div>
-
-            <div class="intro-block intro-block-motto motto-1">
-                <p class="motto-line"><%= motto[0] %></p>
-            </div>
-            <div class="intro-block intro-block-motto motto-2">
-                <p class="motto-line"><%= motto[1] %></p>
-            </div>
-            <div class="intro-block intro-block-motto motto-3">
-                <p class="motto-line accent-line-alt"><%= motto[2] %></p>
-            </div>
+<main class="home-main" data-scene="origin" data-scene-anchor="origin-field">
+    <div data-optical-field data-field-mode="ready" data-background aria-hidden="true">
+        <picture>
+            <source media="(max-width: 680px)" srcset="<%= url_for('glass/assets/monumental-convex-lens-rim-small.webp') %>">
+            <img class="field-rim" data-field-rim alt="" width="1240" height="698"
+                src="<%= url_for('glass/assets/monumental-convex-lens-rim.webp') %>" decoding="async">
+        </picture>
+        <canvas class="field-display" data-field-distance></canvas>
+        <canvas class="field-types" data-title-spatial></canvas>
+        <canvas class="field-display" data-field-view></canvas>
+        <canvas class="field-types" data-title-projection></canvas>
+        <figure class="field-sculpture">
+            <picture>
+                <source media="(max-width: 680px)" srcset="<%= url_for('glass/assets/david-optical-smooth-bust-small.webp') %>">
+                <img data-field-bust alt="" width="850" height="1133"
+                    src="<%= url_for('glass/assets/david-optical-smooth-bust.webp') %>" decoding="async" fetchpriority="high">
+            </picture>
+            <canvas class="field-skin" data-field-skin></canvas>
+        </figure>
+    </div>
+    <header class="origin-copy">
+        <h1 class="origin-wordmark" data-wordmark><%= config.title %></h1>
+        <div class="origin-motto">
+            <% for (const line of motto) { %><p><%= line %></p><% } %>
         </div>
+    </header>
+    <div class="field-controls" data-field-controls hidden>
+        <label>调整透镜 <input type="range" min="-.3" max=".3" step=".025" value="0"></label>
+        <button type="button" aria-pressed="false">暂停光场</button>
     </div>
 </main>

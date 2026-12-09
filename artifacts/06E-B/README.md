@@ -19,4 +19,4 @@
 
 本机完整基线为 `artifacts/runs/06E-B/baseline-20261206T001611908Z/`，最终运行位于 `artifacts/runs/06E-B/final-20261206T002036659Z/`。两者保存原始帧和测试运行结果，运行 ID 使用 UTC。性能对照使用同版 06E-A 的完整节流验收。设置 `RUPTURE_EVIDENCE` 为新运行目录，在 `hexo-core/` 构建后运行 `npm run test:rupture-visual` 可复录。设置 `THEME_EVIDENCE` 后使用 `npm run test:acceptance` 可复测功能和性能。Art-off 阻断 rupture 专属图片请求并隐藏景观节点，保留程序化界面图层。
 
-维护者已确认结项，技术记录随 06E 归档。[06E-B 归档](../../tasks/completed_tasks/06E-B.md) · [06E 母卡](../../tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md)
+维护者已确认结项，技术记录随 06E 归档。[06E-B 归档](../../tasks/archived_tasks/06E-B.md) · [06E 母卡](../../tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md)

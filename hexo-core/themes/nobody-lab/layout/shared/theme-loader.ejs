@@ -5,7 +5,7 @@
     const key = 'nobody-lab-ui';
     const legacyKey = 'nobody-lab-version';
     const fallback = 'rupture';
-    const legacy = new Map([['v2', 'glass'], ['v3', fallback], ['acid', fallback]]);
+    const legacy = new Set(['v2', 'v3', 'acid']);
     const valid = theme => theme === 'glass' || theme === fallback;
     const domReady = new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true }));
 
@@ -13,9 +13,8 @@
         try {
             const current = localStorage.getItem(key);
             if (valid(current)) return current;
-            const previous = legacy.get(localStorage.getItem(legacyKey));
-            if (previous && migrate) savePreference(previous);
-            return previous || fallback;
+            if (migrate && legacy.has(localStorage.getItem(legacyKey))) savePreference(fallback);
+            return fallback;
         } catch {
             return fallback;
         }
@@ -31,6 +30,19 @@
     }
 
     const requested = readPreference(true);
+    <% if (is_home()) { %>
+    if (requested === 'glass') {
+        const portrait = document.createElement('link');
+        portrait.rel = 'preload';
+        portrait.as = 'image';
+        portrait.type = 'image/webp';
+        portrait.fetchPriority = 'high';
+        portrait.href = matchMedia('(max-width: 680px)').matches
+            ? '<%= url_for("glass/assets/david-optical-smooth-bust-small.webp") %>'
+            : '<%= url_for("glass/assets/david-optical-smooth-bust.webp") %>';
+        document.head.append(portrait);
+    }
+    <% } %>
     const currentTheme = () => document.getElementById('theme-root')?.dataset.activeTheme ?? requested;
     window.nobodyLabTheme = Object.freeze({
         get: currentTheme,
@@ -65,24 +77,34 @@
 
     async function load(theme, seconds) {
         const directory = new URL(assets[theme], location.href);
-        const styles = document.createElement('link');
-        styles.rel = 'stylesheet';
-        styles.href = new URL('theme.css', directory);
-        styles.dataset.themeStyle = theme;
-        const ready = new Promise((resolve, reject) => {
-            styles.onload = resolve;
-            styles.onerror = reject;
+        const sheets = [document.createElement('link')];
+        const paths = ['theme.css'];
+        sheets[0].dataset.themeStyle = theme;
+        <% if (is_home()) { %>
+        if (theme === 'glass') {
+            sheets.push(document.createElement('link'));
+            paths.push('environment/home.css');
+        }
+        <% } %>
+        const ready = sheets.map((sheet, index) => {
+            sheet.rel = 'stylesheet';
+            sheet.href = new URL(paths[index], directory);
+            const loaded = new Promise((resolve, reject) => {
+                sheet.onload = resolve;
+                sheet.onerror = reject;
+            });
+            document.head.append(sheet);
+            return loaded;
         });
-        document.head.append(styles);
         let timer;
         try {
             const [module] = await Promise.race([
-                Promise.all([import(new URL('theme.js', directory).href), ready, domReady]),
+                Promise.all([import(new URL('theme.js', directory).href), ...ready, domReady]),
                 new Promise((_, reject) => { timer = setTimeout(reject, seconds * 1000); })
             ]);
-            return { module, styles };
+            return { module, sheets };
         } catch {
-            if (theme !== fallback) styles.remove();
+            if (theme !== fallback) sheets.forEach(sheet => sheet.remove());
             return null;
         } finally {
             clearTimeout(timer);
@@ -109,7 +131,7 @@
         const root = document.getElementById('theme-root');
         if (!root) return;
         if (requested === 'glass' && !(loaded && mountGlass(root))) {
-            loaded?.styles.remove();
+            loaded?.sheets.forEach(sheet => sheet.remove());
             loaded = await load(fallback, 1.1);
         }
         loaded?.module.initialize(root);

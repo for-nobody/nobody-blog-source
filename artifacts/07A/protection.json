@@ -1,0 +1,1456 @@
+{
+  "algorithm": "SHA-256",
+  "baseline": "2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881",
+  "ruptureCommit": "dbc2fb326c1882fceb67f0d7b84590ca6ceadac2",
+  "commitsDifferOnlyByGlassCandidates": true,
+  "unchanged": true,
+  "scopeCounts": {
+    "data": 3,
+    "posts": 12,
+    "prototypes": 10,
+    "completed": 14,
+    "rupture": 19,
+    "glassBaseline": 10,
+    "shared": 9,
+    "libraries": 60,
+    "evidence": 63,
+    "buildConfig": 5
+  },
+  "files": [
+    {
+      "scope": "data",
+      "path": "hexo-core/source/_data/identity.yml",
+      "bytes": 101,
+      "sha256": "85afa04e97899795b3508f2ea4858856643c704bc40547754ccac63e7f4dbee9",
+      "tracked": true
+    },
+    {
+      "scope": "data",
+      "path": "hexo-core/source/_data/projects.yml",
+      "bytes": 478,
+      "sha256": "ee8ef1346d6fb9a59dc6f4eae68c3dbcd36b320019aea9a84e13b6c22a38e5fa",
+      "tracked": true
+    },
+    {
+      "scope": "data",
+      "path": "hexo-core/source/_data/skills.yml",
+      "bytes": 328,
+      "sha256": "4de41ea02ad21522da0479a351b54d67f6be625d48c2144d7ead4cbb3920a628",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/1. QT初识-第一个项目.md",
+      "bytes": 12311,
+      "sha256": "7ebce343dbd1a861d283713d427481be30f57ea978fb7cb58f2780e03950a17b",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/2. 项目UI布局初解.md",
+      "bytes": 7429,
+      "sha256": "674f143daaa71ecc6835e3e1de46f764e3e43bc3b95e09ad94f0e46dfbea4b10",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/3. 建造第二个窗口.md",
+      "bytes": 3990,
+      "sha256": "83dd0df3c44b1c07e72935723efa2ae17656e6fc3d3c1eca8307295858d33751",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/4. 项目的打包与发布.md",
+      "bytes": 2277,
+      "sha256": "f5adf393fe1ecd976e5fb58994d98cf6d595ceb5a5b19e0df1cef38096e6c502",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/5. 数据持久化.md",
+      "bytes": 8641,
+      "sha256": "68ab860c54ad4d16d9be78a32b9f1dc90397831edbb8b2ec2833a3f42bc18bcd",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "archives/QT/6. 添加媒体文件.md",
+      "bytes": 2692,
+      "sha256": "ac044d2d6528cd923bc77fc26a483c703a30186ac5b2d1f27b5fb2c1b4f9362c",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-01-first-project.md",
+      "bytes": 12415,
+      "sha256": "c355453e837da3c092763189ff847a5018e611ae8e37a6afb91632ab6a5ffd79",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-02-ui-layout.md",
+      "bytes": 7529,
+      "sha256": "6d7838cbe622ff221a70e43243416a4a068dc7d5fd5fbb48627de13d5815c66d",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-03-second-window.md",
+      "bytes": 4091,
+      "sha256": "f1c8b0784dc303c834280a742589e35ba2a469736335fcf997961d9735325dff",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-04-packaging.md",
+      "bytes": 2381,
+      "sha256": "6bd29f4a7077b5229b518e68f06e7d722bb501de7aecc9bed205b1658dc1b4ec",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-05-persistence.md",
+      "bytes": 8736,
+      "sha256": "8d253e30a94ebc0bc8cbe4a71d891b71f91e18512a4090d76bcb66e0b6db7f0e",
+      "tracked": true
+    },
+    {
+      "scope": "posts",
+      "path": "hexo-core/source/_posts/qt-06-media-resources.md",
+      "bytes": 2790,
+      "sha256": "33a84dce4a2a05c9441991300284e175534d8f715ff70d6f164802826bdab96c",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/about.html",
+      "bytes": 10146,
+      "sha256": "5c87432a6be2f661709ed6bafe2e22b99bf6ccbd6e97733cad865b637df62efc",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/articles.html",
+      "bytes": 17405,
+      "sha256": "32ebfda28157d47311e1f7c73a80f9cc2da0dd3f89e1cf5ccb7463bbebd9365e",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/index.html",
+      "bytes": 5693,
+      "sha256": "0406cb9a971e2504d62a99d8b9827f4b01ef7dfaf37749bcbcffa967a4cbae42",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/projects.html",
+      "bytes": 9099,
+      "sha256": "4c3d8b7ae32144915d26f1b92f5de5d28b5419bda3428c4e9d04a94b8f9df269",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/script.js",
+      "bytes": 39380,
+      "sha256": "f757c1deb7fbedbd0b9625a25fed9bcc856da7a7b1d5f77eddaf440ded170460",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/script-v2.js",
+      "bytes": 36780,
+      "sha256": "1de4f2507b4ffde6950888728eeb1e1d4eaac2b8d427828fa2446aee4c262529",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/script-v3.js",
+      "bytes": 43742,
+      "sha256": "ff7c83d6da517e2e66d4cf6e44915ebb436ab7c4db3129d1cdba98d05349ce22",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/style.css",
+      "bytes": 67450,
+      "sha256": "beb3d30c3a57ca831279e87b789130c51eaf1b3e5cee907f07e69497b8b89062",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/style-v2.css",
+      "bytes": 59948,
+      "sha256": "c47585e13b6db8035312d2336f9ad2eed626893f2a54dc57e3c67bee6c4b7c50",
+      "tracked": true
+    },
+    {
+      "scope": "prototypes",
+      "path": "_design_backup/style-v3.css",
+      "bytes": 69834,
+      "sha256": "4d20f6b12084d10b181472941b3283723f9baa6fa3b48a60befd564410afb0a7",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md",
+      "bytes": 27001,
+      "sha256": "c2f7685fd13677c5fc0dcfe3b60796457f9b8f6cdff67c6d88801de1d2f5e2e8",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/02_BACKGROUND_FIX_TEST_ISOLATION_AND_QT_IMPORT.md",
+      "bytes": 16201,
+      "sha256": "3188821f0579e7bac92f9973758b45b64074d11cf6fb4ab824016dcd5a846e0a",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/03_UPDATE_ABOUT_SKILLS.md",
+      "bytes": 3482,
+      "sha256": "857a002c90b9f9511c362165c06abe2b6174fe5871a3db74f8a63f3dfaa679bb",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/04_BRANDING_AND_UI_FINALIZATION.md",
+      "bytes": 19226,
+      "sha256": "288d40ec455e9190f73909e11709cd1b1360a60d59ba95dfbb124b8b76532e79",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/05_PROJECT_SHOWCASE_AND_CONTENT.md",
+      "bytes": 22451,
+      "sha256": "f35ce47f58460aea3729e636e4ce5f5c2e209dddf8d3073deabbdc2f028358d8",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06A_DUAL_THEME_ARCHITECTURE_REFACTORING.md",
+      "bytes": 23332,
+      "sha256": "5f1d614101df613a6d7d1b58e7806cb62462e6ea814264237d27972ae87670c9",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06B_RUPTURE_VISUAL_DESIGN_AND_IMPLEMENTATION.md",
+      "bytes": 31009,
+      "sha256": "2ea135b1987cadcb905254244d6ef5a8ff09f882584d2566536a9bd0e536c29a",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06C_RUPTURE_INTEGRATED_ACCEPTANCE.md",
+      "bytes": 36310,
+      "sha256": "aa869cb633d8068765e6eabc722f36142651d82a603155774e4ea3d5585e99dc",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06D_RESOURCE_AND_EVIDENCE_MANAGEMENT.md",
+      "bytes": 26578,
+      "sha256": "a276b0db0f49db3f02997bf402bc2864e8f36c73e86c6618f88559942e49d077",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md",
+      "bytes": 52112,
+      "sha256": "c41dcb397db1f2b0d117573d2c825700318a415a5b262c7463aeab1edd67e7da",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06E-A.md",
+      "bytes": 13242,
+      "sha256": "890cb99ee2735c396a17a78fea8e1ed42acdca9e73718111477fb42b0f2ca3bf",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06E-B.md",
+      "bytes": 15242,
+      "sha256": "6857a5cccac3f243d22cb2dc4587cdb3e55da5640988466003d48cebdee6ec2c",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/06E-C.md",
+      "bytes": 3879,
+      "sha256": "b0dd1f96c2b67029b7dd50411ee213cd37f4ddef18f45753ae85270bdc45ff26",
+      "tracked": true
+    },
+    {
+      "scope": "completed",
+      "path": "tasks/completed_tasks/solution.md",
+      "bytes": 5088,
+      "sha256": "5898fdb90748f6d9ae68057e045e58326d88e5e7d1735387e3db8f98d082727d",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/about.ejs",
+      "bytes": 1951,
+      "sha256": "86a6ff08d0c69ad4323f2f21efef2c1a9cfb0a582856056c63fb263c07fe971d",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/archive.ejs",
+      "bytes": 3499,
+      "sha256": "cb7406385298025e75f41ca406f525b5d160eddff49b1163714b70aa0b2dae61",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/entrance.ejs",
+      "bytes": 143,
+      "sha256": "c355b1005087346422cf9241b762b8690254ada82f274cebdad7a5d290094ced",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/fragments.ejs",
+      "bytes": 73,
+      "sha256": "715f55f77e081afad5106e8dec5313aaebd869a7e3f2abc1ae4a3d21c63bf463",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/home.ejs",
+      "bytes": 2095,
+      "sha256": "7c6c5586520c60114dfe63b11f558b32ed6035136222569d59d2c475b2f10bf1",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/page.ejs",
+      "bytes": 177,
+      "sha256": "b84de5ca7eca366986b9adbff29196738e517a52c8e1e3c2348254b4d7f067af",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/post.ejs",
+      "bytes": 945,
+      "sha256": "12c2ef967d04e6f403faa2a68e194078f3ccb39d99a3ae84b438ab27ec88a11f",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/projects.ejs",
+      "bytes": 3101,
+      "sha256": "1775df0cfb626d0785a5484923d268408841393afa35d78f1404253081291a0e",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/layout/rupture/shell.ejs",
+      "bytes": 1026,
+      "sha256": "948053472efd1958a9a33d154325b88f926196685a873897ef026da5a42de2f4",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/about-orb.webp",
+      "bytes": 92772,
+      "sha256": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/archive-terrain.webp",
+      "bytes": 42186,
+      "sha256": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-bust.webp",
+      "bytes": 179850,
+      "sha256": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-bust-small.webp",
+      "bytes": 73670,
+      "sha256": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-horizon.webp",
+      "bytes": 66304,
+      "sha256": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-horizon-small.webp",
+      "bytes": 26178,
+      "sha256": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/hero-signal.webp",
+      "bytes": 56714,
+      "sha256": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/assets/project-shards.webp",
+      "bytes": 166672,
+      "sha256": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/theme.css",
+      "bytes": 55713,
+      "sha256": "6060fecc056bec6a14bda3d34fcc5f43dc760080e1b681ff3eb7983125f41ff2",
+      "tracked": true
+    },
+    {
+      "scope": "rupture",
+      "path": "hexo-core/themes/nobody-lab/source/rupture/theme.js",
+      "bytes": 4202,
+      "sha256": "3ce82c4e895ca6d8972018ee83ef77f8773e4e5200277547b84a04a2393a168d",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/about.ejs",
+      "bytes": 3396,
+      "sha256": "30f4c02bb4164e22d4f3934133800795417dcfc5fe18cc884529a926a8f55d5a",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/archive.ejs",
+      "bytes": 6514,
+      "sha256": "6c8142afb08dd271f296dbf2c7f740e3ed43c06159d4fa662ecfe03b2a19b036",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/home.ejs",
+      "bytes": 818,
+      "sha256": "74860d489a90a29f7aed050852734a1035c953d3587f576c76437459d73a3723",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/page.ejs",
+      "bytes": 190,
+      "sha256": "57097a8e6efc06e1e6a0a29c7e6acc5d05dfb4f07e0c2df0dd3093784a62ef4e",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/post.ejs",
+      "bytes": 354,
+      "sha256": "2735c28c1670895a8892f6a283fd9922478d427c0ca999bc2fed719aa88de712",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/projects.ejs",
+      "bytes": 5109,
+      "sha256": "0313481cadb78ce2160c7dc3bd594b19d71a8779f92c0926d2ea0b2f1ece7800",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/layout/glass/shell.ejs",
+      "bytes": 1449,
+      "sha256": "679597f041c32a9f45d2961cb89567f8b97942b6830118fc63c8beaaf1cdc58b",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/source/glass/motion.js",
+      "bytes": 17946,
+      "sha256": "4b86c2142501dfe2c388a72d79cb4e3788adcf32518cde45cc728a03d326e0ab",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/source/glass/theme.css",
+      "bytes": 59253,
+      "sha256": "624f9842ef05800df9c42dab8d279ea4baab69c489a0a97060ae1fdf12636294",
+      "tracked": true
+    },
+    {
+      "scope": "glassBaseline",
+      "path": "hexo-core/themes/nobody-lab/source/glass/theme.js",
+      "bytes": 2966,
+      "sha256": "8eed754b0056201a24418cb85e187e8aca72a9831e1491da5403fab3d290dfd2",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/layout/shared/pagination.ejs",
+      "bytes": 477,
+      "sha256": "0f063c1f656d17f4baf144fe6c67b3c5f3bda12e8522adfc20fdb0de49bc9181",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/layout/shared/post-meta.ejs",
+      "bytes": 338,
+      "sha256": "cbf3bf0d60d5277db27655e4aa8e4ec9eded9ab6de18914e12a7962c4979c026",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/layout/shared/theme-loader.ejs",
+      "bytes": 4942,
+      "sha256": "1c3557159ccddf2152ca840bc27a0b066328138e672811e61a9179bbb63aade1",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/layout/shared/views.ejs",
+      "bytes": 317,
+      "sha256": "d11a535876a0f73d9a5351fbd8f34cc4ee7d322d0bc75a57ea0f9730ee0eff5d",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/scripts/archive.js",
+      "bytes": 3013,
+      "sha256": "bd67b939df9588288228665d1e6fe7832f8cb69d51fd052ffeb8bd6926714ed9",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/scripts/projects.js",
+      "bytes": 2652,
+      "sha256": "8aba5e6b9aa68fb1985279c81f9ac3071203f934dd40fa61868e8912a2c91bab",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/scripts/view.js",
+      "bytes": 1985,
+      "sha256": "a31986ac05f2dec15d45dd2898d4f86147e78b99c4d6d488b224af66f1fc451a",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/source/core/base.css",
+      "bytes": 533,
+      "sha256": "d60d7647750328f99fe5966a187ebc1e50c566f042a8cdb7e82cf254bf688c53",
+      "tracked": true
+    },
+    {
+      "scope": "shared",
+      "path": "hexo-core/themes/nobody-lab/source/core/site.js",
+      "bytes": 5117,
+      "sha256": "84d88f5ac650dbfb2bcafd225bb48f0418d1517a20455e7970eb9a76948dade3",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-faceted.png",
+      "bytes": 2296199,
+      "sha256": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-light-study.png",
+      "bytes": 2571001,
+      "sha256": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-primary.png",
+      "bytes": 2342690,
+      "sha256": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-smooth.png",
+      "bytes": 1954341,
+      "sha256": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/02_monumental_structures/monumental-convex-lens.png",
+      "bytes": 2114621,
+      "sha256": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/02_monumental_structures/monumental-irregular-slab.png",
+      "bytes": 2066684,
+      "sha256": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/02_monumental_structures/monumental-optical-ring.png",
+      "bytes": 2538741,
+      "sha256": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/02_monumental_structures/monumental-prism.png",
+      "bytes": 1857505,
+      "sha256": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-concave-lens.png",
+      "bytes": 1244419,
+      "sha256": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-convex-lens.png",
+      "bytes": 1270131,
+      "sha256": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-freeform.png",
+      "bytes": 2285055,
+      "sha256": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-polyhedron.png",
+      "bytes": 1728599,
+      "sha256": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-sphere.png",
+      "bytes": 1799394,
+      "sha256": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/03_optical_elements/optical-triangular-prism.png",
+      "bytes": 1104949,
+      "sha256": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/04_compound_installations/compound-navigation-study.png",
+      "bytes": 2250066,
+      "sha256": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/04_compound_installations/compound-optical-chain.png",
+      "bytes": 2106937,
+      "sha256": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/04_compound_installations/compound-optical-network.png.png",
+      "bytes": 2282202,
+      "sha256": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/05_materials_and_fabrication/etched-skill-matrix-base.png",
+      "bytes": 2414959,
+      "sha256": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-engraving-detail.png",
+      "bytes": 2580568,
+      "sha256": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-fabrication-library.png",
+      "bytes": 2101025,
+      "sha256": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-material-library.png",
+      "bytes": 1854411,
+      "sha256": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/06_optical_effects/caustics-complex-spectral.png",
+      "bytes": 1789035,
+      "sha256": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/06_optical_effects/caustics-curved-focus.png",
+      "bytes": 1674036,
+      "sha256": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/06_optical_effects/diffusion-frosted-optics.png",
+      "bytes": 2443884,
+      "sha256": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/06_optical_effects/dispersion-spectral-projection.png",
+      "bytes": 2247674,
+      "sha256": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/07_environments/environment-hero-composition-study.png",
+      "bytes": 2434135,
+      "sha256": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/07_environments/environment-hero-composition-study_another-version.png",
+      "bytes": 2345783,
+      "sha256": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/07_environments/environment-infinite-optical-world.png",
+      "bytes": 2323280,
+      "sha256": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/07_environments/environment-surreal-optical-dream.png",
+      "bytes": 2403320,
+      "sha256": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/glass/README.md",
+      "bytes": 229,
+      "sha256": "7376167dba23fbd5c17047f8ea46ca89398592b424c7e9459a9db8915662d101",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/manifest.yml",
+      "bytes": 22010,
+      "sha256": "e78c5ddf12c3319afab9e5cfa9eff091909c25bd416b4efc040716a61ac29a94",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Cyberpunk Chrome Marble Bust.png",
+      "bytes": 2345054,
+      "sha256": "343eec34b942838b42cd0272af1ca7c7820190d1a4b1d32ebfe3294f25623410",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Glitched David_ Neon Marble Rupture.png",
+      "bytes": 1828397,
+      "sha256": "1b7120df264962cf372ccbd6dab16d2b197fd4e4ccb295166f576526474e0ffa",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Marble Bust Beneath the Segmented Sun.png",
+      "bytes": 2653454,
+      "sha256": "4dd4cab13040f9623dfe92939253eded25e9a50590bf217580b5b8c376635a53",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Marble David in Neon Ruin.png",
+      "bytes": 2389499,
+      "sha256": "3e44c0b90f043d8065fa3b9871118b0d640871b5bd34ca993e4a888a4775f386",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Glitched Venus in a Cyberpunk Void.png",
+      "bytes": 2551352,
+      "sha256": "16d219efec02cf53c162e8ee914103f05bb507c29401ab612455438f69499263",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Molten Marble David in Neon Shadows.png",
+      "bytes": 2772559,
+      "sha256": "b4a19ccd4f9fd108ed0cf1f00a494b78b053cc5a4af13082978fddec111d9a93",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Neon Glitch Marble Bust (1).png",
+      "bytes": 2714734,
+      "sha256": "da5358248bb554c6d58c87d884469aa45db7a1ade1a2e8c50948026249317bbe",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Neon Glitch Marble Bust.png",
+      "bytes": 1771558,
+      "sha256": "028ae94da5ddde44c3a06b09d29d9832ef9d4bf826cb0497c2d3444d9befd241",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Neon-Glitched Marble Bust.png",
+      "bytes": 2008780,
+      "sha256": "cbc7e29530b5f53873db07bea0d28d069b5a0a4ee10ac2c81164ab0989f9ca8b",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v1-Classical_Corruption/Surreal Glitch-Melt Marble Bust.png",
+      "bytes": 1919973,
+      "sha256": "ab8374ddffd917f01813f7e92e0bc21c5b53364c6201e6e3691427880dbba8d9",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Chrome Shardburst with Neon Reflections.png",
+      "bytes": 1319692,
+      "sha256": "c7ec884bb11a8a23a04f363149bc05e2b0acc268966bc4fe5a154684acd396c2",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Fractured Monolith_ Orange Core and Green Wireframe.png",
+      "bytes": 2040674,
+      "sha256": "be5029f9019a77c0f63dacb7cd3a4432486ad1efc0966b5161e05f5f26bc0112",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Glitched Neon Wireframe Sunset.png",
+      "bytes": 1077870,
+      "sha256": "6a6bb6bb9a37b6da20b92425d777b6bbd13dd4b5a3f589cd8a71e5e05e5ef3cf",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Glitching Chrome Orb with Neon Fractures.png",
+      "bytes": 1876189,
+      "sha256": "9f2f76ba3a5ca71d67418ac33a5bd40ca961d60b8669ec66a8a73411386ca6a3",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Melting Chrome Cube with Neon Reflections.png",
+      "bytes": 1426460,
+      "sha256": "e572ca940ddc09849932d004ca823666022ccd3dfc5462cc8d2962b18aa11a88",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Molten Chrome and Blackmetal Shards.png",
+      "bytes": 2746159,
+      "sha256": "dadd4f29e8d79867a475ba796e02d16353683b12a57064645737d0cca644c47e",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Molten Chrome Blade Assemblage.png",
+      "bytes": 2489681,
+      "sha256": "94ea5d15897d85bb97f88014e8f13d3318a9becc9985eecfc4bde3e0d504b297",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Brutalist Ruins Beneath a Fragmented Sun.png",
+      "bytes": 2314684,
+      "sha256": "18bbbc048c9dbea0f3a1206b1204906e962abea9788a3b431691e8471df13e7a",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Chrome Spiked Energy Sculpture.png",
+      "bytes": 1660466,
+      "sha256": "0baa602624ea49f33fbe1d1cd8e074d415ca100f418a4a21747553011c2d80d6",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Glitch Corruption Overlay.png",
+      "bytes": 1653100,
+      "sha256": "7dc366925d5d5370f6dca7aa27a2ce1a2bf9c8c2583fa5f760cb099069e74ddb",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Green CRT Glitch Texture.png",
+      "bytes": 2084210,
+      "sha256": "f1ad31d3b71b24af093cdc952b748e27b712dcf338c2a77f836e388b35395a9c",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Molten Chrome Sculpture.png",
+      "bytes": 1999318,
+      "sha256": "a306596350a4bdea5b1a9eff27fbb3fc9edb7b3eca4649dfb54c32e56a809c51",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon RGB Glitch Overlay.png",
+      "bytes": 1619432,
+      "sha256": "64089023cf59dfb011d68e0abfab5a52c0dbfdc0d925d2a9ec9aae1aa5646f25",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Rupture Industrial Shard Cluster.png",
+      "bytes": 1484402,
+      "sha256": "fcab8beec9ed12e44d43edfb21d55193107c472622684414cdc15875e20cced4",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Wireframe Mountain Glitchscape.png",
+      "bytes": 1044452,
+      "sha256": "9bff8f1b85d0163537ce129a249746752d1b3958aed1868a7c10efd8cd2d26e1",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Neon Wireframe Ruins in the Void.png",
+      "bytes": 1231206,
+      "sha256": "a2f866931ce24d13151afef6de002193beda5db5a9820bb44c73bbf3848ca1d6",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/originals/v2-Digital_Environment/Retro Glitch GUI Collage.png",
+      "bytes": 2087726,
+      "sha256": "42b6b2fa65f4ca20835e434e752990b52b522611bf71a9d48a648bce7b86309d",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "art_resources/rupture/README.md",
+      "bytes": 825,
+      "sha256": "70b57f027246f7ca7ca685a39aac3353d0debb8b2d4297dc2b3ca72059a47af2",
+      "tracked": true
+    },
+    {
+      "scope": "libraries",
+      "path": "hexo-core/themes/nobody-lab/ASSET_CREDITS.md",
+      "bytes": 2878,
+      "sha256": "4cc5c16ab985353fb4a1e2516f5300fd351effbc755b0fa7aa312493e17cbeb7",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06A/final/glass-startup.json",
+      "bytes": 517,
+      "sha256": "f422bf349b920b14d4597ce48575d948f3a877624a67428be19539c77f66f7f8",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06A/final/original-assets.json",
+      "bytes": 6347,
+      "sha256": "5075a0b05c0288177e90a09d046a157654b882bdb1bc48075e92861fa2c9a058",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06A/final/routes.json",
+      "bytes": 1085,
+      "sha256": "0dba657657efb2b75677dd659fd0106759f47bcf62277a783eba095db21df72e",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06A/final/rupture-startup.json",
+      "bytes": 436,
+      "sha256": "2710169f6ce551806eb89e5e7389668c6ac188f1bb6164a47eb6915e742cd415",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06B/asset-optimization.json",
+      "bytes": 3138,
+      "sha256": "eac72787baf64247422516a885a4a5b6d8c78e1f146fe74284ea20091c8b91a4",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/functional.json",
+      "bytes": 130062,
+      "sha256": "75b46c73624d6c083cfd8d4b68f51dff38c4dbddb2a30dfb36643f8c8f9230b4",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/outline-interactions.json",
+      "bytes": 2707,
+      "sha256": "08004feb906f30c0ab90ba69324d55acf0b4a074e5680d66885a9333b02a70a0",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/pages/rupture-home-1440.png",
+      "bytes": 839668,
+      "sha256": "339e9d508ca4f70757e7d6f513aefa420ee2e1c83668fc141893b0015f75cc41",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/pages/rupture-home-390.png",
+      "bytes": 241438,
+      "sha256": "190057281d9b4dd50c6fd977ce53458eec4d3bef492ee0d919448a1cda615070",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/performance.json",
+      "bytes": 127517,
+      "sha256": "d976e7cb9a6f3cdc0259de805e07e6b2d42121cf3aac20339a5189edda89400e",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/protection.json",
+      "bytes": 718,
+      "sha256": "d18359e435a904df645e6b4d4e784ef6263fdc97ed824ea9cf3b371f6063d5be",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06C/publication.json",
+      "bytes": 1755,
+      "sha256": "823fd6fe477f27d4be7c15bc0d5f613788c26ed69494738f01979540cede3cb3",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/acceptance.json",
+      "bytes": 57663,
+      "sha256": "cca8e08140d893fbdbc7f98793c95de7a14764452f70f44b8dc1339f177a56c6",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/ignore-audit.json",
+      "bytes": 5870,
+      "sha256": "99b6a91c79e9917eb9753dac5890dc8aa826e29b0d418b39a1ccee4539316253",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/inventory-after.json",
+      "bytes": 119066,
+      "sha256": "9d2d5007cd681df371eadd881ff617a04c43cf538d74432a57563c1d0d76e40b",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/inventory-before.json",
+      "bytes": 127208,
+      "sha256": "69181c45275656f3b7a4a887635fd4b4f6c934c559a4626e17d754e99749cb1f",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/migration-map.json",
+      "bytes": 171641,
+      "sha256": "d0537ca34b8da275d01acc56437762f84eabc776c1b92085fc0d251dfe4f5b68",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/publication-diff.json",
+      "bytes": 5525,
+      "sha256": "ef701d39fd85444fa2a79612075d024a1eb20c5c39120b1374cb19f15542d51d",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/README.md",
+      "bytes": 1949,
+      "sha256": "e31cb91e6896710ea11c74142ba6f45621f0660009792a53a598bb08561c0759",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06D/screenshots/home-equivalence.png",
+      "bytes": 245023,
+      "sha256": "6d50add835607d196d77b73534dbf8b1c9897f01ccf96a235c50e71382907c86",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/acceptance.json",
+      "bytes": 115863,
+      "sha256": "3181159f85d0c881a500c783d99d85c22395e4f619b43d97b6c57ff0a84f91ec",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/asset-diff.json",
+      "bytes": 1281,
+      "sha256": "5045503f9b612dc5007d5f3cba6d4f707803352ea977b621ae48948f7721dabe",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/closeout.json",
+      "bytes": 11290,
+      "sha256": "06327cef5e7dfbf4cdd1f2c8c0b3b9fac4d83fb0916f2c5834d46d199f6a2035",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/performance-summary.json",
+      "bytes": 34953,
+      "sha256": "1325ac04396ee9b5de9ea604f58b44c5562df025c5fabe1e48231943f3f1a816",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/README.md",
+      "bytes": 3277,
+      "sha256": "f4c2db24d7244d9155ef8ae334c5c8ff4dab976b0e8b8e22d95db51228b95bdc",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/screenshots/desktop.png",
+      "bytes": 845502,
+      "sha256": "3f51291e59b25fbdfc345603472af2609f858d160911cd1571255ecdb936ad63",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/screenshots/interactions.png",
+      "bytes": 254873,
+      "sha256": "f4256c403c3140d53e33fb01c8367cc6e2fd2f43ebd25f61b232881c2ad51316",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/screenshots/mobile.png",
+      "bytes": 811151,
+      "sha256": "5f2e908b91fd5755b3db0e953fd0c8a868cbeb22722485c52d4e35cead8d2bb2",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/screenshots/startup.png",
+      "bytes": 262782,
+      "sha256": "d8d4c62891aec22f27ce2375bde2e6630fe2bbd014ee40f52ef5b66295c13eec",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E/visual-review.md",
+      "bytes": 2141,
+      "sha256": "a7527fd82dbd4e48bcf5038693c0d50c19f4ec9371aa0ae47e63d387dc79fac4",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/performance-summary.json",
+      "bytes": 25282,
+      "sha256": "f53befcea4bdbcd53fb5af2bde661ec985eddfff3e14667c79116deb55c966b4",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/README.md",
+      "bytes": 3268,
+      "sha256": "33e8a97342be9ab03a409230448767a7085693d614d4c9f316f426c3816fae4f",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/ambient.png",
+      "bytes": 161624,
+      "sha256": "9edf36d0000b4380d0b91fa2d43fcbea42b206a2bc1c97deea8167c0cf31c71e",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/desktop-art-off.png",
+      "bytes": 567407,
+      "sha256": "aa40b21fdd3ddc9c108b9ad95fb12cfb39eedef9e342c2109ec8efb54622b5d3",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/entry.png",
+      "bytes": 1026068,
+      "sha256": "1ffc54c0bf5a2d79c096b115cb80d357eee96b6c1f69959f6018a4ec8eaf006a",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/interaction.png",
+      "bytes": 246081,
+      "sha256": "e117c726e7bf947e5b9260fa892684da646f8cd7d25a615d1e81b6d476ded710",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/mobile-art-off.png",
+      "bytes": 428744,
+      "sha256": "a11329223756007610a1165a48e24e3d3b9b9c31d3f3d5b14fa709b49a5f60c2",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/screenshots/wide.png",
+      "bytes": 708433,
+      "sha256": "60d68499a5bc94128dc9c15875840fff918fcd8a4253bf2d24bfe60dfa978b27",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-A/verification.json",
+      "bytes": 254338,
+      "sha256": "b5482261558830aa7e09a145e05a08ffdede234198b7fe64aae843d1c907eaa5",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/performance.json",
+      "bytes": 90175,
+      "sha256": "45d3bdc3dc825e5e5c3e6d60e1cfce3cb9a952f39ca5053afed381c8537f2d75",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/README.md",
+      "bytes": 1971,
+      "sha256": "9d2e960cd13c78e1299d8ff127047d089dfe867a90b5622717689060dc5397b0",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/before-after.png",
+      "bytes": 723107,
+      "sha256": "9b31116b06f151ecb0ebf6f01fd112c7e6d4d1488cb7a999032e394e60930afb",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/desktop.png",
+      "bytes": 909882,
+      "sha256": "8a3d0305a4416006497aa2bb4a1279f858d3ac4b1d3cc12929c73c89a8f4e4e7",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/divider.png",
+      "bytes": 37004,
+      "sha256": "6930cb086488deebe9d355e8e138ecfe9347f17e2c53ddcc41e456ee194644f5",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/phone.png",
+      "bytes": 656411,
+      "sha256": "f4bdb9e201b13114082dbfd4f9fedc9d6e6ca73db83916a0cc371f38535b3c1b",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/rail-layers.png",
+      "bytes": 452241,
+      "sha256": "bbae17b89433e2e97577c0d72689b0f20f36a4ee13a3f671534f1ef14b64acf9",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/tablet.png",
+      "bytes": 515424,
+      "sha256": "55fff007305fe92282e0f492b1cd232b98095a3a8643a3c7966aa348e6bffd1c",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/screenshots/wordmark-motion.png",
+      "bytes": 567887,
+      "sha256": "d52774366c75609a7687bb481425b5a2df5503860fccd06a8a5e7b7313c56629",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/home-revision/verification.json",
+      "bytes": 13329,
+      "sha256": "2419fd9cb3f760e02e6d3ac6d3ff2ce1a6833357706c7e215ab71e12cb06adcf",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/performance.json",
+      "bytes": 92815,
+      "sha256": "3677c93901266819dfb86cea0c77942c960161a0bb22600e00febdf8aa0a01fd",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/README.md",
+      "bytes": 2395,
+      "sha256": "157fae142b59175ad158659dc4800f446c62ca70ff32bfe5907da7fd9f2141da",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/screenshots/choreography.png",
+      "bytes": 653603,
+      "sha256": "dc4430e9e56d9131d1d18259dd8b461dffcecfca10acc905598cf25fb740d7eb",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/screenshots/pages.png",
+      "bytes": 321048,
+      "sha256": "0ac20f15361e4ef95f449a5abb212af62ee3cd53aaefbfe81cfee70ceba8b2ff",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/screenshots/responsive.png",
+      "bytes": 424996,
+      "sha256": "fb803725b79f158b590b23f26ff745e3f48106ff0e3dcecfd8913698879e8506",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-B/verification.json",
+      "bytes": 26167,
+      "sha256": "4dc80aa0175efda1719403ebb35e6914bfecb189179a65bf8adfed8b628810bc",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/README.md",
+      "bytes": 1932,
+      "sha256": "435644938a87c6e598bbeaf603edf8899b6916bbb8f0bede0ae53599667e233a",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/screenshots/desktop.png",
+      "bytes": 864663,
+      "sha256": "794118d6c177160f9e1be9d52c56b5becb055cd9b1c27e724a54c2f4e5a25544",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/screenshots/detail.png",
+      "bytes": 355871,
+      "sha256": "648b71e2d4b78fa710fe91df6b27354a6b9fdf6088c45aa075488ddc23b0cd36",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/screenshots/phone.png",
+      "bytes": 168353,
+      "sha256": "e06ed5aab310c4f962e795d9511013b1ab5f317b52e53c36d85a1d5622d71499",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/screenshots/selected-desktop.png",
+      "bytes": 853120,
+      "sha256": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/screenshots/tablet.png",
+      "bytes": 721967,
+      "sha256": "ee36f63823495fcd79b2d3a8c10e9322a95c375084b67b0fbdc4e61f923cdc94",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/selection.json",
+      "bytes": 4985,
+      "sha256": "777b2454c35ea8c21eaa29893ebdb4d9026e2b24847566dab982e254e52cc3c5",
+      "tracked": true
+    },
+    {
+      "scope": "evidence",
+      "path": "artifacts/06E-C/verification.json",
+      "bytes": 170438,
+      "sha256": "fd98e2436ab8318711b88a31cfa57c426e55701ea285c79bad4c536b2fffe3e8",
+      "tracked": true
+    },
+    {
+      "scope": "buildConfig",
+      "path": "hexo-core/_config.yml",
+      "bytes": 3129,
+      "sha256": "2afee072993c381f8b599d36afaf4124dad526641917bce807cabcc09dd382eb",
+      "tracked": true
+    },
+    {
+      "scope": "buildConfig",
+      "path": "hexo-core/package.json",
+      "bytes": 875,
+      "sha256": "0fc195f25a2fbdcc992a87e9f1c80f2b272d998818ab96cfc1a0d2af71e60a06",
+      "tracked": true
+    },
+    {
+      "scope": "buildConfig",
+      "path": "hexo-core/package-lock.json",
+      "bytes": 113733,
+      "sha256": "48e84ca31926c510e26b03b4a8ea7a1acc57ca1825077e69705741fe22a3901d",
+      "tracked": true
+    },
+    {
+      "scope": "buildConfig",
+      "path": "hexo-core/source/about/index.md",
+      "bytes": 107,
+      "sha256": "c61ff2abbd93cff0072c6b45f3b144f6113ae2b3913e2634c633df6cda0d81d2",
+      "tracked": true
+    },
+    {
+      "scope": "buildConfig",
+      "path": "hexo-core/source/projects/index.md",
+      "bytes": 70,
+      "sha256": "e275d47622a01cfa786dfbd12f997c0654e6f581063a138547757944bd5819e9",
+      "tracked": true
+    }
+  ]
+}

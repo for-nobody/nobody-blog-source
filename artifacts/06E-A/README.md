@@ -26,4 +26,4 @@
 
 - [宽屏实测、浏览器阶段、主题隔离与自动化结果](verification.json)
 - [前后性能、冷暖缓存和传输字节](performance-summary.json)
-- [06E-A 归档](../../tasks/completed_tasks/06E-A.md) · [06E 母卡](../../tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md)
+- [06E-A 归档](../../tasks/archived_tasks/06E-A.md) · [06E 母卡](../../tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md)

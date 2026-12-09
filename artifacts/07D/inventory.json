@@ -1,0 +1,992 @@
+{
+  "count": 29,
+  "totalBytes": 60425644,
+  "originals": [
+    {
+      "from": "art_resources/glass/01_classical_sculptures/david-optical-faceted.png",
+      "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-faceted.png",
+      "id": "david-optical-faceted",
+      "batch": "01_classical_sculptures",
+      "sha256": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f",
+      "bytes": 2296199,
+      "tracked": true,
+      "width": 1086,
+      "height": 1448,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 563325,
+        "partiallyTransparent": 1009075
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 563325,
+        "partiallyTransparent": 1009075
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/01_classical_sculptures/david-optical-light-study.png",
+      "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-light-study.png",
+      "id": "david-optical-light-study",
+      "batch": "01_classical_sculptures",
+      "sha256": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b",
+      "bytes": 2571001,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/01_classical_sculptures/david-optical-primary.png",
+      "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-primary.png",
+      "id": "david-optical-primary",
+      "batch": "01_classical_sculptures",
+      "sha256": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6",
+      "bytes": 2342690,
+      "tracked": true,
+      "width": 1086,
+      "height": 1448,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 568380,
+        "partiallyTransparent": 1004031
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 568380,
+        "partiallyTransparent": 1004031
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/01_classical_sculptures/david-optical-smooth.png",
+      "to": "art_resources/glass/originals/01_classical_sculptures/david-optical-smooth.png",
+      "id": "david-optical-smooth",
+      "batch": "01_classical_sculptures",
+      "sha256": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6",
+      "bytes": 1954341,
+      "tracked": true,
+      "width": 1086,
+      "height": 1448,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 626859,
+        "partiallyTransparent": 945443
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 626859,
+        "partiallyTransparent": 945443
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/02_monumental_structures/monumental-convex-lens.png",
+      "to": "art_resources/glass/originals/02_monumental_structures/monumental-convex-lens.png",
+      "id": "monumental-convex-lens",
+      "batch": "02_monumental_structures",
+      "sha256": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16",
+      "bytes": 2114621,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 244062,
+        "partiallyTransparent": 1329172
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 244062,
+        "partiallyTransparent": 1329172
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/02_monumental_structures/monumental-irregular-slab.png",
+      "to": "art_resources/glass/originals/02_monumental_structures/monumental-irregular-slab.png",
+      "id": "monumental-irregular-slab",
+      "batch": "02_monumental_structures",
+      "sha256": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa",
+      "bytes": 2066684,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 378247,
+        "partiallyTransparent": 1194858
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 378247,
+        "partiallyTransparent": 1194858
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/02_monumental_structures/monumental-optical-ring.png",
+      "to": "art_resources/glass/originals/02_monumental_structures/monumental-optical-ring.png",
+      "id": "monumental-optical-ring",
+      "batch": "02_monumental_structures",
+      "sha256": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5",
+      "bytes": 2538741,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 382676,
+        "partiallyTransparent": 1190188
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 39,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 382676,
+        "partiallyTransparent": 1190188
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/02_monumental_structures/monumental-prism.png",
+      "to": "art_resources/glass/originals/02_monumental_structures/monumental-prism.png",
+      "id": "monumental-prism",
+      "batch": "02_monumental_structures",
+      "sha256": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9",
+      "bytes": 1857505,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 488878,
+        "partiallyTransparent": 1083932
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 488878,
+        "partiallyTransparent": 1083932
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-concave-lens.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-concave-lens.png",
+      "id": "optical-concave-lens",
+      "batch": "03_optical_elements",
+      "sha256": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f",
+      "bytes": 1244419,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 895031,
+        "partiallyTransparent": 677243
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 895031,
+        "partiallyTransparent": 677243
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-convex-lens.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-convex-lens.png",
+      "id": "optical-convex-lens",
+      "batch": "03_optical_elements",
+      "sha256": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f",
+      "bytes": 1270131,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 809682,
+        "partiallyTransparent": 762620
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 809682,
+        "partiallyTransparent": 762620
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-freeform.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-freeform.png",
+      "id": "optical-freeform",
+      "batch": "03_optical_elements",
+      "sha256": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864",
+      "bytes": 2285055,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 714657,
+        "partiallyTransparent": 858207
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 35,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 714657,
+        "partiallyTransparent": 858207
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-polyhedron.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-polyhedron.png",
+      "id": "optical-polyhedron",
+      "batch": "03_optical_elements",
+      "sha256": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684",
+      "bytes": 1728599,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 683487,
+        "partiallyTransparent": 888844
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 683487,
+        "partiallyTransparent": 888844
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-sphere.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-sphere.png",
+      "id": "optical-sphere",
+      "batch": "03_optical_elements",
+      "sha256": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace",
+      "bytes": 1799394,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 488278,
+        "partiallyTransparent": 1084089
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 488278,
+        "partiallyTransparent": 1084089
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/03_optical_elements/optical-triangular-prism.png",
+      "to": "art_resources/glass/originals/03_optical_elements/optical-triangular-prism.png",
+      "id": "optical-triangular-prism",
+      "batch": "03_optical_elements",
+      "sha256": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88",
+      "bytes": 1104949,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 919434,
+        "partiallyTransparent": 652885
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 919434,
+        "partiallyTransparent": 652885
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/04_compound_installations/compound-navigation-study.png",
+      "to": "art_resources/glass/originals/04_compound_installations/compound-navigation-study.png",
+      "id": "compound-navigation-study",
+      "batch": "04_compound_installations",
+      "sha256": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3",
+      "bytes": 2250066,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 753146,
+        "partiallyTransparent": 819718
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 34,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 753146,
+        "partiallyTransparent": 819718
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/04_compound_installations/compound-optical-chain.png",
+      "to": "art_resources/glass/originals/04_compound_installations/compound-optical-chain.png",
+      "id": "compound-optical-chain",
+      "batch": "04_compound_installations",
+      "sha256": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7",
+      "bytes": 2106937,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/04_compound_installations/compound-optical-network.png.png",
+      "to": "art_resources/glass/originals/04_compound_installations/compound-optical-network.png.png",
+      "id": "compound-optical-network",
+      "batch": "04_compound_installations",
+      "sha256": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc",
+      "bytes": 2282202,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/05_materials_and_fabrication/etched-skill-matrix-base.png",
+      "to": "art_resources/glass/originals/05_materials_and_fabrication/etched-skill-matrix-base.png",
+      "id": "etched-skill-matrix-base",
+      "batch": "05_materials_and_fabrication",
+      "sha256": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae",
+      "bytes": 2414959,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": true,
+        "fullyTransparent": 311902,
+        "partiallyTransparent": 1260962
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 37,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae",
+      "alphaAfter": {
+        "channel": true,
+        "fullyTransparent": 311902,
+        "partiallyTransparent": 1260962
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/05_materials_and_fabrication/glass-engraving-detail.png",
+      "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-engraving-detail.png",
+      "id": "glass-engraving-detail",
+      "batch": "05_materials_and_fabrication",
+      "sha256": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da",
+      "bytes": 2580568,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/05_materials_and_fabrication/glass-fabrication-library.png",
+      "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-fabrication-library.png",
+      "id": "glass-fabrication-library",
+      "batch": "05_materials_and_fabrication",
+      "sha256": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94",
+      "bytes": 2101025,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/05_materials_and_fabrication/glass-material-library.png",
+      "to": "art_resources/glass/originals/05_materials_and_fabrication/glass-material-library.png",
+      "id": "glass-material-library",
+      "batch": "05_materials_and_fabrication",
+      "sha256": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8",
+      "bytes": 1854411,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/06_optical_effects/caustics-complex-spectral.png",
+      "to": "art_resources/glass/originals/06_optical_effects/caustics-complex-spectral.png",
+      "id": "caustics-complex-spectral",
+      "batch": "06_optical_effects",
+      "sha256": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba",
+      "bytes": 1789035,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/06_optical_effects/caustics-curved-focus.png",
+      "to": "art_resources/glass/originals/06_optical_effects/caustics-curved-focus.png",
+      "id": "caustics-curved-focus",
+      "batch": "06_optical_effects",
+      "sha256": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a",
+      "bytes": 1674036,
+      "tracked": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/06_optical_effects/diffusion-frosted-optics.png",
+      "to": "art_resources/glass/originals/06_optical_effects/diffusion-frosted-optics.png",
+      "id": "diffusion-frosted-optics",
+      "batch": "06_optical_effects",
+      "sha256": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8",
+      "bytes": 2443884,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/06_optical_effects/dispersion-spectral-projection.png",
+      "to": "art_resources/glass/originals/06_optical_effects/dispersion-spectral-projection.png",
+      "id": "dispersion-spectral-projection",
+      "batch": "06_optical_effects",
+      "sha256": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd",
+      "bytes": 2247674,
+      "tracked": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/07_environments/environment-hero-composition-study.png",
+      "to": "art_resources/glass/originals/07_environments/environment-hero-composition-study.png",
+      "id": "environment-hero-composition-study",
+      "batch": "07_environments",
+      "sha256": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19",
+      "bytes": 2434135,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/07_environments/environment-hero-composition-study_another-version.png",
+      "to": "art_resources/glass/originals/07_environments/environment-hero-composition-study_another-version.png",
+      "id": "environment-hero-composition-study-another-version",
+      "batch": "07_environments",
+      "sha256": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a",
+      "bytes": 2345783,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/07_environments/environment-infinite-optical-world.png",
+      "to": "art_resources/glass/originals/07_environments/environment-infinite-optical-world.png",
+      "id": "environment-infinite-optical-world",
+      "batch": "07_environments",
+      "sha256": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f",
+      "bytes": 2323280,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    },
+    {
+      "from": "art_resources/glass/07_environments/environment-surreal-optical-dream.png",
+      "to": "art_resources/glass/originals/07_environments/environment-surreal-optical-dream.png",
+      "id": "environment-surreal-optical-dream",
+      "batch": "07_environments",
+      "sha256": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa",
+      "bytes": 2403320,
+      "tracked": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "chunks": {
+        "IHDR": 1,
+        "caBX": 1,
+        "IDAT": 1,
+        "IEND": 1
+      },
+      "gitTrackedBefore": true,
+      "ignoredAfter": false,
+      "sha256After": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa",
+      "alphaAfter": {
+        "channel": false,
+        "fullyTransparent": 0,
+        "partiallyTransparent": 0
+      },
+      "caBX": true,
+      "claimMarker": true,
+      "recognizablePath": false,
+      "textExifChunks": []
+    }
+  ]
+}

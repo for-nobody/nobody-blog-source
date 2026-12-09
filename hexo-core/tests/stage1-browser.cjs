@@ -4,8 +4,8 @@ const path = require('node:path');
 const { setTimeout: delay } = require('node:timers/promises');
 const { openChromium, serve } = require('./chromium.cjs');
 const { buildFixture, lastPost, singlePostPath, expectedGroups, expectedArchiveOrder } = require('./site-fixture.cjs');
-const { measureVortex } = require('./vortex.cjs');
-const { checkConstellation } = require('./constellation.cjs');
+const { measureBackground } = require('./vortex.cjs');
+const { checkSkillMatrix } = require('./constellation.cjs');
 
 const prefix = '/preview/blog';
 const fixtures = [];
@@ -122,8 +122,17 @@ async function run() {
   async function chooseVersion(route, version) {
     const previous = await evaluate(() => performance.timeOrigin);
     assert.ok(await evaluate(version => window.nobodyLabTheme.set(version), version));
-    await ready(route, version, previous);
+    const requests = await ready(route, version, previous);
+    assert.equal(await evaluate(() => location.href), new URL(route, web.origin).href);
+    assert.equal(await evaluate(() => window.nobodyLabTheme.get()), version);
     assert.equal(await evaluate(key => localStorage.getItem(key), versionKey), version);
+    return requests;
+  }
+
+  async function assertRuptureOnly(requests) {
+    assert.ok(!requests.some(url => url.includes('/glass/')), requests.join(', '));
+    assert.ok(await evaluate(() =>
+      !document.querySelector('#theme-root [data-optical-field], #theme-root [data-scene], #theme-root [data-optic-ready]')));
   }
 
   async function focus(selector) {
@@ -198,27 +207,35 @@ async function run() {
       label + ' ' + JSON.stringify(layout.links));
   }
 
-  async function expectVortex(label) {
+  async function expectField(label) {
     await waitFor(() => !document.body.getAnimations().some(animation => animation.animationName === 'pageEnter'),
       [], label + ' pageEnter');
-    const changes = await measureVortex(browser);
+    await waitFor(() => ['live', 'static'].includes(document.querySelector('[data-optical-field]')?.dataset.fieldMode), [], label + ' field');
+    const changes = await measureBackground(browser, '[data-optical-field]');
     assert.ok(changes.filter(percent => percent >= 50).length >= 2,
-      label + ' vortex pixel changes by region (%): ' + changes.join(', '));
+      label + ' field pixel changes by region (%): ' + changes.join(', '));
     return changes.join('/');
   }
 
+  async function expectRegionalField(label) {
+    const changes = await measureBackground(browser, '[data-region-field]');
+    assert.ok(changes.filter(percent => percent >= 50).length >= 2,
+      label + ' regional field pixel changes by region (%): ' + changes.join(', '));
+  }
+
   await viewport(1440, 900);
-  const defaultRequests = await visit('/', 'rupture');
-  assert.ok(!defaultRequests.some(url => url.includes('/glass/')));
-  const glassRequests = await select('glass', '/');
+  await assertRuptureOnly(await visit('/', 'rupture'));
+  await assertRuptureOnly(await visit(singlePostPath, 'rupture'));
+  await assertRuptureOnly(await visit('/', 'rupture'));
+  const glassRequests = await chooseVersion('/', 'glass');
   assert.ok(!glassRequests.some(url => url.includes('/rupture/')));
-  const afterEntry = await expectVortex('glass after entry');
+  const afterEntry = await expectField('glass after entry');
   const previous = await evaluate(() => performance.timeOrigin);
   await send('Page.reload');
   await ready('/', 'glass', previous);
   await delay(5000);
-  const afterReload = await expectVortex('glass after refresh');
-  console.log('PASS glass vortex pixels after entry and five seconds after reload:', afterEntry, afterReload);
+  const afterReload = await expectField('glass after refresh');
+  console.log('PASS glass field pixels after entry and five seconds after reload:', afterEntry, afterReload);
 
   for (const theme of ['glass', 'rupture']) {
     await select(theme, '/');
@@ -231,25 +248,34 @@ async function run() {
     await viewport(1440, 900);
   }
 
-  for (const [legacy, expected] of [['v2', 'glass'], ['v3', 'rupture'], ['acid', 'rupture'], ['invalid', 'rupture']]) {
-    await evaluate(([key, legacyKey, legacy, expected]) => {
-      localStorage.setItem(key, 'invalid');
-      localStorage.setItem(legacyKey, legacy);
+  for (const [current, legacy, stored] of [
+    [null, 'v2', 'rupture'],
+    ['invalid', 'v2', 'rupture'],
+    ['invalid', 'v3', 'rupture'],
+    ['invalid', 'acid', 'rupture'],
+    ['invalid', 'invalid', 'invalid']
+  ]) {
+    await evaluate(([key, previousKey, current, legacy]) => {
+      if (current === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, current);
+      localStorage.setItem(previousKey, legacy);
       localStorage.setItem('nobody-lab-theme', 'light');
-      localStorage.setItem('unrelated', expected);
-    }, [versionKey, legacyKey, legacy, expected]);
-    await visit('/', expected);
-    const expectedValue = legacy === 'invalid' ? 'invalid' : expected;
+      localStorage.setItem('unrelated', 'keep');
+    }, [versionKey, legacyKey, current, legacy]);
+    await assertRuptureOnly(await visit('/', 'rupture'));
     assert.deepEqual(await evaluate(key => [localStorage.getItem(key), localStorage.getItem('unrelated'),
-      localStorage.getItem('nobody-lab-theme')], versionKey), [expectedValue, expected, 'light']);
+      localStorage.getItem('nobody-lab-theme')], versionKey), [stored, 'keep', 'light']);
   }
-  await evaluate(legacyKey => localStorage.removeItem(legacyKey), legacyKey);
-  await select('glass', '/');
+  await evaluate(key => localStorage.setItem(key, 'v2'), legacyKey);
+  await chooseVersion('/', 'glass');
+  await visit('/', 'glass');
   await click('[aria-label="主导航"] a[href="/about/"]');
   await ready('/about/', 'glass');
   await click('[aria-label="主导航"] a[href="/projects/"]');
   await ready('/projects/', 'glass');
-  await chooseVersion('/projects/', 'rupture');
+  await assertRuptureOnly(await chooseVersion('/projects/', 'rupture'));
+  await assertRuptureOnly(await visit('/projects/', 'rupture'));
+  await evaluate(key => localStorage.removeItem(key), legacyKey);
   await evaluate(() => history.back());
   await ready('/about/', 'rupture');
   await evaluate(() => history.forward());
@@ -272,7 +298,7 @@ async function run() {
     await secondTab.close();
     await send('Page.bringToFront');
   }
-  console.log('PASS default, preference migration, fixed dark themes, cross-page, history and cross-tab selection');
+  console.log('PASS default Rupture and asset isolation, old v2/v3/acid migration, explicit Glass precedence, same-URL console selection, reload, cross-page, history and cross-tab selection');
 
   await visit('/', 'rupture');
   await click('[aria-label="主导航"] a[href="/archives/"]');
@@ -337,7 +363,7 @@ async function run() {
     await visit(prefix + lastPost, version);
     await evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
     await waitFor(() => parseFloat(document.querySelector('[data-reading-progress]').style.width) > 95, [], 'reading progress');
-    if (version === 'glass') await expectVortex(version + ' after scrolling the article');
+    if (version === 'glass') await expectRegionalField(version + ' after scrolling the article');
     assert.ok(await evaluate(() => document.querySelector('.post-content img').naturalWidth > 0));
     assert.ok(await evaluate(() => document.querySelector('.post-content .highlight .code pre').textContent.includes('abcd')));
     const taxonomy = await evaluate(() => decodeURIComponent(new URL(document.querySelector('.post-taxonomies a').href).pathname));
@@ -357,21 +383,27 @@ async function run() {
       await viewport(width, height, touch, touch);
       for (const route of [prefix + '/', prefix + '/about/', archive, prefix + lastPost, prefix + '/projects/']) {
         await visit(route, version);
-        const layout = await evaluate(touch => {
+        const layout = await evaluate((touch, version) => {
           const root = document.documentElement;
           const nav = document.querySelector('[aria-label="主导航"]').getBoundingClientRect();
           const main = document.querySelector('main');
           const heading = main.querySelector('h1, .logo-glitch').getBoundingClientRect();
           return {
             overflow: root.scrollWidth - root.clientWidth,
-            blocked: touch ? heading.top < nav.bottom : heading.left < nav.right && heading.top < nav.bottom,
+            blocked: version === 'glass'
+              ? heading.top < nav.bottom && heading.bottom > nav.top && heading.left < nav.right && heading.right > nav.left
+              : touch ? heading.top < nav.bottom : heading.left < nav.right && heading.top < nav.bottom,
             navHeight: nav.height,
             navInView: nav.left >= 0 && nav.right <= innerWidth
           };
-        }, touch);
+        }, touch, version);
         assert.ok(layout.overflow <= 1 && !layout.blocked && layout.navInView,
           version + ' ' + width + ' ' + route + ' ' + JSON.stringify(layout));
-        if (width === 390 && version === 'glass') await expectVortex(version + ' ' + width + ' reduced motion ' + route);
+        if (width === 390 && version === 'glass') {
+          const label = version + ' ' + width + ' reduced motion ' + route;
+          if (route === prefix + '/') await expectField(label);
+          else await expectRegionalField(label);
+        }
         if (route === archive && touch) {
           await tap('[data-tree-toggle][data-category="tech"]');
           assert.equal(await evaluate(() => document.getElementById(document.querySelector('[data-tree-toggle][data-category="tech"]').getAttribute('aria-controls')).hidden), false);
@@ -404,7 +436,7 @@ async function run() {
               assert.equal(await evaluate(() => document.activeElement.dataset.category), category);
               assert.ok(await evaluate(() => document.activeElement.getBoundingClientRect().right <= innerWidth));
               await key('Enter', 13);
-              if (version === 'glass') assert.ok(await evaluate(() => Boolean(document.querySelector('.circle-reveal-overlay.expanding'))));
+              if (version === 'glass') assert.equal(await evaluate(selector => document.querySelector(selector).getAttribute('aria-pressed'), button), 'true');
             }
             const panelId = await evaluate(selector => document.querySelector(selector).getAttribute('aria-controls'), button);
             await waitFor(id => document.getElementById(id).getAttribute('aria-hidden') === 'false', [panelId], 'project panel');
@@ -415,15 +447,18 @@ async function run() {
               interactive: [...document.querySelectorAll('[data-project-panel]:not([inert])')]
                 .map(panel => panel.id)
             })), { pressed: [category], panel: [panelId], interactive: [panelId] });
-            if (!touch) await waitFor(() => !document.querySelector('.circle-reveal-overlay.collapsing'), [], 'project transition');
             if (category === 'solution') {
+              await waitFor(id => {
+                const panel = document.getElementById(id);
+                return getComputedStyle(panel).visibility === 'visible' &&
+                  !panel.getAnimations().some(animation => animation.playState === 'running');
+              }, [panelId], 'solution panel visible after transition');
               await activateProjectLinks(touch);
               if (!touch) await focus(button);
             }
             if (touch) await tap(button);
             else await key('Enter', 13);
             await waitFor(() => document.querySelector('[data-project-default]').getAttribute('aria-hidden') === 'false', [], 'project reset');
-            if (!touch) await waitFor(() => !document.querySelector('.circle-reveal-overlay.collapsing'), [], 'project reset transition');
             assert.ok(await evaluate(() => {
               const link = document.querySelector('.project-primary-link');
               link.focus();
@@ -458,30 +493,30 @@ async function run() {
     await select(version, about);
     for (const [width, height] of [[1440, 900], [1024, 768], [768, 1024], [390, 844], [320, 800]]) {
       const touch = width <= 768;
-      const showPolygon = width > 600;
       const label = version + ' ' + width + 'x' + height;
       await viewport(width, height, touch, touch);
       await visit(about, version);
       assert.deepEqual(await evaluate(() => [...document.querySelectorAll('.node-label')].map(node => node.textContent.trim())),
         ['QT', 'React', 'Node.js', 'Docker', '数据库', 'NGINX', 'Python']);
       if (version === 'glass') {
-        await position('.constellation-map');
-        const offset = await checkConstellation(evaluate, showPolygon, label);
+        await position('[data-skill-matrix]');
+        await waitFor(() => document.querySelector('[data-skill-matrix][data-optic-ready]') &&
+          !document.getAnimations().some(animation => animation.playState === 'running' &&
+            Number.isFinite(animation.effect?.getComputedTiming().endTime)), [], label + ' settled engraving');
+        const stable = await checkSkillMatrix(evaluate, label);
         if (width === 1440) {
           for (let index = 1; index <= 7; index++) {
-            const core = '.skill-node:nth-child(' + index + ') .node-core';
+            const core = '[data-skill]:nth-child(' + index + ')';
             await send('Input.dispatchMouseEvent', { type: 'mouseMoved', ...await position(core, false) });
-            assert.notEqual(await evaluate(selector => getComputedStyle(document.querySelector(selector)).transform, core), 'none');
-            await checkConstellation(evaluate, true, label + ' hover ' + index);
+            assert.deepEqual(await checkSkillMatrix(evaluate, label + ' hover ' + index), stable);
           }
           await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 0, y: 0 });
-          await checkConstellation(evaluate, true, label + ' after hover');
-        } else if (!showPolygon) {
-          await tap('.skill-node:first-child .node-core');
-          assert.equal(await evaluate(() => getComputedStyle(document.querySelector('.node-core')).transform), 'none');
-          await checkConstellation(evaluate, false, label + ' after touch');
+          assert.deepEqual(await checkSkillMatrix(evaluate, label + ' after hover'), stable);
+        } else if (touch) {
+          await tap('[data-skill]:first-child');
+          assert.deepEqual(await checkSkillMatrix(evaluate, label + ' after touch'), stable);
         }
-        console.log('PASS ' + label + ' constellation ' + (showPolygon ? offset.toFixed(3) + ' CSS px' : 'wraps'));
+        console.log('PASS ' + label + ' engraved skill layout and stable labels');
       }
 
       await visit(projects, version);
@@ -494,7 +529,7 @@ async function run() {
       await waitFor(() => !document.querySelector('.project-card').closest('section').inert &&
         !document.querySelector('.circle-reveal-overlay:is(.expanding, .collapsing)'), [], 'solution panel settled');
       await checkProjectCard(label);
-      if (width === 1440 || !showPolygon) await capture(version + '-' + width + '-inputflow');
+      if (width === 1440 || width <= 600) await capture(version + '-' + width + '-inputflow');
       console.log('PASS ' + label + ' InputFlow card and links fit');
     }
   }

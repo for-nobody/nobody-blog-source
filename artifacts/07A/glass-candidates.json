@@ -1,0 +1,311 @@
+{
+  "count": 29,
+  "totalBytes": 60425644,
+  "folders": {
+    "01_classical_sculptures": 4,
+    "02_monumental_structures": 4,
+    "03_optical_elements": 6,
+    "04_compound_installations": 3,
+    "05_materials_and_fabrication": 4,
+    "06_optical_effects": 4,
+    "07_environments": 4
+  },
+  "matches07DAppendix": true,
+  "manifestExists": false,
+  "originalsDirectoryExists": false,
+  "themeAssetDirectoryExists": false,
+  "readmeSaysEmpty": true,
+  "verifierCoverage": "Rupture only in this workspace",
+  "assets": [
+    {
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-faceted.png",
+      "batch": "01_classical_sculptures",
+      "bytes": 2296199,
+      "width": 1086,
+      "height": 1448,
+      "sha256": "337b5ddc52e89c9d685e6b498c2c1df3841d9122d8292c3b09c45e37cb6fe79f",
+      "tracked": true,
+      "alphaFrom07DAppendix": "563,325 / 1,009,075"
+    },
+    {
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-light-study.png",
+      "batch": "01_classical_sculptures",
+      "bytes": 2571001,
+      "width": 1672,
+      "height": 941,
+      "sha256": "4413ed79bd6aa6e5c56caeb19999f3ed64e5a6cf3f7ed5f6831f369ee234ff7b",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-primary.png",
+      "batch": "01_classical_sculptures",
+      "bytes": 2342690,
+      "width": 1086,
+      "height": 1448,
+      "sha256": "35f0139e3ea53041adcd95ab65261f05672430cfb4210ea378d36f2c8b144fb6",
+      "tracked": true,
+      "alphaFrom07DAppendix": "568,380 / 1,004,031"
+    },
+    {
+      "path": "art_resources/glass/01_classical_sculptures/david-optical-smooth.png",
+      "batch": "01_classical_sculptures",
+      "bytes": 1954341,
+      "width": 1086,
+      "height": 1448,
+      "sha256": "d57983eb6dedb928c00d0c44317a75da5b3d875849a180ef74d752d7954338a6",
+      "tracked": true,
+      "alphaFrom07DAppendix": "626,859 / 945,443"
+    },
+    {
+      "path": "art_resources/glass/02_monumental_structures/monumental-convex-lens.png",
+      "batch": "02_monumental_structures",
+      "bytes": 2114621,
+      "width": 1672,
+      "height": 941,
+      "sha256": "e2e52ed0be5eda1bcbb03615010456570a45e6405aada07cea8436adeb8e2d16",
+      "tracked": true,
+      "alphaFrom07DAppendix": "244,062 / 1,329,172"
+    },
+    {
+      "path": "art_resources/glass/02_monumental_structures/monumental-irregular-slab.png",
+      "batch": "02_monumental_structures",
+      "bytes": 2066684,
+      "width": 1672,
+      "height": 941,
+      "sha256": "56caacc92a8b2aa2ffcfbf5960f5ff8fd456b96c344f59294c8a7ce18b1cadfa",
+      "tracked": true,
+      "alphaFrom07DAppendix": "378,247 / 1,194,858"
+    },
+    {
+      "path": "art_resources/glass/02_monumental_structures/monumental-optical-ring.png",
+      "batch": "02_monumental_structures",
+      "bytes": 2538741,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "95527d9751c9450acc11b43023ac4d6f7232f17ea99030a8019b824a7a20a3e5",
+      "tracked": true,
+      "alphaFrom07DAppendix": "382,676 / 1,190,188"
+    },
+    {
+      "path": "art_resources/glass/02_monumental_structures/monumental-prism.png",
+      "batch": "02_monumental_structures",
+      "bytes": 1857505,
+      "width": 1672,
+      "height": 941,
+      "sha256": "14b506aff5a1c0a5dd73cf40cc8869b347553df0f6259a2f5f2d7ef72f9a82a9",
+      "tracked": true,
+      "alphaFrom07DAppendix": "488,878 / 1,083,932"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-concave-lens.png",
+      "batch": "03_optical_elements",
+      "bytes": 1244419,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "04f2fb659ca3348e025b5b24e9d506122eaee46774195234692bbf84d6eb9d7f",
+      "tracked": true,
+      "alphaFrom07DAppendix": "895,031 / 677,243"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-convex-lens.png",
+      "batch": "03_optical_elements",
+      "bytes": 1270131,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "1bb85be3be2aa4d34554366a7ac22443523ac6550e346c675c525c8f56c14f4f",
+      "tracked": true,
+      "alphaFrom07DAppendix": "809,682 / 762,620"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-freeform.png",
+      "batch": "03_optical_elements",
+      "bytes": 2285055,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "86455a5f369d7cf1c479d782aa19a18be2500b2161f967f3e9f037ed7779d864",
+      "tracked": true,
+      "alphaFrom07DAppendix": "714,657 / 858,207"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-polyhedron.png",
+      "batch": "03_optical_elements",
+      "bytes": 1728599,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "4493ae2a40263f2b5c859a08afb34cff8ac1dbb910d59c2b1be933ce3ad44684",
+      "tracked": true,
+      "alphaFrom07DAppendix": "683,487 / 888,844"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-sphere.png",
+      "batch": "03_optical_elements",
+      "bytes": 1799394,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "338186601c5cf3263484ca432d6412b4b2455395e36fab23e0476969896f3ace",
+      "tracked": true,
+      "alphaFrom07DAppendix": "488,278 / 1,084,089"
+    },
+    {
+      "path": "art_resources/glass/03_optical_elements/optical-triangular-prism.png",
+      "batch": "03_optical_elements",
+      "bytes": 1104949,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "f57e84e3656e1f56512b891e37443f733b9ad5b2132eef5643e882b2ccbd0d88",
+      "tracked": true,
+      "alphaFrom07DAppendix": "919,434 / 652,885"
+    },
+    {
+      "path": "art_resources/glass/04_compound_installations/compound-navigation-study.png",
+      "batch": "04_compound_installations",
+      "bytes": 2250066,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c2bf89d75896c9e60c362b4032cb2013211b82f1f0f77309e1b776fed10b45d3",
+      "tracked": true,
+      "alphaFrom07DAppendix": "753,146 / 819,718"
+    },
+    {
+      "path": "art_resources/glass/04_compound_installations/compound-optical-chain.png",
+      "batch": "04_compound_installations",
+      "bytes": 2106937,
+      "width": 1672,
+      "height": 941,
+      "sha256": "37f15e9130d218ac71b910d62d5071d19807fa3fc8f903c480f5b941d74eb3c7",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/04_compound_installations/compound-optical-network.png.png",
+      "batch": "04_compound_installations",
+      "bytes": 2282202,
+      "width": 1672,
+      "height": 941,
+      "sha256": "dd6648d1e2588ea984d926b683534766f8951364079970b953ed7ae9ba8cc7bc",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/05_materials_and_fabrication/etched-skill-matrix-base.png",
+      "batch": "05_materials_and_fabrication",
+      "bytes": 2414959,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "fdcf9b3c06c1cad25fa3eec660036ca66642d2e46606471e8c81c98fbb9c86ae",
+      "tracked": true,
+      "alphaFrom07DAppendix": "311,902 / 1,260,962"
+    },
+    {
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-engraving-detail.png",
+      "batch": "05_materials_and_fabrication",
+      "bytes": 2580568,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9938165303e7abb0ab3ba5049b75383a125a40aa307b620c0de42bea245c62da",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-fabrication-library.png",
+      "batch": "05_materials_and_fabrication",
+      "bytes": 2101025,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "99014b9249fc6a95fb1dca215bfebdc4e578c210192e0a26204fcfe6947f4d94",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/05_materials_and_fabrication/glass-material-library.png",
+      "batch": "05_materials_and_fabrication",
+      "bytes": 1854411,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "879652e222ca4c8a7acbb56ae01905b64b97f9d0c70bebd04a31c7b7fefa17c8",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/06_optical_effects/caustics-complex-spectral.png",
+      "batch": "06_optical_effects",
+      "bytes": 1789035,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d38bba72e16567087657aaaca938bc943bdf34febd66ef32fd6f1756676070ba",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/06_optical_effects/caustics-curved-focus.png",
+      "batch": "06_optical_effects",
+      "bytes": 1674036,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "70d4be7c7cdb5a0219e689301cfc39a635eefd7e5654ad2d83c2b425d37ebb6a",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/06_optical_effects/diffusion-frosted-optics.png",
+      "batch": "06_optical_effects",
+      "bytes": 2443884,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6ba9e0639adc47172cca9277c8d1257a8e975dbb1a77e1a8c1a63aa8b634c1b8",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/06_optical_effects/dispersion-spectral-projection.png",
+      "batch": "06_optical_effects",
+      "bytes": 2247674,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "82b49b81c1239aef6a992d2e3107d054453c00bbebb6a19f4081f6472a5dc4cd",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/07_environments/environment-hero-composition-study.png",
+      "batch": "07_environments",
+      "bytes": 2434135,
+      "width": 1672,
+      "height": 941,
+      "sha256": "d6e0c2dae1fc8bfa1060a1eb54b45d4f519125abe0701084885c87dfe4268a19",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/07_environments/environment-hero-composition-study_another-version.png",
+      "batch": "07_environments",
+      "bytes": 2345783,
+      "width": 1672,
+      "height": 941,
+      "sha256": "d1bc0b836d6cd52afa3a7cec6a581510442483a815202946afa8ccc700a76e4a",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/07_environments/environment-infinite-optical-world.png",
+      "batch": "07_environments",
+      "bytes": 2323280,
+      "width": 1672,
+      "height": 941,
+      "sha256": "e8e8c180285eaa22daf6da0b92c564676265478689ff958d70cdb313f792697f",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    },
+    {
+      "path": "art_resources/glass/07_environments/environment-surreal-optical-dream.png",
+      "batch": "07_environments",
+      "bytes": 2403320,
+      "width": 1672,
+      "height": 941,
+      "sha256": "3babbf850a7f06a16b1c236ec897e3a30d34128253f354b269dfff4156b600aa",
+      "tracked": true,
+      "alphaFrom07DAppendix": "0 / 0"
+    }
+  ]
+}

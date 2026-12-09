@@ -1,0 +1,152 @@
+{
+  "task": "tasks/07G_GLASS_INTEGRATED_ACCEPTANCE_AND_VISUAL_REINFORCEMENT.md",
+  "status": "IN_PROGRESS",
+  "run": "artifacts/runs/07G/final-20261208T093012166Z",
+  "systemSupplement": "artifacts/runs/07G/system-appearance-20261208T093536779Z",
+  "checks": [
+    {
+      "name": "clean",
+      "exitCode": 0
+    },
+    {
+      "name": "build",
+      "exitCode": 0
+    },
+    {
+      "name": "continuity",
+      "exitCode": 0
+    },
+    {
+      "name": "visual",
+      "exitCode": 0
+    },
+    {
+      "name": "reference",
+      "exitCode": 0
+    },
+    {
+      "name": "keyboard",
+      "exitCode": 0
+    },
+    {
+      "name": "field",
+      "exitCode": 0
+    },
+    {
+      "name": "components",
+      "exitCode": 0
+    },
+    {
+      "name": "prototype",
+      "exitCode": 0
+    },
+    {
+      "name": "links",
+      "exitCode": 0
+    },
+    {
+      "name": "intro",
+      "exitCode": 0
+    },
+    {
+      "name": "unit",
+      "exitCode": 0
+    },
+    {
+      "name": "browser",
+      "exitCode": 0
+    },
+    {
+      "name": "joint",
+      "exitCode": 0
+    },
+    {
+      "name": "rupture-visual",
+      "exitCode": 0
+    },
+    {
+      "name": "outline",
+      "exitCode": 0
+    },
+    {
+      "name": "assets",
+      "exitCode": 0
+    },
+    {
+      "name": "release",
+      "exitCode": 0
+    },
+    {
+      "name": "diff-check",
+      "exitCode": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "07G-01",
+      "requirement": "07A G01–G20 全项映射有证据，防退化检查无未满足要求",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-02",
+      "requirement": "真实五页正常/Art-off 静态动态、桌面/手机及首页宽屏视觉强化对照",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-03",
+      "requirement": "六光学现象、链、六材质/加工、七组件族、三层颜色、技能/大卫实证",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-04",
+      "requirement": "共享世界状态、引力/挽留、不可见透镜、光学事件与全部转场真实实录",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-05",
+      "requirement": "五页不同区域、光学排版、实际业务与全部真实路由/fixture/子路径通过",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-06",
+      "requirement": "06E 最终 rupture 哈希、视觉/入场/功能/性能保护与双主题隔离通过",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-07",
+      "requirement": "启动/偏好/迁移/历史/故障/无 JS/背景/生命周期和降低动效实测",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-08",
+      "requirement": "全视口、200% 缩放、键盘/触控/命中、真实合成对比度通过",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-09",
+      "requirement": "冷启动移动性能、首屏艺术预算、实际动画/交互代理与无持续卡顿通过",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-10",
+      "requirement": "原图/manifest/衍生件/许可/品牌禁令/发布范围及实际网络检查通过",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-11",
+      "requirement": "全部构建与测试真实执行，证据独立完整，失败复验闭环",
+      "status": "PASS"
+    },
+    {
+      "id": "07G-12",
+      "requirement": "维护者明确确认 glass 视觉基线与强化成果，README/结项交接完整",
+      "status": "NOT RUN"
+    }
+  ],
+  "open": [
+    {
+      "id": "07G-12",
+      "requirement": "???????"
+    }
+  ]
+}

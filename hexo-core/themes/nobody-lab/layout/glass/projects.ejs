@@ -1,47 +1,40 @@
-<main class="projects-main">
-    <div class="projects-header">
-        <div class="projects-title-block">
-            <h1 class="projects-big-title">
-                <span class="proj-title-pre">我的</span>
-                <span class="proj-title-main">项目</span>
-            </h1>
-            <p class="projects-subtitle">从 C++ 底层到算法设计，从技术探索到解决方案</p>
-        </div>
-    </div>
+<% const displays = {
+    solution: [['lens','clear'], ['prism','flint'], ['slab','frosted']],
+    algorithm: [['sphere','clear'], ['ring','dichroic'], ['polyhedral','tinted']],
+    cpp: [['slab','tinted-frosted'], ['polyhedral','flint'], ['sphere','opal']]
+}; %>
+<main class="scene-shell projects-main" data-scene="exhibition">
+    <header class="scene-heading" data-scene-anchor="exhibition-prism">
+        <h1>我的项目</h1>
+        <p>从 C++ 底层到算法设计，从技术探索到解决方案</p>
+    </header>
 
-    <div class="project-tag-sidebar" id="projectTagSidebar" data-project-controls role="group" aria-label="项目分类" hidden>
-        <% for (const { key, label, icon } of sections) { %>
-            <button type="button" class="btn-glass project-tag-btn" data-project-toggle data-category="<%= key %>"
+    <div class="project-controls" id="projectTagSidebar" data-project-controls role="group" aria-label="项目分类" hidden>
+        <% for (const [index, { key, label }] of sections.entries()) { %>
+            <button type="button" class="glass-action" data-project-toggle data-category="<%= key %>"
+                data-optic="<%= ['polyhedral','prism','lens'][index] %>" data-optic-material="<%= ['dichroic','flint','tinted'][index] %>"
                 aria-controls="panel-<%= key %>" aria-pressed="false" disabled>
-                <span class="project-tag-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></span>
-                <span class="project-tag-text"><%= label %></span>
+                <span class="optic-stone" data-optic-view aria-hidden="true"></span>
+                <span class="optic-caption"><%= label %></span>
             </button>
         <% } %>
     </div>
 
     <div class="projects-content-area" id="projectsContentArea">
         <div class="project-default-panel" id="panel-default" data-project-panel data-project-default hidden>
-            <div class="project-placeholder glass-card">
-                <div class="placeholder-icon" aria-hidden="true">
-                    <i class="fas fa-hand-point-right"></i>
-                </div>
+            <div class="exhibition-receiver" data-optic="compound" data-optic-id="exhibition-receiver" data-optic-material="clear"
+                data-optic-work="bevel groove laminate" data-optic-receiver>
+                <span class="exhibition-surface" data-optic-view aria-hidden="true"></span>
                 <h3>选择一个分类标签</h3>
                 <p>选择分类，查看对应项目。</p>
             </div>
         </div>
 
-        <% for (const { key, label, icon, projects } of sections) { %>
+        <% for (const { key, label, projects } of sections) { %>
             <section class="project-category-panel" data-project-panel id="panel-<%= key %>" aria-labelledby="category-<%= key %>">
-                <div class="project-category-header">
-                    <span class="category-dot" aria-hidden="true"></span>
-                    <h2 id="category-<%= key %>"><%= label %></h2>
-                    <span class="category-dot" aria-hidden="true"></span>
-                </div>
+                <h2 id="category-<%= key %>"><%= label %></h2>
                 <% if (!projects.length) { %>
-                    <div class="project-empty-state glass-card">
-                        <div class="placeholder-icon" aria-hidden="true"><i class="fas <%= icon %>"></i></div>
-                        <h3>暂无项目</h3>
-                    </div>
+                    <p class="scene-empty" data-project-empty>暂无项目</p>
                 <% } else { %>
                     <div class="project-list">
                         <% for (const project of projects) {
@@ -53,8 +46,18 @@
                             ].filter(([, value]) => value);
                             const cardId = 'showcase-' + project.id;
                         %>
-                            <article class="project-card glass-card" aria-labelledby="<%= cardId %>-title">
-                                <h3 id="<%= cardId %>-title"><%= project.name %></h3>
+                            <article class="project-card" aria-labelledby="<%= cardId %>-title" data-scene-anchor="project-exhibit">
+                                <div class="project-exhibit" data-exhibit="<%= key %>" aria-hidden="true">
+                                    <canvas data-exhibit-rays></canvas>
+                                    <% for (const [index, [form, material]] of displays[key].entries()) { %>
+                                        <div class="exhibit-element" data-optic="<%= form %>" data-optic-material="<%= material %>"
+                                            data-optic-id="<%= cardId %>-optic-<%= index %>" data-optic-work="bevel facet laminate coat">
+                                            <span data-optic-view></span>
+                                        </div>
+                                    <% } %>
+                                </div>
+                                <div class="project-inscription">
+                                <h3 class="engraved-label" id="<%= cardId %>-title"><%= project.name %></h3>
                                 <p class="project-description"><%= project.description %></p>
                                 <% if (metadata.length) { %>
                                     <dl class="project-metadata">
@@ -66,16 +69,17 @@
                                 <% if (project.website || project.repository) { %>
                                     <div class="project-links">
                                         <% if (project.website) { %>
-                                            <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>了解更多</a>
+                                            <a class="glass-action project-primary-link" data-optic="lens" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">了解更多</span></a>
                                         <% } %>
                                         <% if (project.repository) { %>
-                                            <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                                            <a class="glass-action project-repository-link" data-optic="sphere" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer"><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">GitHub 仓库</span></a>
                                         <% } %>
                                     </div>
                                     <% if (project.websitePlanned) { %>
                                         <p class="project-status" id="<%= cardId %>-status">详情页建设中</p>
                                     <% } %>
                                 <% } %>
+                                </div>
                             </article>
                         <% } %>
                     </div>
@@ -84,6 +88,3 @@
         <% } %>
     </div>
 </main>
-
-<!-- ===== 圆形揭示遮罩层 ===== -->
-<div class="circle-reveal-overlay" id="circleRevealOverlay" aria-hidden="true"></div>

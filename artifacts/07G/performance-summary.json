@@ -1,0 +1,6886 @@
+{
+  "scope": "Chromium lab samples. Blocking time sums tasks over 50 ms in each recorded window. Event Timing is a laboratory proxy.",
+  "home": [
+    {
+      "profile": "desktop",
+      "sample": 0,
+      "lcp": 100,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 75.79999999701977,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 4.199999988079071,
+        "end": 5.0999999940395355
+      },
+      "frameP95": 16.700000000000045,
+      "frames": [
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.700000000000045,
+        16.599999999999966,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.800000000000068,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.700000000000045
+      ],
+      "paintP95": 26.900000005960464,
+      "artBytes": 546060,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 44,
+          "end": 52
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 45,
+          "end": 52
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 45,
+          "end": 55
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 45,
+          "end": 55
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 59,
+          "end": 63
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 60,
+          "end": 64
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 60,
+          "end": 65
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 66,
+          "end": 69
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 74,
+          "end": 80
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 74,
+          "end": 81
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 74,
+          "end": 82
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 82,
+          "end": 91
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 82,
+          "end": 91
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 82,
+          "end": 92
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 82,
+          "end": 94
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 83,
+          "end": 94
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 83,
+          "end": 94
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 83,
+          "end": 97
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 83,
+          "end": 97
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 93,
+          "end": 99
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 97,
+          "end": 101
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 131,
+          "end": 112
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 132,
+          "end": 132
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 133,
+          "end": 134
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 133,
+          "end": 134
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 133,
+          "end": 134
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 136,
+          "end": 137
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 136,
+          "end": 137
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 136,
+          "end": 138
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 138,
+          "end": 139
+        }
+      ],
+      "frameP50": 16.69999999999999,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 430062,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "desktop",
+      "sample": 1,
+      "lcp": 80,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 55.20000000298023,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 13.900000005960464,
+        "end": 14.600000008940697
+      },
+      "frameP95": 16.799999999999955,
+      "frames": [
+        16.69999999999999,
+        16.599999999999994,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.600000000000023,
+        16.80000000000001,
+        16.599999999999966,
+        16.700000000000045,
+        16.599999999999966,
+        16.69999999999999,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.699999999999932,
+        16.5,
+        16.800000000000068,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.59999999999991,
+        16.799999999999955
+      ],
+      "paintP95": 23.700000002980232,
+      "artBytes": 546060,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 20,
+          "end": 23
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 26,
+          "end": 33
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 27,
+          "end": 33
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 27,
+          "end": 33
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 27,
+          "end": 33
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 35,
+          "end": 41
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 36,
+          "end": 42
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 36,
+          "end": 42
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 44,
+          "end": 47
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 51,
+          "end": 58
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 51,
+          "end": 58
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 51,
+          "end": 60
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 60,
+          "end": 70
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 60,
+          "end": 70
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 60,
+          "end": 72
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 60,
+          "end": 72
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 60,
+          "end": 72
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 60,
+          "end": 72
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 61,
+          "end": 75
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 61,
+          "end": 76
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 76,
+          "end": 80
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 77,
+          "end": 81
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 110,
+          "end": 106
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 111,
+          "end": 112
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 112,
+          "end": 114
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 113,
+          "end": 114
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 113,
+          "end": 114
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 115,
+          "end": 117
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 116,
+          "end": 117
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 116,
+          "end": 117
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 119,
+          "end": 119
+        }
+      ],
+      "frameP50": 16.699999999999932,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 430062,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "desktop",
+      "sample": 2,
+      "lcp": 84,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 37.70000000298023,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 8.099999994039536,
+        "end": 8.599999994039536
+      },
+      "frameP95": 16.700000000000045,
+      "frames": [
+        16.599999999999994,
+        16.700000000000017,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.69999999999999,
+        16.600000000000023,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.699999999999932,
+        16.600000000000136,
+        16.700000000000045,
+        16.699999999999818,
+        16.700000000000045,
+        16.600000000000136,
+        16.699999999999818
+      ],
+      "paintP95": 23.399999991059303,
+      "artBytes": 546060,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 13,
+          "end": 17
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 19,
+          "end": 27
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 20,
+          "end": 26
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 20,
+          "end": 28
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 20,
+          "end": 28
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 29,
+          "end": 33
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 31,
+          "end": 35
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 31,
+          "end": 36
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 42,
+          "end": 47
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 42,
+          "end": 48
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 42,
+          "end": 50
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 49,
+          "end": 55
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 49,
+          "end": 56
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 49,
+          "end": 55
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 49,
+          "end": 57
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 50,
+          "end": 57
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 50,
+          "end": 56
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 50,
+          "end": 59
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 50,
+          "end": 58
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 58,
+          "end": 64
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 59,
+          "end": 64
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 90,
+          "end": 75
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 91,
+          "end": 92
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 92,
+          "end": 93
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 93,
+          "end": 94
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 93,
+          "end": 94
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 96,
+          "end": 96
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 98,
+          "end": 99
+        }
+      ],
+      "frameP50": 16.699999999999932,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 430062,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "mobile",
+      "sample": 0,
+      "lcp": 1676,
+      "cls": 0.009478672985781991,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 1362.7999999970198,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 152.3999999910593,
+        "end": 325.5
+      },
+      "frameP95": 16.700000000000273,
+      "frames": [
+        16.59999999999991,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.800000000000182,
+        16.5,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.799999999999727,
+        16.59999999999991,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273
+      ],
+      "paintP95": 28.099999994039536,
+      "artBytes": 247764,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 221,
+          "end": 388
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 398,
+          "end": 1664
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 403,
+          "end": 1090
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 403,
+          "end": 716
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 405,
+          "end": 639
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 641,
+          "end": 950
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 642,
+          "end": 1167
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 1092,
+          "end": 1353
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 1169,
+          "end": 1493
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 1514,
+          "end": 1898
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 1515,
+          "end": 1866
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1516,
+          "end": 2302
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 1870,
+          "end": 2241
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 1870,
+          "end": 2053
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 1871,
+          "end": 2210
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 1871,
+          "end": 2146
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 1901,
+          "end": 2186
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 1902,
+          "end": 2273
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 1902,
+          "end": 2333
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 1903,
+          "end": 2482
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 2056,
+          "end": 2473
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2150,
+          "end": 2412
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2666,
+          "end": 2662
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2667,
+          "end": 2668
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2668,
+          "end": 2669
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 2669,
+          "end": 2669
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2669,
+          "end": 2669
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2670,
+          "end": 2671
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 2670,
+          "end": 2671
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 2670,
+          "end": 2671
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2672,
+          "end": 2673
+        }
+      ],
+      "frameP50": 16.699999999999818,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 131766,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "mobile",
+      "sample": 1,
+      "lcp": 1268,
+      "cls": 0.009478672985781991,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 1059.2000000029802,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 156.70000000298023,
+        "end": 239.70000000298023
+      },
+      "frameP95": 16.799999999999727,
+      "frames": [
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.59999999999991,
+        16.799999999999727,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991,
+        16.800000000000182,
+        16.5,
+        16.799999999999727,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.59999999999991,
+        16.799999999999727,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818
+      ],
+      "paintP95": 22.80000001192093,
+      "artBytes": 247764,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 197,
+          "end": 368
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 378,
+          "end": 1238
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 383,
+          "end": 834
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 383,
+          "end": 664
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 385,
+          "end": 602
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 605,
+          "end": 865
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 606,
+          "end": 943
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 836,
+          "end": 1052
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 946,
+          "end": 1223
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 1242,
+          "end": 1642
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 1242,
+          "end": 1596
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1243,
+          "end": 2033
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 1599,
+          "end": 1955
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 1599,
+          "end": 1799
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 1600,
+          "end": 1923
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 1600,
+          "end": 1862
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 1645,
+          "end": 1908
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 1645,
+          "end": 1987
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 1645,
+          "end": 2049
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 1645,
+          "end": 2189
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 1802,
+          "end": 2173
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 1865,
+          "end": 2128
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2365,
+          "end": 2360
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2365,
+          "end": 2366
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2366,
+          "end": 2367
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 2366,
+          "end": 2367
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2367,
+          "end": 2367
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2368,
+          "end": 2369
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 2368,
+          "end": 2369
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 2368,
+          "end": 2369
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2370,
+          "end": 2371
+        }
+      ],
+      "frameP50": 16.699999999999818,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 131766,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "mobile",
+      "sample": 2,
+      "lcp": 1296,
+      "cls": 0.009478672985781991,
+      "longTasks": [
+        {
+          "time": 2223.800000011921,
+          "duration": 55
+        }
+      ],
+      "shifts": [
+        {
+          "time": 1050.6000000089407,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 156.40000000596046,
+        "end": 230.30000001192093
+      },
+      "frameP95": 16.700000000000273,
+      "frames": [
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.700000000000273,
+        16.59999999999991,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.59999999999991,
+        16.799999999999727,
+        16.600000000000364,
+        16.59999999999991,
+        16.699999999999818,
+        16.700000000000273,
+        16.699999999999818,
+        16.699999999999818,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.699999999999818,
+        16.59999999999991,
+        16.700000000000273,
+        16.59999999999991,
+        16.799999999999727,
+        16.600000000000364,
+        16.699999999999818,
+        16.59999999999991
+      ],
+      "paintP95": 35.5,
+      "artBytes": 247764,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 188,
+          "end": 361
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 370,
+          "end": 1265
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 375,
+          "end": 826
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 4897,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 376,
+          "end": 655
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 377,
+          "end": 593
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 597,
+          "end": 857
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 597,
+          "end": 935
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 829,
+          "end": 1044
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 938,
+          "end": 1246
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 1262,
+          "end": 1636
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 12161,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 1263,
+          "end": 1619
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1264,
+          "end": 2044
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 10113,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 1622,
+          "end": 1981
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 1166,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 1623,
+          "end": 1793
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 7421,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 1623,
+          "end": 1934
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 3608,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 1623,
+          "end": 1887
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 1638,
+          "end": 1918
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 1638,
+          "end": 2013
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 1639,
+          "end": 2060
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 1639,
+          "end": 2201
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 1796,
+          "end": 2201
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 1889,
+          "end": 2149
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 1346,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 2520,
+          "end": 2516
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 2521,
+          "end": 2521
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 2522,
+          "end": 2522
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 2522,
+          "end": 2522
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 2522,
+          "end": 2523
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 2524,
+          "end": 2524
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 2524,
+          "end": 2524
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 2524,
+          "end": 2524
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 2526,
+          "end": 2526
+        }
+      ],
+      "frameP50": 16.699999999999818,
+      "blockingTimeInSample": 5,
+      "transferByType": {
+        "html": 14671,
+        "css": 31760,
+        "image": 131766,
+        "js": 113847
+      }
+    },
+    {
+      "profile": "desktop",
+      "sample": "warm",
+      "lcp": 88,
+      "cls": 0,
+      "longTasks": [],
+      "shifts": [],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 5.299999997019768,
+        "end": 6.200000002980232
+      },
+      "frameP95": 16.799999999999955,
+      "frames": [
+        16.599999999999994,
+        16.69999999999999,
+        16.700000000000017,
+        16.599999999999966,
+        16.700000000000045,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.599999999999966,
+        16.80000000000001,
+        16.600000000000023,
+        16.69999999999999,
+        16.599999999999966,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.700000000000045,
+        16.699999999999932,
+        16.600000000000023,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        16.799999999999955,
+        16.600000000000023,
+        16.600000000000023,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.799999999999955,
+        16.600000000000136,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045
+      ],
+      "paintP95": 27.599999994039536,
+      "artBytes": 0,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 0,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 0,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 19,
+          "end": 19
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 0,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 0,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 0,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 0,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 0,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 23,
+          "end": 23
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 0,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 23,
+          "end": 23
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 0,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 0,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 0,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 0,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 0,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 0,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 41,
+          "end": 41
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 42,
+          "end": 42
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 0,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 71,
+          "end": 51
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 73,
+          "end": 75
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 77,
+          "end": 78
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 77,
+          "end": 78
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 80,
+          "end": 81
+        }
+      ],
+      "frameP50": 16.699999999999932,
+      "blockingTimeInSample": 0,
+      "transferByType": {
+        "html": 14671,
+        "css": 0,
+        "image": 0,
+        "js": 0
+      }
+    },
+    {
+      "profile": "mobile",
+      "sample": "warm",
+      "lcp": 404,
+      "cls": 0,
+      "longTasks": [
+        {
+          "time": 450.5,
+          "duration": 96
+        }
+      ],
+      "shifts": [],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "document": {
+        "path": "/",
+        "transfer": 14671,
+        "bytes": 14371,
+        "start": 156.40000000596046,
+        "end": 243.20000000298023
+      },
+      "frameP95": 16.800000000000068,
+      "frames": [
+        16.800000000000068,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.600000000000023,
+        16.699999999999932,
+        16.600000000000023,
+        33.39999999999998,
+        16.600000000000023,
+        16.700000000000045,
+        16.699999999999932,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        33.299999999999955,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.600000000000136,
+        16.699999999999818,
+        16.700000000000045,
+        16.600000000000136,
+        16.699999999999818,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.600000000000136,
+        16.699999999999818,
+        16.700000000000045,
+        16.600000000000136,
+        16.699999999999818,
+        16.700000000000045,
+        16.600000000000136,
+        16.699999999999818,
+        16.700000000000045,
+        16.700000000000045,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.59999999999991,
+        16.700000000000045,
+        16.600000000000136
+      ],
+      "paintP95": 47.5,
+      "artBytes": 0,
+      "requests": [
+        {
+          "path": "/core/base.css",
+          "transfer": 0,
+          "bytes": 533,
+          "initiator": "link",
+          "start": 203,
+          "end": 203
+        },
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 0,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 258,
+          "end": 258
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 0,
+          "bytes": 4864,
+          "initiator": "css",
+          "start": 264,
+          "end": 264
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 0,
+          "bytes": 20566,
+          "initiator": "link",
+          "start": 267,
+          "end": 267
+        },
+        {
+          "path": "/glass/environment/home.css",
+          "transfer": 0,
+          "bytes": 4597,
+          "initiator": "link",
+          "start": 269,
+          "end": 269
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 0,
+          "bytes": 2193,
+          "initiator": "script",
+          "start": 270,
+          "end": 270
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 0,
+          "bytes": 5117,
+          "initiator": "script",
+          "start": 279,
+          "end": 279
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 0,
+          "bytes": 11593,
+          "initiator": "script",
+          "start": 280,
+          "end": 280
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 319,
+          "end": 319
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 0,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 345,
+          "end": 345
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 0,
+          "bytes": 14886,
+          "initiator": "script",
+          "start": 364,
+          "end": 364
+        },
+        {
+          "path": "/glass/environment/runtime.js",
+          "transfer": 0,
+          "bytes": 11861,
+          "initiator": "script",
+          "start": 365,
+          "end": 365
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 387,
+          "end": 387
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 388,
+          "end": 388
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 0,
+          "bytes": 2917,
+          "initiator": "script",
+          "start": 389,
+          "end": 389
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 0,
+          "bytes": 12460,
+          "initiator": "script",
+          "start": 389,
+          "end": 389
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 392,
+          "end": 392
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 392,
+          "end": 392
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 393,
+          "end": 393
+        },
+        {
+          "path": "/glass/environment/typography.js",
+          "transfer": 0,
+          "bytes": 3308,
+          "initiator": "script",
+          "start": 394,
+          "end": 394
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 399,
+          "end": 399
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 402,
+          "end": 402
+        },
+        {
+          "path": "/glass/environment/paint-worker.js",
+          "transfer": 0,
+          "bytes": 1046,
+          "initiator": "other",
+          "start": 567,
+          "end": 446
+        },
+        {
+          "path": "/glass/environment/painter.js",
+          "transfer": 0,
+          "bytes": 866,
+          "initiator": "script",
+          "start": 568,
+          "end": 569
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 0,
+          "bytes": 3871,
+          "initiator": "script",
+          "start": 570,
+          "end": 571
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 0,
+          "bytes": 8523,
+          "initiator": "script",
+          "start": 570,
+          "end": 572
+        },
+        {
+          "path": "/glass/environment/sculpture.js",
+          "transfer": 0,
+          "bytes": 7121,
+          "initiator": "script",
+          "start": 570,
+          "end": 572
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 0,
+          "bytes": 2916,
+          "initiator": "script",
+          "start": 574,
+          "end": 575
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 0,
+          "bytes": 9296,
+          "initiator": "script",
+          "start": 574,
+          "end": 575
+        },
+        {
+          "path": "/glass/environment/field.js",
+          "transfer": 0,
+          "bytes": 9813,
+          "initiator": "script",
+          "start": 574,
+          "end": 575
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 0,
+          "bytes": 960,
+          "initiator": "script",
+          "start": 577,
+          "end": 579
+        }
+      ],
+      "frameP50": 16.700000000000045,
+      "blockingTimeInSample": 46,
+      "transferByType": {
+        "html": 14671,
+        "css": 0,
+        "image": 0,
+        "js": 0
+      }
+    }
+  ],
+  "coldMobile": {
+    "medianLcp": 1296,
+    "slowestLcp": 1676,
+    "maxCls": 0.009478672985781991,
+    "maxArt": 247764
+  },
+  "mobilePassage": {
+    "before": {
+      "events": [],
+      "framesAtLastSample": 6,
+      "longTasks": [
+        {
+          "name": "self",
+          "start": 1296.0999999940395,
+          "duration": 112
+        },
+        {
+          "name": "self",
+          "start": 2088.0999999940395,
+          "duration": 85
+        },
+        {
+          "name": "self",
+          "start": 2174.5999999940395,
+          "duration": 203
+        },
+        {
+          "name": "self",
+          "start": 2387.7999999970198,
+          "duration": 178
+        },
+        {
+          "name": "self",
+          "start": 2573.2999999970198,
+          "duration": 101
+        },
+        {
+          "name": "self",
+          "start": 2677.199999988079,
+          "duration": 62
+        }
+      ],
+      "paints": [
+        {
+          "name": "",
+          "start": 1468,
+          "duration": 0,
+          "source": "P"
+        }
+      ],
+      "shifts": [
+        {
+          "name": "",
+          "start": 1044.699999988079,
+          "duration": 0,
+          "value": 0.009478672985781991,
+          "input": true
+        }
+      ],
+      "network": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11816,
+          "bytes": 11516
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296
+        },
+        {
+          "path": "/glass/environment/passage.js",
+          "transfer": 7697,
+          "bytes": 7397
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886
+        },
+        {
+          "path": "/glass/environment/regions.js",
+          "transfer": 11793,
+          "bytes": 11493
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460
+        }
+      ],
+      "visible": "visible",
+      "blockingTimeInSample": 441
+    },
+    "final": {
+      "events": [],
+      "framesAtLastSample": 15,
+      "longTasks": [
+        {
+          "name": "self",
+          "start": 1118.699999988079,
+          "duration": 59
+        },
+        {
+          "name": "self",
+          "start": 1816.199999988079,
+          "duration": 77
+        },
+        {
+          "name": "self",
+          "start": 1894.3999999910593,
+          "duration": 102
+        },
+        {
+          "name": "self",
+          "start": 2044.3999999910593,
+          "duration": 51
+        }
+      ],
+      "paints": [
+        {
+          "name": "",
+          "start": 1228,
+          "duration": 0,
+          "source": "P"
+        }
+      ],
+      "shifts": [
+        {
+          "name": "",
+          "start": 916.6999999880791,
+          "duration": 0,
+          "value": 0.009478672985781991,
+          "input": true
+        }
+      ],
+      "network": [
+        {
+          "path": "/core/base.css",
+          "transfer": 833,
+          "bytes": 533
+        },
+        {
+          "path": "/glass/theme.css",
+          "transfer": 20866,
+          "bytes": 20566
+        },
+        {
+          "path": "/glass/theme.js",
+          "transfer": 2493,
+          "bytes": 2193
+        },
+        {
+          "path": "/core/site.js",
+          "transfer": 5417,
+          "bytes": 5117
+        },
+        {
+          "path": "/glass/optics/events.js",
+          "transfer": 11893,
+          "bytes": 11593
+        },
+        {
+          "path": "/glass/components/surfaces.css",
+          "transfer": 5164,
+          "bytes": 4864
+        },
+        {
+          "path": "/glass/optics/world.js",
+          "transfer": 9596,
+          "bytes": 9296
+        },
+        {
+          "path": "/glass/environment/passage.js",
+          "transfer": 7697,
+          "bytes": 7397
+        },
+        {
+          "path": "/glass/components/runtime.js",
+          "transfer": 15186,
+          "bytes": 14886
+        },
+        {
+          "path": "/glass/environment/regions.js",
+          "transfer": 12239,
+          "bytes": 11939
+        },
+        {
+          "path": "/glass/components/catalog.js",
+          "transfer": 4171,
+          "bytes": 3871
+        },
+        {
+          "path": "/glass/optics/materials.js",
+          "transfer": 3216,
+          "bytes": 2916
+        },
+        {
+          "path": "/glass/optics/transport.js",
+          "transfer": 1260,
+          "bytes": 960
+        },
+        {
+          "path": "/glass/environment/render.js",
+          "transfer": 8823,
+          "bytes": 8523
+        },
+        {
+          "path": "/glass/components/color.js",
+          "transfer": 3217,
+          "bytes": 2917
+        },
+        {
+          "path": "/glass/components/paint.js",
+          "transfer": 12760,
+          "bytes": 12460
+        }
+      ],
+      "visible": "visible",
+      "blockingTimeInSample": 89
+    }
+  },
+  "joint": [
+    {
+      "profile": "mobile",
+      "scenario": "rupture-home",
+      "lcpMedian": 1372,
+      "clsMax": 0.009478672985781991,
+      "artMaximum": 100448,
+      "maxEvent": 0,
+      "typicalColdEvent": 0,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1404,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 100448,
+          "wireBytes": 181254,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 100448
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 1368,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 100448,
+          "wireBytes": 181254,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 100448
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 1372,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0.009478672985781991,
+          "shifts": [
+            {
+              "at": 958,
+              "value": 0.009478672985781991,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 100448,
+          "wireBytes": 181254,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 26478,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 73970,
+              "encodedBytes": 73670
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 100448
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 340,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 14591,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon-small.webp",
+              "transferBytes": 0,
+              "encodedBytes": 26178
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust-small.webp",
+              "transferBytes": 0,
+              "encodedBytes": 73670
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0,
+            "image": 0
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-projects",
+      "lcpMedian": 1956,
+      "clsMax": 0,
+      "artMaximum": 166972,
+      "maxEvent": 24,
+      "typicalColdEvent": 24,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1944,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 4053
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 4053
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 4053
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 1956,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 16,
+                "interaction": 2975
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 2975
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 2975
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 2012,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 3613
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 3613
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 3613
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 384,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 21204,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 0,
+              "encodedBytes": 166672
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0,
+            "image": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 5475
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 5475
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 5475
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 181,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scenario": "rupture-article",
+      "lcpMedian": 1056,
+      "clsMax": 0,
+      "artMaximum": 0,
+      "maxEvent": 48,
+      "typicalColdEvent": 24,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1808,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 48,
+                "interaction": 6615
+              },
+              {
+                "name": "pointerup",
+                "duration": 40,
+                "interaction": 6615
+              },
+              {
+                "name": "click",
+                "duration": 40,
+                "interaction": 6615
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 2603,
+                "duration": 74
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 24
+        },
+        {
+          "lcp": {
+            "at": 996,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 1994
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 1994
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 1994
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 897,
+                "duration": 63
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 13
+        },
+        {
+          "lcp": {
+            "at": 1056,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 8828
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 8828
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 8828
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 913,
+                "duration": 100
+              }
+            ],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 50
+        },
+        {
+          "lcp": {
+            "at": 512,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 53812,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerup",
+                "duration": 24,
+                "interaction": 4967
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 4967
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scenario": "glass-projects",
+      "lcpMedian": 1116,
+      "clsMax": 0,
+      "artMaximum": 0,
+      "maxEvent": 64,
+      "typicalColdEvent": 56,
+      "maxFrameGap": 50,
+      "samples": [
+        {
+          "lcp": {
+            "at": 1164,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 56,
+                "interaction": 7176
+              },
+              {
+                "name": "keypress",
+                "duration": 56,
+                "interaction": 7176
+              },
+              {
+                "name": "click",
+                "duration": 56,
+                "interaction": 7176
+              },
+              {
+                "name": "keyup",
+                "duration": 48,
+                "interaction": 7176
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 1090,
+                "duration": 50
+              },
+              {
+                "at": 1805,
+                "duration": 84
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 229,
+              "gaps": [
+                17,
+                33,
+                17,
+                50,
+                33,
+                33,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 50,
+          "blockingTimeInSample": 34
+        },
+        {
+          "lcp": {
+            "at": 1108,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 48,
+                "interaction": 8758
+              },
+              {
+                "name": "keypress",
+                "duration": 48,
+                "interaction": 8758
+              },
+              {
+                "name": "click",
+                "duration": 48,
+                "interaction": 8758
+              },
+              {
+                "name": "keyup",
+                "duration": 64,
+                "interaction": 8758
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 1773,
+                "duration": 78
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 229,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                33,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 33,
+          "blockingTimeInSample": 28
+        },
+        {
+          "lcp": {
+            "at": 1116,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 40,
+                "interaction": 243
+              },
+              {
+                "name": "keypress",
+                "duration": 40,
+                "interaction": 243
+              },
+              {
+                "name": "click",
+                "duration": 40,
+                "interaction": 243
+              },
+              {
+                "name": "keyup",
+                "duration": 40,
+                "interaction": 243
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 1770,
+                "duration": 85
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 229,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                33,
+                33,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 33,
+          "blockingTimeInSample": 35
+        },
+        {
+          "lcp": {
+            "at": 328,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 21204,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 0,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 0,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 0,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 0,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 0,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 0,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 0,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 0,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 0,
+              "encodedBytes": 12460
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 0,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 0,
+              "encodedBytes": 8523
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 40,
+                "interaction": 4287
+              },
+              {
+                "name": "keypress",
+                "duration": 40,
+                "interaction": 4287
+              },
+              {
+                "name": "click",
+                "duration": 40,
+                "interaction": 4287
+              },
+              {
+                "name": "keyup",
+                "duration": 40,
+                "interaction": 4287
+              }
+            ],
+            "laterLongTasks": [
+              {
+                "at": 363,
+                "duration": 101
+              }
+            ],
+            "solution": "true",
+            "scroll": {
+              "distance": 229,
+              "gaps": [
+                17,
+                17,
+                50,
+                33,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 50,
+          "blockingTimeInSample": 51
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-home",
+      "lcpMedian": 124,
+      "clsMax": 0.005555555555555556,
+      "artMaximum": 303768,
+      "maxEvent": 0,
+      "typicalColdEvent": 0,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 124,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 303768,
+          "wireBytes": 384497,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 303768
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 128,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 32,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 303768,
+          "wireBytes": 384497,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 303768
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 100,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0.005555555555555556,
+          "shifts": [
+            {
+              "at": 23,
+              "value": 0.005555555555555556,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 303768,
+          "wireBytes": 384497,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp",
+              "transferBytes": 66604,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust.webp",
+              "transferBytes": 180150,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-signal.webp",
+              "transferBytes": 57014,
+              "encodedBytes": 56714
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 303768
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 88,
+            "element": "rupture-horizon",
+            "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 14591,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-horizon.webp",
+              "transferBytes": 0,
+              "encodedBytes": 66304
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-bust.webp",
+              "transferBytes": 0,
+              "encodedBytes": 179850
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/hero-signal.webp",
+              "transferBytes": 0,
+              "encodedBytes": 56714
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0,
+            "image": 0
+          },
+          "interaction": {
+            "events": [],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 0,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-projects",
+      "lcpMedian": 72,
+      "clsMax": 0.005614035087719298,
+      "artMaximum": 166972,
+      "maxEvent": 24,
+      "typicalColdEvent": 16,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 80,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 35,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 16,
+                "interaction": 8272
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 8272
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 8272
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 72,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 19,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 16,
+                "interaction": 2111
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 2111
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 2111
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 64,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 22,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 166972,
+          "wireBytes": 254494,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 166972,
+              "encodedBytes": 166672
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919,
+            "image": 166972
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 16,
+                "interaction": 5566
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 5566
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 5566
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 60,
+            "element": "rupture-project-art",
+            "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp"
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 21204,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/assets/project-shards.webp",
+              "transferBytes": 0,
+              "encodedBytes": 166672
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0,
+            "image": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 24,
+                "interaction": 9965
+              },
+              {
+                "name": "pointerup",
+                "duration": 16,
+                "interaction": 9965
+              },
+              {
+                "name": "click",
+                "duration": 16,
+                "interaction": 9965
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 155,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scenario": "rupture-article",
+      "lcpMedian": 48,
+      "clsMax": 0.005614035087719298,
+      "artMaximum": 0,
+      "maxEvent": 264,
+      "typicalColdEvent": 248,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 200,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 159,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 248,
+                "interaction": 7777
+              },
+              {
+                "name": "pointerup",
+                "duration": 248,
+                "interaction": 7777
+              },
+              {
+                "name": "click",
+                "duration": 248,
+                "interaction": 7777
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 40,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 248,
+                "interaction": 1842
+              },
+              {
+                "name": "pointerup",
+                "duration": 248,
+                "interaction": 1842
+              },
+              {
+                "name": "click",
+                "duration": 248,
+                "interaction": 1842
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 48,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 120206,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 56013,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 4502,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 56846,
+            "js": 9919
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 264,
+                "interaction": 6582
+              },
+              {
+                "name": "pointerup",
+                "duration": 256,
+                "interaction": 6582
+              },
+              {
+                "name": "click",
+                "duration": 256,
+                "interaction": 6582
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 44,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 53812,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 248,
+                "interaction": 9271
+              },
+              {
+                "name": "pointerup",
+                "duration": 248,
+                "interaction": 9271
+              },
+              {
+                "name": "click",
+                "duration": 248,
+                "interaction": 9271
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 36,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 53812,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 55713
+            },
+            {
+              "url": "http://127.0.0.1:55455/rupture/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 4202
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "pointerdown",
+                "duration": 248,
+                "interaction": 2794
+              },
+              {
+                "name": "pointerup",
+                "duration": 248,
+                "interaction": 2794
+              },
+              {
+                "name": "click",
+                "duration": 248,
+                "interaction": 2794
+              }
+            ],
+            "laterLongTasks": [],
+            "scroll": {
+              "distance": 880,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scenario": "glass-projects",
+      "lcpMedian": 52,
+      "clsMax": 0.005614035087719298,
+      "artMaximum": 0,
+      "maxEvent": 32,
+      "typicalColdEvent": 24,
+      "maxFrameGap": 17,
+      "samples": [
+        {
+          "lcp": {
+            "at": 44,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 32,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 24,
+                "interaction": 6107
+              },
+              {
+                "name": "keypress",
+                "duration": 24,
+                "interaction": 6107
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 6107
+              },
+              {
+                "name": "keyup",
+                "duration": 24,
+                "interaction": 6107
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 297,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 60,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 43,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 24,
+                "interaction": 7634
+              },
+              {
+                "name": "keypress",
+                "duration": 24,
+                "interaction": 7634
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 7634
+              },
+              {
+                "name": "keyup",
+                "duration": 24,
+                "interaction": 7634
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 297,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 52,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0.005614035087719298,
+          "shifts": [
+            {
+              "at": 42,
+              "value": 0.005614035087719298,
+              "nodes": [
+                "BODY"
+              ]
+            }
+          ],
+          "art": 0,
+          "wireBytes": 136976,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 833,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 20866,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 2493,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 5164,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 5417,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 11893,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 9596,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 15186,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 12239,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 3216,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 4171,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 3217,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 12760,
+              "encodedBytes": 12460
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 1260,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 8823,
+              "encodedBytes": 8523
+            }
+          ],
+          "transferByType": {
+            "css": 26863,
+            "js": 90271
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 24,
+                "interaction": 9068
+              },
+              {
+                "name": "keypress",
+                "duration": 24,
+                "interaction": 9068
+              },
+              {
+                "name": "click",
+                "duration": 24,
+                "interaction": 9068
+              },
+              {
+                "name": "keyup",
+                "duration": 32,
+                "interaction": 9068
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 297,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        },
+        {
+          "lcp": {
+            "at": 36,
+            "element": "H1",
+            "url": null
+          },
+          "cls": 0,
+          "shifts": [],
+          "art": 0,
+          "wireBytes": 21204,
+          "loads": [
+            {
+              "url": "http://127.0.0.1:55455/core/base.css",
+              "transferBytes": 0,
+              "encodedBytes": 533
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/surfaces.css",
+              "transferBytes": 0,
+              "encodedBytes": 4864
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.css",
+              "transferBytes": 0,
+              "encodedBytes": 20566
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/theme.js",
+              "transferBytes": 0,
+              "encodedBytes": 2193
+            },
+            {
+              "url": "http://127.0.0.1:55455/core/site.js",
+              "transferBytes": 0,
+              "encodedBytes": 5117
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/events.js",
+              "transferBytes": 0,
+              "encodedBytes": 11593
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/world.js",
+              "transferBytes": 0,
+              "encodedBytes": 9296
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/runtime.js",
+              "transferBytes": 0,
+              "encodedBytes": 14886
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/regions.js",
+              "transferBytes": 0,
+              "encodedBytes": 11939
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/materials.js",
+              "transferBytes": 0,
+              "encodedBytes": 2916
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/catalog.js",
+              "transferBytes": 0,
+              "encodedBytes": 3871
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/color.js",
+              "transferBytes": 0,
+              "encodedBytes": 2917
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/components/paint.js",
+              "transferBytes": 0,
+              "encodedBytes": 12460
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/optics/transport.js",
+              "transferBytes": 0,
+              "encodedBytes": 960
+            },
+            {
+              "url": "http://127.0.0.1:55455/glass/environment/render.js",
+              "transferBytes": 0,
+              "encodedBytes": 8523
+            }
+          ],
+          "transferByType": {
+            "css": 0,
+            "js": 0
+          },
+          "interaction": {
+            "events": [
+              {
+                "name": "keydown",
+                "duration": 32,
+                "interaction": 6722
+              },
+              {
+                "name": "keypress",
+                "duration": 32,
+                "interaction": 6722
+              },
+              {
+                "name": "click",
+                "duration": 32,
+                "interaction": 6722
+              },
+              {
+                "name": "keyup",
+                "duration": 32,
+                "interaction": 6722
+              }
+            ],
+            "laterLongTasks": [],
+            "solution": "true",
+            "scroll": {
+              "distance": 297,
+              "gaps": [
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17,
+                17
+              ]
+            }
+          },
+          "scrollP50": 17,
+          "scrollP95": 17,
+          "blockingTimeInSample": 0
+        }
+      ]
+    }
+  ],
+  "ruptureOutline": {
+    "browser": "Chrome/158.0.8127.108",
+    "cases": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 9275
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 9275
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 9275
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 24,
+            "id": 5730
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 24,
+            "id": 5730
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 24,
+            "id": 5730
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 24,
+            "id": 5730
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerover",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "mouseover",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 16,
+            "id": 4041
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 16,
+            "id": 4041
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 16,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 4041
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "keydown",
+            "duration": 16,
+            "id": 117
+          },
+          {
+            "type": "event",
+            "name": "keypress",
+            "duration": 16,
+            "id": 117
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 16,
+            "id": 117
+          },
+          {
+            "type": "event",
+            "name": "keyup",
+            "duration": 16,
+            "id": 117
+          }
+        ]
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "scrollY": 0,
+        "events": [
+          {
+            "type": "event",
+            "name": "pointerover",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerenter",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "mouseover",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerdown",
+            "duration": 32,
+            "id": 467
+          },
+          {
+            "type": "event",
+            "name": "mousedown",
+            "duration": 32,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "pointerup",
+            "duration": 24,
+            "id": 467
+          },
+          {
+            "type": "event",
+            "name": "mouseup",
+            "duration": 24,
+            "id": 0
+          },
+          {
+            "type": "event",
+            "name": "click",
+            "duration": 24,
+            "id": 467
+          }
+        ]
+      }
+    ]
+  },
+  "capturedCadence": [
+    {
+      "scene": "about-home",
+      "frames": 26,
+      "captureGapP50": 49.99804496765137,
+      "captureGapP95": 66.66398048400879
+    },
+    {
+      "scene": "about-projects",
+      "frames": 23,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 99.99608993530273
+    },
+    {
+      "scene": "archive-about",
+      "frames": 23,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 99.99608993530273
+    },
+    {
+      "scene": "archive-article",
+      "frames": 23,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 333.31990242004395
+    },
+    {
+      "scene": "archive-home",
+      "frames": 28,
+      "captureGapP50": 49.99804496765137,
+      "captureGapP95": 66.66398048400879
+    },
+    {
+      "scene": "article-archive",
+      "frames": 25,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 66.66421890258789
+    },
+    {
+      "scene": "article-archive-history",
+      "frames": 41,
+      "captureGapP50": 33.331871032714844,
+      "captureGapP95": 34.37304496765137
+    },
+    {
+      "scene": "click-through-arrival",
+      "frames": 24,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 66.66421890258789
+    },
+    {
+      "scene": "home-about",
+      "frames": 24,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 66.66398048400879
+    },
+    {
+      "scene": "home-archive",
+      "frames": 27,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 89.51616287231445
+    },
+    {
+      "scene": "home-projects",
+      "frames": 25,
+      "captureGapP50": 49.997806549072266,
+      "captureGapP95": 116.66202545166016
+    },
+    {
+      "scene": "mobile-cold",
+      "frames": 88,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 183.32576751708984
+    },
+    {
+      "scene": "mobile-route-optics",
+      "frames": 51,
+      "captureGapP50": 16.666173934936523,
+      "captureGapP95": 299.9880313873291
+    },
+    {
+      "scene": "no-api-or-storage-fallback",
+      "frames": 26,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 69.84496116638184
+    },
+    {
+      "scene": "pause-resume",
+      "frames": 31,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 49.99804496765137
+    },
+    {
+      "scene": "projects-archive",
+      "frames": 23,
+      "captureGapP50": 33.33306312561035,
+      "captureGapP95": 108.5360050201416
+    },
+    {
+      "scene": "projects-home",
+      "frames": 28,
+      "captureGapP50": 49.997806549072266,
+      "captureGapP95": 71.39086723327637
+    },
+    {
+      "scene": "startup-cold",
+      "frames": 32,
+      "captureGapP50": 49.99804496765137,
+      "captureGapP95": 499.97997283935547
+    },
+    {
+      "scene": "startup-reduced",
+      "frames": 5,
+      "captureGapP50": 33.332109451293945,
+      "captureGapP95": 66.66398048400879
+    },
+    {
+      "scene": "startup-warm",
+      "frames": 15,
+      "captureGapP50": 83.32991600036621,
+      "captureGapP95": 99.99608993530273
+    },
+    {
+      "scene": "trim-and-caustic",
+      "frames": 8,
+      "captureGapP50": 33.331871032714844,
+      "captureGapP95": 33.332109451293945
+    }
+  ]
+}

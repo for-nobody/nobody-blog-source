@@ -26,9 +26,9 @@ npm run server
 
 ### 界面
 
-每条 URL 由 Hexo 生成两套独立模板。默认的暗色 rupture 直接输出为可读页面，glass 位于原生 `<template>` 中，按保存的偏好同址加载。两套界面共享文章、导航、项目和技能数据，亮暗切换已移除。glass 当前沿用暗色迁移基线。
+Rupture 是唯一正式生产界面。Hexo 直接输出可读的 Rupture 页面，首次访问和关闭 JavaScript 时均显示 Rupture。Glass 光学实验以 `CLOSED — EXPERIMENT FAILED - ARCHIVED` 结项。实验模板、代码和衍生资源保留，继续共享文章、导航、项目与技能数据。[Glass 结项记录](artifacts/07G/experiment-closeout.md)
 
-正式切换界面安排在 glass 重设计后。目前可从浏览器开发者工具执行 `nobodyLabTheme.set('glass')` 或 `nobodyLabTheme.set('rupture')`，保存后页面会在当前 URL 重载。新偏好键为 `nobody-lab-ui`，旧 `v2` 偏好迁移至 glass，旧 `v3` 与 `acid` 偏好迁移至 rupture。关闭 JavaScript 时呈现 rupture，导航、文章及各类项目均可访问。
+开发者可从浏览器控制台执行 `nobodyLabTheme.set('glass')` 查看实验，执行 `nobodyLabTheme.set('rupture')` 恢复正式界面。切换在同一 URL 重载，`nobodyLabTheme.get()` 返回当前界面。现有 `nobody-lab-ui` 有效偏好跨页和刷新保留。仅存在旧 `v2`、`v3` 或 `acid` 偏好时迁移到 Rupture。
 
 两套模板与资源分别位于 `hexo-core/themes/nobody-lab/layout/{glass,rupture}/` 和 `source/{glass,rupture}/`。共用启动模板在 `layout/shared/`，归档和项目交互在 `source/core/site.js`，构建时数据适配在 `scripts/`。运行所需的 WebP 随主题维护。`_design_backup/` 保存早期静态原型。候选原图按主题和批次保存在 `art_resources/`，通过独立的衍生文件接入主题。[候选资源管理](art_resources/README.md)
 
@@ -61,11 +61,13 @@ tags: [Hexo]
 
 需要复跑 Stage 2.5 联合验收时，先运行 `npm run clean` 和 `npm run build`，再运行 `npm run test:acceptance`。它使用真实构建，检查全部生成路由、双主题内容、首屏和移动节流性能。每次验收在 `artifacts/runs/06C/` 下创建独立目录，亦可通过 `THEME_EVIDENCE` 指定新的运行目录。
 
+Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场和性能证据。功能复核入口为 `npm run test:glass-visual`、`npm run test:glass-optics` 和 `npm run test:glass-continuity`，每次指定独立的验收目录。[历史审阅与复现](artifacts/07G/README.md)
+
 精选报告与截图随源仓库维护。完整截图、录制帧和运行日志保存在本地运行目录。[证据索引](artifacts/README.md) · [06C 桌面预览](artifacts/06C/pages/rupture-home-1440.png) · [06C 手机预览](artifacts/06C/pages/rupture-home-390.png)
 
 ## 部署状态
 
-`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io`，现有部署配置指向 `main`。Stage 2.5 已完成双主题架构、rupture 第一版、联合验收和资源与证据管理 06D。维护者已验收 rupture 强化 06E，母卡与三张子卡均已归档。后续依次推进 glass 重设计、正式主题切换与 404，以及生产 URL、SEO、Sitemap、Robots 和 Pages 发布与公网验收。[开发记录](tasks/README.md) · [06E 归档](tasks/completed_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [验收证据](artifacts/06E/README.md)
+`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io` 的 `main` 分支。Rupture 06E 设计已验收。Glass 实验已结束，原正式双主题切换计划随之取消。自定义 404、生产 URL、SEO、Sitemap、Robots、Pages 发布与公网验收仍待后续任务。[开发记录](tasks/README.md) · [06E 归档](tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [验收证据](artifacts/06E/README.md)
 
 InputFlow 的独立详情页正在建设，正式目标为 `https://solutions.for-nobody.com/input-flow`。博客卡片提供 GitHub 仓库入口，首次正式发布前将核验详情页状态。
 

@@ -10,7 +10,7 @@ const {
 } = require('./site-fixture.cjs');
 
 function cards(document) {
-  return [...document.querySelectorAll('.article-card-waterfall')];
+  return [...document.querySelectorAll('[data-archive-item]')];
 }
 
 function cardPaths(document) {
@@ -67,7 +67,7 @@ function cardPathsFor(view) {
 }
 
 test('JS syntax and independent theme assets', () => {
-  for (const name of ['core/site.js', 'glass/theme.js', 'glass/motion.js', 'rupture/theme.js']) {
+  for (const name of ['core/site.js', 'glass/theme.js', 'glass/environment/regions.js', 'rupture/theme.js']) {
     execFileSync(process.execPath, ['--check', path.join(project, 'themes/nobody-lab/source', name)]);
   }
   for (const name of ['core/base.css', 'glass/theme.css', 'rupture/theme.css']) {
@@ -90,25 +90,25 @@ test('zero posts render the home, archive empty state, about and projects', t =>
   t.after(fixture.close);
   assert.equal(inspectOutput(fixture).length, 4);
   const archive = page(fixture, '/archives/');
-  assert.equal(archive.querySelector('.archive-empty').textContent.trim(), '暂无文章。');
+  assert.equal(archive.querySelector('[data-archive-empty]').textContent.trim(), '暂无文章。');
   assert.deepEqual(cardPaths(archive), []);
   assert.equal(archive.querySelector('#articlesTree'), null);
 
   const about = page(fixture, '/about/');
-  const constellation = about.querySelector('.skills-constellation');
-  assert.equal(constellation.querySelector('h2').textContent.replace(/\s/g, ''), '◆技能◆');
-  assert.deepEqual([...constellation.querySelectorAll('.skill-node')].map(node => [
-    node.querySelector('.node-label').textContent,
-    node.querySelector('.node-core[aria-hidden="true"] i')?.className ?? node.querySelector('.node-core[aria-hidden="true"] b').textContent
+  const matrix = about.querySelector('[data-skill-matrix]');
+  assert.equal(matrix.querySelectorAll(':scope > [data-optic-view][aria-hidden="true"]').length, 1);
+  assert.deepEqual([...matrix.querySelectorAll('li[data-skill][tabindex="0"]')].map(node => [
+    node.dataset.skill,
+    node.querySelector('.node-label').textContent
   ]), [
-    ['QT', 'Qt'], ['React', 'fab fa-react'], ['Node.js', 'fab fa-node-js'], ['Docker', 'fab fa-docker'],
-    ['数据库', 'fas fa-database'], ['NGINX', 'N'], ['Python', 'fab fa-python']
+    ['qt', 'QT'], ['react', 'React'], ['node', 'Node.js'], ['docker', 'Docker'],
+    ['database', '数据库'], ['nginx', 'NGINX'], ['python', 'Python']
   ]);
-  assert.equal(constellation.querySelectorAll('svg[aria-hidden="true"] polygon').length, 1);
-  assert.doesNotMatch(constellation.outerHTML, /glow-bar|--fill\b/);
+  assert.equal(matrix.querySelectorAll('.optic-skill-symbol[aria-hidden="true"]').length, 7);
+  assert.doesNotMatch(matrix.outerHTML, /glow-bar|--fill\b|\d+%/);
 
   const projects = page(fixture, '/projects/');
-  const categories = [...projects.querySelectorAll('.project-tag-btn')];
+  const categories = [...projects.querySelectorAll('[data-project-toggle]')];
   assert.deepEqual(categories.map(button => button.textContent.trim()), ['C++', '算法', '解决方案']);
   const panels = [...projects.querySelectorAll('.project-category-panel')];
   assert.deepEqual(panels.map(panel => panel.id), ['panel-cpp', 'panel-algorithm', 'panel-solution']);
@@ -125,7 +125,7 @@ test('project data renders one InputFlow card with the planned and repository li
   const projects = page(fixture, '/projects/');
   for (const id of ['panel-cpp', 'panel-algorithm']) {
     const panel = projects.getElementById(id);
-    assert.equal(panel.querySelector('h3').textContent, '暂无项目');
+    assert.equal(panel.querySelector('[data-project-empty]').textContent, '暂无项目');
     assert.equal(panel.querySelector('.project-card'), null);
   }
   const cards = projects.querySelectorAll('#panel-solution .project-card');
@@ -157,7 +157,7 @@ test('empty and missing project data keep all three empty states', t => {
     const fixture = buildFixture(0, '', { projects });
     t.after(fixture.close);
     const document = page(fixture, '/projects/');
-    assert.deepEqual([...document.querySelectorAll('.project-empty-state h3')].map(title => title.textContent),
+    assert.deepEqual([...document.querySelectorAll('[data-project-empty]')].map(title => title.textContent),
       ['暂无项目', '暂无项目', '暂无项目']);
     assert.equal(document.querySelectorAll('.project-card').length, 0);
   }
@@ -184,9 +184,12 @@ test('project data rejects invalid entries and links, and escapes valid text', t
   assert.equal(card.querySelector('h3').textContent, title);
   assert.equal(card.querySelector('.project-description').textContent, base.description);
   assert.equal(card.querySelector('dl, a, example, p b'), null);
-  assert.equal(document.querySelector('#panel-algorithm h3').textContent, '暂无项目');
+  assert.equal(document.querySelector('#panel-algorithm [data-project-empty]').textContent, '暂无项目');
   const live = document.querySelector('#panel-solution .project-card');
   assert.equal(live.querySelector('a').getAttribute('href'), 'http://example.org/project');
+  const exhibitForms = card => [...card.querySelectorAll('[data-exhibit] [data-optic]')].map(node => node.dataset.optic);
+  assert.deepEqual(exhibitForms(card), ['slab', 'polyhedral', 'sphere']);
+  assert.deepEqual(exhibitForms(live), ['lens', 'prism', 'slab']);
   assert.equal(live.querySelector('.project-status'), null);
   assert.equal(document.querySelectorAll('.project-card').length, 2);
 });
@@ -198,13 +201,24 @@ test('one fixture post is visible and linked under all and other', t => {
   const archive = page(fixture, '/archives/');
   assert.deepEqual(cardPaths(archive), [singlePostPath]);
   assert.equal(cards(archive)[0].dataset.category, 'other');
-  assert.equal(archive.querySelector('.droplet-article'), null);
+  assert.equal(archive.querySelector('[data-archive-branch] li'), null);
   assert.equal(archive.querySelector('article[hidden]'), null);
   const post = page(fixture, singlePostPath);
   assert.equal(post.querySelector('h1').textContent, singlePost.title);
   assert.equal(post.querySelector('time').dateTime, singlePost.date);
   assert.equal(post.querySelector('.post-content p').textContent, singlePost.body);
   assert.deepEqual([...post.querySelectorAll('.post-taxonomies li')].map(li => li.textContent.trim()), singlePost.tags);
+});
+
+test('generic pages reuse the quiet reading plane and shared prose', t => {
+  const fixture = buildFixture(0, '/preview/blog', { genericPage: '通用页面正文。' });
+  t.after(fixture.close);
+  const glass = page(fixture, '/ordinary/');
+  const rupture = page(fixture, '/ordinary/', 'rupture');
+  assert.equal(glass.querySelector('main').dataset.scene, 'quiet');
+  assert.equal(glass.querySelector('main h1').textContent, '普通页面');
+  assert.equal(glass.querySelector('.reading-slab [data-prose]').innerHTML, rupture.querySelector('[data-prose]').innerHTML);
+  assert.equal(glass.querySelector('[data-prose] p').textContent, '通用页面正文。');
 });
 
 test('13 posts, same-day ordering, taxonomy mapping, pagination, escaped text and nested base paths', t => {
@@ -226,17 +240,17 @@ test('13 posts, same-day ordering, taxonomy mapping, pagination, escaped text an
     const expected = expectedGroups[expectedArchiveOrder[index] - 1];
     assert.deepEqual(card.dataset.category.split(' ').sort(), expected.length ? [...expected].sort() : ['other']);
   }
-  assert.deepEqual([...first.querySelectorAll('.tree-category')].map(group => [
+  assert.deepEqual([...first.querySelectorAll('[data-archive-branch]')].map(group => [
     group.dataset.category,
-    [...group.querySelectorAll('.droplet-title')].map(link => link.getAttribute('href'))
+    [...group.querySelectorAll('[aria-controls] ~ div a')].map(link => link.getAttribute('href'))
   ]), ['tech', 'life', 'thought', 'tutorial'].map(key => [
     key,
     cards(first).filter(card => card.dataset.category.split(' ').includes(key))
       .map(card => card.querySelector('h2 a').getAttribute('href'))
   ]));
   assert.ok(!first.querySelector('note'));
-  assert.equal(first.querySelector('.card-glass-body h2').textContent, testTitle);
-  const summary = first.querySelector('.card-glass-body p');
+  assert.equal(first.querySelector('[data-archive-item] h2').textContent, testTitle);
+  const summary = first.querySelector('[data-archive-item] .slice-summary');
   assert.match(summary.textContent, /摘要 粗体 & <示例>/);
   assert.equal(summary.children.length, 0);
   assert.equal(Array.from(summary.textContent).length, 151);

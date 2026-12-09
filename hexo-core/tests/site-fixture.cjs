@@ -94,7 +94,7 @@ function writeManyPosts(posts, media) {
   ));
 }
 
-function buildFixture(count, prefix = '', { projects } = {}) {
+function buildFixture(count, prefix = '', { projects, genericPage } = {}) {
   assert.ok([0, 1, 13].includes(count), 'unsupported fixture count');
   const directory = createTemporaryDirectory();
   try {
@@ -106,6 +106,11 @@ function buildFixture(count, prefix = '', { projects } = {}) {
     fs.mkdirSync(posts);
     if (count === 1) writeSinglePost(posts);
     if (count === 13) writeManyPosts(posts, path.join(fixtureSource, fixtureMedia));
+    if (genericPage) {
+      const ordinaryPage = path.join(fixtureSource, 'ordinary');
+      fs.mkdirSync(ordinaryPage);
+      fs.writeFileSync(path.join(ordinaryPage, 'index.md'), '---\ntitle: 普通页面\n---\n\n' + genericPage);
+    }
     if (projects !== undefined) {
       const data = path.join(fixtureSource, '_data');
       fs.mkdirSync(data, { recursive: true });

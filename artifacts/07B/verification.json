@@ -1,0 +1,4149 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "runs": {
+    "baseline": "artifacts/runs/07B/start-20261207T114446100Z",
+    "prototype": "artifacts/runs/07B/prototype-20261207T120721790Z",
+    "joint": "artifacts/runs/07B/verification-20261207T120143087Z"
+  },
+  "verification": {
+    "world-and-optics": "PASS",
+    "pointer-lens": "PASS",
+    "rigid-attraction": "PASS",
+    "continuity-and-lifecycle": "PASS",
+    "fallback-and-render-options": "PASS",
+    "performance": "PASS"
+  },
+  "optics": {
+    "clock": [
+      {
+        "version": 1,
+        "time": 1796645242697,
+        "phase": 0.22285416666666666
+      },
+      {
+        "version": 1,
+        "time": 1796645243054,
+        "phase": 0.23029166666666667
+      }
+    ],
+    "clear": {
+      "hash": 2901423355,
+      "edge": 2.514524647887324,
+      "cols": 71,
+      "rows": 64
+    },
+    "refractory": {
+      "hash": 122312552,
+      "edge": 3.24493838028169,
+      "cols": 71,
+      "rows": 64
+    },
+    "diffusePixels": {
+      "hash": 3139532632,
+      "edge": 0.5294894366197183,
+      "cols": 71,
+      "rows": 64
+    },
+    "reflected": {
+      "hash": 4001815143,
+      "edge": 2.5288292253521125,
+      "cols": 71,
+      "rows": 64
+    },
+    "displaced": {
+      "reflection": 0.05493302319080161,
+      "thickness": 24.150000000000002,
+      "dispersion": 0.5796000000000001,
+      "displacement": 27.627600000000005,
+      "roughness": 0.035,
+      "transmission": 0.9211999999999999,
+      "color": [
+        1,
+        0.98,
+        0.96
+      ]
+    },
+    "originalCausticPixels": {
+      "hash": 2484369769,
+      "edge": 21.154671717171716,
+      "cols": 36,
+      "rows": 176
+    },
+    "movedCausticPixels": {
+      "hash": 2611108260,
+      "edge": 9.877840909090908,
+      "cols": 36,
+      "rows": 176
+    },
+    "a": {
+      "light": {
+        "direction": 0,
+        "temperature": 5255.71585540894,
+        "intensity": 1,
+        "key": {
+          "x": 40,
+          "y": 258,
+          "z": 2,
+          "direction": 0,
+          "aperture": 65
+        },
+        "area": {
+          "x": 203,
+          "y": -260,
+          "z": 4,
+          "intensity": 0.63
+        },
+        "rim": {
+          "x": 930,
+          "y": 110,
+          "z": 4,
+          "intensity": 0.26
+        },
+        "spectrum": [
+          0.955571585540894,
+          0.9703810570272626,
+          0.9851905285136313,
+          1,
+          1.0148094714863687,
+          1.0296189429727374,
+          1.044428414459106
+        ]
+      },
+      "main": {
+        "power": 5.797123433638298,
+        "bands": [
+          {
+            "flux": 0.8278154868404188,
+            "center": 332.1594673631561,
+            "width": 33.62384636477039,
+            "concentration": 0.02461989261608595
+          },
+          {
+            "flux": 0.8040952089996869,
+            "center": 332.3044472861822,
+            "width": 32.65847665328019,
+            "concentration": 0.024621332389026918
+          },
+          {
+            "flux": 0.8163669088476696,
+            "center": 330.56670634353225,
+            "width": 32.72703348121101,
+            "concentration": 0.024944726790356843
+          },
+          {
+            "flux": 0.8286386086956523,
+            "center": 329.3317109459366,
+            "width": 32.77255344873616,
+            "concentration": 0.025284529934227872
+          },
+          {
+            "flux": 0.8409103085436344,
+            "center": 328.1231990325196,
+            "width": 32.81467810819528,
+            "concentration": 0.025626041668640406
+          },
+          {
+            "flux": 0.8531820083916175,
+            "center": 327.1132108652728,
+            "width": 32.848138423655335,
+            "concentration": 0.02597352694353008
+          },
+          {
+            "flux": 0.8261149033196172,
+            "center": 328.2963382692075,
+            "width": 31.78598202776169,
+            "concentration": 0.025989912867819952
+          }
+        ]
+      },
+      "branch": {
+        "power": 0.5356955517232155,
+        "bands": [
+          {
+            "flux": 0.07312792110390814,
+            "center": 462.9955801961811,
+            "width": 41.17733764033079,
+            "concentration": 0.0017759264025919838
+          },
+          {
+            "flux": 0.07426125938942521,
+            "center": 462.85502595935407,
+            "width": 40.06883354982152,
+            "concentration": 0.0018533421817006198
+          },
+          {
+            "flux": 0.07539459767494228,
+            "center": 462.74325111961747,
+            "width": 39.18385870583411,
+            "concentration": 0.0019241238654149374
+          },
+          {
+            "flux": 0.07652793596045936,
+            "center": 462.664671915106,
+            "width": 38.55997350661088,
+            "concentration": 0.001984647005717965
+          },
+          {
+            "flux": 0.07766127424597644,
+            "center": 462.58843393219536,
+            "width": 37.95336637268247,
+            "concentration": 0.0020462288768638547
+          },
+          {
+            "flux": 0.0787946125314935,
+            "center": 462.5251973367433,
+            "width": 37.44926652149439,
+            "concentration": 0.002104036202852425
+          },
+          {
+            "flux": 0.07992795081701057,
+            "center": 462.45200542270305,
+            "width": 36.864782690319444,
+            "concentration": 0.0021681383961609344
+          }
+        ]
+      },
+      "parts": {
+        "hair": {
+          "x": 783,
+          "y": 408,
+          "incident": 0,
+          "angle": -0.19523956191001718,
+          "roughness": 0.16,
+          "flux": 0.16893999292012962,
+          "reflect": 0.8937254901960784,
+          "landing": 375.1720516323002
+        },
+        "face": {
+          "x": 792,
+          "y": 437,
+          "incident": 0,
+          "angle": -0.05693617521341851,
+          "roughness": 0.02,
+          "flux": 0.2950303863476136,
+          "reflect": 0.36510995047162775,
+          "landing": 428.0513487031124
+        },
+        "shoulder": {
+          "x": 791,
+          "y": 490,
+          "incident": 0,
+          "angle": 0.09477996307772288,
+          "roughness": 0.09,
+          "flux": 0.24066516537560187,
+          "reflect": 0.04247434160869976,
+          "landing": 505.0202379329313
+        }
+      },
+      "surfaces": {
+        "convex": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.080000000000002,
+          "dispersion": 0.24080000000000001,
+          "displacement": 11.5584,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prism": {
+          "reflection": 0.05492819350958253,
+          "thickness": 23.92,
+          "dispersion": 0.57408,
+          "displacement": 12.438400000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "sphere": {
+          "reflection": 0.048324661820627654,
+          "thickness": 62.720000000000006,
+          "dispersion": 0.6272000000000001,
+          "displacement": 30.105600000000003,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.83,
+          "dispersion": 0.0483,
+          "displacement": 2.3184,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "giant": {
+          "reflection": 0.048324661820627654,
+          "thickness": 204.4,
+          "dispersion": 2.044,
+          "displacement": 98.112,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "concave": {
+          "reflection": 0.048324661820627654,
+          "thickness": 26.320000000000004,
+          "dispersion": 0.26320000000000005,
+          "displacement": 12.633600000000001,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tinted": {
+          "reflection": 0.049955484598958794,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.28980000000000006,
+          "displacement": 11.8335,
+          "roughness": 0.045,
+          "transmission": 0.6163333333333333,
+          "color": [
+            0.38,
+            0.94,
+            0.83
+          ]
+        },
+        "frosted": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "bust": {
+          "reflection": 0.05492819350958253,
+          "thickness": 28.75,
+          "dispersion": 0.6900000000000001,
+          "displacement": 14.950000000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "branch-screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.37,
+          "dispersion": 0.0437,
+          "displacement": 2.0976,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        }
+      },
+      "segmentCount": 385,
+      "dispersionFan": [
+        {
+          "nm": 435,
+          "angle": 0.23265303210366872
+        },
+        {
+          "nm": 470,
+          "angle": 0.2246918552059115
+        },
+        {
+          "nm": 505,
+          "angle": 0.21835859496154242
+        },
+        {
+          "nm": 535,
+          "angle": 0.2139057988511467
+        },
+        {
+          "nm": 570,
+          "angle": 0.20958580906995417
+        },
+        {
+          "nm": 605,
+          "angle": 0.20600293738638753
+        },
+        {
+          "nm": 655,
+          "angle": 0.20185680285304497
+        }
+      ]
+    },
+    "grazing": {
+      "reflection": 0.7394669433658941,
+      "thickness": 24.150000000000002,
+      "dispersion": 0.24150000000000002,
+      "displacement": 16.14186,
+      "roughness": 0.025,
+      "transmission": 0.96,
+      "color": [
+        1,
+        1,
+        1
+      ]
+    },
+    "tilted": {
+      "light": {
+        "direction": -0.085,
+        "temperature": 5255.71585540894,
+        "intensity": 1,
+        "key": {
+          "x": 40,
+          "y": 258,
+          "z": 2,
+          "direction": -0.085,
+          "aperture": 65
+        },
+        "area": {
+          "x": 203,
+          "y": -260,
+          "z": 4,
+          "intensity": 0.63
+        },
+        "rim": {
+          "x": 930,
+          "y": 110,
+          "z": 4,
+          "intensity": 0.26
+        },
+        "spectrum": [
+          0.955571585540894,
+          0.9703810570272626,
+          0.9851905285136313,
+          1,
+          1.0148094714863687,
+          1.0296189429727374,
+          1.044428414459106
+        ]
+      },
+      "main": {
+        "power": 4.893154042333948,
+        "bands": [
+          {
+            "flux": 0.6838475760855633,
+            "center": 341.17599124073934,
+            "width": 28.857442917296943,
+            "concentration": 0.023697441871250138
+          },
+          {
+            "flux": 0.6944458623179115,
+            "center": 338.8750045356451,
+            "width": 28.854070457902218,
+            "concentration": 0.024067518076213913
+          },
+          {
+            "flux": 0.7050441485502601,
+            "center": 337.02189896959266,
+            "width": 28.846574733094155,
+            "concentration": 0.024441173868084937
+          },
+          {
+            "flux": 0.7156424347826087,
+            "center": 335.70716533545175,
+            "width": 28.83888492471204,
+            "concentration": 0.024815190901135525
+          },
+          {
+            "flux": 0.6880175251720645,
+            "center": 336.81181268793455,
+            "width": 27.728012729592773,
+            "concentration": 0.02481308458279004
+          },
+          {
+            "flux": 0.6980580068658688,
+            "center": 335.73715722533507,
+            "width": 27.72177560147969,
+            "concentration": 0.025180854823332783
+          },
+          {
+            "flux": 0.708098488559672,
+            "center": 334.4857517558827,
+            "width": 27.713135878864367,
+            "concentration": 0.025551005546785077
+          }
+        ]
+      },
+      "branch": {
+        "power": 0.41387548764414894,
+        "bands": [
+          {
+            "flux": 0.05649823656351859,
+            "center": 445.68509196965846,
+            "width": 39.3004045758911,
+            "concentration": 0.001437599362480292
+          },
+          {
+            "flux": 0.05737384759682901,
+            "center": 445.80207873678694,
+            "width": 38.247875788074936,
+            "concentration": 0.0015000531771941499
+          },
+          {
+            "flux": 0.05824945863013943,
+            "center": 445.8953968476745,
+            "width": 37.40735984626693,
+            "concentration": 0.0015571657253954116
+          },
+          {
+            "flux": 0.05912506966344986,
+            "center": 445.961128066463,
+            "width": 36.81469506714257,
+            "concentration": 0.001606018182565893
+          },
+          {
+            "flux": 0.06000068069676029,
+            "center": 446.02498577748037,
+            "width": 36.23834710274638,
+            "concentration": 0.0016557234392242201
+          },
+          {
+            "flux": 0.0608762917300707,
+            "center": 446.07800715385116,
+            "width": 35.75932066835737,
+            "concentration": 0.0017023894915302118
+          },
+          {
+            "flux": 0.061751902763381133,
+            "center": 446.1394256633103,
+            "width": 35.20382623694882,
+            "concentration": 0.0017541247462063737
+          }
+        ]
+      },
+      "parts": {
+        "hair": {
+          "x": 783,
+          "y": 408,
+          "incident": -0.052700000000000004,
+          "angle": -0.238846900128327,
+          "roughness": 0.16,
+          "flux": 0.2567330066564554,
+          "reflect": 1.289993408446255,
+          "landing": 367.57984788962744
+        },
+        "face": {
+          "x": 792,
+          "y": 437,
+          "incident": -0.052700000000000004,
+          "angle": -0.10868149827891818,
+          "roughness": 0.02,
+          "flux": 0.2739790726007561,
+          "reflect": 0.25092180068848063,
+          "landing": 419.8695050264681
+        },
+        "shoulder": {
+          "x": 791,
+          "y": 490,
+          "incident": -0.052700000000000004,
+          "angle": 0.04519384242364599,
+          "roughness": 0.09,
+          "flux": 0.1398964150433929,
+          "reflect": 0.025364679938315916,
+          "landing": 497.14549261549064
+        }
+      },
+      "surfaces": {
+        "convex": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.080000000000002,
+          "dispersion": 0.24080000000000001,
+          "displacement": 11.5584,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prism": {
+          "reflection": 0.05492819350958253,
+          "thickness": 23.92,
+          "dispersion": 0.57408,
+          "displacement": 12.438400000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "sphere": {
+          "reflection": 0.048324661820627654,
+          "thickness": 62.720000000000006,
+          "dispersion": 0.6272000000000001,
+          "displacement": 30.105600000000003,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.83,
+          "dispersion": 0.0483,
+          "displacement": 2.3184,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "giant": {
+          "reflection": 0.048324661820627654,
+          "thickness": 204.4,
+          "dispersion": 2.044,
+          "displacement": 98.112,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "concave": {
+          "reflection": 0.048324661820627654,
+          "thickness": 26.320000000000004,
+          "dispersion": 0.26320000000000005,
+          "displacement": 12.633600000000001,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tinted": {
+          "reflection": 0.049955484598958794,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.28980000000000006,
+          "displacement": 11.8335,
+          "roughness": 0.045,
+          "transmission": 0.6163333333333333,
+          "color": [
+            0.38,
+            0.94,
+            0.83
+          ]
+        },
+        "frosted": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "bust": {
+          "reflection": 0.05492819350958253,
+          "thickness": 28.75,
+          "dispersion": 0.6900000000000001,
+          "displacement": 14.950000000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "branch-screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.37,
+          "dispersion": 0.0437,
+          "displacement": 2.0976,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        }
+      },
+      "segmentCount": 361,
+      "dispersionFan": [
+        {
+          "nm": 435,
+          "angle": 0.13847494667707505
+        },
+        {
+          "nm": 470,
+          "angle": 0.1309503463728331
+        },
+        {
+          "nm": 505,
+          "angle": 0.1249574056082357
+        },
+        {
+          "nm": 535,
+          "angle": 0.12074022232672188
+        },
+        {
+          "nm": 570,
+          "angle": 0.11664595924789711
+        },
+        {
+          "nm": 605,
+          "angle": 0.11324817981709939
+        },
+        {
+          "nm": 655,
+          "angle": 0.10931385649565728
+        }
+      ]
+    },
+    "moved": {
+      "light": {
+        "direction": 0,
+        "temperature": 5255.71585540894,
+        "intensity": 1,
+        "key": {
+          "x": 40,
+          "y": 258,
+          "z": 2,
+          "direction": 0,
+          "aperture": 65
+        },
+        "area": {
+          "x": 203,
+          "y": -260,
+          "z": 4,
+          "intensity": 0.63
+        },
+        "rim": {
+          "x": 930,
+          "y": 110,
+          "z": 4,
+          "intensity": 0.26
+        },
+        "spectrum": [
+          0.955571585540894,
+          0.9703810570272626,
+          0.9851905285136313,
+          1,
+          1.0148094714863687,
+          1.0296189429727374,
+          1.044428414459106
+        ]
+      },
+      "main": {
+        "power": 5.797123433638298,
+        "bands": [
+          {
+            "flux": 0.8278154868404188,
+            "center": 332.1594673631561,
+            "width": 33.62384636477039,
+            "concentration": 0.02461989261608595
+          },
+          {
+            "flux": 0.8040952089996869,
+            "center": 332.3044472861822,
+            "width": 32.65847665328019,
+            "concentration": 0.024621332389026918
+          },
+          {
+            "flux": 0.8163669088476696,
+            "center": 330.56670634353225,
+            "width": 32.72703348121101,
+            "concentration": 0.024944726790356843
+          },
+          {
+            "flux": 0.8286386086956523,
+            "center": 329.3317109459366,
+            "width": 32.77255344873616,
+            "concentration": 0.025284529934227872
+          },
+          {
+            "flux": 0.8409103085436344,
+            "center": 328.1231990325196,
+            "width": 32.81467810819528,
+            "concentration": 0.025626041668640406
+          },
+          {
+            "flux": 0.8531820083916175,
+            "center": 327.1132108652728,
+            "width": 32.848138423655335,
+            "concentration": 0.02597352694353008
+          },
+          {
+            "flux": 0.8261149033196172,
+            "center": 328.2963382692075,
+            "width": 31.78598202776169,
+            "concentration": 0.025989912867819952
+          }
+        ]
+      },
+      "branch": {
+        "power": 0.07374704541280455,
+        "bands": [
+          {
+            "flux": 0.010067225873438567,
+            "center": 527.0039358609868,
+            "width": 0,
+            "concentration": 0.0050336129367192835
+          },
+          {
+            "flux": 0.010223247982902117,
+            "center": 525.5821258738048,
+            "width": 0,
+            "concentration": 0.0051116239914510584
+          },
+          {
+            "flux": 0.010379270092365668,
+            "center": 524.4495040668799,
+            "width": 0,
+            "concentration": 0.005189635046182834
+          },
+          {
+            "flux": 0.010535292201829222,
+            "center": 523.6523398492875,
+            "width": 0,
+            "concentration": 0.005267646100914611
+          },
+          {
+            "flux": 0.010691314311292775,
+            "center": 522.8782765877023,
+            "width": 0,
+            "concentration": 0.0053456571556463875
+          },
+          {
+            "flux": 0.010847336420756326,
+            "center": 522.2357792574235,
+            "width": 0,
+            "concentration": 0.005423668210378163
+          },
+          {
+            "flux": 0.011003358530219878,
+            "center": 521.49168617647,
+            "width": 0,
+            "concentration": 0.005501679265109939
+          }
+        ]
+      },
+      "parts": {
+        "hair": {
+          "x": 783,
+          "y": 408,
+          "incident": 0.11808798185941043,
+          "angle": -0.10260175325421023,
+          "roughness": 0.16,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 390.90809063344744
+        },
+        "face": {
+          "x": 792,
+          "y": 437,
+          "incident": 0.11808798185941043,
+          "angle": 0.0579480856284168,
+          "roughness": 0.02,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 446.10804660802876
+        },
+        "shoulder": {
+          "x": 791,
+          "y": 490,
+          "incident": 0.11808798185941043,
+          "angle": 0.20773339114724537,
+          "roughness": 0.09,
+          "flux": 0.07374704541280455,
+          "reflect": 0.012523483437331678,
+          "landing": 523.3022926839006
+        }
+      },
+      "surfaces": {
+        "convex": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.080000000000002,
+          "dispersion": 0.24080000000000001,
+          "displacement": 11.5584,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prism": {
+          "reflection": 0.05492819350958253,
+          "thickness": 23.92,
+          "dispersion": 0.57408,
+          "displacement": 12.438400000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "sphere": {
+          "reflection": 0.048324661820627654,
+          "thickness": 62.720000000000006,
+          "dispersion": 0.6272000000000001,
+          "displacement": 30.105600000000003,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.83,
+          "dispersion": 0.0483,
+          "displacement": 2.3184,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "giant": {
+          "reflection": 0.04832481942976126,
+          "thickness": 204.4,
+          "dispersion": 2.044,
+          "displacement": 168.75263999999999,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "concave": {
+          "reflection": 0.048324661820627654,
+          "thickness": 26.320000000000004,
+          "dispersion": 0.26320000000000005,
+          "displacement": 12.633600000000001,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tinted": {
+          "reflection": 0.049955484598958794,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.28980000000000006,
+          "displacement": 11.8335,
+          "roughness": 0.045,
+          "transmission": 0.6163333333333333,
+          "color": [
+            0.38,
+            0.94,
+            0.83
+          ]
+        },
+        "frosted": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "bust": {
+          "reflection": 0.05492819350958253,
+          "thickness": 28.75,
+          "dispersion": 0.6900000000000001,
+          "displacement": 14.950000000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "branch-screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.37,
+          "dispersion": 0.0437,
+          "displacement": 2.0976,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        }
+      },
+      "segmentCount": 369,
+      "dispersionFan": [
+        {
+          "nm": 435,
+          "angle": 0.23265303210366872
+        },
+        {
+          "nm": 470,
+          "angle": 0.2246918552059115
+        },
+        {
+          "nm": 505,
+          "angle": 0.21835859496154242
+        },
+        {
+          "nm": 535,
+          "angle": 0.2139057988511467
+        },
+        {
+          "nm": 570,
+          "angle": 0.20958580906995417
+        },
+        {
+          "nm": 605,
+          "angle": 0.20600293738638753
+        },
+        {
+          "nm": 655,
+          "angle": 0.20185680285304497
+        }
+      ]
+    },
+    "blocked": {
+      "light": {
+        "direction": 0,
+        "temperature": 5255.71585540894,
+        "intensity": 1,
+        "key": {
+          "x": 40,
+          "y": 258,
+          "z": 2,
+          "direction": 0,
+          "aperture": 65
+        },
+        "area": {
+          "x": 203,
+          "y": -260,
+          "z": 4,
+          "intensity": 0.63
+        },
+        "rim": {
+          "x": 930,
+          "y": 110,
+          "z": 4,
+          "intensity": 0.26
+        },
+        "spectrum": [
+          0.955571585540894,
+          0.9703810570272626,
+          0.9851905285136313,
+          1,
+          1.0148094714863687,
+          1.0296189429727374,
+          1.044428414459106
+        ]
+      },
+      "main": {
+        "power": 0,
+        "bands": [
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          },
+          {
+            "flux": 0,
+            "center": null,
+            "width": null,
+            "concentration": 0
+          }
+        ]
+      },
+      "branch": {
+        "power": 0.07374704541280455,
+        "bands": [
+          {
+            "flux": 0.010067225873438567,
+            "center": 527.0039358609868,
+            "width": 0,
+            "concentration": 0.0050336129367192835
+          },
+          {
+            "flux": 0.010223247982902117,
+            "center": 525.5821258738048,
+            "width": 0,
+            "concentration": 0.0051116239914510584
+          },
+          {
+            "flux": 0.010379270092365668,
+            "center": 524.4495040668799,
+            "width": 0,
+            "concentration": 0.005189635046182834
+          },
+          {
+            "flux": 0.010535292201829222,
+            "center": 523.6523398492875,
+            "width": 0,
+            "concentration": 0.005267646100914611
+          },
+          {
+            "flux": 0.010691314311292775,
+            "center": 522.8782765877023,
+            "width": 0,
+            "concentration": 0.0053456571556463875
+          },
+          {
+            "flux": 0.010847336420756326,
+            "center": 522.2357792574235,
+            "width": 0,
+            "concentration": 0.005423668210378163
+          },
+          {
+            "flux": 0.011003358530219878,
+            "center": 521.49168617647,
+            "width": 0,
+            "concentration": 0.005501679265109939
+          }
+        ]
+      },
+      "parts": {
+        "hair": {
+          "x": 783,
+          "y": 408,
+          "incident": 0.11808798185941043,
+          "angle": -0.10260175325421023,
+          "roughness": 0.16,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 390.90809063344744
+        },
+        "face": {
+          "x": 792,
+          "y": 437,
+          "incident": 0.11808798185941043,
+          "angle": 0.0579480856284168,
+          "roughness": 0.02,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 446.10804660802876
+        },
+        "shoulder": {
+          "x": 791,
+          "y": 490,
+          "incident": 0.11808798185941043,
+          "angle": 0.20773339114724537,
+          "roughness": 0.09,
+          "flux": 0.07374704541280455,
+          "reflect": 0.012523483437331678,
+          "landing": 523.3022926839006
+        }
+      },
+      "surfaces": {
+        "convex": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.080000000000002,
+          "dispersion": 0.24080000000000001,
+          "displacement": 11.5584,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prism": {
+          "reflection": 0.05492819350958253,
+          "thickness": 23.92,
+          "dispersion": 0.57408,
+          "displacement": 12.438400000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "sphere": {
+          "reflection": 0.048324661820627654,
+          "thickness": 62.720000000000006,
+          "dispersion": 0.6272000000000001,
+          "displacement": 30.105600000000003,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.83,
+          "dispersion": 0.0483,
+          "displacement": 2.3184,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "giant": {
+          "reflection": 0.04832481942976126,
+          "thickness": 204.4,
+          "dispersion": 2.044,
+          "displacement": 168.75263999999999,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "concave": {
+          "reflection": 0.048324661820627654,
+          "thickness": 26.320000000000004,
+          "dispersion": 0.26320000000000005,
+          "displacement": 12.633600000000001,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tinted": {
+          "reflection": 0.049955484598958794,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.28980000000000006,
+          "displacement": 11.8335,
+          "roughness": 0.045,
+          "transmission": 0.6163333333333333,
+          "color": [
+            0.38,
+            0.94,
+            0.83
+          ]
+        },
+        "frosted": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "bust": {
+          "reflection": 0.05492819350958253,
+          "thickness": 28.75,
+          "dispersion": 0.6900000000000001,
+          "displacement": 14.950000000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "branch-screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.37,
+          "dispersion": 0.0437,
+          "displacement": 2.0976,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        }
+      },
+      "segmentCount": 54,
+      "dispersionFan": [
+        {
+          "nm": 435,
+          "angle": 0.23265303210366872
+        },
+        {
+          "nm": 470,
+          "angle": 0.2246918552059115
+        },
+        {
+          "nm": 505,
+          "angle": 0.21835859496154242
+        },
+        {
+          "nm": 535,
+          "angle": 0.2139057988511467
+        },
+        {
+          "nm": 570,
+          "angle": 0.20958580906995417
+        },
+        {
+          "nm": 605,
+          "angle": 0.20600293738638753
+        },
+        {
+          "nm": 655,
+          "angle": 0.20185680285304497
+        }
+      ]
+    },
+    "focus": [
+      [
+        {
+          "distance": 0,
+          "spread": 80
+        },
+        {
+          "distance": 85,
+          "spread": 40.46511627906977
+        },
+        {
+          "distance": 172,
+          "spread": 0
+        },
+        {
+          "distance": 242,
+          "spread": 32.55813953488372
+        }
+      ],
+      [
+        {
+          "distance": 0,
+          "spread": 80
+        },
+        {
+          "distance": 85,
+          "spread": 130.37037037037038
+        },
+        {
+          "distance": 172,
+          "spread": 181.92592592592592
+        },
+        {
+          "distance": 242,
+          "spread": 223.4074074074074
+        }
+      ]
+    ],
+    "divergent": {
+      "light": {
+        "direction": 0,
+        "temperature": 5255.71585540894,
+        "intensity": 1,
+        "key": {
+          "x": 40,
+          "y": 258,
+          "z": 2,
+          "direction": 0,
+          "aperture": 65
+        },
+        "area": {
+          "x": 203,
+          "y": -260,
+          "z": 4,
+          "intensity": 0.63
+        },
+        "rim": {
+          "x": 930,
+          "y": 110,
+          "z": 4,
+          "intensity": 0.26
+        },
+        "spectrum": [
+          0.955571585540894,
+          0.9703810570272626,
+          0.9851905285136313,
+          1,
+          1.0148094714863687,
+          1.0296189429727374,
+          1.044428414459106
+        ]
+      },
+      "main": {
+        "power": 2.4454614120898843,
+        "bands": [
+          {
+            "flux": 0.35991977688713855,
+            "center": 343.2062169780249,
+            "width": 20.19995627253584,
+            "concentration": 0.0178178493077478
+          },
+          {
+            "flux": 0.36549782227258515,
+            "center": 341.1459759737482,
+            "width": 20.483532706472822,
+            "concentration": 0.01784349543167851
+          },
+          {
+            "flux": 0.33396828089222846,
+            "center": 342.7627795920269,
+            "width": 19.198839870266898,
+            "concentration": 0.01739523237596469
+          },
+          {
+            "flux": 0.33898852173913036,
+            "center": 341.59145868396746,
+            "width": 19.35956960845365,
+            "concentration": 0.017510126960214336
+          },
+          {
+            "flux": 0.34400876258603225,
+            "center": 340.44444324256364,
+            "width": 19.512949282872373,
+            "concentration": 0.017629767678840242
+          },
+          {
+            "flux": 0.3490290034329343,
+            "center": 339.4852507756988,
+            "width": 19.6382742023979,
+            "concentration": 0.01777289591925123
+          },
+          {
+            "flux": 0.3540492442798361,
+            "center": 338.3663857254458,
+            "width": 19.781197905887268,
+            "concentration": 0.01789827117469282
+          }
+        ]
+      },
+      "branch": {
+        "power": 0.07374704541280455,
+        "bands": [
+          {
+            "flux": 0.010067225873438567,
+            "center": 527.0039358609868,
+            "width": 0,
+            "concentration": 0.0050336129367192835
+          },
+          {
+            "flux": 0.010223247982902117,
+            "center": 525.5821258738048,
+            "width": 0,
+            "concentration": 0.0051116239914510584
+          },
+          {
+            "flux": 0.010379270092365668,
+            "center": 524.4495040668799,
+            "width": 0,
+            "concentration": 0.005189635046182834
+          },
+          {
+            "flux": 0.010535292201829222,
+            "center": 523.6523398492875,
+            "width": 0,
+            "concentration": 0.005267646100914611
+          },
+          {
+            "flux": 0.010691314311292775,
+            "center": 522.8782765877023,
+            "width": 0,
+            "concentration": 0.0053456571556463875
+          },
+          {
+            "flux": 0.010847336420756326,
+            "center": 522.2357792574235,
+            "width": 0,
+            "concentration": 0.005423668210378163
+          },
+          {
+            "flux": 0.011003358530219878,
+            "center": 521.49168617647,
+            "width": 0,
+            "concentration": 0.005501679265109939
+          }
+        ]
+      },
+      "parts": {
+        "hair": {
+          "x": 783,
+          "y": 408,
+          "incident": 0.11808798185941043,
+          "angle": -0.10260175325421023,
+          "roughness": 0.16,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 390.90809063344744
+        },
+        "face": {
+          "x": 792,
+          "y": 437,
+          "incident": 0.11808798185941043,
+          "angle": 0.0579480856284168,
+          "roughness": 0.02,
+          "flux": 0,
+          "reflect": 0,
+          "landing": 446.10804660802876
+        },
+        "shoulder": {
+          "x": 791,
+          "y": 490,
+          "incident": 0.11808798185941043,
+          "angle": 0.20773339114724537,
+          "roughness": 0.09,
+          "flux": 0.07374704541280455,
+          "reflect": 0.012523483437331678,
+          "landing": 523.3022926839006
+        }
+      },
+      "surfaces": {
+        "convex": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.080000000000002,
+          "dispersion": 0.24080000000000001,
+          "displacement": 11.5584,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prism": {
+          "reflection": 0.05492819350958253,
+          "thickness": 23.92,
+          "dispersion": 0.57408,
+          "displacement": 12.438400000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "sphere": {
+          "reflection": 0.048324661820627654,
+          "thickness": 62.720000000000006,
+          "dispersion": 0.6272000000000001,
+          "displacement": 30.105600000000003,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.83,
+          "dispersion": 0.0483,
+          "displacement": 2.3184,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "giant": {
+          "reflection": 0.04832481942976126,
+          "thickness": 204.4,
+          "dispersion": 2.044,
+          "displacement": 168.75263999999999,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "concave": {
+          "reflection": 0.048324661820627654,
+          "thickness": 26.320000000000004,
+          "dispersion": 0.26320000000000005,
+          "displacement": 12.633600000000001,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.025,
+          "transmission": 0.96,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tinted": {
+          "reflection": 0.049955484598958794,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.28980000000000006,
+          "displacement": 11.8335,
+          "roughness": 0.045,
+          "transmission": 0.6163333333333333,
+          "color": [
+            0.38,
+            0.94,
+            0.83
+          ]
+        },
+        "frosted": {
+          "reflection": 0.048324661820627654,
+          "thickness": 24.150000000000002,
+          "dispersion": 0.24150000000000002,
+          "displacement": 11.592,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        },
+        "bust": {
+          "reflection": 0.05492819350958253,
+          "thickness": 28.75,
+          "dispersion": 0.6900000000000001,
+          "displacement": 14.950000000000001,
+          "roughness": 0.035,
+          "transmission": 0.9211999999999999,
+          "color": [
+            1,
+            0.98,
+            0.96
+          ]
+        },
+        "branch-screen": {
+          "reflection": 0.048324661820627654,
+          "thickness": 4.37,
+          "dispersion": 0.0437,
+          "displacement": 2.0976,
+          "roughness": 0.7,
+          "transmission": 0.7093333333333333,
+          "color": [
+            0.87,
+            0.93,
+            1
+          ]
+        }
+      },
+      "segmentCount": 245,
+      "dispersionFan": [
+        {
+          "nm": 435,
+          "angle": 0.23265303210366872
+        },
+        {
+          "nm": 470,
+          "angle": 0.2246918552059115
+        },
+        {
+          "nm": 505,
+          "angle": 0.21835859496154242
+        },
+        {
+          "nm": 535,
+          "angle": 0.2139057988511467
+        },
+        {
+          "nm": 570,
+          "angle": 0.20958580906995417
+        },
+        {
+          "nm": 605,
+          "angle": 0.20600293738638753
+        },
+        {
+          "nm": 655,
+          "angle": 0.20185680285304497
+        }
+      ]
+    }
+  },
+  "pointer": {
+    "samples": {
+      "clear": {
+        "object": "clear",
+        "material": "clear",
+        "strength": 0.4348839683611673,
+        "center": {
+          "x": 363.6801541425819,
+          "y": 464.5757003623003
+        },
+        "radius": 37,
+        "focal": 34,
+        "roughness": 0.025,
+        "rays": [
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 460.0757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 463.2257003623003
+            },
+            "rgb": [
+              112,
+              71,
+              242
+            ],
+            "flux": 0.4155627631731966
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 461.5757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 463.67570036230035
+            },
+            "rgb": [
+              43,
+              125,
+              251
+            ],
+            "flux": 0.42200316490252016
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 463.0757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 464.12570036230034
+            },
+            "rgb": [
+              22,
+              192,
+              181
+            ],
+            "flux": 0.4284435666318437
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 464.5757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 464.5757003623003
+            },
+            "rgb": [
+              64,
+              172,
+              64
+            ],
+            "flux": 0.4348839683611673
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 466.0757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 465.0257003623003
+            },
+            "rgb": [
+              217,
+              160,
+              24
+            ],
+            "flux": 0.44132437009049086
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 467.5757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 465.4757003623003
+            },
+            "rgb": [
+              239,
+              98,
+              19
+            ],
+            "flux": 0.4477647718198144
+          },
+          {
+            "from": {
+              "x": 343.2801541425819,
+              "y": 469.0757003623003
+            },
+            "to": {
+              "x": 384.0801541425819,
+              "y": 465.92570036230035
+            },
+            "rgb": [
+              217,
+              39,
+              83
+            ],
+            "flux": 0.454205173549138
+          }
+        ]
+      },
+      "tinted": {
+        "object": "tinted",
+        "material": "tinted",
+        "strength": 0.2761449063688099,
+        "center": {
+          "x": 496.62813102119463,
+          "y": 464.5757003623003
+        },
+        "radius": 37,
+        "focal": 34,
+        "roughness": 0.045,
+        "rays": [
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 460.0757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 463.2257003623003
+            },
+            "rgb": [
+              42.56,
+              66.74,
+              200.85999999999999
+            ],
+            "flux": 0.2638762260178854
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 461.5757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 463.67570036230035
+            },
+            "rgb": [
+              16.34,
+              117.5,
+              208.32999999999998
+            ],
+            "flux": 0.2679657861348602
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 463.0757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 464.12570036230034
+            },
+            "rgb": [
+              8.36,
+              180.48,
+              150.23
+            ],
+            "flux": 0.27205534625183503
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 464.5757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 464.5757003623003
+            },
+            "rgb": [
+              24.32,
+              161.67999999999998,
+              53.12
+            ],
+            "flux": 0.2761449063688099
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 466.0757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 465.0257003623003
+            },
+            "rgb": [
+              82.46000000000001,
+              150.39999999999998,
+              19.919999999999998
+            ],
+            "flux": 0.28023446648578476
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 467.5757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 465.4757003623003
+            },
+            "rgb": [
+              90.82000000000001,
+              92.11999999999999,
+              15.77
+            ],
+            "flux": 0.28432402660275957
+          },
+          {
+            "from": {
+              "x": 476.22813102119466,
+              "y": 469.0757003623003
+            },
+            "to": {
+              "x": 517.0281310211947,
+              "y": 465.92570036230035
+            },
+            "rgb": [
+              82.46000000000001,
+              36.66,
+              68.89
+            ],
+            "flux": 0.28841358671973444
+          }
+        ]
+      },
+      "frosted": {
+        "object": "frosted",
+        "material": "frosted",
+        "strength": 0.20260298004531127,
+        "center": {
+          "x": 629.5761078998073,
+          "y": 464.5757003623003
+        },
+        "radius": 37,
+        "focal": 34,
+        "roughness": 0.7,
+        "rays": [
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 460.0757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 463.2257003623003
+            },
+            "rgb": [
+              97.44,
+              66.03,
+              242
+            ],
+            "flux": 0.1936016508772082
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 461.5757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 463.67570036230035
+            },
+            "rgb": [
+              37.41,
+              116.25,
+              251
+            ],
+            "flux": 0.19660209393324254
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 463.0757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 464.12570036230034
+            },
+            "rgb": [
+              19.14,
+              178.56,
+              181
+            ],
+            "flux": 0.1996025369892769
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 464.5757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 464.5757003623003
+            },
+            "rgb": [
+              55.68,
+              159.96,
+              64
+            ],
+            "flux": 0.20260298004531127
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 466.0757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 465.0257003623003
+            },
+            "rgb": [
+              188.79,
+              148.8,
+              24
+            ],
+            "flux": 0.20560342310134563
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 467.5757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 465.4757003623003
+            },
+            "rgb": [
+              207.93,
+              91.14,
+              19
+            ],
+            "flux": 0.20860386615738
+          },
+          {
+            "from": {
+              "x": 609.1761078998073,
+              "y": 469.0757003623003
+            },
+            "to": {
+              "x": 649.9761078998073,
+              "y": 465.92570036230035
+            },
+            "rgb": [
+              188.79,
+              36.27,
+              83
+            ],
+            "flux": 0.21160430921341436
+          }
+        ]
+      },
+      "prism": {
+        "object": "prism",
+        "material": "flint",
+        "strength": 1.0944888665199999,
+        "center": {
+          "x": 413.77626955101465,
+          "y": 246.8441601416613
+        },
+        "radius": 37,
+        "focal": 34,
+        "roughness": 0.035,
+        "rays": [
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 234.2441601416613
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 243.0641601416613
+            },
+            "rgb": [
+              112,
+              69.58,
+              232.32
+            ],
+            "flux": 1.0458624615373722
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 238.44416014166129
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 244.32416014166128
+            },
+            "rgb": [
+              43,
+              122.5,
+              240.95999999999998
+            ],
+            "flux": 1.062071263198248
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 242.6441601416613
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 245.5841601416613
+            },
+            "rgb": [
+              22,
+              188.16,
+              173.76
+            ],
+            "flux": 1.078280064859124
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 246.8441601416613
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 246.8441601416613
+            },
+            "rgb": [
+              64,
+              168.56,
+              61.44
+            ],
+            "flux": 1.0944888665199999
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 251.04416014166128
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 248.10416014166128
+            },
+            "rgb": [
+              217,
+              156.8,
+              23.04
+            ],
+            "flux": 1.1106976681808758
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 255.2441601416613
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 249.3641601416613
+            },
+            "rgb": [
+              239,
+              96.03999999999999,
+              18.24
+            ],
+            "flux": 1.1269064698417517
+          },
+          {
+            "from": {
+              "x": 393.3762695510147,
+              "y": 259.4441601416613
+            },
+            "to": {
+              "x": 434.1762695510146,
+              "y": 250.6241601416613
+            },
+            "rgb": [
+              217,
+              38.22,
+              79.67999999999999
+            ],
+            "flux": 1.1431152715026276
+          }
+        ]
+      }
+    },
+    "dark": {
+      "pointer": {
+        "x": 413.77649325626203,
+        "y": 246.8444149614737,
+        "vx": 0,
+        "vy": 0,
+        "at": 866,
+        "visible": true,
+        "down": false,
+        "inside": "prism"
+      },
+      "local": {
+        "object": null,
+        "strength": 0,
+        "radius": 0,
+        "focal": 34,
+        "rays": []
+      }
+    },
+    "quiet": {
+      "region": "quiet",
+      "selection": "这段文字可以选择和复制。光学表面与命中区使用独立图层，移动器件时这一阅读面保持稳定。"
+    }
+  },
+  "motion": {
+    "results": [
+      {
+        "id": "convex",
+        "config": {
+          "mass": 1,
+          "radius": 80,
+          "attraction": 0.27,
+          "stiffness": 112,
+          "damping": 17,
+          "retention": 0.14,
+          "travel": 18,
+          "limit": 24
+        },
+        "initial": {
+          "x": 215,
+          "y": 249,
+          "z": 2,
+          "angle": 0
+        },
+        "recovered": {
+          "x": 215,
+          "y": 249,
+          "z": 2,
+          "angle": 0
+        },
+        "states": [
+          "idle",
+          "hover",
+          "attraction",
+          "retention",
+          "recovery"
+        ],
+        "directed": 6.778750313842528,
+        "peak": 18.80513038901991,
+        "sampleCount": 46,
+        "stable": [
+          352.3046875,
+          383.140625,
+          128.703125,
+          142.1875
+        ]
+      },
+      {
+        "id": "prism",
+        "config": {
+          "mass": 2.8,
+          "radius": 86,
+          "attraction": 0.2,
+          "stiffness": 141,
+          "damping": 34,
+          "retention": 0.17,
+          "travel": 14,
+          "limit": 19
+        },
+        "initial": {
+          "x": 414,
+          "y": 247,
+          "z": 2,
+          "angle": 0
+        },
+        "recovered": {
+          "x": 414,
+          "y": 247,
+          "z": 2,
+          "angle": 0
+        },
+        "states": [
+          "idle",
+          "attraction",
+          "hover",
+          "retention",
+          "recovery"
+        ],
+        "directed": 4.932801469482421,
+        "peak": 13.270202060711568,
+        "sampleCount": 46,
+        "stable": [
+          556.7890625,
+          375.8671875,
+          132.859375,
+          152.578125
+        ]
+      },
+      {
+        "id": "sphere",
+        "config": {
+          "mass": 7,
+          "radius": 93,
+          "attraction": 0.1,
+          "stiffness": 216,
+          "damping": 74,
+          "retention": 0.19,
+          "travel": 8,
+          "limit": 11
+        },
+        "initial": {
+          "x": 634,
+          "y": 289,
+          "z": 2,
+          "angle": 0
+        },
+        "recovered": {
+          "x": 634,
+          "y": 289,
+          "z": 2,
+          "angle": 0
+        },
+        "states": [
+          "idle",
+          "attraction",
+          "hover",
+          "retention",
+          "recovery"
+        ],
+        "directed": 2.7660118272127314,
+        "peak": 6.470899492345189,
+        "sampleCount": 45,
+        "stable": [
+          787.2265625,
+          431.3984375,
+          128.703125,
+          128.703125
+        ]
+      },
+      {
+        "id": "screen",
+        "config": {
+          "mass": null,
+          "radius": 0,
+          "attraction": 0,
+          "stiffness": 0,
+          "damping": 0,
+          "retention": 0,
+          "travel": 0,
+          "limit": 0
+        },
+        "initial": {
+          "x": 872,
+          "y": 317,
+          "z": 2,
+          "angle": 0
+        },
+        "recovered": {
+          "x": 872,
+          "y": 317,
+          "z": 2,
+          "angle": 0
+        },
+        "states": [
+          "idle"
+        ],
+        "directed": 0,
+        "peak": 0,
+        "sampleCount": 45,
+        "stable": null
+      }
+    ],
+    "press": {
+      "id": "convex",
+      "x": 215,
+      "y": 249,
+      "z": 2,
+      "width": 43,
+      "height": 138,
+      "kind": "lens",
+      "material": "clear",
+      "focal": 172,
+      "mass": "light",
+      "label": "凸透镜",
+      "hit": [
+        124,
+        137
+      ],
+      "anchor": {
+        "x": 215,
+        "y": 249,
+        "z": 2
+      },
+      "config": {
+        "mass": 1,
+        "radius": 80,
+        "attraction": 0.27,
+        "stiffness": 112,
+        "damping": 17,
+        "retention": 0.14,
+        "travel": 18,
+        "limit": 24
+      },
+      "pose": {
+        "x": 215.04989341138239,
+        "y": 248.9640990650347,
+        "z": 1.948037408641617,
+        "angle": 0.0003072764504254256
+      },
+      "motion": {
+        "x": 0.04989341138238838,
+        "y": -0.0359009349652907,
+        "z": -0.051962591358383006,
+        "vx": 0.31273535281938125,
+        "vy": -0.22502954301655506,
+        "vz": -0.38992356368213477,
+        "state": "press",
+        "until": 0,
+        "retainX": 0.06606812652419394,
+        "retainY": -23.999909062383082
+      },
+      "focus": true,
+      "disabled": false,
+      "visible": true
+    },
+    "filmstrip": {
+      "frames": 29,
+      "traceFrames": 58
+    },
+    "frames": [
+      {
+        "state": "idle",
+        "file": "filmstrip/000.jpg",
+        "skewMs": -16.64892578125,
+        "pose": {
+          "x": 215,
+          "y": 249,
+          "z": 2,
+          "angle": 0
+        },
+        "receiver": 347.63580005056576,
+        "pointerStrength": 0
+      },
+      {
+        "state": "hover",
+        "file": "filmstrip/010.jpg",
+        "skewMs": 0.071044921875,
+        "pose": {
+          "x": 215.0671329952247,
+          "y": 239.0181696143512,
+          "z": 2,
+          "angle": 0.030214023137845276
+        },
+        "receiver": 342.82190183389133,
+        "pointerStrength": 0.8965320532547013
+      },
+      {
+        "state": "retention",
+        "file": "filmstrip/018.jpg",
+        "skewMs": 0.027099609375,
+        "pose": {
+          "x": 215.07941460677745,
+          "y": 234.92384967985026,
+          "z": 2,
+          "angle": 0.04254610938755895
+        },
+        "receiver": 341.15717826660773,
+        "pointerStrength": 0
+      },
+      {
+        "state": "recovery",
+        "file": "filmstrip/024.jpg",
+        "skewMs": -0.080810546875,
+        "pose": {
+          "x": 215.03972000461616,
+          "y": 237.36322159628037,
+          "z": 2,
+          "angle": 0.0350692152296235
+        },
+        "receiver": 342.48016285131746,
+        "pointerStrength": 0
+      }
+    ]
+  },
+  "lifecycle": {
+    "origin": {
+      "version": 1,
+      "time": 1796645257654,
+      "phase": 0.5344583333333334
+    },
+    "arrival": {
+      "version": 1,
+      "time": 1796645258421,
+      "phase": 0.5504375
+    },
+    "settings": {
+      "version": 1,
+      "intensity": 1,
+      "angle": 0.01
+    },
+    "back": {
+      "version": 1,
+      "time": 1796645258587,
+      "phase": 0.5538958333333334
+    },
+    "pages": [
+      {
+        "restored": false,
+        "time": 1796645257592
+      },
+      {
+        "restored": true,
+        "time": 1796645258434
+      }
+    ],
+    "reload": {
+      "version": 1,
+      "time": 1796645258687,
+      "phase": 0.5559791666666667
+    },
+    "denied": {
+      "version": 1,
+      "time": 1796645258770,
+      "phase": 0.5577083333333334
+    },
+    "bfcache": [],
+    "paused": {
+      "draws": 5,
+      "rafs": 5,
+      "pausedOffscreen": 0,
+      "starts": 1,
+      "restorations": 0,
+      "losses": 0,
+      "pending": false
+    },
+    "offscreen": {
+      "draws": 10,
+      "rafs": 10,
+      "pausedOffscreen": 1,
+      "starts": 1,
+      "restorations": 0,
+      "losses": 0,
+      "pending": false
+    },
+    "hidden": {
+      "draws": 19,
+      "rafs": 19,
+      "pausedOffscreen": 1,
+      "starts": 1,
+      "restorations": 0,
+      "losses": 0,
+      "pending": false
+    },
+    "reduced": {
+      "draws": 28,
+      "rafs": 28,
+      "pausedOffscreen": 1,
+      "starts": 1,
+      "restorations": 0,
+      "losses": 0,
+      "pending": false
+    },
+    "focusLoss": {
+      "focusedBeforeSwitch": true,
+      "observedWindowBlur": 1,
+      "probe": 2
+    },
+    "focus": "prism",
+    "touch": "convex",
+    "events": {
+      "clicks": 3,
+      "pointer": 5,
+      "blurs": 2,
+      "scrolls": 2,
+      "resizes": 3
+    },
+    "remounted": {
+      "clicks": 1,
+      "pointer": 2,
+      "blurs": 0,
+      "scrolls": 0,
+      "resizes": 2
+    },
+    "disposed": {
+      "draws": 2,
+      "rafs": 3,
+      "pausedOffscreen": 0,
+      "starts": 1,
+      "restorations": 0,
+      "losses": 0,
+      "pending": false
+    }
+  },
+  "renderComparison": {
+    "tile": [
+      296,
+      150
+    ],
+    "comparisonSummary": {
+      "svg": {
+        "samples": 28,
+        "updateP95": 0.10000000149011612,
+        "frameP95": 16.700000000000045
+      },
+      "canvas": {
+        "samples": 28,
+        "updateP95": 0.10000000149011612,
+        "frameP95": 16.799999999999955
+      },
+      "baked": {
+        "samples": 28,
+        "updateP95": 0.10000000149011612,
+        "frameP95": 16.700000000000045
+      },
+      "webgl": {
+        "samples": 28,
+        "updateP95": 0.7000000029802322,
+        "frameP95": 16.800000000000182
+      }
+    },
+    "gpu": {
+      "supported": true,
+      "shaderBytes": 321,
+      "loss": true,
+      "return": true
+    },
+    "bakedColorError": 17.692725225225225,
+    "bakedPngBytes": [
+      2019,
+      4029
+    ]
+  },
+  "performance": [
+    {
+      "profile": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "mobile": false,
+        "cpu": 1,
+        "network": {
+          "offline": false,
+          "latency": 0,
+          "downloadThroughput": -1,
+          "uploadThroughput": -1
+        }
+      },
+      "cold": {
+        "navigation": {
+          "responseStart": 2.100000001490116,
+          "domContentLoadedEventEnd": 33.100000001490116,
+          "loadEventEnd": 33.30000000074506,
+          "transferSize": 2612
+        },
+        "resources": [
+          {
+            "name": "/prototype.css",
+            "transferSize": 3694,
+            "duration": 1.800000000745058
+          },
+          {
+            "name": "/calibration.svg",
+            "transferSize": 549,
+            "duration": 6.5
+          },
+          {
+            "name": "/app.mjs",
+            "transferSize": 13612,
+            "duration": 6.600000001490116
+          },
+          {
+            "name": "/world.mjs",
+            "transferSize": 10669,
+            "duration": 1.699999999254942
+          },
+          {
+            "name": "/optics.mjs",
+            "transferSize": 11729,
+            "duration": 2.100000001490116
+          },
+          {
+            "name": "/render.mjs",
+            "transferSize": 11932,
+            "duration": 2.699999999254942
+          },
+          {
+            "name": "/favicon.ico",
+            "transferSize": 300,
+            "duration": 1.199999999254942
+          }
+        ],
+        "firstRenderAt": 33.7
+      },
+      "cases": [
+        {
+          "frames": 102,
+          "extra": 0,
+          "backingBytes": 7268284,
+          "objects": 11,
+          "power": 5.728314894958273,
+          "quality": 1,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerover",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "mouseover",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 24,
+              "startTime": 149
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "startTime": 150
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "startTime": 150
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "startTime": 150
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 24,
+              "startTime": 244
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 24,
+              "startTime": 244
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 24,
+              "startTime": 245.30000000074506
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 24,
+              "startTime": 245.30000000074506
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 24,
+              "startTime": 245.30000000074506
+            }
+          ],
+          "heapBytes": 4460193,
+          "gapP50": 16.69999999999999,
+          "gapP95": 16.80000000000001,
+          "totalP50": 0.6000000014901161,
+          "totalP95": 1.1000000014901161,
+          "missedIntervals": 0,
+          "threshold": 24
+        },
+        {
+          "frames": 102,
+          "extra": 24,
+          "backingBytes": 7268284,
+          "objects": 35,
+          "power": 5.955983501672546,
+          "quality": 1,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 16,
+              "startTime": 1849.2000000029802
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 16,
+              "startTime": 1849.2000000029802
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "startTime": 1849.800000000745
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "startTime": 1849.800000000745
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "startTime": 1849.800000000745
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 24,
+              "startTime": 1943.1000000014901
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 24,
+              "startTime": 1943.1000000014901
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 24,
+              "startTime": 1943.800000000745
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 24,
+              "startTime": 1943.800000000745
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 24,
+              "startTime": 1943.800000000745
+            }
+          ],
+          "heapBytes": 4898089,
+          "gapP50": 16.699999999999818,
+          "gapP95": 16.700000000000273,
+          "totalP50": 0.8999999985098839,
+          "totalP95": 1.300000000745058,
+          "missedIntervals": 0,
+          "threshold": 24
+        },
+        {
+          "frames": 103,
+          "extra": 48,
+          "backingBytes": 7268284,
+          "objects": 59,
+          "power": 6.029293076366887,
+          "quality": 1,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 16,
+              "startTime": 3566.60000000149
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 16,
+              "startTime": 3566.60000000149
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "startTime": 3567.300000000745
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "startTime": 3567.300000000745
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "startTime": 3567.300000000745
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 24,
+              "startTime": 3664.7000000029802
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 24,
+              "startTime": 3664.7000000029802
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 24,
+              "startTime": 3665.5
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 24,
+              "startTime": 3665.5
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 24,
+              "startTime": 3665.5
+            }
+          ],
+          "heapBytes": 4655503,
+          "gapP50": 16.699999999999818,
+          "gapP95": 16.700000000000728,
+          "totalP50": 1.199999999254942,
+          "totalP95": 2,
+          "missedIntervals": 0,
+          "threshold": 24
+        }
+      ],
+      "adaptive": []
+    },
+    {
+      "profile": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "mobile": true,
+        "cpu": 4,
+        "network": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 200000,
+          "uploadThroughput": 93750
+        }
+      },
+      "cold": {
+        "navigation": {
+          "responseStart": 151.30000000074506,
+          "domContentLoadedEventEnd": 834.8000000007451,
+          "loadEventEnd": 835.3999999985099,
+          "transferSize": 2612
+        },
+        "resources": [
+          {
+            "name": "/prototype.css",
+            "transferSize": 3694,
+            "duration": 203.39999999850988
+          },
+          {
+            "name": "/calibration.svg",
+            "transferSize": 549,
+            "duration": 171.79999999701977
+          },
+          {
+            "name": "/app.mjs",
+            "transferSize": 13612,
+            "duration": 264.4000000022352
+          },
+          {
+            "name": "/world.mjs",
+            "transferSize": 10669,
+            "duration": 299.19999999925494
+          },
+          {
+            "name": "/optics.mjs",
+            "transferSize": 11729,
+            "duration": 331
+          },
+          {
+            "name": "/render.mjs",
+            "transferSize": 11932,
+            "duration": 346.3999999985099
+          }
+        ],
+        "firstRenderAt": 818
+      },
+      "cases": [
+        {
+          "frames": 55,
+          "extra": 0,
+          "backingBytes": 5706140,
+          "objects": 11,
+          "power": 5.9918654883482185,
+          "quality": 0.65,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerover",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerenter",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "mouseover",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 32,
+              "startTime": 1043.3999999985099
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 32,
+              "startTime": 1045.5
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 32,
+              "startTime": 1045.5
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 32,
+              "startTime": 1045.5
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 64,
+              "startTime": 1168.300000000745
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 64,
+              "startTime": 1168.300000000745
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 64,
+              "startTime": 1188.800000000745
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 64,
+              "startTime": 1188.800000000745
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 64,
+              "startTime": 1188.800000000745
+            }
+          ],
+          "heapBytes": 7843647,
+          "gapP50": 33.30000000000018,
+          "gapP95": 33.40000000000009,
+          "totalP50": 2.899999998509884,
+          "totalP95": 4.199999999254942,
+          "missedIntervals": 0,
+          "threshold": 44
+        },
+        {
+          "frames": 51,
+          "extra": 24,
+          "backingBytes": 5706140,
+          "objects": 35,
+          "power": 5.786310057070056,
+          "quality": 0.65,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 32,
+              "startTime": 2878.5
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 32,
+              "startTime": 2878.5
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 32,
+              "startTime": 2880
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 32,
+              "startTime": 2880
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 32,
+              "startTime": 2880
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 40,
+              "startTime": 2975.10000000149
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 40,
+              "startTime": 2975.10000000149
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 40,
+              "startTime": 2976.39999999851
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 40,
+              "startTime": 2976.39999999851
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 40,
+              "startTime": 2976.39999999851
+            }
+          ],
+          "heapBytes": 4288837,
+          "gapP50": 33.30000000000018,
+          "gapP95": 33.400000000000546,
+          "totalP50": 4.599999997764826,
+          "totalP95": 9.699999999254942,
+          "missedIntervals": 2,
+          "threshold": 44
+        },
+        {
+          "frames": 55,
+          "extra": 48,
+          "backingBytes": 5706140,
+          "objects": 59,
+          "power": 5.722170463308538,
+          "quality": 0.65,
+          "marks": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 72,
+              "startTime": 4805.10000000149
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 72,
+              "startTime": 4805.10000000149
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 80,
+              "startTime": 4842.60000000149
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 80,
+              "startTime": 4842.60000000149
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 80,
+              "startTime": 4842.60000000149
+            },
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 80,
+              "startTime": 4989.5
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 80,
+              "startTime": 4989.5
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 72,
+              "startTime": 5026.89999999851
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 72,
+              "startTime": 5026.89999999851
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 72,
+              "startTime": 5026.89999999851
+            },
+            {
+              "type": "longtask",
+              "name": "self",
+              "duration": 55,
+              "startTime": 6330.800000000745
+            }
+          ],
+          "heapBytes": 7939223,
+          "gapP50": 33.399999999999636,
+          "gapP95": 50,
+          "totalP50": 6.699999999254942,
+          "totalP95": 9.299999997019768,
+          "missedIntervals": 10,
+          "threshold": 44
+        }
+      ],
+      "adaptive": [
+        {
+          "frames": 63,
+          "quality": 1,
+          "main": {
+            "power": 5.797123433638298,
+            "bands": [
+              {
+                "flux": 0.8278154868404188,
+                "center": 332.1594673631561,
+                "width": 33.62384636477039,
+                "concentration": 0.02461989261608595
+              },
+              {
+                "flux": 0.8040952089996869,
+                "center": 332.3044472861822,
+                "width": 32.65847665328019,
+                "concentration": 0.024621332389026918
+              },
+              {
+                "flux": 0.8163669088476696,
+                "center": 330.56670634353225,
+                "width": 32.72703348121101,
+                "concentration": 0.024944726790356843
+              },
+              {
+                "flux": 0.8286386086956523,
+                "center": 329.3317109459366,
+                "width": 32.77255344873616,
+                "concentration": 0.025284529934227872
+              },
+              {
+                "flux": 0.8409103085436344,
+                "center": 328.1231990325196,
+                "width": 32.81467810819528,
+                "concentration": 0.025626041668640406
+              },
+              {
+                "flux": 0.8531820083916175,
+                "center": 327.1132108652728,
+                "width": 32.848138423655335,
+                "concentration": 0.02597352694353008
+              },
+              {
+                "flux": 0.8261149033196172,
+                "center": 328.2963382692075,
+                "width": 31.78598202776169,
+                "concentration": 0.025989912867819952
+              }
+            ]
+          },
+          "dispersion": [
+            {
+              "nm": 435,
+              "angle": 0.23265303210366872
+            },
+            {
+              "nm": 470,
+              "angle": 0.2246918552059115
+            },
+            {
+              "nm": 505,
+              "angle": 0.21835859496154242
+            },
+            {
+              "nm": 535,
+              "angle": 0.2139057988511467
+            },
+            {
+              "nm": 570,
+              "angle": 0.20958580906995417
+            },
+            {
+              "nm": 605,
+              "angle": 0.20600293738638753
+            },
+            {
+              "nm": 655,
+              "angle": 0.20185680285304497
+            }
+          ],
+          "branch": {
+            "power": 0.5356955517232155,
+            "bands": [
+              {
+                "flux": 0.07312792110390814,
+                "center": 462.9955801961811,
+                "width": 41.17733764033079,
+                "concentration": 0.0017759264025919838
+              },
+              {
+                "flux": 0.07426125938942521,
+                "center": 462.85502595935407,
+                "width": 40.06883354982152,
+                "concentration": 0.0018533421817006198
+              },
+              {
+                "flux": 0.07539459767494228,
+                "center": 462.74325111961747,
+                "width": 39.18385870583411,
+                "concentration": 0.0019241238654149374
+              },
+              {
+                "flux": 0.07652793596045936,
+                "center": 462.664671915106,
+                "width": 38.55997350661088,
+                "concentration": 0.001984647005717965
+              },
+              {
+                "flux": 0.07766127424597644,
+                "center": 462.58843393219536,
+                "width": 37.95336637268247,
+                "concentration": 0.0020462288768638547
+              },
+              {
+                "flux": 0.0787946125314935,
+                "center": 462.5251973367433,
+                "width": 37.44926652149439,
+                "concentration": 0.002104036202852425
+              },
+              {
+                "flux": 0.07992795081701057,
+                "center": 462.45200542270305,
+                "width": 36.864782690319444,
+                "concentration": 0.0021681383961609344
+              }
+            ]
+          },
+          "segments": 385,
+          "totalP95": 3.300000000745058
+        },
+        {
+          "frames": 38,
+          "quality": 0.65,
+          "main": {
+            "power": 5.661334729756951,
+            "bands": [
+              {
+                "flux": 0.8278154868404188,
+                "center": 332.3201861371627,
+                "width": 34.700492462521325,
+                "concentration": 0.023856015522964426
+              },
+              {
+                "flux": 0.7759799919017961,
+                "center": 334.4002792148467,
+                "width": 32.84697394586238,
+                "concentration": 0.02362409375002849
+              },
+              {
+                "flux": 0.7878226113355132,
+                "center": 332.6676271486841,
+                "width": 32.92162382986387,
+                "concentration": 0.023930247651419413
+              },
+              {
+                "flux": 0.7996652307692309,
+                "center": 331.43599347153184,
+                "width": 32.971287365663066,
+                "concentration": 0.024253382098814183
+              },
+              {
+                "flux": 0.8115078502029481,
+                "center": 330.2305787560174,
+                "width": 33.017327805475325,
+                "concentration": 0.024578241309654813
+              },
+              {
+                "flux": 0.8233504696366652,
+                "center": 329.22304028178803,
+                "width": 33.053961781673365,
+                "concentration": 0.02490928243564342
+              },
+              {
+                "flux": 0.8351930890703829,
+                "center": 328.0483323016213,
+                "width": 33.09465299447348,
+                "concentration": 0.02523649633703224
+              }
+            ]
+          },
+          "dispersion": [
+            {
+              "nm": 435,
+              "angle": 0.23265303210366872
+            },
+            {
+              "nm": 470,
+              "angle": 0.2246918552059115
+            },
+            {
+              "nm": 505,
+              "angle": 0.21835859496154242
+            },
+            {
+              "nm": 535,
+              "angle": 0.2139057988511467
+            },
+            {
+              "nm": 570,
+              "angle": 0.20958580906995417
+            },
+            {
+              "nm": 605,
+              "angle": 0.20600293738638753
+            },
+            {
+              "nm": 655,
+              "angle": 0.20185680285304497
+            }
+          ],
+          "branch": {
+            "power": 0.5356955517232155,
+            "bands": [
+              {
+                "flux": 0.07312792110390814,
+                "center": 462.9955801961811,
+                "width": 41.17733764033079,
+                "concentration": 0.0017759264025919838
+              },
+              {
+                "flux": 0.07426125938942521,
+                "center": 462.85502595935407,
+                "width": 40.06883354982152,
+                "concentration": 0.0018533421817006198
+              },
+              {
+                "flux": 0.07539459767494228,
+                "center": 462.74325111961747,
+                "width": 39.18385870583411,
+                "concentration": 0.0019241238654149374
+              },
+              {
+                "flux": 0.07652793596045936,
+                "center": 462.664671915106,
+                "width": 38.55997350661088,
+                "concentration": 0.001984647005717965
+              },
+              {
+                "flux": 0.07766127424597644,
+                "center": 462.58843393219536,
+                "width": 37.95336637268247,
+                "concentration": 0.0020462288768638547
+              },
+              {
+                "flux": 0.0787946125314935,
+                "center": 462.5251973367433,
+                "width": 37.44926652149439,
+                "concentration": 0.002104036202852425
+              },
+              {
+                "flux": 0.07992795081701057,
+                "center": 462.45200542270305,
+                "width": 36.864782690319444,
+                "concentration": 0.0021681383961609344
+              }
+            ]
+          },
+          "segments": 226,
+          "totalP95": 4
+        }
+      ]
+    }
+  ],
+  "fixtureNetwork": {
+    "responses": 130,
+    "local404s": 0,
+    "exceptions": 0,
+    "intentionalFailures": [
+      [
+        "/calibration.svg",
+        ""
+      ],
+      [
+        "/calibration.svg",
+        ""
+      ],
+      [
+        "/app.mjs",
+        ""
+      ],
+      [
+        "/app.mjs",
+        ""
+      ]
+    ]
+  },
+  "regressions": {
+    "protectedFiles": 245,
+    "published": {
+      "files": [
+        "2026/01/28/qt-01-first-project/index.html",
+        "2026/01/28/qt-02-ui-layout/index.html",
+        "2026/01/29/qt-03-second-window/index.html",
+        "2026/01/29/qt-04-packaging/index.html",
+        "2026/02/02/qt-05-persistence/index.html",
+        "2026/02/03/qt-06-media-resources/index.html",
+        "about/index.html",
+        "archives/2026/01/index.html",
+        "archives/2026/02/index.html",
+        "archives/2026/index.html",
+        "archives/index.html",
+        "categories/教程/index.html",
+        "core/base.css",
+        "core/site.js",
+        "glass/motion.js",
+        "glass/theme.css",
+        "glass/theme.js",
+        "index.html",
+        "projects/index.html",
+        "rupture/assets/about-orb.webp",
+        "rupture/assets/archive-terrain.webp",
+        "rupture/assets/hero-bust-small.webp",
+        "rupture/assets/hero-bust.webp",
+        "rupture/assets/hero-horizon-small.webp",
+        "rupture/assets/hero-horizon.webp",
+        "rupture/assets/hero-signal.webp",
+        "rupture/assets/project-shards.webp",
+        "rupture/theme.css",
+        "rupture/theme.js",
+        "tags/Qt/index.html"
+      ],
+      "routes": [
+        "/2026/01/28/qt-01-first-project/",
+        "/2026/01/28/qt-02-ui-layout/",
+        "/2026/01/29/qt-03-second-window/",
+        "/2026/01/29/qt-04-packaging/",
+        "/2026/02/02/qt-05-persistence/",
+        "/2026/02/03/qt-06-media-resources/",
+        "/about/",
+        "/archives/2026/01/",
+        "/archives/2026/02/",
+        "/archives/2026/",
+        "/archives/",
+        "/categories/教程/",
+        "/",
+        "/projects/",
+        "/tags/Qt/"
+      ],
+      "articles": [
+        "/2026/01/28/qt-01-first-project/",
+        "/2026/01/28/qt-02-ui-layout/",
+        "/2026/01/29/qt-03-second-window/",
+        "/2026/01/29/qt-04-packaging/",
+        "/2026/02/02/qt-05-persistence/",
+        "/2026/02/03/qt-06-media-resources/"
+      ],
+      "checkedLinks": 591
+    },
+    "jointHttp": 1641,
+    "comparison07A": [
+      {
+        "path": "rupture-home-1440-static.png",
+        "baseline": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "current": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad"
+      },
+      {
+        "path": "rupture-about-1440-static.png",
+        "baseline": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "current": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7"
+      },
+      {
+        "path": "rupture-archive-1440-static.png",
+        "baseline": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "current": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b"
+      },
+      {
+        "path": "rupture-article-1440-static.png",
+        "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "current": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "path": "rupture-projects-1440-static.png",
+        "baseline": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "current": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193"
+      },
+      {
+        "path": "rupture-home-390-static.png",
+        "baseline": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "current": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5"
+      },
+      {
+        "path": "rupture-about-390-static.png",
+        "baseline": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "current": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99"
+      },
+      {
+        "path": "rupture-archive-390-static.png",
+        "baseline": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "current": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e"
+      },
+      {
+        "path": "rupture-article-390-static.png",
+        "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "current": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "path": "rupture-projects-390-static.png",
+        "baseline": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "current": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a"
+      },
+      {
+        "path": "rupture-home-1440-art-off.png",
+        "baseline": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "current": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179"
+      },
+      {
+        "path": "rupture-about-1440-art-off.png",
+        "baseline": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "current": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc"
+      },
+      {
+        "path": "rupture-archive-1440-art-off.png",
+        "baseline": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "current": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6"
+      },
+      {
+        "path": "rupture-article-1440-art-off.png",
+        "baseline": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "current": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49"
+      },
+      {
+        "path": "rupture-projects-1440-art-off.png",
+        "baseline": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "current": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d"
+      },
+      {
+        "path": "rupture-home-390-art-off.png",
+        "baseline": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "current": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829"
+      },
+      {
+        "path": "rupture-about-390-art-off.png",
+        "baseline": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "current": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7"
+      },
+      {
+        "path": "rupture-archive-390-art-off.png",
+        "baseline": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "current": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19"
+      },
+      {
+        "path": "rupture-article-390-art-off.png",
+        "baseline": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "current": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f"
+      },
+      {
+        "path": "rupture-projects-390-art-off.png",
+        "baseline": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "current": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5"
+      },
+      {
+        "path": "glass-home-1440-static.png",
+        "baseline": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f",
+        "current": "49d22c01d9a33ed5a9af7937e7f6492809c48430e7745264fa225906f4fbc79f"
+      },
+      {
+        "path": "glass-about-1440-static.png",
+        "baseline": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1",
+        "current": "af0bbe794ae62be6743bf17d356a05905da008f9fa92659c3d1dc8793b24f3d1"
+      },
+      {
+        "path": "glass-archive-1440-static.png",
+        "baseline": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010",
+        "current": "dfa4a6d0be22450d3f77b1a85c59f724333d57a36fce78c31d6f5db0c53c8010"
+      },
+      {
+        "path": "glass-article-1440-static.png",
+        "baseline": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477",
+        "current": "8e9a66caf9cea0f1aefb6e9a9499c566f758eb8c9e409796c0e7d51fdd6af477"
+      },
+      {
+        "path": "glass-projects-1440-static.png",
+        "baseline": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4",
+        "current": "dcede57c4c3b7bb536793f04baf58fdb5af8c22f52fc398e618fdfa0553c7dc4"
+      },
+      {
+        "path": "glass-home-390-static.png",
+        "baseline": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c",
+        "current": "fa103c86fc39189b087966f43e0d143268e3651b3964612ef1519836fcdde22c"
+      },
+      {
+        "path": "glass-about-390-static.png",
+        "baseline": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2",
+        "current": "0a95375c54e99ad398d9d76d5df11e8747150de218996628ded6dbdd9820d5f2"
+      },
+      {
+        "path": "glass-archive-390-static.png",
+        "baseline": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c",
+        "current": "c1e7ee5fa366931147cf88d1db8244e97cc44f7eb255b23d861778d0e48c109c"
+      },
+      {
+        "path": "glass-article-390-static.png",
+        "baseline": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7",
+        "current": "7572033904c348a6316a18d994eeb9d205eb7cbf4d419a0aa484967558c14be7"
+      },
+      {
+        "path": "glass-projects-390-static.png",
+        "baseline": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af",
+        "current": "f6a80f22e4d94aa25c58656d1a5d679b81f0b185ace3a1a7be278eea842566af"
+      }
+    ],
+    "isolatedOutline": {
+      "browser": "Chrome/158.0.8127.108",
+      "cases": [
+        {
+          "input": "mouse",
+          "hit": true,
+          "closed": true,
+          "scrollY": 0,
+          "events": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 16,
+              "id": 7302
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "id": 7302
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "id": 7302
+            }
+          ]
+        },
+        {
+          "input": "keyboard",
+          "hit": true,
+          "closed": true,
+          "scrollY": 0,
+          "events": [
+            {
+              "type": "event",
+              "name": "keydown",
+              "duration": 24,
+              "id": 5113
+            },
+            {
+              "type": "event",
+              "name": "keypress",
+              "duration": 24,
+              "id": 5113
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 24,
+              "id": 5113
+            },
+            {
+              "type": "event",
+              "name": "keyup",
+              "duration": 16,
+              "id": 5113
+            }
+          ]
+        },
+        {
+          "input": "mouse",
+          "hit": true,
+          "closed": true,
+          "scrollY": 0,
+          "events": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 16,
+              "id": 2968
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "id": 2968
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "id": 2968
+            }
+          ]
+        },
+        {
+          "input": "keyboard",
+          "hit": true,
+          "closed": true,
+          "scrollY": 0,
+          "events": [
+            {
+              "type": "event",
+              "name": "keydown",
+              "duration": 16,
+              "id": 4652
+            },
+            {
+              "type": "event",
+              "name": "keypress",
+              "duration": 16,
+              "id": 4652
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "id": 4652
+            },
+            {
+              "type": "event",
+              "name": "keyup",
+              "duration": 16,
+              "id": 4652
+            }
+          ]
+        },
+        {
+          "input": "mouse",
+          "hit": true,
+          "closed": true,
+          "scrollY": 0,
+          "events": [
+            {
+              "type": "event",
+              "name": "pointerdown",
+              "duration": 16,
+              "id": 7266
+            },
+            {
+              "type": "event",
+              "name": "mousedown",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "pointerup",
+              "duration": 16,
+              "id": 7266
+            },
+            {
+              "type": "event",
+              "name": "mouseup",
+              "duration": 16,
+              "id": 0
+            },
+            {
+              "type": "event",
+              "name": "click",
+              "duration": 16,
+              "id": 7266
+            }
+          ]
+        }
+      ]
+    },
+    "isolatedOutlinePeakMs": 24
+  }
+}

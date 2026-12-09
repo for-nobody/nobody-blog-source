@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.55 system-ui, sans-serif;
+  background: #e8f0f4;
+  color: #182d40;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1080px, 100%); margin: auto; padding: 20px; }
+.intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.5rem); margin: 0; letter-spacing: .035em; }
+p { margin: .3em 0 .7em; }
+a { color: #164e68; text-underline-offset: .2em; }
+.intro nav { display: flex; gap: 18px; align-items: center; }
+.intro nav a { display: inline-grid; min-height: 44px; align-items: center; }
+.intro nav [aria-current] { font-weight: 750; }
+.instrument { margin-top: 12px; border: 1px solid #9eb3c2; background: #f9fcfd; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 13px; padding: 8px 12px; }
+.controls label { display: flex; gap: 5px; min-height: 44px; align-items: center; font-size: .83rem; font-weight: 650; }
+input { width: 65px; accent-color: #2e677f; }
+button { font: inherit; }
+.controls button { background: #edf4f7; color: inherit; min-height: 44px; border: 1px solid #9eb3c2; padding: 4px 9px; font-size: .85rem; }
+.controls button[aria-pressed="true"] { background: #1c536e; color: white; }
+:focus-visible { outline: 3px solid #215783; outline-offset: 2px; }
+.scene { position: relative; isolation: isolate; width: 100%; aspect-ratio: 1000 / 590; overflow: hidden; background: #e1edf3; }
+.scene canvas, .fallback, .targets { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene canvas { pointer-events: none; }
+.fallback { display: grid; place-content: center; text-align: center; gap: 12px; padding: 8px; background: #eef6f9 url('/calibration.svg'); }
+.scene[data-rendering] .fallback { visibility: hidden; }
+.static-path { display: flex; justify-content: space-around; align-items: center; gap: 4vw; background: linear-gradient(transparent 47%, #6894b3 49%, #9c7783 52%, transparent 54%); }
+.static-path i { height: clamp(30px, 8vw, 75px); width: clamp(14px, 5vw, 46px); background: #e6f5fc; border: 2px solid #7196ae; }
+.static-path i:nth-child(2) { border-radius: 50%; }
+.static-path i:nth-child(3) { transform: skewX(-13deg); }
+.static-path i:nth-child(4) { border-radius: 50%; aspect-ratio: 1; width: auto; }
+.targets { pointer-events: none; }
+.target { pointer-events: auto; min-width: 44px; min-height: 44px; position: absolute; transform: translate(-50%, -50%); border: 0; color: inherit; background: transparent; padding: 0; }
+.target span { position: absolute; bottom: -21px; left: 50%; transform: translateX(-50%); white-space: nowrap; background: #f8fcffe8; border: 1px solid #8aa4b7; padding: 1px 5px; font-size: .75rem; pointer-events: none; }
+.target:is(:focus-visible, :active, [aria-pressed="true"]) span { background: #174863; color: #fff; }
+.scene-caption { padding: 4px 12px; margin: 0; font-size: .8rem; }
+.status { display: block; min-height: 2.2rem; padding: .35em 12px; background: #edf5f8; font-size: .85rem; }
+.reading { min-height: 460px; margin-top: 16px; padding: 18px; background: #f9fcfd; border: 1px solid #abbfcd; }
+.reading h2 { margin-top: 0; }
+footer { padding: 12px 0; }
+@media (max-width: 600px) {
+  main { padding: 10px; }
+  .controls { gap: 3px 10px; }
+  .scene .target span { font-size: .66rem; bottom: -17px; }
+  .reading { min-height: 500px; }
+}

@@ -1,0 +1,5833 @@
+{
+  "protection": {
+    "baseline": 389,
+    "immutable": 260,
+    "unchanged": 260,
+    "absentSince07D": 29,
+    "bodies": [
+      {
+        "route": "/2026/01/28/qt-01-first-project/",
+        "hash": "1e394f626fd18860002d879d5ed023f338755d6857a8eb5725162aaf96083819",
+        "anchors": [
+          "零-前提",
+          "QT-UI的分类",
+          "信号与槽-Signals-Slots",
+          "文件总览",
+          "CMakeLists-txt-施工蓝图",
+          "main-cpp-启动开关",
+          "test-h-test-cpp-大脑与逻辑",
+          "test-ui-视觉设计",
+          "一-创建",
+          "Step-1",
+          "Step-2",
+          "Step-3：",
+          "detail选择：",
+          "Step-4：",
+          "1-应该勾选哪一个？",
+          "2-状态图标代表什么？",
+          "Step-5：",
+          "二-设计：点击按钮以改变文字内容",
+          "动手实现第一个功能：点击按钮弹窗",
+          "第一步：设计-UI",
+          "第二步：关联信号与槽（核心步骤）",
+          "第三步：编写逻辑",
+          "第四步：运行你的项目",
+          "常见小问题",
+          "写在之后：",
+          "核心灵魂：信号与槽-Signals-Slots",
+          "对象树-Object-Tree",
+          "布局管理器-Layouts",
+          "三-设计-输入文本并点击按钮以显示输入内容",
+          "为它添加一个功能：让你输入一段文本，按下按钮，在label标签上显示内容",
+          "第一步：在-UI-界面添加输入框",
+          "第二步：编写联动代码",
+          "第三步：理解背后的知识点",
+          "进阶一个小功能：尝试一边输入，label标签跟着变化"
+        ]
+      },
+      {
+        "route": "/2026/01/28/qt-02-ui-layout/",
+        "hash": "4a1b33dc7bd42d32f43b13eee9dce15fab5a2627979ad75dc95e35b2eba6ff9b",
+        "anchors": [
+          "三种基本布局",
+          "开始",
+          "第一步：打破原有的“死板”位置",
+          "第二步：组合局部布局",
+          "第三步：使用弹簧-Spacer",
+          "其他的理论",
+          "布局的核心属性",
+          "为什么要在代码外做布局？",
+          "继续",
+          "限制控件的尺寸-Size-Constraints",
+          "给界面更换风格：样式表-Qt-Style-Sheets",
+          "小练习",
+          "题目",
+          "解答",
+          "1-Label-的美化（黄色背景-边框）",
+          "2-限制按钮高度",
+          "3-窗口背景色"
+        ]
+      },
+      {
+        "route": "/2026/01/29/qt-03-second-window/",
+        "hash": "1486ddd66cd7a4da25d87db807154a41031bdfe48a18c0f166aa49ab0c1436df",
+        "anchors": [
+          "步骤-1：创建第二个窗口类",
+          "步骤-2：设计第二个窗口",
+          "步骤-3：在主窗口中弹出新窗口",
+          "补充："
+        ]
+      },
+      {
+        "route": "/2026/01/29/qt-04-packaging/",
+        "hash": "186956eb0983fef48be642460104a0f962769c8fec962b00370a83611b03cede",
+        "anchors": [
+          "前言",
+          "官方打包神器：windeployqt",
+          "如何实现单文件的打包-静态打包",
+          "方法-A：静态编译（硬核但彻底）",
+          "方法-B：使用-Enigma-Virtual-Box（简单快捷，推荐初学者）"
+        ]
+      },
+      {
+        "route": "/2026/02/02/qt-05-persistence/",
+        "hash": "178dd9e6646e0ad416c535a0d1ae448c56ca38f124809398944889f74783a999",
+        "anchors": [
+          "1-核心逻辑",
+          "2-代码实现",
+          "3-原理-它是怎么工作的？",
+          "4-例子-让程序自动记住窗口大小",
+          "第一步：在构造函数中“恢复”大小",
+          "第二步：在关闭窗口时“保存”大小",
+          "补充：",
+          "5-例子-让程序记住窗口的位置-Position-Persistence",
+          "第一步：修改-test-cpp-的构造函数（读取并还原位置）",
+          "第二步：修改-closeEvent（关闭前保存位置）"
+        ]
+      },
+      {
+        "route": "/2026/02/03/qt-06-media-resources/",
+        "hash": "47e63e156e38015a12c501b131fb288941e9f76f2a79304f4210b95343d74e3d",
+        "anchors": [
+          "步骤-1：创建资源文件",
+          "步骤-2：添加图片",
+          "步骤-3：在代码中显示图片"
+        ]
+      }
+    ]
+  },
+  "rupture": {
+    "pixels": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "archived06E": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "captured07A": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "actual": "79af1d9c4f522119be4b08726bddfd8670399a83019de90cab33e4d481b516ad",
+        "match": true
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "archived06E": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "captured07A": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "actual": "99964ae7c766d8da23dae6606ac0103bc5d085878b1e1d0dd6c883677727cdc7",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "archived06E": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "captured07A": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "actual": "e47f5a479c91b4a1f6cc1ed782078d84e466bc9b42e249c18dec8e0ee54edd4b",
+        "match": true
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "archived06E": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "captured07A": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "archived06E": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "captured07A": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "actual": "35307d4521aa68930a043c130a89bcf70bb0558cfce9f35ccfa6112b1e360193",
+        "match": true
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "archived06E": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "captured07A": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "actual": "4c8a5b69d3817a86616c8dc84d0414a6a9d00640a7e77912e742d600fd676dd5",
+        "match": true
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "archived06E": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "captured07A": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "actual": "f310fe6916840a0e3b5e4279deb7ad8f9ba919245cecb563de3222d5fc25ce99",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "archived06E": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "captured07A": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "actual": "d36a793aabc5306937753eee439c6254db09554bec81e2b917d5ebcc543a7d6e",
+        "match": true
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "archived06E": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "captured07A": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "archived06E": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "captured07A": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "actual": "d6ed9a85218172035972e17ddca672699a831a89bebc546b9da9ed03c2b4d20a",
+        "match": true
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "archived06E": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "captured07A": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "actual": "f57b98dc5763731b8c847da003660c6868f1a7562a70480aafda430673982179",
+        "match": true
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "archived06E": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "captured07A": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "actual": "339a6554e766b91d8e34d1973774a2bb4515235314b0580278c02b3401facdbc",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "archived06E": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "captured07A": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "actual": "6dff181ab251e5d27ce44e67511700d64481252a5a0a482e9a2d1b0bda617ea6",
+        "match": true
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "archived06E": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "captured07A": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "actual": "62daa7e30668fea3fc842f0f0516b7aa66199c084ec8af1173243d6a38e2fd49",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "archived06E": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "captured07A": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "actual": "95738e7f97185202a874cd052f05347e24198ff7aba2b05bbc1fe6b2e69b944d",
+        "match": true
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "archived06E": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "captured07A": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "actual": "acadc7a9da3060845633645c83e4a5014529b598b7ba13ffa841f266f1a4d829",
+        "match": true
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "archived06E": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "captured07A": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "actual": "898f8671eba50913095919b36cb7114d3c24b626d9459ccde302952513bccef7",
+        "match": true
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "archived06E": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "captured07A": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "actual": "3803d2a8ba0505b937ebc09db6d6d35a7fb4d05f950a60edc5eca2c70c92db19",
+        "match": true
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "archived06E": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "captured07A": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "actual": "576f5b5f9c63edd70ebfdde10900be00f3e8b419d5e3fa6ffae2fdc659419b9f",
+        "match": true
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "archived06E": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "captured07A": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "actual": "34a185272d6e6c6eeda338cc5eb7505fdc19dba65face8e832c537277667f8d5",
+        "match": true
+      }
+    ],
+    "startSequences": 12,
+    "outline": [
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "maximumDuration": 16
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "maximumDuration": 16
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "maximumDuration": 16
+      },
+      {
+        "input": "keyboard",
+        "hit": true,
+        "closed": true,
+        "maximumDuration": 0
+      },
+      {
+        "input": "mouse",
+        "hit": true,
+        "closed": true,
+        "maximumDuration": 16
+      }
+    ]
+  },
+  "joint": {
+    "samples": 130,
+    "responses": 2314,
+    "errors": 0,
+    "local404s": 0
+  },
+  "scene": {
+    "captures": [
+      "origin-1440-normal.png",
+      "origin-1440-static.png",
+      "origin-1440-art-off.png",
+      "origin-1440-art-off-static.png",
+      "observatory-1440-normal.png",
+      "observatory-1440-static.png",
+      "observatory-1440-art-off.png",
+      "observatory-1440-art-off-static.png",
+      "archive-1440-normal.png",
+      "archive-1440-static.png",
+      "archive-1440-art-off.png",
+      "archive-1440-art-off-static.png",
+      "exhibition-1440-normal.png",
+      "exhibition-1440-normal-selected.png",
+      "exhibition-1440-static.png",
+      "exhibition-1440-static-selected.png",
+      "exhibition-1440-art-off.png",
+      "exhibition-1440-art-off-selected.png",
+      "exhibition-1440-art-off-static.png",
+      "exhibition-1440-art-off-static-selected.png",
+      "quiet-1440-normal.png",
+      "quiet-1440-static.png",
+      "quiet-1440-art-off.png",
+      "quiet-1440-art-off-static.png",
+      "origin-390-normal.png",
+      "origin-390-static.png",
+      "origin-390-art-off.png",
+      "origin-390-art-off-static.png",
+      "observatory-390-normal.png",
+      "observatory-390-static.png",
+      "observatory-390-art-off.png",
+      "observatory-390-art-off-static.png",
+      "archive-390-normal.png",
+      "archive-390-static.png",
+      "archive-390-art-off.png",
+      "archive-390-art-off-static.png",
+      "exhibition-390-normal.png",
+      "exhibition-390-normal-selected.png",
+      "exhibition-390-static.png",
+      "exhibition-390-static-selected.png",
+      "exhibition-390-art-off.png",
+      "exhibition-390-art-off-selected.png",
+      "exhibition-390-art-off-static.png",
+      "exhibition-390-art-off-static-selected.png",
+      "quiet-390-normal.png",
+      "quiet-390-static.png",
+      "quiet-390-art-off.png",
+      "quiet-390-art-off-static.png",
+      "origin-320x800.png",
+      "observatory-320x800.png",
+      "archive-320x800.png",
+      "exhibition-320x800.png",
+      "quiet-320x800.png",
+      "origin-360x800.png",
+      "origin-680x820.png",
+      "origin-681x820.png",
+      "origin-768x1024.png",
+      "origin-1024x768.png",
+      "origin-1920x1080.png",
+      "origin-2560x1440.png",
+      "origin-844x390.png",
+      "origin-720x450.png",
+      "quiet-720x450.png",
+      "origin-projection-shifted.png",
+      "origin-navigation-attraction.png",
+      "origin-navigation-retention.png",
+      "observatory-local-focus.png",
+      "archive-expanded-branch.png",
+      "exhibition-touch-inputflow.png",
+      "quiet-text-selected.png",
+      "quiet-contents-open.png",
+      "quiet-article-code.png"
+    ],
+    "layouts": [
+      {
+        "label": "origin-1440-normal",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          201.59375,
+          657.34375
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 84.328125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 151.921875,
+            "top": 776.703125,
+            "width": 106.765625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 258.6875,
+            "top": 788.703125,
+            "width": 79.84375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 338.53125,
+            "top": 793.203125,
+            "width": 83.453125,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-1440-static",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          201.59375,
+          657.34375
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 84.328125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 151.921875,
+            "top": 776.703125,
+            "width": 106.765625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 258.6875,
+            "top": 788.703125,
+            "width": 79.84375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 338.53125,
+            "top": 793.203125,
+            "width": 83.453125,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-1440-art-off",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          201.59375,
+          657.34375
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 84.328125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 151.921875,
+            "top": 776.703125,
+            "width": 106.765625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 258.6875,
+            "top": 788.703125,
+            "width": 79.84375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 338.53125,
+            "top": 793.203125,
+            "width": 83.453125,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-1440-art-off-static",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          201.59375,
+          657.34375
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 84.328125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 151.921875,
+            "top": 776.703125,
+            "width": 106.765625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 258.6875,
+            "top": 788.703125,
+            "width": 79.84375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 338.53125,
+            "top": 793.203125,
+            "width": 83.453125,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-1440-normal",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          115.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-1440-static",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          115.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-1440-art-off",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          115.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-1440-art-off-static",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          115.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-1440-normal",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          244.78125,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-1440-static",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          244.78125,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-1440-art-off",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          244.78125,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-1440-art-off-static",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          244.78125,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-1440-normal",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          187.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-1440-static",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          187.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-1440-art-off",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          187.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-1440-art-off-static",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          187.1875,
+          1324.8125
+        ],
+        "nav": [
+          {
+            "left": 67.59375,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 145.0625,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 243.15625,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 316.515625,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-1440-normal",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          144,
+          944
+        ],
+        "nav": [
+          {
+            "left": 1046.8125,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 1124.28125,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 1222.375,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 1295.734375,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-1440-static",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          144,
+          944
+        ],
+        "nav": [
+          {
+            "left": 1046.8125,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 1124.28125,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 1222.375,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 1295.734375,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-1440-art-off",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          144,
+          944
+        ],
+        "nav": [
+          {
+            "left": 1046.8125,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 1124.28125,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 1222.375,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 1295.734375,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-1440-art-off-static",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1440,
+        "overflow": 0,
+        "heading": [
+          144,
+          944
+        ],
+        "nav": [
+          {
+            "left": 1046.8125,
+            "top": 785.203125,
+            "width": 77.46875,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 1124.28125,
+            "top": 776.703125,
+            "width": 98.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 1222.375,
+            "top": 788.703125,
+            "width": 73.359375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 1295.734375,
+            "top": 793.203125,
+            "width": 76.671875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-390-normal",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          23.390625,
+          262.296875
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-390-static",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          23.390625,
+          262.296875
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-390-art-off",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          23.390625,
+          262.296875
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "origin-390-art-off-static",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          23.390625,
+          262.296875
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-390-normal",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-390-static",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-390-art-off",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "observatory-390-art-off-static",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-390-normal",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-390-static",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-390-art-off",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "archive-390-art-off-static",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-390-normal",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          38.21875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-390-static",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          38.21875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-390-art-off",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          38.21875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "exhibition-390-art-off-static",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          38.21875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 769.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 761,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 773,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 777.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-390-normal",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 7,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 19,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 23.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-390-static",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 7,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 19,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 23.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-390-art-off",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 7,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 19,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 23.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "quiet-390-art-off-static",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 390,
+        "overflow": 0,
+        "heading": [
+          18.71875,
+          371.28125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 84.234375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 100.234375,
+            "top": 7,
+            "width": 106.65625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 206.890625,
+            "top": 19,
+            "width": 79.75,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 286.640625,
+            "top": 23.5,
+            "width": 83.359375,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "none"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-320x800",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 320,
+        "overflow": 0,
+        "heading": [
+          19.1875,
+          215.21875
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 67.578125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 83.578125,
+            "top": 717,
+            "width": 85.5625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 169.140625,
+            "top": 729,
+            "width": 63.984375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 233.125,
+            "top": 733.5,
+            "width": 66.875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-320x800",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 320,
+        "overflow": 0,
+        "heading": [
+          16,
+          304
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 67.578125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 83.578125,
+            "top": 717,
+            "width": 85.5625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 169.140625,
+            "top": 729,
+            "width": 63.984375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 233.125,
+            "top": 733.5,
+            "width": 66.875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-320x800",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 320,
+        "overflow": 0,
+        "heading": [
+          16,
+          304
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 67.578125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 83.578125,
+            "top": 717,
+            "width": 85.5625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 169.140625,
+            "top": 729,
+            "width": 63.984375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 233.125,
+            "top": 733.5,
+            "width": 66.875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-320x800",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 320,
+        "overflow": 0,
+        "heading": [
+          32,
+          304
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 67.578125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 83.578125,
+            "top": 717,
+            "width": 85.5625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 169.140625,
+            "top": 729,
+            "width": 63.984375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 233.125,
+            "top": 733.5,
+            "width": 66.875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-320x800",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 320,
+        "overflow": 0,
+        "heading": [
+          16,
+          304
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 67.578125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 83.578125,
+            "top": 7,
+            "width": 85.5625,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 169.140625,
+            "top": 19,
+            "width": 63.984375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 233.125,
+            "top": 23.5,
+            "width": 66.875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-360x800",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 360,
+        "overflow": 0,
+        "heading": [
+          21.59375,
+          242.125
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 77.09375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.09375,
+            "top": 717,
+            "width": 97.609375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 190.703125,
+            "top": 729,
+            "width": 73,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 263.703125,
+            "top": 733.5,
+            "width": 76.296875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-360x800",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 360,
+        "overflow": 0,
+        "heading": [
+          17.265625,
+          342.734375
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 77.09375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.09375,
+            "top": 717,
+            "width": 97.609375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 190.703125,
+            "top": 729,
+            "width": 73,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 263.703125,
+            "top": 733.5,
+            "width": 76.296875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-360x800",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 360,
+        "overflow": 0,
+        "heading": [
+          17.265625,
+          342.734375
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 77.09375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.09375,
+            "top": 717,
+            "width": 97.609375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 190.703125,
+            "top": 729,
+            "width": 73,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 263.703125,
+            "top": 733.5,
+            "width": 76.296875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-360x800",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 360,
+        "overflow": 0,
+        "heading": [
+          35.265625,
+          342.734375
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 725.5,
+            "width": 77.09375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.09375,
+            "top": 717,
+            "width": 97.609375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 190.703125,
+            "top": 729,
+            "width": 73,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 263.703125,
+            "top": 733.5,
+            "width": 76.296875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-360x800",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 360,
+        "overflow": 0,
+        "heading": [
+          17.265625,
+          342.734375
+        ],
+        "nav": [
+          {
+            "left": 16,
+            "top": 15.5,
+            "width": 77.09375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.09375,
+            "top": 7,
+            "width": 97.609375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 190.703125,
+            "top": 19,
+            "width": 73,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 263.703125,
+            "top": 23.5,
+            "width": 76.296875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-680x820",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 680,
+        "overflow": 0,
+        "heading": [
+          40.796875,
+          396.09375
+        ],
+        "nav": [
+          {
+            "left": 37.1875,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.34375,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.4375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.609375,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-680x820",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 680,
+        "overflow": 0,
+        "heading": [
+          32.625,
+          647.375
+        ],
+        "nav": [
+          {
+            "left": 37.1875,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.34375,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.4375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.609375,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-680x820",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 680,
+        "overflow": 0,
+        "heading": [
+          32.625,
+          647.375
+        ],
+        "nav": [
+          {
+            "left": 37.1875,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.34375,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.4375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.609375,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-680x820",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 680,
+        "overflow": 0,
+        "heading": [
+          66.625,
+          647.375
+        ],
+        "nav": [
+          {
+            "left": 37.1875,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.34375,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.4375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.609375,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-680x820",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 680,
+        "overflow": 0,
+        "heading": [
+          32.625,
+          647.375
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 25,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 16.5,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 28.5,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 33,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-681x820",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 681,
+        "overflow": 0,
+        "heading": [
+          54.46875,
+          270
+        ],
+        "nav": [
+          {
+            "left": 37.234375,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.390625,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.484375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.65625,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-681x820",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 681,
+        "overflow": 0,
+        "heading": [
+          32.6875,
+          648.3125
+        ],
+        "nav": [
+          {
+            "left": 37.234375,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.390625,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.484375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.65625,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-681x820",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 681,
+        "overflow": 0,
+        "heading": [
+          32.6875,
+          648.3125
+        ],
+        "nav": [
+          {
+            "left": 37.234375,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.390625,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.484375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.65625,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-681x820",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 681,
+        "overflow": 0,
+        "heading": [
+          66.734375,
+          648.3125
+        ],
+        "nav": [
+          {
+            "left": 37.234375,
+            "top": 707.765625,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 93.390625,
+            "top": 699.265625,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 164.484375,
+            "top": 711.265625,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 217.65625,
+            "top": 715.765625,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-681x820",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 681,
+        "overflow": 0,
+        "heading": [
+          32.6875,
+          648.3125
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 25,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 16.5,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 28.5,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 33,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-768x1024",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 768,
+        "overflow": 0,
+        "heading": [
+          61.4375,
+          304.484375
+        ],
+        "nav": [
+          {
+            "left": 40.71875,
+            "top": 905.234375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 96.875,
+            "top": 896.734375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 167.96875,
+            "top": 908.734375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 221.140625,
+            "top": 913.234375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-768x1024",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 768,
+        "overflow": 0,
+        "heading": [
+          36.859375,
+          731.140625
+        ],
+        "nav": [
+          {
+            "left": 40.71875,
+            "top": 905.234375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 96.875,
+            "top": 896.734375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 167.96875,
+            "top": 908.734375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 221.140625,
+            "top": 913.234375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-768x1024",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 768,
+        "overflow": 0,
+        "heading": [
+          36.859375,
+          731.140625
+        ],
+        "nav": [
+          {
+            "left": 40.71875,
+            "top": 905.234375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 96.875,
+            "top": 896.734375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 167.96875,
+            "top": 908.734375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 221.140625,
+            "top": 913.234375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-768x1024",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 768,
+        "overflow": 0,
+        "heading": [
+          75.25,
+          731.140625
+        ],
+        "nav": [
+          {
+            "left": 40.71875,
+            "top": 905.234375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 96.875,
+            "top": 896.734375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 167.96875,
+            "top": 908.734375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 221.140625,
+            "top": 913.234375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-768x1024",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 768,
+        "overflow": 0,
+        "heading": [
+          36.859375,
+          731.140625
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 25,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 16.5,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 28.5,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 33,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-1024x768",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1024,
+        "overflow": 0,
+        "heading": [
+          143.359375,
+          467.40625
+        ],
+        "nav": [
+          {
+            "left": 50.953125,
+            "top": 657.4375,
+            "width": 58.59375,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 109.546875,
+            "top": 648.9375,
+            "width": 74.171875,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 183.71875,
+            "top": 660.9375,
+            "width": 55.484375,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 239.203125,
+            "top": 665.4375,
+            "width": 57.96875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-1024x768",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1024,
+        "overflow": 0,
+        "heading": [
+          81.90625,
+          942.09375
+        ],
+        "nav": [
+          {
+            "left": 50.953125,
+            "top": 657.4375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 107.109375,
+            "top": 648.9375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 178.203125,
+            "top": 660.9375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 231.375,
+            "top": 665.4375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-1024x768",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1024,
+        "overflow": 0,
+        "heading": [
+          174.0625,
+          942.09375
+        ],
+        "nav": [
+          {
+            "left": 50.953125,
+            "top": 657.4375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 107.109375,
+            "top": 648.9375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 178.203125,
+            "top": 660.9375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 231.375,
+            "top": 665.4375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-1024x768",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1024,
+        "overflow": 0,
+        "heading": [
+          133.09375,
+          942.09375
+        ],
+        "nav": [
+          {
+            "left": 50.953125,
+            "top": 657.4375,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 107.109375,
+            "top": 648.9375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 178.203125,
+            "top": 660.9375,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 231.375,
+            "top": 665.4375,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-1024x768",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1024,
+        "overflow": 0,
+        "heading": [
+          51.1875,
+          851.1875
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 25,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 16.5,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 28.5,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 33,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-1920x1080",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 1920,
+        "overflow": 0,
+        "heading": [
+          326.390625,
+          934.0625
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 959.453125,
+            "width": 98.03125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 180.03125,
+            "top": 950.953125,
+            "width": 124.125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 304.15625,
+            "top": 962.953125,
+            "width": 92.828125,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 396.984375,
+            "top": 967.453125,
+            "width": 97.015625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-1920x1080",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 1920,
+        "overflow": 0,
+        "heading": [
+          240,
+          1680
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 959.453125,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 950.953125,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 962.953125,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 967.453125,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-1920x1080",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 1920,
+        "overflow": 0,
+        "heading": [
+          400,
+          1680
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 959.453125,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 950.953125,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 962.953125,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 967.453125,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-1920x1080",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 1920,
+        "overflow": 0,
+        "heading": [
+          336,
+          1680
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 959.453125,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 950.953125,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 962.953125,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 967.453125,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-1920x1080",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 1920,
+        "overflow": 0,
+        "heading": [
+          384,
+          1184
+        ],
+        "nav": [
+          {
+            "left": 1492,
+            "top": 959.453125,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 1574.8125,
+            "top": 950.953125,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 1679.640625,
+            "top": 962.953125,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 1758.0625,
+            "top": 967.453125,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-2560x1440",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 2560,
+        "overflow": 0,
+        "heading": [
+          435.1875,
+          1137.59375
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 1318,
+            "width": 98.03125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 180.03125,
+            "top": 1309.5,
+            "width": 124.125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 304.15625,
+            "top": 1321.5,
+            "width": 92.828125,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 396.984375,
+            "top": 1326,
+            "width": 97.015625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-2560x1440",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 2560,
+        "overflow": 0,
+        "heading": [
+          560,
+          2000
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 1318,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 1309.5,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 1321.5,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 1326,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-2560x1440",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 2560,
+        "overflow": 0,
+        "heading": [
+          720,
+          2000
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 1318,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 1309.5,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 1321.5,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 1326,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-2560x1440",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 2560,
+        "overflow": 0,
+        "heading": [
+          656,
+          2000
+        ],
+        "nav": [
+          {
+            "left": 82,
+            "top": 1318,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 164.8125,
+            "top": 1309.5,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 269.640625,
+            "top": 1321.5,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 348.0625,
+            "top": 1326,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-2560x1440",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 2560,
+        "overflow": 0,
+        "heading": [
+          704,
+          1504
+        ],
+        "nav": [
+          {
+            "left": 2132,
+            "top": 1318,
+            "width": 82.8125,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 2214.8125,
+            "top": 1309.5,
+            "width": 104.828125,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 2319.640625,
+            "top": 1321.5,
+            "width": 78.421875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 2398.0625,
+            "top": 1326,
+            "width": 81.921875,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-844x390",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 844,
+        "overflow": 0,
+        "heading": [
+          67.515625,
+          334.59375
+        ],
+        "nav": [
+          {
+            "left": 43.75,
+            "top": 323.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 99.90625,
+            "top": 315,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 171,
+            "top": 327,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 224.171875,
+            "top": 331.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-844x390",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 844,
+        "overflow": 0,
+        "heading": [
+          40.5,
+          803.5
+        ],
+        "nav": [
+          {
+            "left": 43.75,
+            "top": 323.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 99.90625,
+            "top": 315,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 171,
+            "top": 327,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 224.171875,
+            "top": 331.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-844x390",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 844,
+        "overflow": 0,
+        "heading": [
+          40.5,
+          803.5
+        ],
+        "nav": [
+          {
+            "left": 43.75,
+            "top": 323.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 99.90625,
+            "top": 315,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 171,
+            "top": 327,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 224.171875,
+            "top": 331.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-844x390",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 844,
+        "overflow": 0,
+        "heading": [
+          82.6875,
+          803.5
+        ],
+        "nav": [
+          {
+            "left": 43.75,
+            "top": 323.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 99.90625,
+            "top": 315,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 171,
+            "top": 327,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 224.171875,
+            "top": 331.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-844x390",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 844,
+        "overflow": 0,
+        "heading": [
+          40.5,
+          803.5
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 18.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 10,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 22,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 26.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "origin-720x450",
+        "scene": "origin",
+        "title": "nobody-lab",
+        "width": 720,
+        "overflow": 0,
+        "heading": [
+          57.59375,
+          285.46875
+        ],
+        "nav": [
+          {
+            "left": 38.796875,
+            "top": 383.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 94.953125,
+            "top": 375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 166.046875,
+            "top": 387,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 219.21875,
+            "top": 391.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 6
+      },
+      {
+        "label": "observatory-720x450",
+        "scene": "observatory",
+        "title": "关于我",
+        "width": 720,
+        "overflow": 0,
+        "heading": [
+          34.546875,
+          685.453125
+        ],
+        "nav": [
+          {
+            "left": 38.796875,
+            "top": 383.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 94.953125,
+            "top": 375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 166.046875,
+            "top": 387,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 219.21875,
+            "top": 391.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      },
+      {
+        "label": "archive-720x450",
+        "scene": "archive",
+        "title": "最新文章",
+        "width": 720,
+        "overflow": 0,
+        "heading": [
+          34.546875,
+          685.453125
+        ],
+        "nav": [
+          {
+            "left": 38.796875,
+            "top": 383.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 94.953125,
+            "top": 375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 166.046875,
+            "top": 387,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 219.21875,
+            "top": 391.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 22
+      },
+      {
+        "label": "exhibition-720x450",
+        "scene": "exhibition",
+        "title": "我的项目",
+        "width": 720,
+        "overflow": 0,
+        "heading": [
+          70.546875,
+          685.453125
+        ],
+        "nav": [
+          {
+            "left": 38.796875,
+            "top": 383.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 94.953125,
+            "top": 375,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 166.046875,
+            "top": 387,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 219.21875,
+            "top": 391.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 15
+      },
+      {
+        "label": "quiet-720x450",
+        "scene": "quiet",
+        "title": "1. QT初识-第一个项目",
+        "width": 720,
+        "overflow": 0,
+        "heading": [
+          34.546875,
+          685.453125
+        ],
+        "nav": [
+          {
+            "left": 18,
+            "top": 18.5,
+            "width": 56.15625,
+            "height": 64,
+            "href": "/",
+            "hit": true
+          },
+          {
+            "left": 74.15625,
+            "top": 10,
+            "width": 71.09375,
+            "height": 64,
+            "href": "/about/",
+            "hit": true
+          },
+          {
+            "left": 145.25,
+            "top": 22,
+            "width": 53.171875,
+            "height": 64,
+            "href": "/archives/",
+            "hit": true
+          },
+          {
+            "left": 198.421875,
+            "top": 26.5,
+            "width": 55.5625,
+            "height": 64,
+            "href": "/projects/",
+            "hit": true
+          }
+        ],
+        "art": [
+          [
+            "true",
+            "none",
+            "block"
+          ]
+        ],
+        "current": 1,
+        "rendered": 9
+      }
+    ],
+    "contrast": [
+      {
+        "scene": "origin",
+        "selector": ".origin-wordmark",
+        "ratio": 3.89960813501626,
+        "minimum": 3
+      },
+      {
+        "scene": "origin",
+        "selector": ".origin-motto p",
+        "ratio": 9.485788715495781,
+        "minimum": 4.5
+      },
+      {
+        "scene": "origin",
+        "selector": ".glass-navigation [aria-current] .optic-caption",
+        "ratio": 11.982461165954703,
+        "minimum": 4.5
+      },
+      {
+        "scene": "observatory",
+        "selector": "[data-skill=\"qt\"] .node-label",
+        "ratio": 4.855559399681397,
+        "minimum": 4.5
+      },
+      {
+        "scene": "archive",
+        "selector": ".slice-body h2 a",
+        "ratio": 8.551812532100923,
+        "minimum": 3
+      },
+      {
+        "scene": "quiet",
+        "selector": "[data-prose] p",
+        "ratio": 12.889365026564715,
+        "minimum": 4.5
+      }
+    ],
+    "interaction": {
+      "typography": {
+        "frame": {
+          "text": "nobody-lab",
+          "at": [
+            384.4800000000001,
+            723.7936329029317
+          ],
+          "tilt": -0.21586717299306815,
+          "bands": [
+            -16.012866248431312,
+            -13.04912881620978,
+            -10.113949058736674,
+            -7.214730936760945,
+            -4.316775561976601,
+            -1.4330565504808679,
+            1.463852191438239
+          ],
+          "spatialAngle": 0,
+          "receiverY": 633.7936329029317
+        },
+        "text": "nobody-lab",
+        "roles": [
+          "Bahnschrift, \"Aptos Display\", \"Segoe UI\", sans-serif",
+          "\"Segoe UI\", \"Microsoft YaHei UI\", system-ui, sans-serif",
+          "Georgia, \"Microsoft YaHei\", \"PingFang SC\", serif",
+          "Consolas, \"SFMono-Regular\", ui-monospace, \"Microsoft YaHei UI\", monospace"
+        ],
+        "count": 1,
+        "after": {
+          "text": "nobody-lab",
+          "at": [
+            384.4800000000001,
+            733.9810329189759
+          ],
+          "tilt": -0.16826717299306815,
+          "bands": [
+            -23.798408560814114,
+            -20.682462029780538,
+            -17.62279758524353,
+            -14.634189981026125,
+            -11.647996340222003,
+            -8.689936772296418,
+            -5.705659172142022
+          ],
+          "spatialAngle": 0,
+          "receiverY": 643.9810329189759
+        }
+      },
+      "fonts": {
+        "display": [
+          {
+            "familyName": "Bahnschrift",
+            "postScriptName": "Bahnschrift-Bold",
+            "isCustomFont": false,
+            "glyphCount": 10
+          }
+        ],
+        "fallback": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 10
+          }
+        ],
+        "heading": [
+          {
+            "familyName": "Microsoft YaHei UI",
+            "postScriptName": "MicrosoftYaHeiUI-Bold",
+            "isCustomFont": false,
+            "glyphCount": 3
+          }
+        ],
+        "reading": [
+          {
+            "familyName": "Microsoft YaHei",
+            "postScriptName": "MicrosoftYaHei",
+            "isCustomFont": false,
+            "glyphCount": 38
+          },
+          {
+            "familyName": "Georgia",
+            "postScriptName": "Georgia",
+            "isCustomFont": false,
+            "glyphCount": 6
+          }
+        ],
+        "instrument": [
+          {
+            "familyName": "Consolas",
+            "postScriptName": "Consolas",
+            "isCustomFont": false,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "navigation": {
+        "bounds": {
+          "x": 205.3046875,
+          "y": 808.703125,
+          "width": 106.765625,
+          "height": 64
+        },
+        "hover": {
+          "x": 0.38386395166056375,
+          "y": 0.2559093011070425,
+          "z": 0,
+          "vx": 7.175352453821023,
+          "vy": 4.783568302547348,
+          "vz": 0,
+          "state": "hover",
+          "until": 0,
+          "retainX": 0,
+          "retainY": 0
+        },
+        "retain": {
+          "x": 3.008986116724355,
+          "y": 1.592812703381484,
+          "z": 0,
+          "vx": -0.015282910084104304,
+          "vy": -13.86726460682264,
+          "vz": 0,
+          "state": "retention",
+          "until": 1423,
+          "retainX": 3.009605107440151,
+          "retainY": -7.615794125607286
+        },
+        "newTabRoutes": [
+          "/about/",
+          "/archives/"
+        ]
+      },
+      "skills": {
+        "signatures": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local": [
+          0.3830599813910584,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "exhibit": {
+        "focus": 0,
+        "beam": [
+          [
+            435,
+            79.48562205304005
+          ],
+          [
+            470,
+            80.34509872081591
+          ],
+          [
+            505,
+            80.54648225069681
+          ],
+          [
+            535,
+            79.98572131931039
+          ],
+          [
+            570,
+            79.3852641157938
+          ],
+          [
+            605,
+            78.47739521082019
+          ],
+          [
+            655,
+            77.8294079724474
+          ]
+        ]
+      },
+      "reading": {
+        "selection": "这是 Qt 的灵魂。简单来说，它解决了“当一个按钮被点击时，程序该执行什么逻辑”的问题。",
+        "font": "Georgia, \"Microsoft YaHei\", \"PingFang SC\", serif",
+        "lineHeight": "30.94px",
+        "color": "rgb(25, 51, 67)",
+        "codeScroll": true,
+        "hash": "#%E9%9B%B6-%E5%89%8D%E6%8F%90"
+      },
+      "zoom": {
+        "scale": 2,
+        "layout": 720,
+        "visible": 360,
+        "overflow": 0
+      }
+    },
+    "responseCount": 1624
+  },
+  "fieldPerformance": [
+    {
+      "profile": "desktop",
+      "sample": 0,
+      "lcp": 100,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 59.5,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.799999999999955,
+      "paintP95": 28.799999997019768,
+      "artBytes": 573741,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 46,
+          "end": 55
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 63,
+          "end": 69
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "sample": 1,
+      "lcp": 92,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 55.79999999701977,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.700000000000045,
+      "paintP95": 33.600000001490116,
+      "artBytes": 573741,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 35,
+          "end": 45
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 54,
+          "end": 69
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "sample": 2,
+      "lcp": 80,
+      "cls": 0.005555555555555556,
+      "longTasks": [],
+      "shifts": [
+        {
+          "time": 39.900000005960464,
+          "value": 0.005555555555555556,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust.webp",
+      "scrollWidth": 1440,
+      "width": 1440,
+      "frameP95": 16.80000000000001,
+      "paintP95": 28,
+      "artBytes": 573741,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust.webp",
+          "transfer": 254190,
+          "bytes": 253890,
+          "initiator": "link",
+          "start": 23,
+          "end": 32
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim.webp",
+          "transfer": 175872,
+          "bytes": 175572,
+          "initiator": "img",
+          "start": 44,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 0,
+      "lcp": 1168,
+      "cls": 0.009478672985781991,
+      "longTasks": [
+        {
+          "time": 3074.2999999970198,
+          "duration": 52
+        },
+        {
+          "time": 3128.2000000029802,
+          "duration": 50
+        },
+        {
+          "time": 3181.89999999851,
+          "duration": 75
+        },
+        {
+          "time": 3309.60000000149,
+          "duration": 58
+        },
+        {
+          "time": 3368.2999999970198,
+          "duration": 51
+        },
+        {
+          "time": 3433.10000000149,
+          "duration": 57
+        },
+        {
+          "time": 3491.2000000029802,
+          "duration": 50
+        },
+        {
+          "time": 3542.39999999851,
+          "duration": 83
+        },
+        {
+          "time": 3715.89999999851,
+          "duration": 67
+        },
+        {
+          "time": 3846.89999999851,
+          "duration": 57
+        },
+        {
+          "time": 3905.10000000149,
+          "duration": 52
+        },
+        {
+          "time": 4560.79999999702,
+          "duration": 59
+        },
+        {
+          "time": 4623.10000000149,
+          "duration": 74
+        }
+      ],
+      "shifts": [
+        {
+          "time": 1057.8999999985099,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 83.29999999999973,
+      "paintP95": 164.30000000447035,
+      "artBytes": 275445,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 371,
+          "end": 1140
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1083,
+          "end": 1889
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 1,
+      "lcp": 1168,
+      "cls": 0.009478672985781991,
+      "longTasks": [
+        {
+          "time": 2635.9000000059605,
+          "duration": 52
+        },
+        {
+          "time": 2727.7000000029802,
+          "duration": 51
+        },
+        {
+          "time": 2782,
+          "duration": 68
+        },
+        {
+          "time": 3020.10000000149,
+          "duration": 55
+        }
+      ],
+      "shifts": [
+        {
+          "time": 1062.5,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 50.09999999999991,
+      "paintP95": 120.10000000149012,
+      "artBytes": 275445,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 378,
+          "end": 1147
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1078,
+          "end": 1881
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "sample": 2,
+      "lcp": 1120,
+      "cls": 0.009478672985781991,
+      "longTasks": [
+        {
+          "time": 2077.5,
+          "duration": 59
+        },
+        {
+          "time": 2236.5,
+          "duration": 69
+        },
+        {
+          "time": 2666.8000000044703,
+          "duration": 82
+        },
+        {
+          "time": 2752.5,
+          "duration": 74
+        },
+        {
+          "time": 2828.3000000044703,
+          "duration": 58
+        },
+        {
+          "time": 3959.7000000029802,
+          "duration": 53
+        },
+        {
+          "time": 4289.20000000298,
+          "duration": 51
+        }
+      ],
+      "shifts": [
+        {
+          "time": 1016.1000000014901,
+          "value": 0.009478672985781991,
+          "elements": [
+            "page-home"
+          ]
+        }
+      ],
+      "lcpElement": "IMG",
+      "lcpUrl": "/glass/assets/david-optical-smooth-bust-small.webp",
+      "scrollWidth": 390,
+      "width": 390,
+      "frameP95": 50.09999999999991,
+      "paintP95": 153.89999999850988,
+      "artBytes": 275445,
+      "resourceCount": 30,
+      "requestedArtwork": [
+        {
+          "path": "/glass/assets/david-optical-smooth-bust-small.webp",
+          "transfer": 72236,
+          "bytes": 71936,
+          "initiator": "link",
+          "start": 366,
+          "end": 1102
+        },
+        {
+          "path": "/glass/assets/monumental-convex-lens-rim-small.webp",
+          "transfer": 59530,
+          "bytes": 59230,
+          "initiator": "img",
+          "start": 1039,
+          "end": 1835
+        }
+      ]
+    }
+  ]
+}
