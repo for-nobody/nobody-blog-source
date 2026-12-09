@@ -11,6 +11,7 @@ const { verifyLibrary } = require('../../art_resources/verify.cjs');
 
 const publicDir = path.resolve(__dirname, '../public');
 const base = 'http://127.0.0.1';
+const productionOrigin = 'https://lab.for-nobody.com';
 const themes = ['rupture', 'glass'];
 const viewports = [[320, 800], [360, 800], [390, 844], [680, 844], [681, 844], [720, 450], [768, 1024],
   [999, 768], [1000, 768], [1024, 768], [1440, 900], [1920, 1080], [2560, 1440]];
@@ -33,7 +34,9 @@ function publicationAudit() {
   const ids = new Map();
   const icons = faviconFiles.map(file => file.path).sort();
   let checkedLinks = 0;
-  assert.ok(files.every(name => name.endsWith('.html') || icons.includes(name) ||
+  const controlFiles = ['.nojekyll', 'CNAME', 'robots.txt', 'sitemap.xml'];
+  assert.ok(controlFiles.every(name => published.has(name)));
+  assert.ok(files.every(name => name.endsWith('.html') || icons.includes(name) || controlFiles.includes(name) ||
     /^(?:core|glass|rupture)\/.+\.(?:css|js|webp)$/.test(name)));
   assert.deepEqual(files.filter(name => /\.(?:svg|png|ico)$/.test(name)), icons);
   verifyLibrary(path.resolve(__dirname, '../../art_resources/rupture'), 'rupture', publicDir);
@@ -81,7 +84,7 @@ function publicationAudit() {
 
   function checkLink(href, route) {
     const link = new URL(href, base + route);
-    if (link.origin !== base) return;
+    if (link.origin !== base && link.origin !== productionOrigin) return;
     const pathname = decodeURIComponent(link.pathname.slice(1));
     const file = pathname && !pathname.endsWith('/') ? pathname : pathname + 'index.html';
     assert.ok(published.has(file), route + ' → ' + href);
@@ -302,7 +305,7 @@ async function run() {
             assert.deepEqual(project.facts, ['Windows', 'MIT', 'v1.0.0', 'Rust、Win32 API、WinUI 3']);
             assert.ok(project.active);
             assert.deepEqual(project.links.map(([url]) => url),
-              ['https://solutions.for-nobody.com/input-flow', 'https://github.com/for-nobody/input-flow']);
+              ['https://github.com/for-nobody/input-flow']);
             assert.ok(project.links.every(([, rel, height]) => rel === 'noopener noreferrer' && height >= 44));
           }
           if (name === 'about') {

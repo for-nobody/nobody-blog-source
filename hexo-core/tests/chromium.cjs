@@ -18,14 +18,18 @@ async function until(read, label, ms = 8000) {
   throw new Error('Timed out: ' + label);
 }
 
-async function serve(fixtures, { cacheControl, onRequest } = {}) {
+async function serve(fixtures, { cacheControl, onRequest, fallback404 = false, port = 0 } = {}) {
   const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
-    '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
+    '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon',
+    '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
   const failures = [];
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, 'http://127.0.0.1');
     const fixture = fixtures.find(({ prefix }) => url.pathname.startsWith(prefix + '/'));
-    const relative = decodeURIComponent(url.pathname.slice(fixture.prefix.length));
+    if (!fixture) return res.writeHead(404).end();
+    let relative;
+    try { relative = decodeURIComponent(url.pathname.slice(fixture.prefix.length)); }
+    catch { return res.writeHead(400).end(); }
     const file = path.resolve(fixture.publicDir, '.' + relative + (relative.endsWith('/') ? 'index.html' : ''));
     const type = types[path.extname(file)] || 'application/octet-stream';
     if (file.startsWith(fixture.publicDir + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
@@ -36,10 +40,13 @@ async function serve(fixtures, { cacheControl, onRequest } = {}) {
     } else {
       failures.push(url.pathname);
       onRequest?.({ path: url.pathname, status: 404 });
-      res.writeHead(404).end();
+      if (fallback404) {
+        res.writeHead(404, { 'Content-Type': types['.html'] });
+        fs.createReadStream(path.join(fixture.publicDir, '404.html')).pipe(res);
+      } else res.writeHead(404).end();
     }
   });
-  server.listen(0, '127.0.0.1');
+  server.listen(port, '127.0.0.1');
   await once(server, 'listening');
   return {
     origin: 'http://127.0.0.1:' + server.address().port,

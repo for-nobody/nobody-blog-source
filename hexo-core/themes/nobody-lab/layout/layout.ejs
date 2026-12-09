@@ -3,20 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <%
-        const pageName = page.title || (is_tag() ? page.tag : is_category() ? page.category : is_archive() ? '文章' : '');
-        const documentTitle = pageName ? pageName + ' | ' + config.title : config.title;
-        const articleSection = is_archive() || is_post() || is_category() || is_tag();
-    %>
-    <title><%= documentTitle %></title>
-    <meta name="description" content="nobody-lab 的个人博客——在确定性之外，寻找未被命名的可能。一个关于技术、生活与思考的独立空间。">
-    <meta property="og:title" content="<%= documentTitle %>">
-    <meta property="og:description" content="在确定性之外，寻找未被命名的可能。—— nobody，即无限。">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="zh_CN">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="<%= documentTitle %>">
-    <meta name="twitter:description" content="在确定性之外，寻找未被命名的可能。—— nobody，即无限。">
+    <%- partial('shared/seo', theme_seo()) %>
 
     <link rel="icon" href="<%= url_for('rupture/assets/favicon.ico') %>" type="image/x-icon" sizes="16x16 32x32 48x48">
     <link rel="icon" href="<%= url_for('rupture/assets/favicon-16.png') %>" type="image/png" sizes="16x16">

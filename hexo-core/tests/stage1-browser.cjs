@@ -142,8 +142,8 @@ async function run() {
   }
 
   async function activateProjectLinks(touch) {
-    const selectors = ['.project-primary-link', '.project-repository-link'];
-    const destinations = ['https://solutions.for-nobody.com/input-flow', 'https://github.com/for-nobody/input-flow'];
+    const selector = '.project-repository-link';
+    const destinations = ['https://github.com/for-nobody/input-flow'];
     await evaluate(() => {
       window.projectActivations = [];
       document.querySelector('.project-links').addEventListener('click', event => {
@@ -153,18 +153,14 @@ async function run() {
         window.projectActivations.push(link.href);
       });
     });
-    for (const selector of selectors) {
-      if (touch) {
-        await tap(selector);
-      } else {
-        await key('Tab', 9);
-        assert.ok(await evaluate(selector => document.activeElement.matches(selector) &&
-          getComputedStyle(document.activeElement).outlineStyle === 'solid', selector));
-        await key('Enter', 13);
-      }
-    }
-    if (!touch) {
-      await click(selectors[0]);
+    if (touch) {
+      await tap(selector);
+    } else {
+      await key('Tab', 9);
+      assert.ok(await evaluate(selector => document.activeElement.matches(selector) &&
+        getComputedStyle(document.activeElement).outlineStyle === 'solid', selector));
+      await key('Enter', 13);
+      await click(selector);
       destinations.push(destinations[0]);
     }
     assert.deepEqual(await evaluate(() => window.projectActivations), destinations);
@@ -204,7 +200,7 @@ async function run() {
       label + ' ' + JSON.stringify(layout));
     assert.equal(layout.title, 'InputFlow');
     assert.equal(layout.status, '详情页建设中');
-    assert.equal(layout.links.length, 2);
+    assert.equal(layout.links.length, 1);
     assert.ok(layout.links.every(({ width, height, reachable }) => width >= 44 && height >= 44 && reachable),
       label + ' ' + JSON.stringify(layout.links));
   }
@@ -462,7 +458,7 @@ async function run() {
             else await key('Enter', 13);
             await waitFor(() => document.querySelector('[data-project-default]').getAttribute('aria-hidden') === 'false', [], 'project reset');
             assert.ok(await evaluate(() => {
-              const link = document.querySelector('.project-primary-link');
+              const link = document.querySelector('.project-repository-link');
               link.focus();
               return document.activeElement !== link && link.closest('section').inert;
             }), 'Inactive solution link must be inert and unfocusable');
@@ -631,10 +627,10 @@ async function run() {
     [...document.querySelectorAll('[data-project-panel]:not([data-project-default])')].every(panel =>
       !panel.inert && getComputedStyle(panel).visibility === 'visible')));
   await checkProjectCard('JavaScript-disabled projects');
-  await focus('.project-primary-link');
-  assert.equal(await evaluate(() => document.activeElement.href), 'https://solutions.for-nobody.com/input-flow');
-  await key('Tab', 9);
+  await focus('.project-repository-link');
   assert.equal(await evaluate(() => document.activeElement.href), 'https://github.com/for-nobody/input-flow');
+  await key('Tab', 9);
+  assert.ok(await evaluate(() => !document.activeElement.closest('.project-card')));
   await capture('rupture-no-js-390-projects');
   console.log('PASS JavaScript-disabled archive, skills, project sections and tab order');
 

@@ -14,7 +14,7 @@ npm ci
 npm run server
 ```
 
-在浏览器打开 `http://localhost:4000/`。用 `npm run clean` 清理生成结果，再用 `npm run build` 生成静态站点到 `hexo-core/public/`。依赖版本由 `hexo-core/package-lock.json` 锁定。Git 会忽略本地依赖、生成页面和 Hexo 数据库。
+在浏览器打开 `http://localhost:4000/`。`npm run server` 通过 `_config.local.yml` 在本机生成预览，使用 localhost 元数据、禁止爬取，并从独立的 `public-local/` 提供本地静态文件。`npm run clean` 后执行 `npm run build` 会使用 `_config.yml` 生成生产静态站点到 `hexo-core/public/`。依赖版本由 `hexo-core/package-lock.json` 锁定。Git 会忽略本地依赖、生成页面和 Hexo 数据库。
 
 | 路由 | 内容 |
 | --- | --- |
@@ -23,6 +23,7 @@ npm run server
 | `/archives/` | 文章归档、树状分类、筛选和分页 |
 | `/projects/` | 项目展示及分类 |
 | `/年/月/日/文章路径/` | 文章详情，可进入分类与标签归档 |
+| `/404.html` | 自定义错误页，托管服务在未知路径返回此页及 HTTP 404 |
 
 ### 界面
 
@@ -55,13 +56,13 @@ tags: [Hexo]
 
 项目页包含 C++（`cpp`）、算法（`algorithm`）和解决方案（`solution`）。InputFlow 展示在解决方案下，C++ 和算法暂时为空。
 
-在 [projects.yml](hexo-core/source/_data/projects.yml) 的列表中添加项目。填写唯一且稳定的小写 `id`、`name`、`category` 和 `description`，再按需添加 `platform`、`license`、`version`、`technologies`、`website` 和 `repository`。版本号可填写 `'1.0.0'`，卡片显示 `v1.0.0`。链接使用完整的 HTTP(S) 地址。详情页建设期间使用 `website_status: planned`，确认可用后改为 `live`。运行 `npm run build` 更新静态页面。
+在 [projects.yml](hexo-core/source/_data/projects.yml) 的列表中添加项目。填写唯一且稳定的小写 `id`、`name`、`category` 和 `description`，再按需添加 `platform`、`license`、`version`、`technologies`、`website` 和 `repository`。版本号可填写 `'1.0.0'`，卡片显示 `v1.0.0`。外链填写完整的 HTTPS 地址。详情页建设期间使用 `website_status: planned`，卡片显示「详情页建设中」及可用的 GitHub 入口。确认正式详情页后将状态改为 `live`。运行 `npm run build` 更新静态页面。
 
 ### 验证
 
 在 `hexo-core/` 运行 `npm test`，检查干净生成结果、路由、链接及 0、1、13 篇文章的边界。用 `npm run test:browser` 在已安装的 Chrome 或 Edge 中运行浏览器用例。若浏览器安装在自定义路径，将 `CHROME_BIN` 设为可执行文件路径。两套测试均使用隔离的临时站点及锁文件中的依赖，浏览器用例通过回环地址访问测试站点。
 
-需要复跑 Stage 2.5 联合验收时，先运行 `npm run clean` 和 `npm run build`，再运行 `npm run test:acceptance`。它使用真实构建，检查全部生成路由、双主题内容、首屏和移动节流性能。每次验收在 `artifacts/runs/06C/` 下创建独立目录，亦可通过 `THEME_EVIDENCE` 指定新的运行目录。
+需要复跑 Stage 2.5 联合验收时，先运行 `npm run clean` 和 `npm run build`，再运行 `npm run test:acceptance`。它使用真实构建，检查全部生成路由、双主题内容、首屏和移动节流性能。每次验收在 `artifacts/runs/06C/` 下创建独立目录，亦可通过 `THEME_EVIDENCE` 指定新的运行目录。运行 `npm run test:release` 校验生产域名、元数据、爬取文件、产物白名单以及独立本地 HTTP 服务的 404，证据写入 `artifacts/runs/09A/`。
 
 Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场和性能证据。功能复核入口为 `npm run test:glass-visual`、`npm run test:glass-optics` 和 `npm run test:glass-continuity`，每次指定独立的验收目录。[历史审阅与复现](artifacts/07G/README.md)
 
@@ -69,9 +70,13 @@ Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场
 
 ## 部署状态
 
-`hexo-core/_config.yml` 的 `url` 目前为 `http://example.com`。正式计划地址为 `https://lab.for-nobody.com`，发布目标为 GitHub Pages 仓库 `for-nobody/for-nobody.github.io` 的 `main` 分支。Rupture 06E 设计已验收。Glass 实验已结束，原正式双主题切换计划随之取消。自定义 404、生产 URL、SEO、Sitemap、Robots、Pages 发布与公网验收仍待后续任务。[开发记录](tasks/README.md) · [06E 归档](tasks/archived_tasks/06E_RUPTURE_VISUAL_REINFORCEMENT.md) · [验收证据](artifacts/06E/README.md)
+正式站点于 2026-12-09 完成公网验收并上线。GitHub Pages 从 `for-nobody/for-nobody.github.io` 的 `main` 根目录发布，Cloudflare 提供 DNS 解析，HTTP 自动跳转 HTTPS。 [正式站点](https://lab.for-nobody.com/) · [09B 归档](tasks/archived_tasks/09B_GITHUB_PAGES_CLOUDFLARE_DEPLOYMENT_AND_PUBLIC_ACCEPTANCE.md) · [发布与公网验收证据](artifacts/09B/README.md)
 
-InputFlow 的独立详情页正在建设，正式目标为 `https://solutions.for-nobody.com/input-flow`。博客卡片提供 GitHub 仓库入口，首次正式发布前将核验详情页状态。
+从 `hexo-core/` 运行 `npm run test:release -- --preview` 可在 `http://127.0.0.1:4090/` 审阅当前生产构建。访问 `/missing/deep/path/` 可检查 404；也可以在 `--preview` 后传入已验收的产物目录。该服务通过本地 HTTP 模拟 Pages 的 404 行为。
+
+历史 `npm run deploy` 使用 Hexo 的 Git deployer，该入口会强制推送。生产更新使用独立发布检出、清单校验、推送预演和普通 Git 推送。 [发布与回滚手册](artifacts/09B/README.md#后续发布)
+
+InputFlow 的独立详情页目标为 `https://solutions.for-nobody.com/input-flow`，卡片保留「详情页建设中」及 GitHub 仓库入口。
 
 ## 许可
 

@@ -34,10 +34,10 @@
                     <% if (project.website || project.repository) { %>
                         <div class="project-links">
                             <% if (project.website) { %>
-                                <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>了解更多</a>
+                                <a class="project-primary-link" href="<%= project.website %>" target="_blank" rel="noopener noreferrer">了解更多</a>
                             <% } %>
                             <% if (project.repository) { %>
-                                <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                                <a class="project-repository-link" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>>GitHub 仓库</a>
                             <% } %>
                         </div>
                     <% } %>

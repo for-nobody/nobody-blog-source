@@ -52,15 +52,16 @@ hexo.extend.helper.register('project_sections', function (data) {
     if (status != null && status !== 'planned' && status !== 'live') {
       hexo.log.warn(`projects.yml entry ${entry}: website_status must be planned or live. Using planned.`);
     }
+    const websitePlanned = Boolean(website && status != null && status !== 'live');
     const version = text(item.version);
     section.projects.push({
-      id, name, description, website,
+      id, name, description, website: websitePlanned ? undefined : website,
       platform: text(item.platform),
       license: text(item.license),
       version: version && (version.startsWith('v') ? version : 'v' + version),
       technologies: Array.isArray(item.technologies) ? item.technologies.map(text).filter(Boolean) : [],
       repository: externalUrl(item.repository, 'repository', entry),
-      websitePlanned: Boolean(website && status != null && status !== 'live')
+      websitePlanned
     });
     ids.add(id);
   }

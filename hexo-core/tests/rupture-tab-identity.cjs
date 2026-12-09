@@ -9,11 +9,12 @@ const { buildFixture, singlePostPath } = require('./site-fixture.cjs');
 const { faviconFiles, frameSizes } = require('../../art_resources/favicon-formats.cjs');
 
 const publicDir = path.resolve(__dirname, '../public');
-const [destination, baseline] = process.argv.slice(2);
+const [destination, baseline, legacy] = process.argv.slice(2).filter(arg => arg !== '--headless');
 const headless = process.argv.includes('--headless');
-assert.ok(destination && baseline, 'Supply a new evidence directory and the pre-08 generated directory.');
+assert.ok(destination && baseline, 'Supply a new evidence directory and a baseline build. Supply a pre-08 build as the third argument if the baseline already has the Rupture icons.');
 const evidence = createEvidenceDirectory(destination);
 const oldPublic = path.resolve(baseline);
+const legacyPublic = legacy ? path.resolve(legacy) : oldPublic;
 const active = 'nobody-lab';
 const hidden = 'ERR_000 // NO OBSERVER';
 const returning = 'OBSERVER DETECTED';
@@ -26,15 +27,21 @@ function record(id, fields = {}) {
   report.checks.push({ id, ...fields });
 }
 
-function head(route) {
+function head(route, directory = oldPublic) {
   const file = decodeURIComponent(route.slice(1)) + 'index.html';
-  const previous = new JSDOM(fs.readFileSync(path.join(oldPublic, file), 'utf8'));
+  const previous = new JSDOM(fs.readFileSync(path.join(directory, file), 'utf8'));
   const { document } = previous.window;
   const title = document.title;
-  const icon = document.querySelector('link[rel="icon"]').getAttribute('href');
+  const icons = [...document.querySelectorAll('link[rel="icon"]')].map(link => [
+    link.getAttribute('href'), link.type, link.getAttribute('sizes')
+  ]);
   previous.window.close();
-  return { title, icon };
+  return { title, icons };
 }
+
+const legacyIcons = head('/', legacyPublic).icons;
+assert.equal(legacyIcons.length, 1);
+assert.match(legacyIcons[0][0], /^data:image\/svg\+xml/);
 
 function ready(page, url, theme, after = 0) {
   return page.waitFor((url, theme, after) => location.href === url && performance.timeOrigin > after &&
@@ -81,7 +88,7 @@ async function verify(page, expectedTitle, original, options = {}) {
   assert.equal(snapshot.title, expectedTitle, JSON.stringify(snapshot));
   assert.ok(snapshot.heading);
   assert.deepEqual(snapshot.metadata, [original.title, original.title]);
-  if (options.glass) assert.deepEqual(snapshot.icons, [[original.icon, '', null]]);
+  if (options.glass) assert.deepEqual(snapshot.icons, legacyIcons);
   else assertIcons(snapshot, options.prefix);
   return snapshot;
 }
@@ -386,12 +393,12 @@ async function run() {
     await browser.close();
     browser = undefined;
 
-    site.publicDir = oldPublic;
+    site.publicDir = legacyPublic;
     browser = await openChromium();
     await browser.send('Page.navigate', { url: home });
     await ready(browser, home, 'rupture');
     const oldState = await state(browser);
-    assert.deepEqual(oldState.icons, [[homeHead.icon, '', null]]);
+    assert.deepEqual(oldState.icons, legacyIcons);
     site.publicDir = publicDir;
     const upgradeStart = requests.length;
     await browser.send('Page.reload');

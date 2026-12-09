@@ -38,12 +38,13 @@ function removeTemporaryDirectory(directory) {
   fs.rmSync(directory, { recursive: true, force: true, maxRetries: 5 });
 }
 
-function writeSinglePost(posts) {
+function writeSinglePost(posts, description) {
   fs.writeFileSync(path.join(posts, singlePost.slug + '.md'), [
     '---',
     'title: ' + JSON.stringify(singlePost.title),
     'date: ' + singlePost.date + ' 12:00:00',
     'tags: ' + JSON.stringify(singlePost.tags),
+    ...(description === undefined ? [] : ['description: ' + JSON.stringify(description)]),
     '---',
     singlePost.body,
     ''
@@ -94,7 +95,7 @@ function writeManyPosts(posts, media) {
   ));
 }
 
-function buildFixture(count, prefix = '', { projects, genericPage } = {}) {
+function buildFixture(count, prefix = '', { projects, genericPage, noindexPage = false, description } = {}) {
   assert.ok([0, 1, 13].includes(count), 'unsupported fixture count');
   const directory = createTemporaryDirectory();
   try {
@@ -104,12 +105,17 @@ function buildFixture(count, prefix = '', { projects, genericPage } = {}) {
     fs.cpSync(projectSource, fixtureSource, { recursive: true, filter: file => !fixtureOwned.has(file) });
     const posts = path.join(fixtureSource, '_posts');
     fs.mkdirSync(posts);
-    if (count === 1) writeSinglePost(posts);
+    if (count === 1) writeSinglePost(posts, description);
     if (count === 13) writeManyPosts(posts, path.join(fixtureSource, fixtureMedia));
     if (genericPage) {
       const ordinaryPage = path.join(fixtureSource, 'ordinary');
       fs.mkdirSync(ordinaryPage);
       fs.writeFileSync(path.join(ordinaryPage, 'index.md'), '---\ntitle: 普通页面\n---\n\n' + genericPage);
+    }
+    if (noindexPage) {
+      const unlisted = path.join(fixtureSource, 'unlisted');
+      fs.mkdirSync(unlisted);
+      fs.writeFileSync(path.join(unlisted, 'index.md'), '---\ntitle: Unlisted\nnoindex: true\n---\nUnlisted page.\n');
     }
     if (projects !== undefined) {
       const data = path.join(fixtureSource, '_data');

@@ -1,0 +1,328 @@
+{
+  "task": "09B",
+  "status": "COMPLETED",
+  "commit": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+  "url": "https://lab.for-nobody.com/",
+  "closedAtUtc": "2026-12-09T04:31:25.289Z",
+  "closedAtBrisbane": "2026-12-09 14:31:25",
+  "run": "artifacts/runs/09B/public-20261209T042223181Z",
+  "dns": {
+    "system": [
+      {
+        "Name": "lab.for-nobody.com",
+        "Type": 5,
+        "NameHost": "for-nobody.github.io",
+        "TTL": 300
+      }
+    ],
+    "cloudflare": [
+      {
+        "Name": "lab.for-nobody.com",
+        "Type": 5,
+        "NameHost": "for-nobody.github.io",
+        "TTL": 300
+      }
+    ],
+    "google": [
+      {
+        "Name": "lab.for-nobody.com",
+        "Type": 5,
+        "NameHost": "for-nobody.github.io",
+        "TTL": 70
+      }
+    ],
+    "authoritativeNames": [
+      "robin.ns.cloudflare.com",
+      "leonidas.ns.cloudflare.com"
+    ],
+    "robin.ns.cloudflare.com": [
+      {
+        "Name": "lab.for-nobody.com",
+        "NameHost": "for-nobody.github.io",
+        "TTL": 300
+      }
+    ],
+    "leonidas.ns.cloudflare.com": [
+      {
+        "Name": "lab.for-nobody.com",
+        "NameHost": "for-nobody.github.io",
+        "TTL": 300
+      }
+    ]
+  },
+  "pages": {
+    "cname": "lab.for-nobody.com",
+    "html_url": "https://lab.for-nobody.com/",
+    "https_certificate": {
+      "description": "The certificate has been approved.",
+      "domains": [
+        "lab.for-nobody.com"
+      ],
+      "expires_at": "2027-03-09",
+      "state": "approved"
+    },
+    "https_enforced": true,
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "status": "built"
+  },
+  "tls": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_128_GCM_SHA256",
+    "authorized": true,
+    "subject": "lab.for-nobody.com",
+    "subjectAltName": "DNS:lab.for-nobody.com",
+    "validFrom": "Dec  9 02:58:53 2026 GMT",
+    "validTo": "Mar  9 02:58:52 2027 GMT",
+    "issuer": "YR1",
+    "ip": "185.199.108.153",
+    "chain": [
+      {
+        "subject": "lab.for-nobody.com",
+        "issuer": "YR1",
+        "fingerprint256": "8F:60:8A:11:F9:AE:F1:06:4B:B9:D8:61:6C:09:09:41:E4:F9:9B:DD:D5:57:7D:37:8C:A3:76:10:D6:A4:78:09"
+      },
+      {
+        "subject": "YR1",
+        "issuer": "Root YR",
+        "fingerprint256": "13:94:96:34:D9:9C:D6:FD:6A:A8:0B:C0:34:FE:FA:CC:EB:19:69:FE:EF:98:65:86:71:3E:CD:BB:05:75:8D:3F"
+      },
+      {
+        "subject": "Root YR",
+        "issuer": "ISRG Root X1",
+        "fingerprint256": "07:26:39:D0:B1:40:D5:BF:FA:E1:6A:D9:C3:F6:CC:60:86:04:06:21:F5:1E:E6:1A:6D:46:A8:91:5C:07:CF:76"
+      },
+      {
+        "subject": "ISRG Root X1",
+        "issuer": "ISRG Root X1",
+        "fingerprint256": "96:BC:EC:06:26:49:76:F3:74:60:77:9A:CF:28:C5:A7:CF:E8:A3:C0:AA:E1:1A:8F:FC:EE:05:C0:BD:DF:08:C6"
+      }
+    ]
+  },
+  "verification": {
+    "files": 62,
+    "matchingFiles": 62,
+    "htmlRoutes": 16,
+    "sitemapUrls": 15,
+    "redirects": [
+      [
+        {
+          "url": "http://lab.for-nobody.com/",
+          "status": 301,
+          "location": "https://lab.for-nobody.com/"
+        },
+        {
+          "url": "https://lab.for-nobody.com/",
+          "status": 200,
+          "location": null
+        }
+      ],
+      [
+        {
+          "url": "http://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+          "status": 301,
+          "location": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/"
+        },
+        {
+          "url": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+          "status": 200,
+          "location": null
+        }
+      ],
+      [
+        {
+          "url": "https://for-nobody.github.io/",
+          "status": 301,
+          "location": "https://lab.for-nobody.com/"
+        },
+        {
+          "url": "https://lab.for-nobody.com/",
+          "status": 200,
+          "location": null
+        }
+      ],
+      [
+        {
+          "url": "https://for-nobody.github.io/2026/01/28/qt-01-first-project/",
+          "status": 301,
+          "location": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/"
+        },
+        {
+          "url": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+          "status": 200,
+          "location": null
+        }
+      ]
+    ],
+    "expected404s": [
+      {
+        "route": "/missing-c1d1dab5-700a-43be-85fe-0c809f3a41b1",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/missing-c1d1dab5-700a-43be-85fe-0c809f3a41b1/deep/path/",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/hexo-core/package.json",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/art_resources/README.md",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/artifacts/09B/publication.json",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/tasks/README.md",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/node_modules/hexo/package.json",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      },
+      {
+        "route": "/archives/QT/",
+        "status": 404,
+        "location": null,
+        "matches404": true
+      }
+    ],
+    "cache": {
+      "route": "/rupture/assets/favicon.svg",
+      "etag": "W/\"6b18cb98-4dc\"",
+      "status": 304,
+      "bytes": 0
+    },
+    "httpsEnforced": true,
+    "externalHomepageProbe": {
+      "service": "Jina Reader",
+      "status": 200
+    },
+    "browser": "Chrome/158.0.8127.108",
+    "browserResponses": 242,
+    "mobileRoutes": 15,
+    "tabReturnMs": 3003.699999988079,
+    "resourceFailureRecovery": true
+  },
+  "performance": {
+    "labCases": [
+      {
+        "profile": "mobile",
+        "scenario": "rupture-home",
+        "baselineLcpMs": 1376,
+        "publicLcpMs": 1088,
+        "maxCls": 0,
+        "warmLcpMs": 280,
+        "maxEventMs": 0,
+        "baselineMaxEventMs": 0
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-projects",
+        "baselineLcpMs": 2012,
+        "publicLcpMs": 1628,
+        "maxCls": 0,
+        "warmLcpMs": 288,
+        "maxEventMs": 56,
+        "baselineMaxEventMs": 64
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-article",
+        "baselineLcpMs": 1052,
+        "publicLcpMs": 992,
+        "maxCls": 0,
+        "warmLcpMs": 396,
+        "maxEventMs": 88,
+        "baselineMaxEventMs": 48
+      },
+      {
+        "profile": "mobile",
+        "scenario": "glass-projects",
+        "baselineLcpMs": 1124,
+        "publicLcpMs": 1020,
+        "maxCls": 0,
+        "warmLcpMs": 256,
+        "maxEventMs": 152,
+        "baselineMaxEventMs": 64
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-home",
+        "baselineLcpMs": 124,
+        "publicLcpMs": 152,
+        "maxCls": 0.005555555555555556,
+        "warmLcpMs": 92,
+        "maxEventMs": 0,
+        "baselineMaxEventMs": 0
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-projects",
+        "baselineLcpMs": 64,
+        "publicLcpMs": 108,
+        "maxCls": 0.005614035087719298,
+        "warmLcpMs": 56,
+        "maxEventMs": 24,
+        "baselineMaxEventMs": 24
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-article",
+        "baselineLcpMs": 92,
+        "publicLcpMs": 76,
+        "maxCls": 0.005614035087719298,
+        "warmLcpMs": 64,
+        "maxEventMs": 264,
+        "baselineMaxEventMs": 264
+      },
+      {
+        "profile": "desktop",
+        "scenario": "glass-projects",
+        "baselineLcpMs": 56,
+        "publicLcpMs": 72,
+        "maxCls": 0.005614035087719298,
+        "warmLcpMs": 284,
+        "maxEventMs": 40,
+        "baselineMaxEventMs": 40
+      }
+    ],
+    "isolatedOutlineMaxMs": 32,
+    "fieldINP": "NOT RUN",
+    "realMobile": "NOT RUN",
+    "optionalSearchConsole": "NOT RUN"
+  },
+  "maintainerReview": {
+    "requirement": "09B-09",
+    "status": "PASS",
+    "response": "已审阅，确认上线并归档",
+    "recordedAtUtc": "2026-12-09T04:29:23Z",
+    "timezone": "Australia/Brisbane",
+    "scope": "Public maintainer review and explicit launch and archive confirmation"
+  },
+  "screenshots": [
+    "public-home-desktop.png",
+    "public-home-mobile.png",
+    "public-404-no-js.png",
+    "public-project-mobile.png"
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "production": "https://lab.for-nobody.com",
+  "sourceBase": "bf8cdc3792abf28fbd43cc9ebce14c096c57eed6",
+  "sourceCommit": "2cd618a7277497d44847defd8ca54cb1b843bb7e",
+  "sourceBundleSha256": "3839a7849af615ffe1fc597cbc48acc4afe41e441d1564b1b956a48684a73099",
+  "sourceCommitScope": "Local isolated source snapshot",
+  "acceptedSourceSha256": "a529e886bc28fefa9f2e9bd05b600443320526ffab5651550d7c192e8bab2ec2",
+  "lockSha256": "d16c7486a3a6006830f8029b35c55928a31f9dcee6cc5c27788f59abca62680b",
+  "totalFiles": 62,
+  "totalBytes": 1974079,
+  "fileInventorySha256": "fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905",
+  "routes": {
+    "2026/01/28/qt-01-first-project/index.html": {
+      "title": "1. QT初识-第一个项目 | nobody-lab",
+      "description": "零 前提 QT UI的分类 特性 Qt Widgets (经典派) Qt Quick/QML (现代派) 编程语言 C++ QML (类似 JS/CSS) + C++ 适用场景 传统的桌面软件（如：网盘、IDE） 触屏界面、手机 App、动效丰富的 UI 上手难度 需要一定的 C++ 基础 上手快，界面逻辑分离 信号与…",
+      "canonical": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/"
+    },
+    "2026/01/28/qt-02-ui-layout/index.html": {
+      "title": "2. 项目UI布局初解 | nobody-lab",
+      "description": "三种基本布局 Vertical Layout (垂直布局): 把控件像叠罗汉一样，从上往下整齐排列。 Horizontal Layout (水平布局): 把控件像排队一样，从左往右横向排列。 Grid Layout (网格布局): 像 Excel 表格一样，把控件放在行和列里，适合复杂的表单。 开始 第一步：打破原有的…",
+      "canonical": "https://lab.for-nobody.com/2026/01/28/qt-02-ui-layout/"
+    },
+    "2026/01/29/qt-03-second-window/index.html": {
+      "title": "3. 建造第二个窗口 | nobody-lab",
+      "description": "在 Qt 中实现多窗口，最正规的方法是：再创建一个 UI 类。 步骤 1：创建第二个窗口类 在左侧项目文件夹上右键 -> 添加新文件… (Add New…)。 tips: 右键后对应选项为灰色： 在 CMake 项目中，Qt Creator 有时会因为 CMake 尚未完成扫描 或 构建目录配置问题，导致它无法确定新文…",
+      "canonical": "https://lab.for-nobody.com/2026/01/29/qt-03-second-window/"
+    },
+    "2026/01/29/qt-04-packaging/index.html": {
+      "title": "4. 项目的打包与发布 | nobody-lab",
+      "description": "本世界需要使用到以下工具： windeployqt Enigma Virtual Box 前言 既然多窗口也搞定了，你一定想知道怎么把这个程序发给别人玩。如果你直接把 build 文件夹里的 .exe 发给朋友，他双击会报错：“找不到 Qt6Core.dll”。 这是因为 Qt 程序运行需要一堆“库文件（DLL）”。 …",
+      "canonical": "https://lab.for-nobody.com/2026/01/29/qt-04-packaging/"
+    },
+    "2026/02/02/qt-05-persistence/index.html": {
+      "title": "5. 数据持久化 | nobody-lab",
+      "description": "让程序记住用户输入的信息，最简单高效的方法就是使用 QSettings。它会自动处理 Windows 上的注册表或 Linux 上的 .conf 文件。 1. 核心逻辑 写数据： 当用户点击按钮或关闭窗口时，把信息存入。 读数据： 当窗口初始化（构造函数）时，把信息读出来填回 UI。 2. 代码实现 假设我们要记住用户…",
+      "canonical": "https://lab.for-nobody.com/2026/02/02/qt-05-persistence/"
+    },
+    "2026/02/03/qt-06-media-resources/index.html": {
+      "title": "6. 添加媒体文件 | nobody-lab",
+      "description": "在 Qt 中显示图片，最常用的控件其实是 QLabel（没错，就是你用来显示文字的那个）。 但是，这里有一个关键点：不要直接写图片在硬盘上的绝对路径（比如 C:\\User\\Desktop\\1.png），因为当你把 .exe 发给别人时，他的电脑上没有这个路径。 我们要学习使用 Qt 资源系统 (.qrc)。 步骤 1：…",
+      "canonical": "https://lab.for-nobody.com/2026/02/03/qt-06-media-resources/"
+    },
+    "404.html": {
+      "title": "404 | nobody-lab",
+      "description": "这里什么都没有喵。",
+      "canonical": null
+    },
+    "about/index.html": {
+      "title": "关于我 | nobody-lab",
+      "description": "懒得写了喵，反正就是喵",
+      "canonical": "https://lab.for-nobody.com/about/"
+    },
+    "archives/2026/01/index.html": {
+      "title": "文章 | nobody-lab",
+      "description": "nobody-lab 的 2026/1 文章归档。",
+      "canonical": "https://lab.for-nobody.com/archives/2026/01/"
+    },
+    "archives/2026/02/index.html": {
+      "title": "文章 | nobody-lab",
+      "description": "nobody-lab 的 2026/2 文章归档。",
+      "canonical": "https://lab.for-nobody.com/archives/2026/02/"
+    },
+    "archives/2026/index.html": {
+      "title": "文章 | nobody-lab",
+      "description": "nobody-lab 的 2026 文章归档。",
+      "canonical": "https://lab.for-nobody.com/archives/2026/"
+    },
+    "archives/index.html": {
+      "title": "文章 | nobody-lab",
+      "description": "nobody-lab 的文章归档。",
+      "canonical": "https://lab.for-nobody.com/archives/"
+    },
+    "categories/教程/index.html": {
+      "title": "教程 | nobody-lab",
+      "description": "nobody-lab 的分类「教程」文章。",
+      "canonical": "https://lab.for-nobody.com/categories/%E6%95%99%E7%A8%8B/"
+    },
+    "index.html": {
+      "title": "nobody-lab",
+      "description": "nobody-lab 的个人博客——在确定性之外，寻找未被命名的可能。",
+      "canonical": "https://lab.for-nobody.com/"
+    },
+    "projects/index.html": {
+      "title": "projects | nobody-lab",
+      "description": "nobody-lab 的 C++、算法与解决方案项目展示。",
+      "canonical": "https://lab.for-nobody.com/projects/"
+    },
+    "tags/Qt/index.html": {
+      "title": "Qt | nobody-lab",
+      "description": "nobody-lab 的标签「Qt」文章。",
+      "canonical": "https://lab.for-nobody.com/tags/Qt/"
+    }
+  },
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026/01/28/qt-01-first-project/index.html",
+      "bytes": 55096,
+      "sha256": "62fb785df9a6abf4a7c92e37146dd8f5f09fb0e3f7dcd17e5643d7f51ffad79b"
+    },
+    {
+      "path": "2026/01/28/qt-02-ui-layout/index.html",
+      "bytes": 38130,
+      "sha256": "e474d0190f223b20910d1fd66c06f9d6e6f484a607376c4192e7af5a87424511"
+    },
+    {
+      "path": "2026/01/29/qt-03-second-window/index.html",
+      "bytes": 24983,
+      "sha256": "b063d91b4dbc560586b8a866da6420104cb8180af76b9c6d7917a61031b5803c"
+    },
+    {
+      "path": "2026/01/29/qt-04-packaging/index.html",
+      "bytes": 19709,
+      "sha256": "cdaf9e77136e0e2d10bfe03d6275cc55bb42c45b343946e818d096bf18690921"
+    },
+    {
+      "path": "2026/02/02/qt-05-persistence/index.html",
+      "bytes": 40584,
+      "sha256": "f5327190e929000edf5aa7d87461e4c62908b82c970040daef6674484353b9c0"
+    },
+    {
+      "path": "2026/02/03/qt-06-media-resources/index.html",
+      "bytes": 21493,
+      "sha256": "2d60e68dc09458fc55a77f5fcf626f6caf7826acf4fa199cac5839f23d639977"
+    },
+    {
+      "path": "404.html",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7"
+    },
+    {
+      "path": "CNAME",
+      "bytes": 19,
+      "sha256": "554535c8cd991de0da9d342ad0c34d22fb3ab351f813682bdc622b56c85cdfa4"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 16935,
+      "sha256": "0c725d5c792ae794da52d1ede117d8d6622cdc01ead0bd313857a4369f596a2d"
+    },
+    {
+      "path": "archives/2026/01/index.html",
+      "bytes": 32899,
+      "sha256": "81c45a961caac5a67a0f60dbf410457488f10b20d9c914910ace3863b3d32a45"
+    },
+    {
+      "path": "archives/2026/02/index.html",
+      "bytes": 26912,
+      "sha256": "e115573ecbe74c8fb20ee4beec4bdadcf3f2bc371cdf5be341d51c36c673b21b"
+    },
+    {
+      "path": "archives/2026/index.html",
+      "bytes": 39118,
+      "sha256": "56a4d7b18c32e9a06523f6b7470141deac91edbdfe240397e9548e7246d5aee9"
+    },
+    {
+      "path": "archives/index.html",
+      "bytes": 39004,
+      "sha256": "4821a091d1e876aebef4c8996568e5d2807d8c409957c361f199bd2d08582ae6"
+    },
+    {
+      "path": "categories/教程/index.html",
+      "bytes": 39172,
+      "sha256": "c0283e8857b6a7aad654c006d216b66bcab052cf65309a31305544a50076cbc0"
+    },
+    {
+      "path": "core/base.css",
+      "bytes": 533,
+      "sha256": "d60d7647750328f99fe5966a187ebc1e50c566f042a8cdb7e82cf254bf688c53"
+    },
+    {
+      "path": "core/site.js",
+      "bytes": 5117,
+      "sha256": "84d88f5ac650dbfb2bcafd225bb48f0418d1517a20455e7970eb9a76948dade3"
+    },
+    {
+      "path": "glass/assets/david-optical-smooth-bust-small.webp",
+      "bytes": 71936,
+      "sha256": "7683efd877180fc3568e351a440ed62f637e22e2e2b9380791388acbe4fcff28"
+    },
+    {
+      "path": "glass/assets/david-optical-smooth-bust.webp",
+      "bytes": 253890,
+      "sha256": "11f4e8eff1e8680b7c225e1e8677f1f6ed110f2d40b7b93cce20137ab821e259"
+    },
+    {
+      "path": "glass/assets/monumental-convex-lens-rim-small.webp",
+      "bytes": 59230,
+      "sha256": "73e6ef22dc85f8ca26e92ac6ba4b44abb70e25c610af4d8040d9736c806ff2a4"
+    },
+    {
+      "path": "glass/assets/monumental-convex-lens-rim.webp",
+      "bytes": 175572,
+      "sha256": "286ce71afe0552d25787125666a1dc4439b61bdf5c1760b1b4bee160e1e43b7e"
+    },
+    {
+      "path": "glass/components/catalog.js",
+      "bytes": 3871,
+      "sha256": "c0e4e90853612afa0b066a8c2a67517f086044ca77510e477f516204acc606f3"
+    },
+    {
+      "path": "glass/components/color.js",
+      "bytes": 2917,
+      "sha256": "312a6396fbf52088462cb309b9678b049e22661274eb2334ec0fa6dc5753fe69"
+    },
+    {
+      "path": "glass/components/paint.js",
+      "bytes": 12460,
+      "sha256": "a96072b3f5f8bafa1db89abe73f37ebcef5b79eee5e9003aa869616a589a0a68"
+    },
+    {
+      "path": "glass/components/runtime.js",
+      "bytes": 14886,
+      "sha256": "9999d545225178b8a4f9a25d058f33e0487cf2a26bd42e473f36a4a311bf3f9c"
+    },
+    {
+      "path": "glass/components/surfaces.css",
+      "bytes": 4864,
+      "sha256": "e4e23f0a46fe77a1d2ba507490614f562e896ff117be1deed275426ecad45a5c"
+    },
+    {
+      "path": "glass/environment/field.js",
+      "bytes": 9813,
+      "sha256": "774f81c65b8c56de6e010a03fddd11ae0015ebdb98d9da644be4fcc9308cbd58"
+    },
+    {
+      "path": "glass/environment/home.css",
+      "bytes": 4597,
+      "sha256": "ffc884fc804cf6c678f08565fdc9be34ab12d788399e0318f2772989edb5aedc"
+    },
+    {
+      "path": "glass/environment/paint-worker.js",
+      "bytes": 1046,
+      "sha256": "418c831b10dd7e5ae934ad9693d6e0522d8d57f91a561fbf247d7a95c078d72e"
+    },
+    {
+      "path": "glass/environment/painter.js",
+      "bytes": 866,
+      "sha256": "3bc56c288bcfdeb19d42621f77934ebba257e71d390a769d2c01219328b756fd"
+    },
+    {
+      "path": "glass/environment/passage.js",
+      "bytes": 7397,
+      "sha256": "9d9fb06b87e00ec8609e782f900cddc3d7deacc753a6d34ae520ef64c31eead3"
+    },
+    {
+      "path": "glass/environment/regions.js",
+      "bytes": 11939,
+      "sha256": "03b8204ed26c34f1b7dc0e0367326a9b6f16db1c3b9e9fbbce575e90aa89a937"
+    },
+    {
+      "path": "glass/environment/render.js",
+      "bytes": 8523,
+      "sha256": "b311f32950bc3d8fbb52ada89d178cf36e2a19c2fe0be2a3412f96787d4f2b84"
+    },
+    {
+      "path": "glass/environment/runtime.js",
+      "bytes": 11861,
+      "sha256": "5af9157d1a10ba2ff6df44378bc71c8360937cb85ea44751689150851852e966"
+    },
+    {
+      "path": "glass/environment/sculpture.js",
+      "bytes": 7121,
+      "sha256": "4bff93f530d3082b02b934609f63dafdd70eeef19340aaa1421a8f2a933d9ec0"
+    },
+    {
+      "path": "glass/environment/typography.js",
+      "bytes": 3308,
+      "sha256": "1383c96aa933e55c5cd01b8ce3bc492aabcdfad63408bacacc45de37db10fff2"
+    },
+    {
+      "path": "glass/optics/events.js",
+      "bytes": 11593,
+      "sha256": "f1d44550a4a18e003de2a77872d4315338cfc4806e9860ebda4722652b58a89d"
+    },
+    {
+      "path": "glass/optics/materials.js",
+      "bytes": 2916,
+      "sha256": "9e1e09f6ffbb5d5f07d0762e96ee25bb882ef6bd533c87b8e8ce4fd214fa8b9b"
+    },
+    {
+      "path": "glass/optics/transport.js",
+      "bytes": 960,
+      "sha256": "69784ceefcf25416adcdee7f772908f7d19e32747bf1c688c8aaa23868c6d17d"
+    },
+    {
+      "path": "glass/optics/world.js",
+      "bytes": 9296,
+      "sha256": "e656da9a2d84b5121d6ea45c6b13a36d12c4d2830006e33c6da6cbe17792d182"
+    },
+    {
+      "path": "glass/theme.css",
+      "bytes": 20566,
+      "sha256": "f1df9ca85fd847a77cf716da35880def68a89bb0fe0a6cc25537313e92c09e7e"
+    },
+    {
+      "path": "glass/theme.js",
+      "bytes": 2193,
+      "sha256": "9bcc3c75f329135903ebac403f89bbd13d4737c773eb753a3ded28a2978f2788"
+    },
+    {
+      "path": "index.html",
+      "bytes": 15046,
+      "sha256": "aa7e73d34d9ca4212622661433ec1d1eef3162c7b28ade66cb0783a2558cbcde"
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 21035,
+      "sha256": "795078d79317021e53b716cca34ced71f706ee46a2f828af8b5efd431d264ee6"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 71,
+      "sha256": "8a2af58bdad84cd70df960a7937259941431c21737c4ce39116bd5a5bef742a7"
+    },
+    {
+      "path": "rupture/assets/about-orb.webp",
+      "bytes": 92772,
+      "sha256": "1a7e393771ef240f4d8c712ef5220d92cafb4fa0d08b77dcbb94bb8d6a32cf72"
+    },
+    {
+      "path": "rupture/assets/archive-terrain.webp",
+      "bytes": 42186,
+      "sha256": "8799bdef5030c02763fce75da501e828096310bdfd0b0b81fae503addf2c6432"
+    },
+    {
+      "path": "rupture/assets/favicon-16.png",
+      "bytes": 672,
+      "sha256": "5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1"
+    },
+    {
+      "path": "rupture/assets/favicon-32.png",
+      "bytes": 1259,
+      "sha256": "7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452"
+    },
+    {
+      "path": "rupture/assets/favicon.ico",
+      "bytes": 3778,
+      "sha256": "fb4ceeeec7e2d1a242e2cfe272b29819cca9c3bf813f722330b3d17abeafa3e5"
+    },
+    {
+      "path": "rupture/assets/favicon.svg",
+      "bytes": 1244,
+      "sha256": "00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06"
+    },
+    {
+      "path": "rupture/assets/hero-bust-small.webp",
+      "bytes": 73670,
+      "sha256": "3328c25d7bf1e2f7e8e776658ca8dffcd29ce05068db54261e4f7e0beef27ab5"
+    },
+    {
+      "path": "rupture/assets/hero-bust.webp",
+      "bytes": 179850,
+      "sha256": "d82a267bf7a38f98028842a2411c9d944609e6f2979e7de0f653131ae761cae9"
+    },
+    {
+      "path": "rupture/assets/hero-horizon-small.webp",
+      "bytes": 26178,
+      "sha256": "87c0e4959e4149c27e626ff6bb2c7045fe5c2a77b6a9a10f3a0b992054726928"
+    },
+    {
+      "path": "rupture/assets/hero-horizon.webp",
+      "bytes": 66304,
+      "sha256": "bd9358c1a87391d80139df4322b014dae99412e809312d7b179b067ed1a07fb6"
+    },
+    {
+      "path": "rupture/assets/hero-signal.webp",
+      "bytes": 56714,
+      "sha256": "ecb1a9d8114d4535d3c1a0bcf4464a2c2e7cbe98b8df10dbc80109d6b27d4327"
+    },
+    {
+      "path": "rupture/assets/project-shards.webp",
+      "bytes": 166672,
+      "sha256": "19f3892207d70066969800df365fb77828d6abf87a07df5d90f46462fe95e915"
+    },
+    {
+      "path": "rupture/tab-identity.js",
+      "bytes": 2025,
+      "sha256": "0a51fc3630235f58371303ecf28d362782054003610ed71fe7ebfc96b246818d"
+    },
+    {
+      "path": "rupture/theme.css",
+      "bytes": 55713,
+      "sha256": "6060fecc056bec6a14bda3d34fcc5f43dc760080e1b681ff3eb7983125f41ff2"
+    },
+    {
+      "path": "rupture/theme.js",
+      "bytes": 4290,
+      "sha256": "1a8e4fe1653a059414e35193c3b18a8a4b34a5dbcf5231e0af0162717c24be42"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 1178,
+      "sha256": "74634011ff962d60c10da50d2d73b9fc503d76e6cf264831065370c786d35a63"
+    },
+    {
+      "path": "tags/Qt/index.html",
+      "bytes": 39096,
+      "sha256": "9d355bc7c54f0cac87e1e235aab0fd5a7b78f9660500aa59dad90bc210de7926"
+    }
+  ],
+  "releaseCommit": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+  "releaseTree": "c7b241cf0df97846fbbf59540fc6f338fcfc133a"
+}

@@ -36,7 +36,7 @@ function inspectOutput(fixture) {
     for (const view of [active, alternate]) {
       assert.equal(view.querySelectorAll('main').length, 1, route);
       assert.equal(view.querySelectorAll('h1').length, 1, route);
-      assert.equal(view.querySelectorAll('[aria-label="主导航"] [aria-current]').length, 1, route);
+      assert.equal(view.querySelectorAll('[aria-label="主导航"] [aria-current]').length, route === '404.html' ? 0 : 1, route);
       assert.equal(view.querySelectorAll('a[href="#"]').length, 0, route);
       const ids = [...view.querySelectorAll('[id]')].map(element => element.id);
       assert.equal(new Set(ids).size, ids.length, 'duplicate IDs in ' + route);
@@ -94,7 +94,7 @@ test('current theme assets use independent names and contain no retired controls
 test('zero posts render the home, archive empty state, about and projects', t => {
   const fixture = buildFixture(0);
   t.after(fixture.close);
-  assert.equal(inspectOutput(fixture).length, 4);
+  assert.equal(inspectOutput(fixture).length, 5);
   const archive = page(fixture, '/archives/');
   assert.equal(archive.querySelector('[data-archive-empty]').textContent.trim(), '暂无文章。');
   assert.deepEqual(cardPaths(archive), []);
@@ -125,7 +125,7 @@ test('zero posts render the home, archive empty state, about and projects', t =>
   assert.doesNotMatch(projects.querySelector('main').outerHTML, /liubai|留白/);
 });
 
-test('project data renders one InputFlow card with the planned and repository links under a base path', t => {
+test('project data renders the InputFlow repository link and planned status under a base path', t => {
   const fixture = buildFixture(0, '/preview/blog');
   t.after(fixture.close);
   const projects = page(fixture, '/projects/');
@@ -146,13 +146,14 @@ test('project data renders one InputFlow card with the planned and repository li
     entry.querySelector('dt').textContent, entry.querySelector('dd').textContent
   ]), [['平台', 'Windows'], ['许可证', 'MIT'], ['版本', 'v1.0.0'], ['技术栈', 'Rust、Win32 API、WinUI 3']]);
   assert.deepEqual([...card.querySelectorAll('a')].map(link => [link.textContent, link.getAttribute('href')]), [
-    ['了解更多', 'https://solutions.for-nobody.com/input-flow'], ['GitHub 仓库', 'https://github.com/for-nobody/input-flow']
+    ['GitHub 仓库', 'https://github.com/for-nobody/input-flow']
   ]);
   for (const link of card.querySelectorAll('a')) {
     assert.equal(link.target, '_blank');
     assert.ok(link.relList.contains('noopener') && link.relList.contains('noreferrer'));
   }
-  const notice = projects.getElementById(card.querySelector('.project-primary-link').getAttribute('aria-describedby'));
+  assert.equal(card.querySelector('.project-primary-link'), null);
+  const notice = projects.getElementById(card.querySelector('.project-repository-link').getAttribute('aria-describedby'));
   assert.equal(notice.textContent, '详情页建设中');
   assert.equal(fs.existsSync(path.join(fixture.publicDir, '_data')), false);
   assert.equal(fs.existsSync(path.join(fixture.publicDir, 'projects.yml')), false);
@@ -203,7 +204,7 @@ test('project data rejects invalid entries and links, and escapes valid text', t
 test('one fixture post is visible and linked under all and other', t => {
   const fixture = buildFixture(1);
   t.after(fixture.close);
-  assert.equal(inspectOutput(fixture).length, 9);
+  assert.equal(inspectOutput(fixture).length, 10);
   const archive = page(fixture, '/archives/');
   assert.deepEqual(cardPaths(archive), [singlePostPath]);
   assert.equal(cards(archive)[0].dataset.category, 'other');

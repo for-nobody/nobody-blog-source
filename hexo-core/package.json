@@ -6,10 +6,11 @@
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
-    "server": "hexo server",
+    "server": "hexo server --config _config.yml,_config.local.yml --ip 127.0.0.1",
     "test": "node --test tests/stage1.test.cjs tests/rupture-tab-state.test.cjs tests/rupture-favicon.test.cjs",
     "test:browser": "node tests/stage1-browser.cjs",
     "test:acceptance": "node tests/theme-acceptance.cjs",
+    "test:release": "node tests/release.cjs",
     "test:rupture-visual": "node tests/rupture-visual.cjs",
     "test:rupture-tab-identity": "node tests/rupture-tab-identity.cjs",
     "test:glass-visual": "node tests/glass-pages.cjs",
@@ -28,7 +29,6 @@
     "hexo-generator-tag": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^7.0.0",
-    "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.0.0"
   }

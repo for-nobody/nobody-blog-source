@@ -69,10 +69,10 @@
                                 <% if (project.website || project.repository) { %>
                                     <div class="project-links">
                                         <% if (project.website) { %>
-                                            <a class="glass-action project-primary-link" data-optic="lens" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">了解更多</span></a>
+                                            <a class="glass-action project-primary-link" data-optic="lens" href="<%= project.website %>" target="_blank" rel="noopener noreferrer"><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">了解更多</span></a>
                                         <% } %>
                                         <% if (project.repository) { %>
-                                            <a class="glass-action project-repository-link" data-optic="sphere" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer"><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">GitHub 仓库</span></a>
+                                            <a class="glass-action project-repository-link" data-optic="sphere" href="<%= project.repository %>" target="_blank" rel="noopener noreferrer"<% if (project.websitePlanned) { %> aria-describedby="<%= cardId %>-status"<% } %>><span class="optic-stone" data-optic-view aria-hidden="true"></span><span class="optic-caption">GitHub 仓库</span></a>
                                         <% } %>
                                     </div>
                                     <% if (project.websitePlanned) { %>

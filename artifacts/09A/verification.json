@@ -1,0 +1,794 @@
+{
+  "stage": "09A",
+  "status": "COMPLETED",
+  "maintainerReview": "PASS",
+  "maintainerConfirmedOn": "2026-12-09",
+  "archivedTask": "tasks/archived_tasks/09A_PRODUCTION_READINESS_AND_RELEASE_VALIDATION.md",
+  "date": "2026-12-09",
+  "timezone": "Australia/Brisbane",
+  "dirs": {
+    "opening": "artifacts/runs/09A/opening-20261209T024201230Z",
+    "candidate": "artifacts/runs/09A/candidate-20261209T025935426Z",
+    "audit": "artifacts/runs/09A/candidate-20261209T025720752Z",
+    "browser": "artifacts/runs/09A/browser-20261209T030016967Z",
+    "stage1": "artifacts/runs/09A/regression-recheck-20261209T030457299Z",
+    "contract": "artifacts/runs/09A/release-final-20261209T030550819Z",
+    "outline": "artifacts/runs/09A/outline-20261209T030747496Z"
+  },
+  "environment": {
+    "node": "v26.13.1",
+    "npm": "11.20.0",
+    "hexo": "8.1.2",
+    "chromium": "Chrome/158.0.8127.108"
+  },
+  "exitCodes": {
+    "opening": {
+      "clean": 0,
+      "build": 0,
+      "rupture-visual": 1,
+      "test": 0,
+      "rupture-visual-retry": 0,
+      "remove-unused-stylus": 0,
+      "audit-fix": 0
+    },
+    "candidate": {
+      "ci": 0,
+      "clean-1": 0,
+      "build-1": 0,
+      "clean-2": 0,
+      "build-2": 0,
+      "reproducibility": 0,
+      "unit": 0,
+      "assets": 0
+    },
+    "joint": {
+      "release": 1,
+      "stage1-browser": 1,
+      "rupture-visual": 0,
+      "theme-acceptance": 0,
+      "tab-headless": 0,
+      "glass-continuity": 0,
+      "tab-desktop": 0
+    },
+    "fixtureRetry": {
+      "release": 1,
+      "stage1-browser": 0
+    },
+    "contract": {
+      "release": 0
+    },
+    "audit": {
+      "npm-audit": 0
+    },
+    "outline": {
+      "outline": 0
+    }
+  },
+  "development": {
+    "status": 200,
+    "previewCanonical": "http://localhost:4000/",
+    "robots": "User-agent: *\nDisallow: /\n",
+    "controlStatuses": {
+      "CNAME": 404,
+      ".nojekyll": 404
+    },
+    "separateStaticDirectory": "public-local"
+  },
+  "production": {
+    "files": 62,
+    "bytes": 1974079,
+    "routes": 16,
+    "canonicalURLs": 15,
+    "releaseRejections": [
+      {
+        "path": "index.html",
+        "rejected": "canonical does not match route"
+      },
+      {
+        "path": "index.html",
+        "rejected": "expected one meta"
+      },
+      {
+        "path": ".nojekyll",
+        "rejected": "Missing release file"
+      },
+      {
+        "path": "CNAME",
+        "rejected": "Invalid CNAME"
+      },
+      {
+        "path": "sitemap.xml",
+        "rejected": "Sitemap and indexable HTML must agree"
+      },
+      {
+        "path": "index.html",
+        "rejected": "local or development URL"
+      },
+      {
+        "path": "index.html",
+        "rejected": "credential or private key"
+      },
+      {
+        "path": "internal-notes.txt",
+        "rejected": "Unapproved publication path"
+      },
+      {
+        "path": "unexpected-link",
+        "rejected": "non-regular entry"
+      }
+    ],
+    "reproducibleBuilds": 2,
+    "sourceHead": "bf8cdc3792abf28fbd43cc9ebce14c096c57eed6",
+    "workingTree": true
+  },
+  "errorPage": {
+    "browser": "Chrome/158.0.8127.108",
+    "checks": [
+      {
+        "prefix": "/preview/blog",
+        "mode": "desktop",
+        "width": 1440,
+        "height": 900,
+        "screenshot": "404-subpath-desktop.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/preview/blog/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          129.609375,
+          44.796875
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/preview/blog/core/base.css",
+          "/preview/blog/rupture/theme.css",
+          "/preview/blog/rupture/theme.js",
+          "/preview/blog/rupture/assets/favicon.svg",
+          "/preview/blog/core/site.js",
+          "/preview/blog/rupture/tab-identity.js",
+          "/preview/blog/rupture/assets/favicon.ico"
+        ]
+      },
+      {
+        "prefix": "/preview/blog",
+        "mode": "mobile",
+        "width": 390,
+        "height": 844,
+        "screenshot": "404-subpath-mobile.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/preview/blog/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          121.59375,
+          44
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/preview/blog/rupture/assets/hero-horizon-small.webp",
+          "/preview/blog/rupture/assets/hero-bust-small.webp",
+          "/preview/blog/core/base.css",
+          "/preview/blog/rupture/theme.css",
+          "/preview/blog/rupture/theme.js",
+          "/preview/blog/rupture/assets/favicon.svg",
+          "/preview/blog/core/site.js",
+          "/preview/blog/rupture/tab-identity.js"
+        ]
+      },
+      {
+        "prefix": "/preview/blog",
+        "mode": "no-js",
+        "width": 390,
+        "height": 844,
+        "screenshot": "404-subpath-no-js.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "404 | nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/preview/blog/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          121.59375,
+          44
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/preview/blog/core/base.css",
+          "/preview/blog/rupture/theme.css",
+          "/preview/blog/rupture/assets/favicon.svg"
+        ]
+      },
+      {
+        "prefix": "",
+        "mode": "desktop",
+        "width": 1440,
+        "height": 900,
+        "screenshot": "404-desktop.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          129.609375,
+          44.796875
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/preview/blog/rupture/assets/favicon.svg",
+          "/preview/blog/rupture/assets/hero-horizon.webp",
+          "/preview/blog/rupture/assets/hero-bust.webp",
+          "/preview/blog/rupture/assets/hero-signal.webp",
+          "/core/base.css",
+          "/rupture/theme.css",
+          "/rupture/theme.js",
+          "/rupture/assets/favicon.svg",
+          "/core/site.js",
+          "/rupture/tab-identity.js",
+          "/rupture/assets/favicon.ico"
+        ]
+      },
+      {
+        "prefix": "",
+        "mode": "mobile",
+        "width": 390,
+        "height": 844,
+        "screenshot": "404-mobile.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          121.59375,
+          44
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/rupture/assets/hero-horizon-small.webp",
+          "/rupture/assets/hero-bust-small.webp",
+          "/core/base.css",
+          "/rupture/theme.css",
+          "/rupture/theme.js",
+          "/core/site.js",
+          "/rupture/tab-identity.js",
+          "/rupture/assets/favicon.svg"
+        ]
+      },
+      {
+        "prefix": "",
+        "mode": "no-js",
+        "width": 390,
+        "height": 844,
+        "screenshot": "404-no-js.png",
+        "status": 404,
+        "theme": "rupture",
+        "title": "404 | nobody-lab",
+        "body": [
+          "这里什么都没有喵。",
+          "The page you are looking for has been eaten by meow."
+        ],
+        "href": "/",
+        "lang": "en",
+        "overflow": 0,
+        "target": [
+          121.59375,
+          44
+        ],
+        "style": "inline-flex",
+        "assets": [
+          "/core/base.css",
+          "/rupture/theme.css",
+          "/rupture/assets/favicon.svg"
+        ]
+      }
+    ],
+    "expected404s": [
+      "/preview/blog/missing-09a",
+      "/preview/blog/missing-09a/deep/path/",
+      "/missing-09a",
+      "/missing-09a/deep/path/"
+    ]
+  },
+  "privacy": {
+    "sourceHistorySensitiveNameMatches": [],
+    "publishedLeakScan": "PASS",
+    "checkedLocalLinks": 761,
+    "thirdPartyRequests": 0
+  },
+  "dependencies": {
+    "opening": {
+      "info": 0,
+      "low": 0,
+      "moderate": 5,
+      "high": 6,
+      "critical": 1,
+      "total": 12
+    },
+    "candidate": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "audited": 243
+  },
+  "inputFlow": {
+    "githubHttp": 200,
+    "githubTLSVerified": true,
+    "plannedDetailCurlExit": 6,
+    "publishedWebsiteLink": false,
+    "repositoryLink": true
+  },
+  "design": {
+    "unchangedAssetBytes": 42,
+    "unchangedBodies": 14,
+    "unchangedPostRoutes": [
+      "/2026/01/28/qt-01-first-project/",
+      "/2026/01/28/qt-02-ui-layout/",
+      "/2026/01/29/qt-03-second-window/",
+      "/2026/01/29/qt-04-packaging/",
+      "/2026/02/02/qt-05-persistence/",
+      "/2026/02/03/qt-06-media-resources/"
+    ],
+    "ruptureCaptures": [
+      {
+        "image": "rupture-home-1440-static.png",
+        "theme": "rupture",
+        "page": "home",
+        "identical": true
+      },
+      {
+        "image": "rupture-about-1440-static.png",
+        "theme": "rupture",
+        "page": "about",
+        "identical": true
+      },
+      {
+        "image": "rupture-archive-1440-static.png",
+        "theme": "rupture",
+        "page": "archive",
+        "identical": true
+      },
+      {
+        "image": "rupture-article-1440-static.png",
+        "theme": "rupture",
+        "page": "article",
+        "identical": true
+      },
+      {
+        "image": "rupture-projects-1440-static.png",
+        "theme": "rupture",
+        "page": "projects",
+        "identical": false
+      },
+      {
+        "image": "rupture-home-390-static.png",
+        "theme": "rupture",
+        "page": "home",
+        "identical": true
+      },
+      {
+        "image": "rupture-about-390-static.png",
+        "theme": "rupture",
+        "page": "about",
+        "identical": true
+      },
+      {
+        "image": "rupture-archive-390-static.png",
+        "theme": "rupture",
+        "page": "archive",
+        "identical": true
+      },
+      {
+        "image": "rupture-article-390-static.png",
+        "theme": "rupture",
+        "page": "article",
+        "identical": true
+      },
+      {
+        "image": "rupture-projects-390-static.png",
+        "theme": "rupture",
+        "page": "projects",
+        "identical": false
+      },
+      {
+        "image": "rupture-home-1440-art-off.png",
+        "theme": "rupture",
+        "page": "home",
+        "identical": true
+      },
+      {
+        "image": "rupture-about-1440-art-off.png",
+        "theme": "rupture",
+        "page": "about",
+        "identical": true
+      },
+      {
+        "image": "rupture-archive-1440-art-off.png",
+        "theme": "rupture",
+        "page": "archive",
+        "identical": true
+      },
+      {
+        "image": "rupture-article-1440-art-off.png",
+        "theme": "rupture",
+        "page": "article",
+        "identical": true
+      },
+      {
+        "image": "rupture-projects-1440-art-off.png",
+        "theme": "rupture",
+        "page": "projects",
+        "identical": false
+      },
+      {
+        "image": "rupture-home-390-art-off.png",
+        "theme": "rupture",
+        "page": "home",
+        "identical": true
+      },
+      {
+        "image": "rupture-about-390-art-off.png",
+        "theme": "rupture",
+        "page": "about",
+        "identical": true
+      },
+      {
+        "image": "rupture-archive-390-art-off.png",
+        "theme": "rupture",
+        "page": "archive",
+        "identical": true
+      },
+      {
+        "image": "rupture-article-390-art-off.png",
+        "theme": "rupture",
+        "page": "article",
+        "identical": true
+      },
+      {
+        "image": "rupture-projects-390-art-off.png",
+        "theme": "rupture",
+        "page": "projects",
+        "identical": false
+      }
+    ],
+    "startupRecordings": 12,
+    "layouts": 130,
+    "jointResponses": 2788,
+    "jointLocal404s": 0,
+    "tabs": {
+      "tab-headless": {
+        "nativeTimelines": 5,
+        "backBFCache": true,
+        "forwardBFCache": true,
+        "visibility": {
+          "id": "T08",
+          "status": "NOT RUN in headless mode"
+        }
+      },
+      "tab-desktop": {
+        "nativeTimelines": 6,
+        "backBFCache": true,
+        "forwardBFCache": true,
+        "visibility": {
+          "id": "T08",
+          "minimized": "hidden",
+          "mobileAppSwitch": "NOT RUN"
+        }
+      }
+    },
+    "returnMs": [
+      3002,
+      3014.9000000059605
+    ],
+    "nativeReturnCount": 11,
+    "glassTransitions": 12
+  },
+  "performance": {
+    "joint": [
+      {
+        "profile": "mobile",
+        "scenario": "rupture-home",
+        "lcpMedian": 1376,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 101992,
+        "maxEvent": 0,
+        "typicalColdEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            1356,
+            0.009478672985781991,
+            185704
+          ],
+          [
+            1380,
+            0.009478672985781991,
+            185704
+          ],
+          [
+            1376,
+            0,
+            185704
+          ]
+        ],
+        "warm": [
+          320,
+          0,
+          15266
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-projects",
+        "lcpMedian": 2012,
+        "clsMax": 0.009478672985781991,
+        "artMaximum": 168516,
+        "maxEvent": 64,
+        "typicalColdEvent": 40,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            1944,
+            0,
+            258320
+          ],
+          [
+            2012,
+            0.009478672985781991,
+            258320
+          ],
+          [
+            2064,
+            0,
+            258320
+          ]
+        ],
+        "warm": [
+          464,
+          0,
+          21255
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "rupture-article",
+        "lcpMedian": 1052,
+        "clsMax": 0,
+        "artMaximum": 1544,
+        "maxEvent": 48,
+        "typicalColdEvent": 32,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            1844,
+            0,
+            125485
+          ],
+          [
+            1052,
+            0,
+            125485
+          ],
+          [
+            1040,
+            0,
+            125485
+          ]
+        ],
+        "warm": [
+          528,
+          0,
+          55316
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "mobile",
+        "scenario": "glass-projects",
+        "lcpMedian": 1124,
+        "clsMax": 0,
+        "artMaximum": 3088,
+        "maxEvent": 64,
+        "typicalColdEvent": 64,
+        "maxFrameGap": 67,
+        "cold": [
+          [
+            1172,
+            0,
+            139931
+          ],
+          [
+            1124,
+            0,
+            139931
+          ],
+          [
+            1116,
+            0,
+            139931
+          ]
+        ],
+        "warm": [
+          332,
+          0,
+          21255
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-home",
+        "lcpMedian": 124,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 305312,
+        "maxEvent": 0,
+        "typicalColdEvent": 0,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            124,
+            0.005555555555555556,
+            388947
+          ],
+          [
+            124,
+            0.005555555555555556,
+            388947
+          ],
+          [
+            108,
+            0.005555555555555556,
+            388947
+          ]
+        ],
+        "warm": [
+          92,
+          0,
+          15266
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-projects",
+        "lcpMedian": 64,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 168516,
+        "maxEvent": 24,
+        "typicalColdEvent": 24,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            92,
+            0,
+            258320
+          ],
+          [
+            60,
+            0.005555555555555556,
+            258320
+          ],
+          [
+            64,
+            0.005555555555555556,
+            258320
+          ]
+        ],
+        "warm": [
+          48,
+          0,
+          21255
+        ],
+        "warmRepeat": null
+      },
+      {
+        "profile": "desktop",
+        "scenario": "rupture-article",
+        "lcpMedian": 92,
+        "clsMax": 0.005614035087719298,
+        "artMaximum": 1544,
+        "maxEvent": 264,
+        "typicalColdEvent": 256,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            196,
+            0.005614035087719298,
+            125485
+          ],
+          [
+            52,
+            0,
+            125485
+          ],
+          [
+            92,
+            0.005614035087719298,
+            125485
+          ]
+        ],
+        "warm": [
+          56,
+          0,
+          55316
+        ],
+        "warmRepeat": [
+          44,
+          0,
+          55316
+        ]
+      },
+      {
+        "profile": "desktop",
+        "scenario": "glass-projects",
+        "lcpMedian": 56,
+        "clsMax": 0.005555555555555556,
+        "artMaximum": 3088,
+        "maxEvent": 40,
+        "typicalColdEvent": 32,
+        "maxFrameGap": 17,
+        "cold": [
+          [
+            56,
+            0.005555555555555556,
+            139931
+          ],
+          [
+            56,
+            0.005555555555555556,
+            139931
+          ],
+          [
+            68,
+            0.005555555555555556,
+            139931
+          ]
+        ],
+        "warm": [
+          36,
+          0,
+          21255
+        ],
+        "warmRepeat": null
+      }
+    ],
+    "outlineMaxMs": 16,
+    "fieldINP": "NOT RUN"
+  },
+  "previewHttp": {
+    "home": 200,
+    "unknownDeep": 404
+  }
+}

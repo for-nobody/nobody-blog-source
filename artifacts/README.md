@@ -25,5 +25,7 @@
 | 07G | [Glass 实验失败结项](07G/experiment-closeout.md) · [2026-12-08 技术联验及审阅包](07G/README.md) | `runs/07G/` 下的同相位对照、正式页面实录、光学/组件、性能与双主题回归 |
 | 07G-A | [隐藏界面、归档迁移及 Rupture 回归](07G-A/verification.json) | `runs/07G-A/` 下独立开工快照、迁移审计、复验及提交前检查 |
 | 08 | [Rupture favicon 与标签页状态，已验收归档](08/README.md) | `runs/08/` 下的开工基线、图标编码、标签页时序、发布盘点及回归 |
+| 09A | [生产候选与验收，已归档](09A/README.md) | `runs/09A/` 下独立开工、两次干净构建、浏览器回归、发布契约及问题复验 |
+| 09B | [正式发布与公网验收，已归档](09B/README.md) | `runs/09B/` 下的首推、GitHub 文件树、DNS、TLS、HTTP、Chromium 性能与维护者确认记录 |
 
 06D 保留已有精选文件的路径及字节。`runs/<任务号>/legacy/` 保存当前工作区可取得的历史文件。全量映射包括原位置、新位置、大小与哈希。[历史迁移清单](06D/migration-map.json)

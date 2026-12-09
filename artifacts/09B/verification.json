@@ -1,0 +1,141 @@
+{
+  "task": "09B",
+  "status": "COMPLETED",
+  "evidenceRun": "artifacts/runs/09B/first-push-20261209T032505332Z",
+  "acceptedCandidate": "artifacts/09A/publication.json",
+  "source": {
+    "baseCommit": "bf8cdc3792abf28fbd43cc9ebce14c096c57eed6",
+    "snapshotCommit": "2cd618a7277497d44847defd8ca54cb1b843bb7e",
+    "bundle": "artifacts/runs/09B/first-push-20261209T032505332Z/source-snapshot.bundle",
+    "bundleSha256": "3839a7849af615ffe1fc597cbc48acc4afe41e441d1564b1b956a48684a73099",
+    "lockSha256": "d16c7486a3a6006830f8029b35c55928a31f9dcee6cc5c27788f59abca62680b"
+  },
+  "target": {
+    "repository": "for-nobody/for-nobody.github.io",
+    "branch": "main",
+    "initialRefs": [],
+    "initialDefaultBranchByAPI": "main",
+    "initialHasPages": false,
+    "initialRulesets": [],
+    "viewerPermission": "ADMIN",
+    "pushPermission": true,
+    "previousRelease": null
+  },
+  "release": {
+    "commit": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+    "tree": "c7b241cf0df97846fbbf59540fc6f338fcfc133a",
+    "committedAt": "2026-12-09T03:31:05Z",
+    "files": 62,
+    "bytes": 1974079,
+    "inventorySha256": "fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905",
+    "approvedCandidateIdentical": true,
+    "remoteTreeVerified": true
+  },
+  "domainVerification": {
+    "domain": "for-nobody.com",
+    "state": "Verified",
+    "evidence": "Reported by maintainer",
+    "retainCloudflareTXT": true
+  },
+  "pages": {
+    "cname": "lab.for-nobody.com",
+    "html_url": "https://lab.for-nobody.com/",
+    "https_certificate": {
+      "description": "The certificate has been approved.",
+      "domains": [
+        "lab.for-nobody.com"
+      ],
+      "expires_at": "2027-03-09",
+      "state": "approved"
+    },
+    "https_enforced": true,
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "status": "built",
+    "latestBuild": {
+      "commit": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+      "created_at": "2026-12-09T03:31:13Z",
+      "status": "built",
+      "updated_at": "2026-12-09T03:31:36Z"
+    }
+  },
+  "dns": {
+    "productionCname": "for-nobody.github.io",
+    "authoritativeNames": [
+      "robin.ns.cloudflare.com",
+      "leonidas.ns.cloudflare.com"
+    ],
+    "confirmedByPublicResolvers": [
+      "1.1.1.1",
+      "8.8.8.8"
+    ]
+  },
+  "tests": {
+    "source-clone": 0,
+    "source-branch": 0,
+    "source-stage": 0,
+    "source-commit": 0,
+    "source-bundle": 0,
+    "source-bundle-verify": 0,
+    "npm-ci": 0,
+    "clean": 0,
+    "build": 0,
+    "test-release": 0,
+    "test-unit": 0,
+    "verify-art": 0,
+    "copyPlan": 0,
+    "stagedBlobs": 0,
+    "commitBlobs": 0,
+    "publish-commit": 0,
+    "remote-preflight": 0,
+    "push-dry-run": 0,
+    "push": 0,
+    "remote-verified": 0,
+    "remoteTree": 0
+  },
+  "acceptance": {
+    "09B-01": "PASS",
+    "09B-02": "PASS",
+    "09B-03": "PASS",
+    "09B-04": "PASS",
+    "09B-05": "PASS",
+    "09B-06": "PASS",
+    "09B-07": "PASS",
+    "09B-08": "PASS",
+    "09B-09": "PASS"
+  },
+  "phase": "Public acceptance and maintainer sign-off complete",
+  "historicalPauseAfter": "verified first push and automatic Pages build",
+  "archivedTask": "tasks/archived_tasks/09B_GITHUB_PAGES_CLOUDFLARE_DEPLOYMENT_AND_PUBLIC_ACCEPTANCE.md",
+  "pagesAfterFirstPush": {
+    "build_type": "legacy",
+    "cname": "lab.for-nobody.com",
+    "html_url": "http://lab.for-nobody.com/",
+    "https_enforced": false,
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "status": "built",
+    "latestBuild": {
+      "commit": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+      "created_at": "2026-12-09T03:31:13Z",
+      "status": "built",
+      "updated_at": "2026-12-09T03:31:36Z"
+    }
+  },
+  "dnsAtFirstPush": {
+    "queriedName": "lab.for-nobody.com",
+    "before": "DNS_ERROR_RCODE_NAME_ERROR,Microsoft.DnsClient.Commands.ResolveDnsName",
+    "after": "DNS_ERROR_RCODE_NAME_ERROR,Microsoft.DnsClient.Commands.ResolveDnsName"
+  },
+  "publicAcceptance": {
+    "record": "artifacts/09B/public-acceptance.json",
+    "run": "artifacts/runs/09B/public-20261209T042223181Z",
+    "closedAtUtc": "2026-12-09T04:31:25.289Z",
+    "closedAtBrisbane": "2026-12-09 14:31:25",
+    "maintainer": "已审阅，确认上线并归档"
+  }
+}
