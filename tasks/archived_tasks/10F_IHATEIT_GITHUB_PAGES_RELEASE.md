@@ -5,7 +5,7 @@
 | 阶段 | IHATEIT / 发布 |
 | 状态 | `COMPLETED` |
 | 前置 | 10E 已冻结，当前候选适用本机发布授权 |
-| 工作目录 | `D:\documents\ProjectGithub\Blog\Nobody-Blog` |
+| 工作目录 | `Nobody-Blog` 仓库根目录 |
 | 证据 | `artifacts/runs/10F/<run-id>/`，精选结论放 `artifacts/10F/` |
 | 边界 | 仅在本机已收到对应公开发布指令时执行外部写入。沿用明确授权，遇到范围外的变化再报告。 |
 
@@ -42,6 +42,6 @@
 - 开始 / 完成时间、时区、执行环境、基线与当前 Git 状态：2026-12-27 11:32–11:38 AEST。Windows，main 1281706，入场仅本阶段源码、证据与卡片待提交。按本轮完成 10E、10F 指令执行增量发布，范围为两库正常 Git 提交与推送，仅新增独立单页，不操作 Cloudflare 与域名。
 - 实际改动、目录映射和取舍：10A–E 合并源码、原卡、索引、检查和精选证据随一次实现提交入库。`git diff --cached --check` 和推送预演通过。117 项变更，源码提交 `b8b0ef15315afcc5a804c1f68dc51c6237cfea95` 已普通推送并通过 `git ls-remote` 确认。源码目录外单独检出源码与 Pages，按 09B 手册核对文件、Git blob 和远端。
 - 失败、修复、复测和已知限制：锁定依赖安装有弃用与未批准安装脚本提示，无构建差异。未变更 npm 授权、锁文件或线上配置。独立子域尚未接入。
-- 结论、证据索引与下游交接：2026-12-27 11:36:09 AEST，Pages `6977b9c06860fbcaa5c3a8c97873c2315518ccbb` 部署成功，[源页](https://lab.for-nobody.com/ihateit/) 可用。保留 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec` 为回退点。后续源码文档提交不改变发布映射。[10G](../10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) 接手域名。
+- 结论、证据索引与下游交接：2026-12-27 11:36:09 AEST，Pages `6977b9c06860fbcaa5c3a8c97873c2315518ccbb` 部署成功，[源页](https://lab.for-nobody.com/ihateit/) 可用。保留 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec` 为回退点。后续源码文档提交不改变发布映射。[10G](10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) 已完成独立域名接入。
 
 开工改为 `IN_PROGRESS`。在本卡逐行填 `PASS`、`FAIL` 或 `NOT RUN`，写明可核对证据。缺少关键条件时写 `BLOCKED` 和恢复步骤，卡留在原位，其余可独立事项继续。全部阻断项通过后标 `COMPLETED`，将本文件原名移至 `tasks/archived_tasks/`，禁止覆盖同名文件。同步修正相对引用、`tasks/README.md`、证据索引及相关根文档。按仓库惯例处理已跟踪与未跟踪卡，禁止创建第二张结项副本。

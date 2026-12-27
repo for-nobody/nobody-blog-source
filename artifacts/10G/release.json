@@ -1,0 +1,290 @@
+{
+  "url": "https://ihateit.for-nobody.com/",
+  "upstream": "https://lab.for-nobody.com/ihateit/",
+  "source": {
+    "repo": "for-nobody/nobody-blog-source",
+    "appCommit": "b8b0ef15315afcc5a804c1f68dc51c6237cfea95",
+    "edgeBaseline": "1de635d43e1acb4b87e4ca8bb45a576492d99d64"
+  },
+  "pages": {
+    "repository": "for-nobody/for-nobody.github.io",
+    "branch": "main",
+    "commit": "6977b9c06860fbcaa5c3a8c97873c2315518ccbb",
+    "workflow": "https://github.com/for-nobody/for-nobody.github.io/actions/runs/52038879763",
+    "cname": "lab.for-nobody.com",
+    "blob": "8a98f6ec316095ba258b8c5525c9498caacb6e50",
+    "path": "ihateit/index.html",
+    "bytes": 2078530,
+    "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd"
+  },
+  "edge": {
+    "service": "ihateit-city",
+    "environment": "production",
+    "zone": "for-nobody.com",
+    "workersPlan": "Free",
+    "wrangler": "4.177.0",
+    "compatibilityDate": "2025-09-01",
+    "workerSHA256": "f8a44ca72796257d42003acdaad9b84f6893601d09c8c2929daf4dbc86ba770c",
+    "configSHA256": "5ce63fb641bd2aa290cad6c1a849c252eba2614735577020826f060921a7c471",
+    "dryRun": {
+      "bytes": 1798,
+      "sha256": "064fe0c3a96d3a7f1f71587532b68c9ff5691f8965595087706785936f240562"
+    },
+    "started": "2026-12-27T12:14:53.606+10:00",
+    "completed": "2026-12-27T12:14:57.914+10:00",
+    "version": "880a4fa0-2b7f-41fb-85d6-f5cb93b6858b",
+    "versionNumber": 1,
+    "created": "2026-12-27T02:14:56.131651Z",
+    "source": "wrangler",
+    "deployment": "b2148662-2200-4152-a512-f14475dc7939",
+    "percentage": 100,
+    "domain": "ihateit.for-nobody.com",
+    "customDomains": 1,
+    "routes": 0,
+    "workersDev": false,
+    "previewUrls": false,
+    "resourceBindings": 0
+  },
+  "tls": {
+    "trusted": true,
+    "protocol": "TLSv1.3",
+    "match": true,
+    "coverage": [
+      "DNS:ihateit.for-nobody.com"
+    ],
+    "subject": "for-nobody.com",
+    "issuer": "WE6",
+    "from": "Dec 27 01:17:17 2026 GMT",
+    "to": "Feb 25 00:17:14 2027 GMT"
+  },
+  "metrics": {
+    "source": "Worker Overview",
+    "window": "Last 24 hours",
+    "observedMinute": "2026-12-27T12:22+10:00",
+    "invocations": 194,
+    "cpuTimeDisplay": "333 µs",
+    "errors": 0,
+    "p99": null
+  },
+  "http": {
+    "start": "2026-12-27T02:17:26.615Z",
+    "end": "2026-12-27T02:17:30.446Z",
+    "edge": "SYD",
+    "count": 19,
+    "passed": true,
+    "rows": [
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/",
+        "status": 200,
+        "bytes": 2078530,
+        "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 2078530
+      },
+      {
+        "method": "HEAD",
+        "url": "https://ihateit.for-nobody.com/",
+        "status": 200,
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/?check=10g",
+        "status": 200,
+        "bytes": 2078530,
+        "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 2078530
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/index.html?check=10g",
+        "status": 308,
+        "location": "https://ihateit.for-nobody.com/?check=10g",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/?check=10g",
+        "status": 200,
+        "bytes": 2078530,
+        "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 2078530
+      },
+      {
+        "method": "HEAD",
+        "url": "https://ihateit.for-nobody.com/index.html",
+        "status": 308,
+        "location": "https://ihateit.for-nobody.com/",
+        "wireBytes": 0
+      },
+      {
+        "method": "HEAD",
+        "url": "https://ihateit.for-nobody.com/",
+        "status": 200,
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 0
+      },
+      {
+        "method": "HEAD",
+        "url": "http://ihateit.for-nobody.com/",
+        "status": 308,
+        "location": "https://ihateit.for-nobody.com/",
+        "wireBytes": 0
+      },
+      {
+        "method": "HEAD",
+        "url": "https://ihateit.for-nobody.com/",
+        "status": 200,
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "http://ihateit.for-nobody.com/index.html?check=10g",
+        "status": 308,
+        "location": "https://ihateit.for-nobody.com/?check=10g",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/?check=10g",
+        "status": 200,
+        "bytes": 2078530,
+        "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+        "cache": "public, max-age=0, must-revalidate, no-transform",
+        "wireBytes": 2078530
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/missing-10g",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/ihateit/",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/tasks/README.md",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/artifacts/10G/README.md",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/ihateit/reference/ihateit-city.html",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "GET",
+        "url": "https://ihateit.for-nobody.com/ihateit/edge/worker.mjs",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "HEAD",
+        "url": "https://ihateit.for-nobody.com/missing-10g",
+        "status": 404,
+        "cache": "no-store",
+        "wireBytes": 0
+      },
+      {
+        "method": "POST",
+        "url": "https://ihateit.for-nobody.com/",
+        "status": 405,
+        "allow": "GET, HEAD",
+        "cache": "no-store",
+        "wireBytes": 0
+      }
+    ]
+  },
+  "browser": "browser.json",
+  "origin": [
+    {
+      "url": "https://lab.for-nobody.com/",
+      "status": 200,
+      "bytes": 15046,
+      "sha256": "aa7e73d34d9ca4212622661433ec1d1eef3162c7b28ade66cb0783a2558cbcde",
+      "redirect": false,
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/archives/",
+      "status": 200,
+      "bytes": 39004,
+      "sha256": "4821a091d1e876aebef4c8996568e5d2807d8c409957c361f199bd2d08582ae6",
+      "redirect": false,
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+      "status": 200,
+      "bytes": 55096,
+      "sha256": "62fb785df9a6abf4a7c92e37146dd8f5f09fb0e3f7dcd17e5643d7f51ffad79b",
+      "redirect": false,
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/",
+      "status": 200,
+      "bytes": 2078530,
+      "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+      "redirect": false,
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/index.html",
+      "status": 200,
+      "bytes": 2078530,
+      "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+      "redirect": false,
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/missing-70f243c8-65e9-4972-948e-8ed9d6b821bc/",
+      "status": 404,
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7",
+      "redirect": false,
+      "pass": true
+    }
+  ],
+  "rollback": {
+    "previousWorkerVersion": null,
+    "previousBinding": null,
+    "previousTargetDNS": null,
+    "previousPagesCommit": "6977b9c06860fbcaa5c3a8c97873c2315518ccbb",
+    "labCname": "for-nobody.github.io",
+    "labProxied": false,
+    "executed": false
+  },
+  "finalVerification": {
+    "dns": "dns.json",
+    "dnsAt": "2026-12-27T02:46:32.286Z",
+    "httpAt": "2026-12-27T02:46:36.032Z",
+    "httpRequests": 19,
+    "originAt": "2026-12-27T02:46:38.472Z",
+    "originRequests": 6,
+    "chromeAt": "2026-12-27T02:48:59.268Z",
+    "chromeConsecutivePasses": 3
+  }
+}

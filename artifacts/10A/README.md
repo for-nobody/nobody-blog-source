@@ -4,7 +4,7 @@
 
 ## 本机打开与复现
 
-在仓库根目录运行 `node ihateit/checks/verify.mjs`。双击 `ihateit/dist/ihateit/index.html` 进入漫游。按 1、2、3 换景，WASD 移动，方向键转身，P 播放或暂停，L 喜欢或取消喜欢。浏览器只在本地保存旋律。当前没有挂入 Hexo，也没有发布。
+在仓库根目录运行 `node ihateit/checks/verify.mjs`。双击 `ihateit/dist/ihateit/index.html` 进入漫游。按 1、2、3 换景，WASD 移动，方向键转身，P 播放或暂停，L 喜欢或取消喜欢。浏览器只在本地保存旋律。10A 验收时尚未接入 Hexo。后续已完成 [10E 集成](../10E/README.md)、[10F 源页发布](../10F/README.md)和 [10G 独立域上线](../10G/README.md)。
 
 | 文档 | 字节 | SHA-256 |
 | --- | ---: | --- |
@@ -44,15 +44,15 @@ node ihateit/checks/dusk.cjs --canvas
 | **近岸（x=4.8）** | **雪街、雨巷后切回（z=24）** |
 | ![近岸看吊机和海面](screenshots/shore.jpg) | ![切回并恢复原机位](screenshots/return.jpg) |
 
-两种后端各自和同机原型比较。SwiftShader 通过软件执行 WebGL2。Canvas 2D 使用应用自己的近似反射，不能用这两组结果推断物理显卡帧率。交接包的 Mesa 离屏图使用另一种渲染环境。10E 再做真机、性能、全站接入与冻结。
+两种后端各自和同机原型比较。SwiftShader 通过软件执行 WebGL2。Canvas 2D 使用应用自己的近似反射，不能用这两组结果推断物理显卡帧率。交接包的 Mesa 离屏图使用另一种渲染环境。后续性能与全站接入记录见 [10E](../10E/README.md)。
 
 ## 博客与发布保护
 
 开工先核对并备份原产物，导入前后分别执行 `npm.cmd --prefix hexo-core run clean`、`run build`、`test`、`run test:browser` 和 `run test:release`。导入后追加 `run test:acceptance`。两次均通过 36 项测试、1391 个浏览器响应、9 个拒绝夹具和根路径及子路径的 6 个 404 场景。联合验收通过 130 项布局和 761 个静态引用。桌面正文的 264 ms Event Timing 异常样本与 09B 记录同值，保留原样本供后续复查。
 
-[09B 清单](../09B/publication.json)、开工、导入前、导入后及当前 public 的 62 个文件逐个路径、大小、SHA-256 相同，含 16 个 HTML，合计 1,974,079 字节。生产配置、锁文件、Rupture、Glass、文章、部署脚本与工作流均未修改。只读远端结果见 [blog.json](blog.json)。本轮未发现源码推送触发 Pages 的配置。10F 需重查两库与线上基线，沿用独立检出及普通推送。旧 `npm run deploy` 会强推。10G 再用账户权限确认 Worker 与域名占用。
+[09B 清单](../09B/publication.json)、开工、导入前、导入后及当时 `public/` 的 62 个文件逐个路径、大小、SHA-256 相同，含 16 个 HTML，合计 1,974,079 字节。生产配置、锁文件、Rupture、Glass、文章、部署脚本与工作流均未修改。只读远端结果见 [blog.json](blog.json)。本轮未发现源码推送触发 Pages 的配置。旧 `npm run deploy` 会强推。后续已在 10F 复核两库与线上基线，并在 10G 确认 Worker 和域名归属。
 
-**10E 接入提示**　现有 `tests/release.cjs` 按博客路由、主题标签和元数据验收，`tests/theme-acceptance.cjs` 也假定每份 HTML 都有两套博客模板。接入时须为独立页精确区分这两类检查，单独核对其原始字节和 canonical。`themes/nobody-lab/scripts/publish.js` 收集所有可索引 HTML 的 canonical，需防止独立子域进入博客站点地图。发布检查仍须限定新增文件，仅由一个 Hexo 入口注册。
+**10A 留给 10E 的接入提示**　当时的 `tests/release.cjs` 按博客路由、主题标签和元数据验收，`tests/theme-acceptance.cjs` 也假定每份 HTML 都有两套博客模板。接入时须为独立页精确区分这两类检查，单独核对其原始字节和 canonical。`themes/nobody-lab/scripts/publish.js` 收集所有可索引 HTML 的 canonical，需防止独立子域进入博客站点地图。发布检查仍须限定新增文件，仅由一个 Hexo 入口注册。
 
 ## 原始证据位置
 

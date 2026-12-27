@@ -2,6 +2,8 @@
 
 `artifacts/<任务号>/` 保存随源仓库交付的精选证据。任务文档记录结论，精选目录提供可复现的报告、截图及路径索引。机器详情和运行日志保存在 `artifacts/runs/<任务号>/<run-id>/` 中。每次运行分配独立路径。`artifacts/tmp/` 用于临时处理，两个目录均由 Git 忽略。整个证据目录位于 Hexo 构建范围之外。
 
+[本机原始证据索引](local-runs.md)列出历史任务引用的本机文件。GitHub 上的链接会定位到对应路径说明，截图、清单和报告可从下表直接查看。
+
 在 `hexo-core/` 运行 `npm run clean`、`npm run build`、`npm test`、`npm run test:browser`、`npm run test:acceptance`。联合验收默认创建 `artifacts/runs/06C/<run-id>/`。设置 `THEME_EVIDENCE` 可指定新的专用目录，完整输出不可写进精选目录或网站发布目录。已启动的路径会保留标记，重试时用新的 run ID。浏览器夹具截图可用 `STAGE1_SCREENSHOTS` 指向同一 run 下预先建立的子目录。
 
 | 任务 | 精选证据 | 本机历史位置 |
@@ -33,5 +35,6 @@
 | 10D | [IHATEIT 雨巷、三景切换与日落回归](10D/README.md) | `runs/10D/` 镜面与遮挡、轨迹、日落哈希和博客校验 |
 | 10E | [整站回归、性能和恢复](10E/README.md) · [发布清单](10E/publication.json) | `runs/10E/` 内的干净构建、HTTP、断网与双路径报告 |
 | 10F | [GitHub Pages 增量发布](10F/README.md) · [版本映射、HTTPS 与回退](10F/release.json) | `runs/10F/` 内的双库基线、独立检出、部署与公网报告 |
+| 10G | [正式上线与回滚手册](10G/README.md) · [部署映射](10G/release.json) · [DNS](10G/dns.json) · [双站 Chrome](10G/browser.json) | `runs/10G/` 内的源站、DNS、Cloudflare 摘要、TLS、HTTP 与 Chrome 回归 |
 
 06D 保留已有精选文件的路径及字节。`runs/<任务号>/legacy/` 保存当前工作区可取得的历史文件。全量映射包括原位置、新位置、大小与哈希。[历史迁移清单](06D/migration-map.json)

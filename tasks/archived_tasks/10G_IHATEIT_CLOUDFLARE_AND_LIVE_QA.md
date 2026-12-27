@@ -3,9 +3,9 @@
 | 项目 | 内容 |
 |---|---|
 | 阶段 | IHATEIT / 发布 |
-| 状态 | `TODO` |
+| 状态 | `COMPLETED` |
 | 前置 | 10F 已验源，实际域名和路由权限具备 |
-| 工作目录 | `D:\documents\ProjectGithub\Blog\Nobody-Blog` |
+| 工作目录 | `Nobody-Blog` 仓库根目录 |
 | 证据 | `artifacts/runs/10G/<run-id>/`，精选结论放 `artifacts/10G/` |
 | 边界 | 仅在本机已收到对应公开发布指令时执行外部写入。沿用明确授权，遇到范围外的变化再报告。 |
 
@@ -52,16 +52,21 @@ Get-FileHash -LiteralPath $probe -Algorithm SHA256
 
 | 编号 | 可观察结果 | 状态 | 实际命令、数据、证据路径 |
 |---|---|---|---|
-| 10G-01 | zone、源站、冲突、计费与原配置已核实，范围限独立主机 | NOT RUN | 待回填 |
-| 10G-02 | 实际路由版本可追溯，DNS、证书和 HTTPS 有效 | NOT RUN | 待回填 |
-| 10G-03 | 主机地址、GET/HEAD、跳转、拒绝路径和正式产物哈希通过 | NOT RUN | 待回填 |
-| 10G-04 | 正式域名三景、双语、播放、记忆可用，原博客无回归，回滚手册与真实证据齐备 | NOT RUN | 待回填 |
+| 10G-01 | zone、源站、冲突、计费与原配置已核实，范围限独立主机 | PASS | [第一阶段预检与回滚](../../artifacts/10G/README.md)。GitHub Pages 6977b9c，HTTPS 6/6，Free 账户与 Zone 匹配，同名和通配 DNS、Worker、路由均无冲突。Wrangler 4.177.0 预演通过，本地预演包 12/12 |
+| 10G-02 | 实际路由版本可追溯，DNS、证书和 HTTPS 有效 | PASS | `node ihateit/checks/live-dns.cjs`，12:46 AEST 系统、两台权威、Cloudflare、Google 及两种 DoH 均生效。TLS 1.3 证书覆盖该主机。见[解析](../../artifacts/10G/dns.json)和[首版、流量及绑定](../../artifacts/10G/release.json) |
+| 10G-03 | 主机地址、GET/HEAD、跳转、拒绝路径和正式产物哈希通过 | PASS | `node ihateit/checks/live-http.cjs` 正常 DNS 下两轮各 19/19，HTTPS 与带参 GET 对应 10F SHA，HEAD 无正文，308 同主机保留查询，拒绝 404/405。见 `artifacts/runs/10G/https-20261227T024632354Z/http.json` |
+| 10G-04 | 正式域名三景、双语、播放、记忆可用，原博客无回归，回滚手册与真实证据齐备 | PASS | `node ihateit/checks/live-browser.cjs` 双站 Chrome 159 最终连续三轮通过，WebGL2 三景、语言、指针锁、音源、生成、点赞与重载重播正常，无控制台或网络错误。源站前后均 6/6。见[浏览器结果](../../artifacts/10G/browser.json)、[实拍与回退](../../artifacts/10G/README.md)和[根手册](../../README.md#ihateit-更新与复测) |
 
 ## 执行记录与归档
 
-- 开始 / 完成时间、时区、执行环境、基线与当前 Git 状态：
-- 实际改动、目录映射和取舍：
-- 失败、修复、复测和已知限制：
-- 结论、证据索引与下游交接：
+- 2026-12-27 11:45 AEST 开始。Windows，Node 26.13.1，npm 11.20.0，main 1de635d 与 origin/main 一致，工作树干净。第一阶段限定为核查、OAuth 与 dry-run。
+- 在 `ihateit/edge/` 单独锁定 Wrangler 4.177.0，忽略本地依赖。确认无同名配置后复制示例为本地 `wrangler.toml`，仅选定 `ihateit.for-nobody.com`。第一阶段 Worker、示例、博客和线上文件保持原样。验源脚本新增 10G 证据目录支持。
+- 原环境无 CLI 和有效登录。首次非交互密钥环初始化未完成，改用交互式 Wrangler OAuth 和 Windows 密钥环后登录成功。部分只读 API 返回 403，由控制台补核。预检未试写。为避免非交互模式自动允许覆盖，实际部署前再次检查冲突并使用交互终端。
+- 2026-12-27 12:05 AEST 第一阶段完成，按要求暂停。见[预检、容量情景、回滚及复验命令](../../artifacts/10G/README.md)。本机记录位于 `artifacts/runs/10G/origin-20261227T014622070Z/` 和 `artifacts/runs/10G/preflight-20261227T014531Z/`。当时暂缓 10G-02 至 04，收到授权后继续本卡。
+- 2026-12-27 12:10 AEST 收到正式部署授权。复验 10F 提交、源页 SHA、Zone、Workers Free、服务名、DNS、路由与配置，预演哈希不变。12:14:53–57 在交互终端使用锁定版 Wrangler 4.177.0 执行 `deploy --config wrangler.toml`，部署 ID 为 `b2148662-2200-4152-a512-f14475dc7939`，三个标准流均为 TTY。首版 `880a4fa0-2b7f-41fb-85d6-f5cb93b6858b` 已绑定精确域名，生产流量 100%。两台权威 NS 已解析，首轮系统 A 和 Google AAAA 尚有负缓存，两条 IPv4 直验 HTTPS HEAD 均为 200。常规 DNS 复验见下文。未调整全域或本机配置。
+- 12:17–12:24 AEST 常规 DNS 下完整 HTTP 检查成功。双站隔离 Chrome 159 联验通过，见 `artifacts/runs/10G/chrome-20261227T021936694Z/browser.json`。源站回归 6/6，见 `artifacts/runs/10G/origin-20261227T022023710Z/origin.json`。控制台仅增加专属代理记录，原 CNAME 与 TXT 仍在。Workers 总览 194 次调用，0 错误。Google DoH 一次 AAAA 负缓存剩余 1,225 秒，继续观察。
+- 12:44:49–12:46:19 AEST 连续三轮系统、1.1.1.1、8.8.8.8 和两台权威 A/AAAA 全部通过。12:46:32 Google 与 Cloudflare DoH 也通过，原站和独立域 HTTP 最终复测均成功。此前负缓存已自然过期。除平台自动管理的专属域绑定外，没有调整 DNS 或 TLS 配置。
+- 12:46:39 启动的 Chrome 复测在切换雪街时超时一次。测试补齐 CDP 虚拟键码、页面和图形状态诊断，未更改产品或重新部署。12:47:30 至 12:48:59 连续三轮全部通过，超时未复现，原因未能确定。浏览器静音验证 Web Audio，不含人工听感与移动设备实测。监控总览的 CPU Time 为 333 µs，当时无 P99 明细。
+- 2026-12-27 12:49 AEST，四项阻断验收通过。[正式入口](https://ihateit.for-nobody.com/) 与 [Pages 源页](https://lab.for-nobody.com/ihateit/) 均可访问。首版回退点和维护方法见[部署记录](../../artifacts/10G/README.md)。使用原卡归档，维护 README、索引与精选证据。10G 上线时仅部署 Worker，未执行回滚。源码及归档随后单独整理提交。
 
 开工改为 `IN_PROGRESS`。在本卡逐行填 `PASS`、`FAIL` 或 `NOT RUN`，写明可核对证据。缺少关键条件时写 `BLOCKED` 和恢复步骤，卡留在原位，其余可独立事项继续。全部阻断项通过后标 `COMPLETED`，将本文件原名移至 `tasks/archived_tasks/`，禁止覆盖同名文件。同步修正相对引用、`tasks/README.md`、证据索引及相关根文档。按仓库惯例处理已跟踪与未跟踪卡，禁止创建第二张结项副本。

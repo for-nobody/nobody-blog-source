@@ -1,12 +1,12 @@
 # I hate it. So let's get ().
 
-[打开线上单页](https://lab.for-nobody.com/ihateit/) · [10F 发布记录](../artifacts/10F/README.md)
+[进入 IHATEIT](https://ihateit.for-nobody.com/) · [Pages 源页](https://lab.for-nobody.com/ihateit/) · [10F 发布记录](../artifacts/10F/README.md) · [10G 域名与运行记录](../artifacts/10G/README.md)
 
 浏览器里独自散步的三个空间。第一次面向落日。保留半途停下、只听海浪的可能。所有 WebP、笔触、程序化音乐和渲染代码随单页提供。无需远程字体、音频或脚本。
 
 ## 本地开发
 
-建议采用项目锁定的 Node 环境。此目录内直接运行下列命令，无需 npm install。
+本轮使用 Node.js 26.13.1。此目录内直接运行下列命令，无需 npm install。
 
 ```powershell
 node .\build.mjs
@@ -20,7 +20,7 @@ Start-Process .\dist\ihateit\index.html
 - `world.js` 管块加载和碰撞。日落专用 `harbor.js` 和 `dusk.webp` 受保护。雪街与雨巷的建筑在 `streets.js`，材质在 `materials.js` 和 `scenery.js`，显卡与软件路径在 `gl.js` 和 `raster.js`。天气、纸鹤、输入和启动分别见 effects、controls、boot。
 - `checks/verify.mjs` 重建两次，验证双语、几何和两个适配器的模拟行为。真实站点生成后另运行 `node checks/pages.mjs <静态站点根目录> <已确认的博客主机名>`。此检查适用于保留 CNAME、.nojekyll、404.html 和首页的分支发布方式。
 - `hexo-core/scripts/ihateit.js` 是唯一挂载点，传入 Hexo 实例给 `adapters/ihateit.js`，后者调用同一个 `render.cjs` 直接返回 HTML。原理见 [Hexo Generator](https://hexo.io/api/generator)。本地开发若只改了 Hexo 监视目录以外的源文件，重新运行生成命令，勿依赖热刷新。
-- `edge/` 是独立 Worker 候选。先检查源站和费用方案，再按 10G 操作。示例配置不会随网页构建自动部署。Worker 仅读取固定的约 2 MB HTML。GET 和 HEAD 都校验源站标记。请求量增加时应评估上游带宽和缓存，未经验证不延长缓存。
+- `edge/` 保存正式 Worker `ihateit-city`。Wrangler 4.177.0 仅作为此目录的开发依赖，需要 Node.js 22.19.0 或更高版本。安装及预演命令见 [10G 复验说明](../artifacts/10G/README.md#复验命令与本机证据)。示例配置不会随网页构建自动部署。Worker 仅读取固定的约 2 MB HTML。GET 和 HEAD 都校验源站标记。请求量增加时应评估上游带宽和缓存，未经验证不延长缓存。
 - `reference/` 为交接时的旧版、对比图和检查记录，不参与构建。不要把它复制到网站产物中。
 
 ## 操作与存档范围
@@ -31,7 +31,7 @@ Start-Process .\dist\ihateit\index.html
 
 ## 10B–10D 本地回归
 
-在仓库根目录运行。基础命令只依赖 Node。需要基线对照时用原交接包恢复忽略目录。恢复命令仅补齐缺件，校验原型及 10A 单页 SHA-256。
+在仓库根目录运行。基础命令只依赖 Node。首次运行原型对照前，将原交接包放在工作区外，按实际位置替换下例的 `..\IHATEIT-10`。单独构建不依赖该交接包。恢复命令仅补齐缺件，校验原型及 10A 单页 SHA-256。
 
 ```powershell
 node ihateit/checks/verify.mjs
@@ -46,8 +46,8 @@ node ihateit/checks/dusk.cjs 10D
 最后三条分别覆盖雪街、雨巷、日落，追加 `--canvas` 强制走软件路径。雪街和雨巷可再加 `--base` 使用本地 `reference/10A.html`，依旧需要先重建当前单页。日落直接与最初原型比。测试复用博客的独立 Chromium 配置和证据目录，禁用外部网络并静音。需要本机 Chrome 和可运行的浏览器子进程。`offline.cjs` 等待真实留白，可能需要数分钟。
 
 - [语言、同源升级与触屏](../artifacts/10B/README.md) · [雪街、碰撞与足迹](../artifacts/10C/README.md) · [积水、三景切换与日落](../artifacts/10D/README.md)
-- 语言选项写入 `ihateit_locale_v1`。原题和变奏继续按原记录存储。文件地址、本地预览与将来的独立子域之间没有自动迁移。
-- 博客构建和独立构建共用源码。`ihateit.for-nobody.com` 的 Cloudflare 路由留给 10G。
+- 语言选项写入 `ihateit_locale_v1`。原题和变奏继续按原记录存储。离线文件、本地预览、lab 源页与独立子域之间没有自动迁移。
+- 博客构建和独立构建共用源码。Cloudflare 仅将 `ihateit.for-nobody.com` 绑定到 Worker。公网 DNS、TLS、HTTP 与真实 Chrome 验收命令见[维护手册](../README.md#ihateit-更新与复测)。
 
 ## 10E · 整站复验
 
@@ -75,4 +75,4 @@ node ihateit/checks/endurance.cjs --canvas
 
 `integration.cjs` 用本地 HTTP 检查实际产物和独立探针。`endurance.cjs` 用断网的临时浏览器测原型与合并页，`--candidate` 可只复跑合并页，`--smoke` 只做短测。长测开始后保持成品不变，避免并行高负载任务。双语、离线、街景、日落测试可传 `10E` 将报告放入本轮目录。硬件 D3D11 使用 `--hardware`，强制软件使用 `--canvas`。
 
-[10E 成品与证据](../artifacts/10E/README.md)列明测试口径与局限。只读公网检查 `node ihateit/checks/origin.cjs artifacts/10E/publication.json` 只访问已核实的博客源站，校验证书、HTTP、解压后的字节和旧站路由。
+[10E 成品与证据](../artifacts/10E/README.md)列明测试口径与局限。只读公网检查 `node ihateit/checks/origin.cjs artifacts/10E/publication.json 10G` 只访问已核实的博客源站，校验证书、HTTP、解压后的字节和旧站路由。

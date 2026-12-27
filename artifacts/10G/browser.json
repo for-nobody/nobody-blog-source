@@ -1,0 +1,306 @@
+{
+  "start": "2026-12-27T02:25:44.604Z",
+  "city": {
+    "navigation": [
+      "/",
+      "/",
+      "/"
+    ],
+    "browser": "Chrome/159.0.8154.113",
+    "extraRequests": 0,
+    "redirects": 0,
+    "offsite": 0,
+    "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+    "webgl2": true,
+    "languages": [
+      "zh-CN",
+      "en",
+      "zh-CN"
+    ],
+    "audioSeconds": 1.16,
+    "generated": true,
+    "audioSources": 67,
+    "pointerLockAndEsc": true,
+    "walks": [
+      {
+        "place": 0,
+        "distance": 1
+      },
+      {
+        "place": 1,
+        "distance": 2
+      },
+      {
+        "place": 2,
+        "distance": 3
+      },
+      {
+        "place": 0,
+        "distance": 4
+      }
+    ],
+    "hideAndRestore": true,
+    "journalReloadReplayUnlikeRelike": true,
+    "exceptions": 0,
+    "consoleErrors": 0,
+    "networkErrors": 0,
+    "passed": true
+  },
+  "blog": {
+    "navigation": [
+      "/",
+      "/archives/",
+      "/2026/01/28/qt-01-first-project/",
+      "/missing-ihateit-10g/"
+    ],
+    "browser": "Chrome/159.0.8154.113",
+    "extraRequests": 0,
+    "redirects": 0,
+    "offsite": 0,
+    "pages": [
+      "/",
+      "/archives/",
+      "/2026/01/28/qt-01-first-project/",
+      "/missing-ihateit-10g/"
+    ],
+    "exceptions": 0,
+    "consoleErrors": 0,
+    "networkErrors": 0,
+    "passed": true
+  },
+  "end": "2026-12-27T02:26:10.230Z",
+  "recheck": {
+    "timeout": {
+      "run": "chrome-20261227T024639032Z",
+      "start": "2026-12-27T02:46:39.039Z",
+      "end": "2026-12-27T02:47:00.655Z",
+      "step": "scene 1",
+      "lastWalk": {
+        "place": 0,
+        "distance": 1
+      },
+      "blogPassed": true
+    },
+    "consecutivePasses": [
+      {
+        "run": "chrome-20261227T024730171Z",
+        "start": "2026-12-27T02:47:30.176Z",
+        "end": "2026-12-27T02:47:57.399Z",
+        "city": {
+          "navigation": [
+            "/",
+            "/",
+            "/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+          "webgl2": true,
+          "languages": [
+            "zh-CN",
+            "en",
+            "zh-CN"
+          ],
+          "audioSeconds": 1.17,
+          "generated": true,
+          "audioSources": 66,
+          "pointerLockAndEsc": true,
+          "walks": [
+            {
+              "place": 0,
+              "distance": 1
+            },
+            {
+              "place": 1,
+              "distance": 2
+            },
+            {
+              "place": 2,
+              "distance": 3
+            },
+            {
+              "place": 0,
+              "distance": 4
+            }
+          ],
+          "hideAndRestore": true,
+          "journalReloadReplayUnlikeRelike": true,
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        },
+        "blog": {
+          "navigation": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "pages": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        }
+      },
+      {
+        "run": "chrome-20261227T024807065Z",
+        "start": "2026-12-27T02:48:07.075Z",
+        "end": "2026-12-27T02:48:33.216Z",
+        "city": {
+          "navigation": [
+            "/",
+            "/",
+            "/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+          "webgl2": true,
+          "languages": [
+            "zh-CN",
+            "en",
+            "zh-CN"
+          ],
+          "audioSeconds": 1.16,
+          "generated": true,
+          "audioSources": 73,
+          "pointerLockAndEsc": true,
+          "walks": [
+            {
+              "place": 0,
+              "distance": 1
+            },
+            {
+              "place": 1,
+              "distance": 2
+            },
+            {
+              "place": 2,
+              "distance": 3
+            },
+            {
+              "place": 0,
+              "distance": 4
+            }
+          ],
+          "hideAndRestore": true,
+          "journalReloadReplayUnlikeRelike": true,
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        },
+        "blog": {
+          "navigation": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "pages": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        }
+      },
+      {
+        "run": "chrome-20261227T024833709Z",
+        "start": "2026-12-27T02:48:33.714Z",
+        "end": "2026-12-27T02:48:59.268Z",
+        "city": {
+          "navigation": [
+            "/",
+            "/",
+            "/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+          "webgl2": true,
+          "languages": [
+            "zh-CN",
+            "en",
+            "zh-CN"
+          ],
+          "audioSeconds": 1.16,
+          "generated": true,
+          "audioSources": 63,
+          "pointerLockAndEsc": true,
+          "walks": [
+            {
+              "place": 0,
+              "distance": 1
+            },
+            {
+              "place": 1,
+              "distance": 2
+            },
+            {
+              "place": 2,
+              "distance": 3
+            },
+            {
+              "place": 0,
+              "distance": 4
+            }
+          ],
+          "hideAndRestore": true,
+          "journalReloadReplayUnlikeRelike": true,
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        },
+        "blog": {
+          "navigation": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "browser": "Chrome/159.0.8154.113",
+          "extraRequests": 0,
+          "redirects": 0,
+          "offsite": 0,
+          "pages": [
+            "/",
+            "/archives/",
+            "/2026/01/28/qt-01-first-project/",
+            "/missing-ihateit-10g/"
+          ],
+          "exceptions": 0,
+          "consoleErrors": 0,
+          "networkErrors": 0,
+          "passed": true
+        }
+      }
+    ]
+  }
+}

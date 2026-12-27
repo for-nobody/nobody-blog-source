@@ -5,7 +5,7 @@
 | 阶段 | IHATEIT / 本地开发 |
 | 状态 | `COMPLETED` |
 | 前置 | 10A |
-| 工作目录 | `D:\documents\ProjectGithub\Blog\Nobody-Blog` |
+| 工作目录 | `Nobody-Blog` 仓库根目录 |
 | 证据 | `artifacts/runs/10B/<run-id>/`，精选结论放 `artifacts/10B/` |
 | 边界 | 只做本地工作。允许既有远端的只读核对，不推送、不绑定域名、不触发正式发布。 |
 

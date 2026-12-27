@@ -10,7 +10,7 @@ const { createHash, randomUUID } = require('node:crypto');
 const { gunzipSync, brotliDecompressSync } = require('node:zlib');
 const { createEvidenceDirectory } = require('../../hexo-core/tests/evidence-directory.cjs');
 const [manifest, task = '10F'] = process.argv.slice(2);
-assert.ok(manifest && /^10[EF]$/.test(task), 'Usage: node ihateit/checks/origin.cjs <manifest.json> [10E|10F]');
+assert.ok(manifest && /^10[E-G]$/.test(task), 'Usage: node ihateit/checks/origin.cjs <manifest.json> [10E|10F|10G]');
 const { production, files } = JSON.parse(fs.readFileSync(manifest, 'utf8'));
 assert.equal(production, 'https://lab.for-nobody.com');
 const run = createEvidenceDirectory(path.resolve(__dirname, '../../artifacts/runs', task,

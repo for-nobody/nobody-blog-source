@@ -9,7 +9,7 @@
 | [单页](../../ihateit/README.md) | `ihateit/index.html` · 2,078,530 B · SHA-256 `29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd` |
 | [全站](publication.json) | 63 文件 · 4,052,609 B · files 数组 SHA-256 `22a4eb6c8763d121bd93cffd062e7a88f34cfdd28e2e1ba170b663d71a25a606` |
 | 相对 09B | 仅新增上述路径。62 份旧文件完整保留，包含 16 条博客 HTML 路由、6 篇文章、两套主题、favicon、404、CNAME、.nojekyll、robots 与 sitemap |
-| 恢复点 | 旧站两个新路径均返回原博客 404。首次上线若需要回退，获准后仅撤销新增文件，复测旧清单和 HTTPS。后续发布记录以 10F 为准 |
+| 恢复点 | 旧站两个新路径均返回原博客 404。首次上线若需要回退，获准后仅撤销新增文件，复测旧清单和 HTTPS。后续见 [10F 发布与回滚](../10F/README.md)和 [10G 独立入口](../10G/README.md) |
 
 [实际断言结果](acceptance.json) · [硬件和软件长测](performance.json) · [日落](dusk.jpg) · [雪街](snow.jpg) · [雨巷](rain.jpg)
 

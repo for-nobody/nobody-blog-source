@@ -37,4 +37,4 @@
 
 真实回滚需届时授权。若独立子域已接入，先与 10G 配合恢复稳定入口。使用最新的 Pages main 干净检出，检查后续是否改过该路径。没有冲突时按上述方式只撤销本次提交，核对暂存差异，保留后续其他更新，普通提交、预演、推送并等部署成功。存在后续同路径变动时先审阅，按实际目标版本另做单路径修复。若回退到原 09B，可运行 `node ihateit/checks/origin.cjs artifacts/09B/publication.json` 验证，检查两条 IHATEIT 路径恢复旧 404，原站保持可用。
 
-10G 仍待执行。接入前先核对源站与 [10E 清单](../10E/publication.json)，再按[独立子域任务卡](../../tasks/10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md)操作。离线文件、博客路径与独立子域之间没有自动存档迁移。
+10G 已核对源站与 [10E 清单](../10E/publication.json)，使用该源页接入[独立子域](https://ihateit.for-nobody.com/)。见[绑定与验收记录](../10G/README.md)。离线文件、博客路径与独立子域之间没有自动存档迁移。

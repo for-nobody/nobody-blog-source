@@ -4,9 +4,11 @@
 
 nobody-lab 是个人博客与项目展示站，使用 Hexo、自定义 EJS 主题和原生 CSS、JavaScript。
 
+[博客首页](https://lab.for-nobody.com/) · [IHATEIT 三维漫游](https://ihateit.for-nobody.com/) · [任务归档](tasks/README.md) · [验收证据](artifacts/README.md) · [部署与回滚](#部署状态)
+
 ## 本地开发
 
-需要 Node.js 20.19 或更新版本及 npm。在仓库根目录运行以下命令。
+Hexo 需要 Node.js 20.19 或更新版本及 npm。独立 Worker 使用 Wrangler 4.177.0，要求 Node.js 22.19.0 或更新版本。在仓库根目录运行以下命令。
 
 ```sh
 cd hexo-core
@@ -24,6 +26,7 @@ npm run server
 | `/projects/` | 项目展示及分类 |
 | `/年/月/日/文章路径/` | 文章详情，可进入分类与标签归档 |
 | `/404.html` | 自定义错误页，托管服务在未知路径返回此页及 HTTP 404 |
+| `/ihateit/` | 独立单页的 Pages 源路径，访客可直接使用 [IHATEIT 独立域](https://ihateit.for-nobody.com/) |
 
 ### 界面
 
@@ -68,13 +71,40 @@ Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场
 
 精选报告与截图随源仓库维护。完整截图、录制帧和运行日志保存在本地运行目录。[证据索引](artifacts/README.md) · [06C 桌面预览](artifacts/06C/pages/rupture-home-1440.png) · [06C 手机预览](artifacts/06C/pages/rupture-home-390.png)
 
+## 源码提交前检查
+
+[源码仓库](https://github.com/for-nobody/nobody-blog-source)与 [Pages 发布仓库](https://github.com/for-nobody/for-nobody.github.io)独立维护。提交源码不会更新已发布的博客或 Worker。
+
+1. 查看 `git status --short`，按文件暂存源码、锁文件、归档任务及精选证据。机器路径用相对路径表示。凭据、本地 Wrangler 配置、运行日志、浏览器数据与备份包留在本机。
+2. 在已安装博客依赖的仓库根目录执行 `node scripts/check-doc-links.cjs` 和 `git diff --cached --check`。链接检查只读取 Git 索引内的 Markdown 与路径，可发现仅在本机存在的链接目标。
+3. 用 `git diff --cached --stat` 和 `git diff --cached` 复核提交范围与敏感信息。截图另行检查。历史运行路径见[本机原始证据索引](artifacts/local-runs.md)。
+
 ## IHATEIT
 
 [IHATEIT](ihateit/README.md) 是独立的三维漫游与音乐单页。已在本机接管原型，并完成[双语与本地记忆](artifacts/10B/README.md)、[北境积雪](artifacts/10C/README.md)和[楼间污巷](artifacts/10D/README.md)的开发。源码与 `hexo-core/` 平级。Hexo 只生成一份独立的 `ihateit/index.html`，不在博客页面加载音乐或 Worker，也不将单页列入博客归档或 sitemap。
 
-[在线漫游](https://lab.for-nobody.com/ihateit/) 于 2026-12-27 通过 GitHub Pages 上线，仅新增一份 HTML。[10E 全站清单](artifacts/10E/publication.json) · [10F 发布、验收与回退](artifacts/10F/README.md)。计划在 10G 通过 Cloudflare 接入 `ihateit.for-nobody.com`。
+[正式漫游](https://ihateit.for-nobody.com/) 于 2026-12-27 通过 Cloudflare Worker `ihateit-city` 正式上线。只绑定 `ihateit.for-nobody.com`，从 [GitHub Pages 源页](https://lab.for-nobody.com/ihateit/) 读取单页。原博客保留 `lab.for-nobody.com`。语言、旋律和点赞按浏览器来源分开保存，首次进入独立域时旋律簿可能为空。
+
+[10A–10G 任务索引](tasks/README.md#stage-10--ihateit) · [10E 整站清单](artifacts/10E/publication.json) · [10F 源页发布](artifacts/10F/README.md) · [10G 部署与验收](artifacts/10G/README.md)
 
 在仓库根目录运行 `node ihateit/checks/verify.mjs`，然后用浏览器直接打开 `ihateit/dist/ihateit/index.html`。构建无需额外安装依赖。原型与新旧对照页只在本机保留，恢复步骤和复测方法见 [10A 基线](artifacts/10A/README.md)。[阶段任务与依赖](tasks/README.md)
+
+### IHATEIT 更新与复测
+
+- **更新网页**　从 `ihateit/src/` 构建，按 [10E](artifacts/10E/README.md) 核对候选和博客差异，再按 10F 更新 Pages。当前源页版本为 `6977b9c`，正式入口会读取该固定路径。保持应用标记与单文件约定。网页内容更新无需重新发布 Worker。
+- **更新路由**　首版 Worker 为 `880a4fa0-2b7f-41fb-85d6-f5cb93b6858b`。仅改路由或响应行为时，复核服务、域名和账户归属，使用 `ihateit/edge/` 锁定的 Wrangler 预演，获准后在交互终端更新。保持专属域单一绑定及关闭预览。详见 [10G 操作记录](artifacts/10G/README.md)。
+- **复测**　在仓库根执行下列命令。网页更新时将两处清单路径换成已经验收的新清单。浏览器检查使用本机 Chrome 与 `hexo-core` 测试依赖，临时配置隔离本人的数据。
+
+```powershell
+node ihateit/checks/verify.mjs
+node ihateit/checks/origin.cjs artifacts/10E/publication.json 10G
+node ihateit/checks/live-dns.cjs
+node ihateit/checks/live-http.cjs artifacts/10E/publication.json
+node ihateit/checks/live-browser.cjs
+```
+
+- **排查差异**　先比较权威与递归 DNS、证书、同主机跳转和 Pages 工作流，再对比两端解压后 SHA、应用标记与 canonical。排查 `Age`、`CF-Cache-Status`、`Cache-Control` 和匹配该主机的规则。502 时检查源页状态、类型、前 2 KiB 标记与异常跳转。仅在授权范围内处理受影响的地址，保留原站缓存与全局设置。
+- **反向回滚**　先确认故障在 Worker 还是网页。路由更新可恢复匹配的稳定 Worker 版本并单独核对域名。首次接入前没有旧版本，撤回时只解除本次专属绑定并核对自动 DNS，保留 lab 和验证 TXT。网页需要回退时按 [10F](artifacts/10F/README.md) 单路径恢复。退至 09B 会移除该页，应先撤回独立入口。恢复后复测双站。
 
 ## 部署状态
 
@@ -88,4 +118,4 @@ InputFlow 的独立详情页目标为 `https://solutions.for-nobody.com/input-fl
 
 ## 许可
 
-网站源码依据 [MIT License](LICENSE) 授权。本站文章、博文、图片及文字内容按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) 授权，转载与改作须署名、限非商业使用，并以相同协议共享衍生作品。
+网站源码依据 [MIT License](LICENSE) 授权。本站文章、博文、图片及文字内容按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 授权，转载与改作须署名、限非商业使用，并以相同协议共享衍生作品。

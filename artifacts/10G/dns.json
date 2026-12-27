@@ -1,0 +1,168 @@
+{
+  "at": "2026-12-27T02:46:32.286Z",
+  "target": "ihateit.for-nobody.com",
+  "ns": [
+    "leonidas.ns.cloudflare.com",
+    "robin.ns.cloudflare.com"
+  ],
+  "local": [
+    {
+      "address": "104.21.26.173",
+      "family": 4
+    },
+    {
+      "address": "172.67.138.35",
+      "family": 4
+    }
+  ],
+  "resolvers": [
+    {
+      "name": "system",
+      "A": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ],
+      "AAAA": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ],
+      "CNAME": "ENODATA",
+      "lab": [
+        "for-nobody.github.io"
+      ],
+      "sibling": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ]
+    },
+    {
+      "name": "1.1.1.1",
+      "A": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ],
+      "AAAA": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ],
+      "CNAME": "ENODATA",
+      "lab": [
+        "for-nobody.github.io"
+      ],
+      "sibling": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ]
+    },
+    {
+      "name": "8.8.8.8",
+      "A": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ],
+      "AAAA": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ],
+      "CNAME": "ENODATA",
+      "lab": [
+        "for-nobody.github.io"
+      ],
+      "sibling": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ]
+    },
+    {
+      "name": "leonidas.ns.cloudflare.com",
+      "A": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ],
+      "AAAA": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ],
+      "CNAME": "ENODATA",
+      "lab": [
+        "for-nobody.github.io"
+      ],
+      "sibling": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ]
+    },
+    {
+      "name": "robin.ns.cloudflare.com",
+      "A": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ],
+      "AAAA": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ],
+      "CNAME": "ENODATA",
+      "lab": [
+        "for-nobody.github.io"
+      ],
+      "sibling": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ]
+    }
+  ],
+  "https": [
+    {
+      "name": "dns.google",
+      "type": "A",
+      "status": 0,
+      "addresses": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ]
+    },
+    {
+      "name": "dns.google",
+      "type": "AAAA",
+      "status": 0,
+      "addresses": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ]
+    },
+    {
+      "name": "cloudflare-dns.com",
+      "type": "A",
+      "status": 0,
+      "addresses": [
+        "104.21.26.173",
+        "172.67.138.35"
+      ]
+    },
+    {
+      "name": "cloudflare-dns.com",
+      "type": "AAAA",
+      "status": 0,
+      "addresses": [
+        "2606:4700:3032::6815:1aad",
+        "2606:4700:3033::ac43:8a23"
+      ]
+    }
+  ],
+  "problems": [],
+  "observations": {
+    "first": "2026-12-27T02:23:02.587Z",
+    "count": 32,
+    "lastThreePass": [
+      "2026-12-27T02:44:49.271Z",
+      "2026-12-27T02:45:34.337Z",
+      "2026-12-27T02:46:19.385Z"
+    ]
+  }
+}

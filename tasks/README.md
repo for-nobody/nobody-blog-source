@@ -53,14 +53,25 @@ NN_SHORT_TASK_NAME.md
 
 ### 归档操作示例
 
-在确认完成条件后，从仓库根目录执行：
+从仓库根目录操作。确认验收和归档条件已满足后，将下例中的文件名换成当前活动卡的原名。已跟踪的文件使用 Git 移动。新卡用文件系统移动后再暂存。遇到同名归档时应先核对，保留两份原始记录。
 
-```bash
-mkdir -p tasks/archived_tasks
-mv tasks/01_HEXO_MIGRATION_REPAIR_AND_VALIDATION.md tasks/archived_tasks/
+```powershell
+$name = 'NN_TASK_NAME.md'
+$source = Join-Path 'tasks' $name
+$target = Join-Path 'tasks/archived_tasks' $name
+if (!(Test-Path -LiteralPath $source -PathType Leaf)) { throw 'Active task missing' }
+if (Test-Path -LiteralPath $target) { throw 'Archive already exists' }
+git ls-files --error-unmatch -- "$source" 2>$null | Out-Null
+if ($LASTEXITCODE -eq 0) {
+    git mv -- "$source" "$target"
+} elseif ($LASTEXITCODE -eq 1) {
+    Move-Item -LiteralPath $source -Destination $target -ErrorAction Stop
+    git add -- "$target"
+} else { throw 'Cannot inspect Git index' }
+if ($LASTEXITCODE) { throw 'Archiving failed' }
 ```
 
-Windows PowerShell 等环境使用对应的移动命令即可。归档后更新现行引用。历史任务文档归档前须核实相应的成功或失败终止条件。
+移动后修正文档相对路径、状态和索引，将修订一起暂存。证据链接使用已入库的报告。仅本机保留的路径写成代码，历史记录可查[本机原始证据索引](../artifacts/local-runs.md)。
 
 ## 4. 当前阶段边界
 
@@ -91,7 +102,7 @@ Rupture 是唯一正式生产界面。Glass 保留为浏览器开发者控制台
 
 ### Stage 10 · IHATEIT
 
-10A–10F 均已归档。[GitHub Pages 源页](https://lab.for-nobody.com/ihateit/) 已上线。10G 负责通过 Cloudflare 接入 `ihateit.for-nobody.com` 并执行独立子域验收。
+10A–10G 均已归档。[IHATEIT 正式入口](https://ihateit.for-nobody.com/) 已通过 Cloudflare Worker 接入 [GitHub Pages 源页](https://lab.for-nobody.com/ihateit/)，双站公网验收通过。
 
 | 任务 | 状态 | 前置与范围 |
 | --- | --- | --- |
@@ -101,7 +112,7 @@ Rupture 是唯一正式生产界面。Glass 保留为浏览器开发者控制台
 | [10D 楼间污巷](archived_tasks/10D_IHATEIT_RAIN_ALLEY.md) | COMPLETED | 已归档，[IHATEIT 雨巷、三景切换与日落回归](../artifacts/10D/README.md) |
 | [10E Hexo 挂载与验收](archived_tasks/10E_IHATEIT_HEXO_AND_ACCEPTANCE.md) | COMPLETED | 已归档，[候选清单与整站回归](../artifacts/10E/README.md) |
 | [10F GitHub Pages 增量发布](archived_tasks/10F_IHATEIT_GITHUB_PAGES_RELEASE.md) | COMPLETED | 已归档，[GitHub Pages 发布、验源及回滚](../artifacts/10F/README.md) |
-| [10G 独立子域与公网验收](10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) | TODO | 10F 验源已通过，待核对路由权限与授权 |
+| [10G 独立子域与公网验收](archived_tasks/10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) | COMPLETED | 已归档，[独立域名、版本映射、公网验收与回滚](../artifacts/10G/README.md) |
 
 ## 5. 执行与证据原则
 
