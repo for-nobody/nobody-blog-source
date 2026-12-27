@@ -16,6 +16,7 @@ const namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 const utf8 = new TextDecoder('utf-8', { fatal: true });
 const messages = ['这里什么都没有喵。', 'The page you are looking for has been eaten by meow.'];
 const controls = ['.nojekyll', 'CNAME', 'robots.txt', 'sitemap.xml'];
+const { cityPath, cityText, checkCity } = require('./ihateit-page.cjs');
 const assets = [
   'core/base.css', 'core/site.js',
   'rupture/theme.css', 'rupture/theme.js', 'rupture/tab-identity.js',
@@ -108,7 +109,7 @@ function articleMeta(document, name, origin) {
 function inspect(root, { origin = production, preview = false } = {}) {
   const files = readFiles(root);
   const required = ['index.html', '404.html', 'about/index.html', 'archives/index.html', 'projects/index.html',
-    ...assets, ...(preview ? ['robots.txt', 'sitemap.xml'] : controls)];
+    ...assets, ...(preview ? ['robots.txt', 'sitemap.xml'] : [...controls, cityPath])];
   for (const name of required) assert.ok(files.includes(name), 'Missing release file: ' + name);
   const pages = {};
   const manifest = [];
@@ -124,7 +125,14 @@ function inspect(root, { origin = production, preview = false } = {}) {
       const intact = /\.(?:js|css)$/.test(name) ? normalizeLines(data) === normalizeLines(source) : data.equals(source);
       assert.ok(intact, name + ': unexpected theme asset content');
     }
-    if (!preview && (!/\.(?:png|ico|webp)$/.test(name))) scan(name, utf8.decode(data));
+    if (!preview && (!/\.(?:png|ico|webp)$/.test(name))) {
+      const text = utf8.decode(data);
+      scan(name, name === cityPath ? cityText(text) : text);
+    }
+    if (name === cityPath) {
+      checkCity(data);
+      continue;
+    }
     if (!name.endsWith('.html')) continue;
     const dom = new JSDOM(utf8.decode(data), { url: new URL(name, origin + '/') });
     try {
@@ -195,6 +203,11 @@ function negativeFixtures(root) {
       }
     }
     const home = fs.readFileSync(path.join(copy, 'index.html'), 'utf8');
+    reject(cityPath, '<!-- client_secret="only-a-test-credential" -->', /credential or private key/);
+    reject(cityPath, 'data:image/webp;base64,QUJD', /Unexpected embedded WebP/);
+    reject(cityPath, null, /Missing release file/);
+    reject(cityPath, home, /Standalone IHATEIT page was modified/);
+    reject('ihateit/extra.html', home, /Unapproved publication path/);
     reject('index.html', home.replace(/(rel="canonical" href=")[^"]+/, '$1https://wrong.invalid/'), /canonical does not match route/);
     reject('index.html', home.replace('</head>', '<meta name="description" content="duplicate"></head>'), /expected one meta/);
     reject('.nojekyll', null, /Missing release file/);

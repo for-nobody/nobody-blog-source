@@ -1,0 +1,6 @@
+/dist/
+/reference/
+**/.wrangler/
+**/.dev.vars*
+**/.env*
+/edge/wrangler.toml

@@ -58,7 +58,7 @@ async function serve(fixtures, { cacheControl, onRequest, fallback404 = false, p
   };
 }
 
-async function openChromium(launchArgs = [], { headless = true } = {}) {
+async function openChromium(launchArgs = [], { headless = true, hardware = false } = {}) {
   const binary = process.env.CHROME_BIN || [
     'C:/Program Files/Google/Chrome/Application/chrome.exe',
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
@@ -68,7 +68,8 @@ async function openChromium(launchArgs = [], { headless = true } = {}) {
   assert.ok(binary, 'Set CHROME_BIN to an installed Chrome or Edge executable.');
   const profile = createTemporaryDirectory();
   const proc = spawn(binary, [
-    ...(headless ? ['--headless=new'] : []), '--no-first-run', '--disable-background-networking', '--disable-gpu',
+    ...(headless ? ['--headless=new'] : []), '--no-first-run', '--disable-background-networking',
+    ...(hardware ? [] : ['--disable-gpu']),
     '--remote-debugging-port=0', '--user-data-dir=' + profile, ...launchArgs, 'about:blank'
   ], { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: headless });
   let launchError;

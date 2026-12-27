@@ -1,0 +1,628 @@
+{
+  "app": {
+    "path": "ihateit/index.html",
+    "bytes": 2078530,
+    "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd"
+  },
+  "browser": "Chrome/159.0.8154.113",
+  "runs": {
+    "dusk-20261227T011927668Z": {
+      "canvas": false,
+      "start": "2026-12-27T01:19:27.723Z",
+      "end": "2026-12-27T01:19:56.480Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "matchesPrototype": true,
+      "composites": {
+        "front": "48d3acc604264e06d4b5ade4a70e6c06089506b25ff9d0e01fbc144f46ea3316",
+        "turn": "b726d7fa8f0b0eeb5af334916c0b61d98be388058f4011a50423ac01cf8f28da",
+        "shore": "8079c8be7bb1b6f571a53abd9d805591e50ac2d4f6e87eb807010b6f0f083cea",
+        "return": "b89ce9ce98b7095483dd91dbe798fdbcf400ebd91100a3df5aae80244eae6225"
+      },
+      "camera": [
+        0,
+        1.67,
+        5,
+        0,
+        0.115,
+        870.3
+      ]
+    },
+    "snow-20261227T011957228Z": {
+      "canvas": false,
+      "start": "2026-12-27T01:19:57.269Z",
+      "end": "2026-12-27T01:20:22.683Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "cameras": [
+        "front",
+        "fall",
+        "still",
+        "door",
+        "eaves",
+        "tracks",
+        "thaw",
+        "wallDrain",
+        "roof",
+        "cross",
+        "distance",
+        "footsteps",
+        "next-block",
+        "active",
+        "threshold",
+        "bank",
+        "approach",
+        "north",
+        "south",
+        "alley",
+        "sunset",
+        "return"
+      ],
+      "front": {
+        "ms": 47,
+        "pose": [
+          0,
+          5,
+          0,
+          0.076,
+          0
+        ],
+        "eye": [
+          0,
+          1.67,
+          5
+        ],
+        "time": 2.25,
+        "cell": "0,0",
+        "blocks": 25,
+        "motion": true,
+        "mode": "WebGL2",
+        "triangles": 76624,
+        "raw": "d83a1836246227a28a11cb3a804ef663e020286a6928df694b6ca7adc3e4bfb6",
+        "all": "651e6a001a39c22d565b26316b087d5b0bd1325de90903362c16e823e227fbd1"
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    "rain-20261227T012023563Z": {
+      "canvas": false,
+      "start": "2026-12-27T01:20:23.613Z",
+      "end": "2026-12-27T01:20:48.670Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "cameras": [
+        "front",
+        "fall",
+        "still",
+        "mirror",
+        "parallax",
+        "edge",
+        "wall",
+        "pipe",
+        "canopy",
+        "gutter",
+        "sign",
+        "cross",
+        "distance",
+        "active",
+        "under",
+        "pivot",
+        "back",
+        "side",
+        "approach",
+        "north",
+        "south",
+        "snow",
+        "sunset",
+        "return"
+      ],
+      "front": {
+        "ms": 44.79999999701977,
+        "pose": [
+          0,
+          5,
+          0,
+          0.14,
+          0
+        ],
+        "eye": [
+          0,
+          1.67,
+          5
+        ],
+        "time": 2.25,
+        "cell": "0,0",
+        "blocks": 25,
+        "motion": true,
+        "mode": "WebGL2",
+        "triangles": 49790,
+        "raw": "a19728e095ad979218941f8f3714a2331b8969d7ac089e4bb3da70913ab4bee1",
+        "all": "a7eaa56acf1691d4d7256fe9ddd8e990c8e3d6e4c1a8d1f5d3bbd32da6c5ac89"
+      },
+      "order": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "rainVisibility": {
+        "lineOfSight": true,
+        "occluded": true,
+        "wall": true,
+        "canopy": true,
+        "outside": true,
+        "drips": true
+      }
+    },
+    "dusk-20261227T012122916Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:21:22.968Z",
+      "end": "2026-12-27T01:21:54.606Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "matchesPrototype": true,
+      "composites": {
+        "front": "4f4db3f2115fed734b469e8239bf4ed87de720f43584215dfbedd745867453f0",
+        "turn": "db696de80220fe2fb5e5f6ac85652b7cb89673e42097e2cccc6c7ff79209708a",
+        "shore": "d9ae356a54fbd6b1eb2c6db3077f45865be876382ebfa29ebfb41c9d67c8c3bb",
+        "return": "7bfe142e302e738c32a06259e0eb0bc51b746bb39ad9a0660f775d95e1a07411"
+      },
+      "camera": [
+        0,
+        1.67,
+        5,
+        0,
+        0.115,
+        870.3
+      ]
+    },
+    "snow-20261227T012155654Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:21:55.712Z",
+      "end": "2026-12-27T01:22:27.161Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "cameras": [
+        "front",
+        "fall",
+        "still",
+        "door",
+        "eaves",
+        "tracks",
+        "thaw",
+        "wallDrain",
+        "roof",
+        "cross",
+        "distance",
+        "footsteps",
+        "next-block",
+        "active",
+        "threshold",
+        "bank",
+        "approach",
+        "north",
+        "south",
+        "alley",
+        "sunset",
+        "return"
+      ],
+      "front": {
+        "ms": 136.70000000298023,
+        "pose": [
+          0,
+          5,
+          0,
+          0.076,
+          0
+        ],
+        "eye": [
+          0,
+          1.67,
+          5
+        ],
+        "time": 2.25,
+        "cell": "0,0",
+        "blocks": 25,
+        "motion": true,
+        "mode": "Canvas2D",
+        "triangles": 76624,
+        "raw": "242e92b6405a08bea90f9789b4d5b4a29429419ea28dfdd2630f7e8077e89516",
+        "all": "de7cec658317f05a3d783a979e3937d28775ac74cb127173af8089719cde3e2a"
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    "rain-20261227T012228030Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:22:28.087Z",
+      "end": "2026-12-27T01:23:06.277Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "cameras": [
+        "front",
+        "fall",
+        "still",
+        "mirror",
+        "parallax",
+        "edge",
+        "wall",
+        "pipe",
+        "canopy",
+        "gutter",
+        "sign",
+        "cross",
+        "distance",
+        "active",
+        "under",
+        "pivot",
+        "back",
+        "side",
+        "approach",
+        "north",
+        "south",
+        "snow",
+        "sunset",
+        "return"
+      ],
+      "front": {
+        "ms": 227.6000000089407,
+        "pose": [
+          0,
+          5,
+          0,
+          0.14,
+          0
+        ],
+        "eye": [
+          0,
+          1.67,
+          5
+        ],
+        "time": 2.25,
+        "cell": "0,0",
+        "blocks": 25,
+        "motion": true,
+        "mode": "Canvas2D",
+        "triangles": 49790,
+        "raw": "a2ef9a56c3bc298c87ff545c175b0b5f2d252f64c45c0e686771cb9be509d4a6",
+        "all": "17045222e93f46b82cc8acd978e7cc0699c15b152504a2eb9df60c2d76dfb312"
+      },
+      "order": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "rainVisibility": {
+        "lineOfSight": true,
+        "occluded": true,
+        "wall": true,
+        "canopy": true,
+        "outside": true,
+        "drips": true
+      }
+    },
+    "http-20261227T012049408Z": {
+      "canvas": false,
+      "start": "2026-12-27T01:20:49.459Z",
+      "end": "2026-12-27T01:21:14.197Z",
+      "errors": {
+        "external": 0,
+        "console": 0,
+        "exceptions": 0,
+        "network": 0,
+        "missing": 0
+      },
+      "navigation": [
+        "directory",
+        "reload",
+        "explicit index",
+        "back"
+      ],
+      "granted": {
+        "native": true,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "denied": {
+        "native": false,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "input": [
+        "replay",
+        "P/L/N/M/H",
+        "repeat",
+        "jump",
+        "crouch",
+        "run",
+        "background",
+        "position"
+      ]
+    },
+    "http-20261227T012115840Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:21:15.902Z",
+      "end": "2026-12-27T01:21:41.826Z",
+      "errors": {
+        "external": 0,
+        "console": 0,
+        "exceptions": 0,
+        "network": 0,
+        "missing": 0
+      },
+      "navigation": [
+        "directory",
+        "reload",
+        "explicit index",
+        "back"
+      ],
+      "granted": {
+        "native": true,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "denied": {
+        "native": false,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "input": [
+        "replay",
+        "P/L/N/M/H",
+        "repeat",
+        "jump",
+        "crouch",
+        "run",
+        "background",
+        "position"
+      ]
+    },
+    "language-20261227T011848349Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:18:48.387Z",
+      "end": "2026-12-27T01:19:26.660Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "sizes": [
+        [
+          1366,
+          768,
+          1
+        ],
+        [
+          844,
+          390,
+          1
+        ],
+        [
+          683,
+          384,
+          2
+        ],
+        [
+          390,
+          844,
+          1
+        ]
+      ],
+      "touch": "settings, gap, close, walk, turn",
+      "upgrade": "same URL, original play + favorite, 4 synthetic variants, byte-identical journal",
+      "focus": true,
+      "expectedFailures": [
+        "fixture image",
+        "Web Audio unavailable"
+      ]
+    },
+    "offline-20261227T012143105Z": {
+      "canvas": true,
+      "start": "2026-12-27T01:21:43.158Z",
+      "end": "2026-12-27T01:23:27.781Z",
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "decoded": 3,
+      "restStart": 68.97066666666667,
+      "restEnd": 77.512,
+      "toggledDuringRest": true,
+      "walk": {
+        "distance": 2,
+        "bearing": 39,
+        "elapsed": "00:01"
+      }
+    },
+    "http-20261227T013027952Z": {
+      "start": "2026-12-27T01:30:27.990Z",
+      "canvas": false,
+      "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+      "documents": [
+        "/ihateit/",
+        "/ihateit/",
+        "/ihateit/index.html",
+        "/probe/"
+      ],
+      "version": "Chrome/159.0.8154.113",
+      "navigation": [
+        "directory",
+        "reload",
+        "explicit index",
+        "back"
+      ],
+      "granted": {
+        "native": true,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "denied": {
+        "native": false,
+        "dx": 0.5,
+        "dy": 0.5
+      },
+      "input": [
+        "replay",
+        "P/L/N/M/H",
+        "repeat",
+        "jump",
+        "crouch",
+        "run",
+        "background",
+        "position"
+      ],
+      "contextRecovery": {
+        "elapsedMs": 828,
+        "audioSeconds": 0.8293333333333344
+      },
+      "end": "2026-12-27T01:30:48.343Z",
+      "errors": {
+        "external": 0,
+        "console": 0,
+        "exceptions": 0,
+        "network": 0,
+        "missing": 0
+      }
+    }
+  },
+  "hexo": {
+    "build": "hexo-20261227-1118",
+    "cleanBuilds": 2,
+    "units": 36,
+    "browserResponses": 1389,
+    "missing": 0,
+    "theme": "theme-20261227-1118",
+    "layouts": 130,
+    "links": 761,
+    "responses": 2800,
+    "blogRoutes": 16,
+    "release": "release-20261227-1118",
+    "negative": 14,
+    "recheck": {
+      "run": "theme-20261227-solo",
+      "responses": 2775,
+      "metrics": [
+        {
+          "profile": "mobile",
+          "scenario": "rupture-home",
+          "lcpMedian": 1364,
+          "clsMax": 0.009478672985781991,
+          "artMaximum": 101992,
+          "maxEvent": 0,
+          "typicalColdEvent": 0,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "mobile",
+          "scenario": "rupture-projects",
+          "lcpMedian": 1964,
+          "clsMax": 0.009478672985781991,
+          "artMaximum": 168516,
+          "maxEvent": 24,
+          "typicalColdEvent": 24,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "mobile",
+          "scenario": "rupture-article",
+          "lcpMedian": 1060,
+          "clsMax": 0,
+          "artMaximum": 1544,
+          "maxEvent": 32,
+          "typicalColdEvent": 24,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "mobile",
+          "scenario": "glass-projects",
+          "lcpMedian": 1128,
+          "clsMax": 0.009478672985781991,
+          "artMaximum": 3088,
+          "maxEvent": 48,
+          "typicalColdEvent": 40,
+          "maxFrameGap": 33
+        },
+        {
+          "profile": "desktop",
+          "scenario": "rupture-home",
+          "lcpMedian": 104,
+          "clsMax": 0.005555555555555556,
+          "artMaximum": 305312,
+          "maxEvent": 0,
+          "typicalColdEvent": 0,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "desktop",
+          "scenario": "rupture-projects",
+          "lcpMedian": 72,
+          "clsMax": 0.005614035087719298,
+          "artMaximum": 168516,
+          "maxEvent": 24,
+          "typicalColdEvent": 16,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "desktop",
+          "scenario": "rupture-article",
+          "lcpMedian": 64,
+          "clsMax": 0.005614035087719298,
+          "artMaximum": 1544,
+          "maxEvent": 320,
+          "typicalColdEvent": 248,
+          "maxFrameGap": 17
+        },
+        {
+          "profile": "desktop",
+          "scenario": "glass-projects",
+          "lcpMedian": 60,
+          "clsMax": 0.005555555555555556,
+          "artMaximum": 3088,
+          "maxEvent": 32,
+          "typicalColdEvent": 32,
+          "maxFrameGap": 17
+        }
+      ]
+    }
+  }
+}

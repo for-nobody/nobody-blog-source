@@ -1,0 +1,263 @@
+{
+  "checked": "2026-12-26T23:26:51.812Z",
+  "node": "v26.13.1",
+  "hexo": "8.1.2",
+  "branch": "main",
+  "upstream": "origin/main",
+  "source": "for-nobody/nobody-blog-source",
+  "sourceHead": "1281706b740ff83cf65a6e4c3753fe9407b418a6",
+  "publicRepo": "for-nobody/for-nobody.github.io",
+  "publicHead": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+  "remoteCheck": {
+    "date": "2026-12-27",
+    "timeZone": "Australia/Brisbane",
+    "sourceHeadMatchesLocal": true,
+    "sourceWorkflows": 0,
+    "sourcePages": false,
+    "repoWebhooks": 0,
+    "pages": {
+      "branch": "main",
+      "path": "/",
+      "status": "built",
+      "cname": "lab.for-nobody.com",
+      "https_enforced": true,
+      "buildUpdatedAt": "2026-12-09T03:31:36Z"
+    },
+    "home": 200,
+    "ihateitPath": 404,
+    "ihateitDns": {
+      "A": "NXDOMAIN",
+      "CNAME": "NXDOMAIN"
+    },
+    "workerAccount": "NOT RUN"
+  },
+  "sha256OfSortedFiles": "fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905",
+  "compared": [
+    "09B",
+    "opening",
+    "before",
+    "after",
+    "public"
+  ],
+  "mismatches": 0,
+  "bytes": 1974079,
+  "files": 62,
+  "html": 16,
+  "lockSha256": "d16c7486a3a6006830f8029b35c55928a31f9dcee6cc5c27788f59abca62680b",
+  "reference": "../09B/publication.json",
+  "selected": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026/01/28/qt-01-first-project/index.html",
+      "bytes": 55096,
+      "sha256": "62fb785df9a6abf4a7c92e37146dd8f5f09fb0e3f7dcd17e5643d7f51ffad79b"
+    },
+    {
+      "path": "2026/01/28/qt-02-ui-layout/index.html",
+      "bytes": 38130,
+      "sha256": "e474d0190f223b20910d1fd66c06f9d6e6f484a607376c4192e7af5a87424511"
+    },
+    {
+      "path": "2026/01/29/qt-03-second-window/index.html",
+      "bytes": 24983,
+      "sha256": "b063d91b4dbc560586b8a866da6420104cb8180af76b9c6d7917a61031b5803c"
+    },
+    {
+      "path": "2026/01/29/qt-04-packaging/index.html",
+      "bytes": 19709,
+      "sha256": "cdaf9e77136e0e2d10bfe03d6275cc55bb42c45b343946e818d096bf18690921"
+    },
+    {
+      "path": "2026/02/02/qt-05-persistence/index.html",
+      "bytes": 40584,
+      "sha256": "f5327190e929000edf5aa7d87461e4c62908b82c970040daef6674484353b9c0"
+    },
+    {
+      "path": "2026/02/03/qt-06-media-resources/index.html",
+      "bytes": 21493,
+      "sha256": "2d60e68dc09458fc55a77f5fcf626f6caf7826acf4fa199cac5839f23d639977"
+    },
+    {
+      "path": "404.html",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7"
+    },
+    {
+      "path": "CNAME",
+      "bytes": 19,
+      "sha256": "554535c8cd991de0da9d342ad0c34d22fb3ab351f813682bdc622b56c85cdfa4"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 16935,
+      "sha256": "0c725d5c792ae794da52d1ede117d8d6622cdc01ead0bd313857a4369f596a2d"
+    },
+    {
+      "path": "archives/index.html",
+      "bytes": 39004,
+      "sha256": "4821a091d1e876aebef4c8996568e5d2807d8c409957c361f199bd2d08582ae6"
+    },
+    {
+      "path": "index.html",
+      "bytes": 15046,
+      "sha256": "aa7e73d34d9ca4212622661433ec1d1eef3162c7b28ade66cb0783a2558cbcde"
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 21035,
+      "sha256": "795078d79317021e53b716cca34ced71f706ee46a2f828af8b5efd431d264ee6"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 71,
+      "sha256": "8a2af58bdad84cd70df960a7937259941431c21737c4ce39116bd5a5bef742a7"
+    },
+    {
+      "path": "rupture/assets/favicon-16.png",
+      "bytes": 672,
+      "sha256": "5423296f8bd44681f9751d0327cd7a49cfabfe93e8bc49aa856d1b8a02bd85e1"
+    },
+    {
+      "path": "rupture/assets/favicon-32.png",
+      "bytes": 1259,
+      "sha256": "7d8ecef25d7241d4531b1f6633d84fe69811630a7c20d591188b24c5110e0452"
+    },
+    {
+      "path": "rupture/assets/favicon.ico",
+      "bytes": 3778,
+      "sha256": "fb4ceeeec7e2d1a242e2cfe272b29819cca9c3bf813f722330b3d17abeafa3e5"
+    },
+    {
+      "path": "rupture/assets/favicon.svg",
+      "bytes": 1244,
+      "sha256": "00fbb58d90d200d2c13d76c948dc744b84222ddfe0085b79aa8f9429dd38ba06"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 1178,
+      "sha256": "74634011ff962d60c10da50d2d73b9fc503d76e6cf264831065370c786d35a63"
+    }
+  ],
+  "acceptance": {
+    "browser": "Chrome/159.0.8154.113",
+    "layouts": 130,
+    "links": 761,
+    "negativeFixtures": 9,
+    "status404": [
+      {
+        "mode": "desktop",
+        "prefix": "/preview/blog",
+        "status": 404
+      },
+      {
+        "mode": "mobile",
+        "prefix": "/preview/blog",
+        "status": 404
+      },
+      {
+        "mode": "no-js",
+        "prefix": "/preview/blog",
+        "status": 404
+      },
+      {
+        "mode": "desktop",
+        "prefix": "",
+        "status": 404
+      },
+      {
+        "mode": "mobile",
+        "prefix": "",
+        "status": 404
+      },
+      {
+        "mode": "no-js",
+        "prefix": "",
+        "status": 404
+      }
+    ],
+    "runs": {
+      "before-20261226T231436174Z": [
+        {
+          "command": "clean",
+          "start": "2026-12-26T23:14:36.520Z",
+          "duration": 2643,
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "start": "2026-12-26T23:14:39.166Z",
+          "duration": 1821,
+          "exit": 0
+        },
+        {
+          "command": "test",
+          "start": "2026-12-26T23:14:40.987Z",
+          "duration": 13486,
+          "exit": 0
+        },
+        {
+          "command": "test:browser",
+          "start": "2026-12-26T23:14:54.474Z",
+          "duration": 15767,
+          "exit": 1
+        }
+      ],
+      "before-browser-20261226T231520326Z": [
+        {
+          "command": "test:browser",
+          "start": "2026-12-26T23:15:20.510Z",
+          "duration": 42225,
+          "exit": 0
+        },
+        {
+          "command": "test:release",
+          "start": "2026-12-26T23:16:02.742Z",
+          "duration": 10217,
+          "exit": 0
+        }
+      ],
+      "after-20261226T231850438Z": [
+        {
+          "command": "clean",
+          "start": "2026-12-26T23:18:50.625Z",
+          "duration": 1430,
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "start": "2026-12-26T23:18:52.060Z",
+          "duration": 1803,
+          "exit": 0
+        },
+        {
+          "command": "test",
+          "start": "2026-12-26T23:18:53.864Z",
+          "duration": 13553,
+          "exit": 0
+        },
+        {
+          "command": "test:browser",
+          "start": "2026-12-26T23:19:07.418Z",
+          "duration": 38433,
+          "exit": 0
+        },
+        {
+          "command": "test:release",
+          "start": "2026-12-26T23:19:45.852Z",
+          "duration": 9564,
+          "exit": 0
+        },
+        {
+          "command": "test:acceptance",
+          "start": "2026-12-26T23:19:55.417Z",
+          "duration": 144917,
+          "exit": 0
+        }
+      ]
+    }
+  }
+}

@@ -89,6 +89,20 @@ Rupture 是唯一正式生产界面。Glass 保留为浏览器开发者控制台
 
 **Stage 3 — 生产准备与正式发布（已归档）**。09A 与 09B 均已获维护者接受。正式站点于 2026-12-09 完成 DNS、HTTPS 与公网验收。 [正式站点](https://lab.for-nobody.com/) · [09A 归档](archived_tasks/09A_PRODUCTION_READINESS_AND_RELEASE_VALIDATION.md) · [09B 归档](archived_tasks/09B_GITHUB_PAGES_CLOUDFLARE_DEPLOYMENT_AND_PUBLIC_ACCEPTANCE.md) · [公网验收证据](../artifacts/09B/README.md)
 
+### Stage 10 · IHATEIT
+
+10A–10E 已归档，10F 核对源码与 Pages 增量发布。目标主机 `ihateit.for-nobody.com`，GitHub Pages 托管，Cloudflare 路由。独立子域由 10G 接入。
+
+| 任务 | 状态 | 前置与范围 |
+| --- | --- | --- |
+| [10A 三维原型与本地构建](archived_tasks/10A_IHATEIT_BASELINE_AND_IMPORT.md) | COMPLETED | 已归档，[旧站回归、日落及操作基线](../artifacts/10A/README.md) |
+| [10B 中英双语与旋律记忆](archived_tasks/10B_IHATEIT_ENGLISH_AND_MEMORY.md) | COMPLETED | 已归档，[IHATEIT 双语与旋律记忆](../artifacts/10B/README.md) |
+| [10C 北境积雪](archived_tasks/10C_IHATEIT_NORTHERN_SNOW.md) | COMPLETED | 已归档，[IHATEIT 北境积雪、轨迹与对照](../artifacts/10C/README.md) |
+| [10D 楼间污巷](archived_tasks/10D_IHATEIT_RAIN_ALLEY.md) | COMPLETED | 已归档，[IHATEIT 雨巷、三景切换与日落回归](../artifacts/10D/README.md) |
+| [10E Hexo 挂载与验收](archived_tasks/10E_IHATEIT_HEXO_AND_ACCEPTANCE.md) | COMPLETED | 已归档，[候选清单与整站回归](../artifacts/10E/README.md) |
+| [10F GitHub Pages 增量发布](10F_IHATEIT_GITHUB_PAGES_RELEASE.md) | IN_PROGRESS | 10E 冻结及正式发布授权 |
+| [10G 独立子域与公网验收](10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) | TODO | 10F 验源、路由权限及授权 |
+
 ## 5. 执行与证据原则
 
 - **事实优先**：任务文件的“现存问题”是待复现线索，实际执行要以当前源代码和测试结果为准。

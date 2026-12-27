@@ -27,5 +27,10 @@
 | 08 | [Rupture favicon 与标签页状态，已验收归档](08/README.md) | `runs/08/` 下的开工基线、图标编码、标签页时序、发布盘点及回归 |
 | 09A | [生产候选与验收，已归档](09A/README.md) | `runs/09A/` 下独立开工、两次干净构建、浏览器回归、发布契约及问题复验 |
 | 09B | [正式发布与公网验收，已归档](09B/README.md) | `runs/09B/` 下的首推、GitHub 文件树、DNS、TLS、HTTP、Chromium 性能与维护者确认记录 |
+| 10A | [IHATEIT 本地接管、日落四机位和播放验证](10A/README.md) · [交接清单](10A/handoff.json) · [博客对照](10A/blog.json) | `runs/10A/` 下的原站备份、两次生成、断网浏览器报告、同机位 PNG 及恢复测试 |
+| 10B | [IHATEIT 双语与旋律记忆](10B/README.md) | `runs/10B/` 临时资料、视口与自然播放报告 |
+| 10C | [IHATEIT 北境积雪、轨迹与对照](10C/README.md) | `runs/10C/` 双路径基线、定机位和实走记录 |
+| 10D | [IHATEIT 雨巷、三景切换与日落回归](10D/README.md) | `runs/10D/` 镜面与遮挡、轨迹、日落哈希和博客校验 |
+| 10E | [整站回归、性能和恢复](10E/README.md) · [发布清单](10E/publication.json) | `runs/10E/` 内的干净构建、HTTP、断网与双路径报告 |
 
 06D 保留已有精选文件的路径及字节。`runs/<任务号>/legacy/` 保存当前工作区可取得的历史文件。全量映射包括原位置、新位置、大小与哈希。[历史迁移清单](06D/migration-map.json)

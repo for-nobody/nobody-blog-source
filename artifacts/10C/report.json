@@ -1,0 +1,2290 @@
+{
+  "platform": "Windows, Chrome headless, offline, muted",
+  "candidate": "058f13ebb24718f09b16c54dc6755fd967bf04b8ef5f62dbaf96fb29e7ff563a",
+  "tests": {
+    "baseWebGL": {
+      "run": "base-snow-20261226T234647120Z",
+      "start": {
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "13bd43c92028f8324b7ac8ce7085640f9e3803a9560835e806e173b414b4770e",
+        "bins": [
+          0,
+          284,
+          75179,
+          920
+        ]
+      },
+      "end": "2026-12-26T23:47:20.006Z",
+      "browser": "Chrome/159.0.8154.113",
+      "node": "v26.13.1",
+      "width": 960,
+      "height": 600,
+      "source": "bb91581aabe6600325a89ffc596c4dc71df3413fa962acda2cc7cc477d8d3b69",
+      "surface": {
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "fea64fb2f362344d90877bef29a5e804a9da072f3ae684e4cbab9998c0d32941",
+        "bins": [
+          60565,
+          7688,
+          4573,
+          3557
+        ]
+      },
+      "other": {
+        "atlas10": "1a97b54ef8d123b6fb5800051262e471993319f5f39dce3454a5adccd41f6ef2",
+        "paving": "7d70d8a3a45acab0352738eb6c05387a3f42f411d889fc86f5b3f802ce50f944",
+        "bins": [
+          947,
+          50447,
+          5523,
+          19466
+        ]
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "route": [
+        {
+          "code": "KeyW",
+          "hold": 1460,
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 1250,
+          "pose": [
+            5.65681,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 690,
+          "pose": [
+            0,
+            41.30561,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,1"
+        },
+        {
+          "code": "KeyS",
+          "hold": 1040,
+          "pose": [
+            0,
+            38.66444,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,0"
+        }
+      ],
+      "costs": {
+        "fixed": {
+          "samples": [
+            264.5,
+            259.5,
+            264.5,
+            278,
+            263.4,
+            259.8,
+            310.5,
+            326.9,
+            301.5
+          ],
+          "medianMs": 278
+        },
+        "moving": {
+          "samples": [
+            314.4,
+            266.3,
+            272.3,
+            251.1,
+            262.2,
+            250,
+            245.4,
+            250.5,
+            246.1
+          ],
+          "medianMs": 251.1
+        }
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "frames": {
+        "front": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "ee79662582ae9f51171a8ab4b258e5656543d14c10274d065e39f8b4259e6734",
+          "raw": "4cfa4e016ed6c390a3e842b724463efe91e09bc122338c570088f59e42970324",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "fall": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "8ba03c2c7f2e663155614bf1911f55cf6f11a7eab070062b1fa1f2de8641950e",
+          "raw": "4cfa4e016ed6c390a3e842b724463efe91e09bc122338c570088f59e42970324",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.63,
+          "motion": true
+        },
+        "still": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "20d632cc7e1218eece776bdcbf4c10f3e8a4af8ec47f2b32e3b885019476e8cc",
+          "raw": "4cfa4e016ed6c390a3e842b724463efe91e09bc122338c570088f59e42970324",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "door": {
+          "pose": [
+            3.01,
+            8.9,
+            1.34,
+            0.09,
+            0
+          ],
+          "eye": [
+            3.01,
+            1.67,
+            8.9
+          ],
+          "all": "a0613fb874bbc5c95b6100b19ec0da7b0e2973fe917a8a4ab54a8ce8cf6ba44e",
+          "raw": "a0613fb874bbc5c95b6100b19ec0da7b0e2973fe917a8a4ab54a8ce8cf6ba44e",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "eaves": {
+          "pose": [
+            4.85,
+            9.47,
+            1.54,
+            1.12,
+            0
+          ],
+          "eye": [
+            4.85,
+            1.67,
+            9.47
+          ],
+          "all": "e7297db29f637a0a6202d8c0f34382bb7163de7c7575062309d347c218f894bc",
+          "raw": "e7297db29f637a0a6202d8c0f34382bb7163de7c7575062309d347c218f894bc",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "tracks": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "d5b5abd664f084b0c6bfc7ec774b6614397d431fcc17bbc81a0c10850040a515",
+          "raw": "5e333fd4a0d3ed9d1eb83d60315f9e9b92eaf88bb7d17647dc973757ac434d0c",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "thaw": {
+          "pose": [
+            2.25,
+            7.1,
+            1.17,
+            -0.61,
+            1
+          ],
+          "eye": [
+            2.25,
+            1.01,
+            7.1
+          ],
+          "all": "0193c73f719b01bf8d733e530f0158a8a1fa22797c8bdac9de0ee4e59fa128b2",
+          "raw": "0193c73f719b01bf8d733e530f0158a8a1fa22797c8bdac9de0ee4e59fa128b2",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "roof": {
+          "pose": [
+            -1.2,
+            22,
+            2.73,
+            0.41,
+            0
+          ],
+          "eye": [
+            -1.2,
+            1.67,
+            22
+          ],
+          "all": "13b724b488ec9444921c79ff125b1b24ac9949043432ec47a72d7294e4f260f7",
+          "raw": "3d5db670fdf9343efb17af44501b1181e269e491e1ba9a24b49f2081a4617407",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "cross": {
+          "pose": [
+            10,
+            0,
+            -0.98,
+            0.16,
+            0
+          ],
+          "eye": [
+            10,
+            1.67,
+            0
+          ],
+          "all": "e8bcad0af8fadf3fb05fe1f45301fac93e79d02c6eb8bcac8816cf70b479a254",
+          "raw": "dd195181af681c7290542f4b873fbaeacae5bc2ed85e62e215bb052c3febeda8",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "distance": {
+          "pose": [
+            0.36,
+            32.8,
+            0.02,
+            0.104,
+            0
+          ],
+          "eye": [
+            0.36,
+            1.67,
+            32.8
+          ],
+          "all": "aef24521fe747a15c56d9bba5c32fada61542c5660c79b86a928f9db9ad6149e",
+          "raw": "d9905d39c429e10e28b1612263389813bbee8506b30a44aed07593089ff5c45f",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "active": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "c90ceec5a974e9586556bcccadc890578531dd28674953646a498d407ed02985",
+          "raw": "5e333fd4a0d3ed9d1eb83d60315f9e9b92eaf88bb7d17647dc973757ac434d0c",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "threshold": {
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "eye": [
+            5.73,
+            1.67,
+            9.48
+          ],
+          "all": "59317fc8fa5277acdc9fc02d0b48b599dea08e352f1b26d7ab14bccda0ecdf9c",
+          "raw": "59317fc8fa5277acdc9fc02d0b48b599dea08e352f1b26d7ab14bccda0ecdf9c",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "bank": {
+          "pose": [
+            5.65681,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "eye": [
+            5.65681,
+            1.67,
+            11.75
+          ],
+          "all": "51eb9a9a215b06b9952626536969fe744d82ff7a23f7b4c9b1e255298e386b13",
+          "raw": "51eb9a9a215b06b9952626536969fe744d82ff7a23f7b4c9b1e255298e386b13",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "approach": {
+          "pose": [
+            0,
+            39.36,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            39.36
+          ],
+          "all": "296a3c0f5c43a1d4502f4000587411e7963f35a3a6d87bf27c36ad627c3e66e7",
+          "raw": "fc0333052cd0b981d2a80c16acde2dd1effb03eb76e824efa0ad67be704d9334",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "north": {
+          "pose": [
+            0,
+            41.30561,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            41.30561
+          ],
+          "all": "795763c6ce2c4e33f72a992a07c8324e855f99540adfc21a089aa16b0642d9ee",
+          "raw": "e119e60a62b936d28e9563d9c432e1b8234efe1dfac2999b35d019139cf208b8",
+          "triangles": 70354,
+          "cell": "0,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "south": {
+          "pose": [
+            0,
+            38.66444,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            38.66444
+          ],
+          "all": "7e44ac69b20b3693adf089ad71a12a40ad9aba8a5b5d580a4fa6c6c633b6b9b4",
+          "raw": "09f80235edd06529913cc0369810f86e7f1418a6019e690fb4e33b9ba4d1d4b3",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "alley": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.14,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "33f4dce2d82cafce75cabf921d2febc9044d885dd7f812736382455e6478c4a7",
+          "raw": "7ffc6c6d4bd0df2eeba105c07ccd4f26548c6a5fa135c7d8960c693ce630cd53",
+          "triangles": 47108,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "sunset": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.115,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "0e1326e66b90af2396e7c6be965e0a87365cf66baa0900f18ea8d1d3583af0ce",
+          "raw": "838c7e179b6a47f7dd55332e4a9d0c9f788a0df9c28a03f96be4ecf7da806ec2",
+          "triangles": 17155,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "return": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "20d632cc7e1218eece776bdcbf4c10f3e8a4af8ec47f2b32e3b885019476e8cc",
+          "raw": "4cfa4e016ed6c390a3e842b724463efe91e09bc122338c570088f59e42970324",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        }
+      }
+    },
+    "baseCanvas": {
+      "run": "base-snow-20261226T234800393Z",
+      "start": {
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "13bd43c92028f8324b7ac8ce7085640f9e3803a9560835e806e173b414b4770e",
+        "bins": [
+          0,
+          284,
+          75179,
+          920
+        ]
+      },
+      "end": "2026-12-26T23:48:21.846Z",
+      "browser": "Chrome/159.0.8154.113",
+      "node": "v26.13.1",
+      "width": 960,
+      "height": 600,
+      "source": "bb91581aabe6600325a89ffc596c4dc71df3413fa962acda2cc7cc477d8d3b69",
+      "surface": {
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "fea64fb2f362344d90877bef29a5e804a9da072f3ae684e4cbab9998c0d32941",
+        "bins": [
+          60565,
+          7688,
+          4573,
+          3557
+        ]
+      },
+      "other": {
+        "atlas10": "1a97b54ef8d123b6fb5800051262e471993319f5f39dce3454a5adccd41f6ef2",
+        "paving": "7d70d8a3a45acab0352738eb6c05387a3f42f411d889fc86f5b3f802ce50f944",
+        "bins": [
+          947,
+          50447,
+          5523,
+          19466
+        ]
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "route": [
+        {
+          "code": "KeyW",
+          "hold": 1460,
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 1250,
+          "pose": [
+            5.39768,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 690,
+          "pose": [
+            0,
+            41.20787,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,1"
+        },
+        {
+          "code": "KeyS",
+          "hold": 1040,
+          "pose": [
+            0,
+            38.47619,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,0"
+        }
+      ],
+      "costs": {
+        "fixed": {
+          "samples": [
+            39.9,
+            42.2,
+            41.7,
+            68.2,
+            64.1,
+            64.6,
+            65.9,
+            64.5,
+            68.7
+          ],
+          "medianMs": 64.6
+        },
+        "moving": {
+          "samples": [
+            39.7,
+            41.9,
+            42.5,
+            43.1,
+            42.4,
+            40.8,
+            44,
+            44.1,
+            44
+          ],
+          "medianMs": 43.1
+        }
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "frames": {
+        "front": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "0e8b47bd0a59f335110cd047715972f57da1f3169dac8c04ccb967f634a402ff",
+          "raw": "75ae09d51a8ffcfa9f808d244c947ff8acd6c74417c9fade647d1a323ebc9487",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "fall": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "39288ac1e1b655576f13664ee946cf7ce5ccb2f2122304b1379b6ae250c5c747",
+          "raw": "75ae09d51a8ffcfa9f808d244c947ff8acd6c74417c9fade647d1a323ebc9487",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.63,
+          "motion": true
+        },
+        "still": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "f7682be4c46138160d15cf9e72fec31bcb7d545e073aab90271d16ca3ccbc5f2",
+          "raw": "75ae09d51a8ffcfa9f808d244c947ff8acd6c74417c9fade647d1a323ebc9487",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "door": {
+          "pose": [
+            3.01,
+            8.9,
+            1.34,
+            0.09,
+            0
+          ],
+          "eye": [
+            3.01,
+            1.67,
+            8.9
+          ],
+          "all": "04aa1e2a033f6863b46ea1121997e6d4b419f81a179b46233869f1a1c3a48c37",
+          "raw": "04aa1e2a033f6863b46ea1121997e6d4b419f81a179b46233869f1a1c3a48c37",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "eaves": {
+          "pose": [
+            4.85,
+            9.47,
+            1.54,
+            1.12,
+            0
+          ],
+          "eye": [
+            4.85,
+            1.67,
+            9.47
+          ],
+          "all": "5c61f960167f13dfac132f8f4887307d7360a90f820cbd3b902e5d1254618d03",
+          "raw": "5c61f960167f13dfac132f8f4887307d7360a90f820cbd3b902e5d1254618d03",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "tracks": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "1f4542ca6582d9cd59409bfb82157bc46676176b4a9f209a9f7beddc5e5e43c9",
+          "raw": "be9a6ab44add40ada7eb83fd0572ad2c3c7c75141e762c5cdfda7983c3068d1d",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "thaw": {
+          "pose": [
+            2.25,
+            7.1,
+            1.17,
+            -0.61,
+            1
+          ],
+          "eye": [
+            2.25,
+            1.01,
+            7.1
+          ],
+          "all": "9985743eeac7971092f58b6f94bd3b7e3c292b6d0fd4f3248d2c216882ea8667",
+          "raw": "9985743eeac7971092f58b6f94bd3b7e3c292b6d0fd4f3248d2c216882ea8667",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "roof": {
+          "pose": [
+            -1.2,
+            22,
+            2.73,
+            0.41,
+            0
+          ],
+          "eye": [
+            -1.2,
+            1.67,
+            22
+          ],
+          "all": "d6981b8ceb7566d3fe44ca8d8890d178ebcd2440c702170a6d899e8a1a76b868",
+          "raw": "3b18559445e9037c81285ed158891cfe675cab8498dac15f7168a2e000fdd003",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "cross": {
+          "pose": [
+            10,
+            0,
+            -0.98,
+            0.16,
+            0
+          ],
+          "eye": [
+            10,
+            1.67,
+            0
+          ],
+          "all": "498226072f27a315f96a51010b160881db76468a0325a1996a82549f9521db8d",
+          "raw": "7b75fd2489cc3452ccbce37a3f1d5c7a2a4fe778294768336db3d4de82dcaf0f",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "distance": {
+          "pose": [
+            0.36,
+            32.8,
+            0.02,
+            0.104,
+            0
+          ],
+          "eye": [
+            0.36,
+            1.67,
+            32.8
+          ],
+          "all": "471ef29db2b437a313a5b27e380e436e6ea94d405aa52dea48f24d9d5d18407e",
+          "raw": "80ed550defed00c53fd6108f9e2aaae9066c9f3c89c2a7a462cc508bba9f2231",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "active": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "13ff0438d878ddcfa3c3bdbe104018fb100c7c981b6a05f399e157b0602a20f4",
+          "raw": "be9a6ab44add40ada7eb83fd0572ad2c3c7c75141e762c5cdfda7983c3068d1d",
+          "triangles": 70138,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "threshold": {
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "eye": [
+            5.73,
+            1.67,
+            9.48
+          ],
+          "all": "368e75ba449fad68bbcc5c6bc609e5ddadace1d8382cafa96b0d988a352521ed",
+          "raw": "368e75ba449fad68bbcc5c6bc609e5ddadace1d8382cafa96b0d988a352521ed",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "bank": {
+          "pose": [
+            5.39768,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "eye": [
+            5.39768,
+            1.67,
+            11.75
+          ],
+          "all": "cd5e32d9c6e67430b34912bcc979cc025984ee47ff7e357b2b82dfe1478b5e27",
+          "raw": "cd5e32d9c6e67430b34912bcc979cc025984ee47ff7e357b2b82dfe1478b5e27",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "approach": {
+          "pose": [
+            0,
+            39.36,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            39.36
+          ],
+          "all": "ad4bb30db655f0ad40a19ab10e79390eb6fcb4d9a14bac39d798232ec6db098e",
+          "raw": "00bc84634ce2f88278e14ef6268a83f28e30e103d800e00f2874df9ad7edba6a",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "north": {
+          "pose": [
+            0,
+            41.20787,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            41.20787
+          ],
+          "all": "4c794fd5ce0714cd6fae6f4752bd7ad58e4e386bfcc34d9a6ece80e8ba6e4672",
+          "raw": "541935b89c671bf0cf0f06ba81a6f52a055a31ec74b2f919f582ec3236922bde",
+          "triangles": 70354,
+          "cell": "0,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "south": {
+          "pose": [
+            0,
+            38.47619,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            38.47619
+          ],
+          "all": "5b8108ff5d357331c86b781853788bb64f1c3fa002cd2dcdb5083d960468bb19",
+          "raw": "a23979cec41ccff5068443f5a4a97589c7760d923ae2f473194dcb7cabad61e4",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "alley": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.14,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "7b58686bc6a30975b47ca1675d7021747ea2430318a51c17c26f4b1b6149b24e",
+          "raw": "6279327077d311d5b0750664fa6cb7719dc136ec1ea72a7a6d0fbac75074a791",
+          "triangles": 47108,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "sunset": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.115,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "239e9dece125be03153e9c581929cd8a0aba18773435c5f75d29111874b0fe93",
+          "raw": "93c7bc6809e53ff0f91d459e2b56eefc21c00ee66fb3e0d3372caa96854e4d25",
+          "triangles": 17155,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "return": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "f7682be4c46138160d15cf9e72fec31bcb7d545e073aab90271d16ca3ccbc5f2",
+          "raw": "75ae09d51a8ffcfa9f808d244c947ff8acd6c74417c9fade647d1a323ebc9487",
+          "triangles": 69966,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        }
+      }
+    },
+    "mergedWebGL": {
+      "run": "snow-20261227T000426859Z",
+      "start": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 136.99,
+            "deepFraction": 0.0158
+          },
+          "wheel": {
+            "meanAlpha": 135.43,
+            "deepFraction": 0.0109
+          },
+          "gutter": {
+            "meanAlpha": 130.93,
+            "deepFraction": 0.0136
+          },
+          "pavement": {
+            "meanAlpha": 126.55,
+            "deepFraction": 0.0063
+          }
+        },
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "13bd43c92028f8324b7ac8ce7085640f9e3803a9560835e806e173b414b4770e",
+        "bins": [
+          0,
+          284,
+          75179,
+          920
+        ]
+      },
+      "end": "2026-12-27T00:04:58.973Z",
+      "browser": "Chrome/159.0.8154.113",
+      "node": "v26.13.1",
+      "width": 960,
+      "height": 600,
+      "source": "058f13ebb24718f09b16c54dc6755fd967bf04b8ef5f62dbaf96fb29e7ff563a",
+      "surface": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 4.97,
+            "deepFraction": 0
+          },
+          "wheel": {
+            "meanAlpha": 61.32,
+            "deepFraction": 0.0001
+          },
+          "gutter": {
+            "meanAlpha": 43.64,
+            "deepFraction": 0.083
+          },
+          "pavement": {
+            "meanAlpha": 4.42,
+            "deepFraction": 0
+          }
+        },
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "76ff8f8deb541705a74b8065602900db23681dc4b1daf63354c500ea0d1e87bc",
+        "bins": [
+          65910,
+          5562,
+          4002,
+          909
+        ]
+      },
+      "other": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 41.94,
+            "deepFraction": 0.0476
+          },
+          "wheel": {
+            "meanAlpha": 54.72,
+            "deepFraction": 0.102
+          },
+          "gutter": {
+            "meanAlpha": 134.14,
+            "deepFraction": 0.4239
+          },
+          "pavement": {
+            "meanAlpha": 23.17,
+            "deepFraction": 0
+          }
+        },
+        "atlas10": "b2dffeed9e3f871e0faa80878357c55294556d4ce874d11f063b0a957babedf4",
+        "paving": "a6e719897d5e5c993b9ad4a2f90f4aa84d0738c93ee612eca26c96bc2171a80a",
+        "bins": [
+          50108,
+          9975,
+          4566,
+          11734
+        ]
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "route": [
+        {
+          "code": "KeyW",
+          "hold": 1460,
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 1250,
+          "pose": [
+            2.94837,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 690,
+          "pose": [
+            0,
+            41.6839,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,1"
+        },
+        {
+          "code": "KeyS",
+          "hold": 1040,
+          "pose": [
+            0,
+            38.57552,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,0"
+        }
+      ],
+      "costs": {
+        "fixed": {
+          "samples": [
+            260.2,
+            259.8,
+            249.6,
+            250,
+            256.7,
+            255.5,
+            275,
+            264.8,
+            263.3
+          ],
+          "medianMs": 259.8
+        },
+        "moving": {
+          "samples": [
+            258.1,
+            251.9,
+            247,
+            242.2,
+            255.6,
+            283,
+            251.9,
+            263.5,
+            255.3
+          ],
+          "medianMs": 255.3
+        }
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "frames": {
+        "front": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "0808f9908f99ced80d8047c4f010acd4a25f5685af92dbfa6a159444edec8bb0",
+          "raw": "237b09175d001e5e03673ea93f40186d761bcbf581959b22dde76e637d84b686",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "fall": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "b70332ef0f200927324e1059eb9509d6c5c26afbbdf3cbfd307846b628b1261d",
+          "raw": "237b09175d001e5e03673ea93f40186d761bcbf581959b22dde76e637d84b686",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.63,
+          "motion": true
+        },
+        "still": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "c7a78580c5a6f4f2e4ed729a71725c137be5eb5d0f03b7dc944092c72f6ee2b1",
+          "raw": "237b09175d001e5e03673ea93f40186d761bcbf581959b22dde76e637d84b686",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "door": {
+          "pose": [
+            3.01,
+            8.9,
+            1.34,
+            0.09,
+            0
+          ],
+          "eye": [
+            3.01,
+            1.67,
+            8.9
+          ],
+          "all": "2ef598031e776f83ac361d4b167758df95d26b84051386c7e7cd2d4d42dabb14",
+          "raw": "2ef598031e776f83ac361d4b167758df95d26b84051386c7e7cd2d4d42dabb14",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "eaves": {
+          "pose": [
+            4.85,
+            9.47,
+            1.54,
+            1.12,
+            0
+          ],
+          "eye": [
+            4.85,
+            1.67,
+            9.47
+          ],
+          "all": "44535f6dd5dea95a6341186f9ddb6692aeda9a42cc8f6e77d0c363d057d486c9",
+          "raw": "44535f6dd5dea95a6341186f9ddb6692aeda9a42cc8f6e77d0c363d057d486c9",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "tracks": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "c785f1ef4f686085c0edeecca32a8da09065c0a0199ebac6374d7fc49a22edaf",
+          "raw": "cf3663c271460a58d476e68557e0a7669c5aceec3422efac23f88103c71cca58",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "thaw": {
+          "pose": [
+            -1.85,
+            9.65,
+            -0.36,
+            -0.67,
+            1
+          ],
+          "eye": [
+            -1.85,
+            1.01,
+            9.65
+          ],
+          "all": "0ddeff1033e8df454e0bfe5e0a89a57930c2da9c30bdaf6a39bd117d532952c0",
+          "raw": "0ddeff1033e8df454e0bfe5e0a89a57930c2da9c30bdaf6a39bd117d532952c0",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "wallDrain": {
+          "pose": [
+            -4.93,
+            12.55,
+            -0.65,
+            -0.43,
+            1
+          ],
+          "eye": [
+            -4.93,
+            1.01,
+            12.55
+          ],
+          "all": "66d671eb50feb6009a984d25ab1c6f951780f2bbddffbee9ea4e7a1316fb0038",
+          "raw": "7d1a9166153ba9f1aeca72531bb89568d97fa678d70e66cc739459e22aabf091",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "roof": {
+          "pose": [
+            -1.2,
+            22,
+            2.73,
+            0.41,
+            0
+          ],
+          "eye": [
+            -1.2,
+            1.67,
+            22
+          ],
+          "all": "5337fe4c833b7574a45ad58698c2d27b128348881d4255e635d7083376f5c3e1",
+          "raw": "249e9a72d9c3119d2ffa70ca3510c217f9cbe1f84baa22122cd8679cb6daaf91",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "cross": {
+          "pose": [
+            10,
+            0,
+            -0.98,
+            0.16,
+            0
+          ],
+          "eye": [
+            10,
+            1.67,
+            0
+          ],
+          "all": "be5f09983eceb9445d30bc3dbcf6f2059d37c821bc4bc359956bb907e93d87c8",
+          "raw": "a1b761d7e3dc27ce3e4fdeb929f022e31a54acd06e4c84a5d20b156f9e7362d7",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "distance": {
+          "pose": [
+            0.36,
+            32.8,
+            0.02,
+            0.104,
+            0
+          ],
+          "eye": [
+            0.36,
+            1.67,
+            32.8
+          ],
+          "all": "d4c447dd02c8728569d46d4b89c02bbf2dee0c1ffddff1a47767b3b7aae43ece",
+          "raw": "17c86e747da9283a70a046d3ef78a06dea3f56cdf7c9f96566564a653eb526a0",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "footsteps": {
+          "pose": [
+            -1.88,
+            10,
+            0,
+            -1.19,
+            1
+          ],
+          "eye": [
+            -1.88,
+            1.01,
+            10
+          ],
+          "all": "b8ee18b613b29e131800bb8975119279f642bed6731b846595dd1adf47d9c9af",
+          "raw": "b8ee18b613b29e131800bb8975119279f642bed6731b846595dd1adf47d9c9af",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "next-block": {
+          "pose": [
+            -1.88,
+            50,
+            0,
+            -1.19,
+            1
+          ],
+          "eye": [
+            -1.88,
+            1.01,
+            50
+          ],
+          "all": "273569c06cac125ebe81024b61d635d22ea60666c645f432853e89e6027cbf8e",
+          "raw": "273569c06cac125ebe81024b61d635d22ea60666c645f432853e89e6027cbf8e",
+          "triangles": 77589,
+          "cell": "-1,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "active": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "4dc57cf6dafb91305a1d146297aa8fafed8e0bd047070e40a6f5912182cb9b45",
+          "raw": "cf3663c271460a58d476e68557e0a7669c5aceec3422efac23f88103c71cca58",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "threshold": {
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "eye": [
+            5.73,
+            1.67,
+            9.48
+          ],
+          "all": "561feb303ea4f1c4f4b97d883727d3c1f079614219c89ca21807b3ad4b74274c",
+          "raw": "561feb303ea4f1c4f4b97d883727d3c1f079614219c89ca21807b3ad4b74274c",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "bank": {
+          "pose": [
+            2.94837,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "eye": [
+            2.94837,
+            1.67,
+            11.75
+          ],
+          "all": "73bce7ac9bfcdb663f32e0853b968b9bf54c6d18cc9aa25e3e607bbb9e0baccc",
+          "raw": "73bce7ac9bfcdb663f32e0853b968b9bf54c6d18cc9aa25e3e607bbb9e0baccc",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "approach": {
+          "pose": [
+            0,
+            39.36,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            39.36
+          ],
+          "all": "79256140de210451e4a46aaf2cffc274186c138f56bc7fb5228167d3e3795ccb",
+          "raw": "7433f9653ba2abea7a22964b65c64af542f2676661150b2c4e01ed4b3804bfbe",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "north": {
+          "pose": [
+            0,
+            41.6839,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            41.6839
+          ],
+          "all": "0a0506d3af60e4e213a398cea2b397e388a9d7de8df34adf506a09823bec47fb",
+          "raw": "f29288b0fca07dbf36406574f8bbb0af64e32dce7b86ce9de2621554af20cdcd",
+          "triangles": 77133,
+          "cell": "0,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "south": {
+          "pose": [
+            0,
+            38.57552,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            38.57552
+          ],
+          "all": "baaa068c29b2e59113dfd4c0ae1d5b523d9fac3c219fed5a6a9f657c23237f13",
+          "raw": "b76f7d07a305f9be16a46fda7791ef4cb3ac1c989ce70c6ef81e9092f86e9b78",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "alley": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.14,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "a3a35939469070ab8bc35c8421de66fff94cd049e6c31b07368f0d8e270c7409",
+          "raw": "c048d924ffa89e4247ced3ab181544dede77120249b81176d39eddda086a1aac",
+          "triangles": 49790,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "sunset": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.115,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "0e1326e66b90af2396e7c6be965e0a87365cf66baa0900f18ea8d1d3583af0ce",
+          "raw": "838c7e179b6a47f7dd55332e4a9d0c9f788a0df9c28a03f96be4ecf7da806ec2",
+          "triangles": 17155,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "return": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "c7a78580c5a6f4f2e4ed729a71725c137be5eb5d0f03b7dc944092c72f6ee2b1",
+          "raw": "237b09175d001e5e03673ea93f40186d761bcbf581959b22dde76e637d84b686",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        }
+      }
+    },
+    "mergedCanvas": {
+      "run": "snow-20261227T000459644Z",
+      "start": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 136.99,
+            "deepFraction": 0.0158
+          },
+          "wheel": {
+            "meanAlpha": 135.43,
+            "deepFraction": 0.0109
+          },
+          "gutter": {
+            "meanAlpha": 130.93,
+            "deepFraction": 0.0136
+          },
+          "pavement": {
+            "meanAlpha": 126.55,
+            "deepFraction": 0.0063
+          }
+        },
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "13bd43c92028f8324b7ac8ce7085640f9e3803a9560835e806e173b414b4770e",
+        "bins": [
+          0,
+          284,
+          75179,
+          920
+        ]
+      },
+      "end": "2026-12-27T00:05:24.413Z",
+      "browser": "Chrome/159.0.8154.113",
+      "node": "v26.13.1",
+      "width": 960,
+      "height": 600,
+      "source": "058f13ebb24718f09b16c54dc6755fd967bf04b8ef5f62dbaf96fb29e7ff563a",
+      "surface": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 4.97,
+            "deepFraction": 0
+          },
+          "wheel": {
+            "meanAlpha": 61.32,
+            "deepFraction": 0.0001
+          },
+          "gutter": {
+            "meanAlpha": 43.64,
+            "deepFraction": 0.083
+          },
+          "pavement": {
+            "meanAlpha": 4.42,
+            "deepFraction": 0
+          }
+        },
+        "atlas10": "1f0cc902132dd31421903f7dc47f9009817ba584494f1a8583e6d8fa72b19a30",
+        "paving": "76ff8f8deb541705a74b8065602900db23681dc4b1daf63354c500ea0d1e87bc",
+        "bins": [
+          65910,
+          5562,
+          4002,
+          909
+        ]
+      },
+      "other": {
+        "coverage": {
+          "center": {
+            "meanAlpha": 41.94,
+            "deepFraction": 0.0476
+          },
+          "wheel": {
+            "meanAlpha": 54.72,
+            "deepFraction": 0.102
+          },
+          "gutter": {
+            "meanAlpha": 134.14,
+            "deepFraction": 0.4239
+          },
+          "pavement": {
+            "meanAlpha": 23.17,
+            "deepFraction": 0
+          }
+        },
+        "atlas10": "b2dffeed9e3f871e0faa80878357c55294556d4ce874d11f063b0a957babedf4",
+        "paving": "a6e719897d5e5c993b9ad4a2f90f4aa84d0738c93ee612eca26c96bc2171a80a",
+        "bins": [
+          50108,
+          9975,
+          4566,
+          11734
+        ]
+      },
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "route": [
+        {
+          "code": "KeyW",
+          "hold": 1460,
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 1250,
+          "pose": [
+            2.94837,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "cell": "0,0"
+        },
+        {
+          "code": "KeyW",
+          "hold": 690,
+          "pose": [
+            0,
+            41.14986,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,1"
+        },
+        {
+          "code": "KeyS",
+          "hold": 1040,
+          "pose": [
+            0,
+            38.4352,
+            0,
+            0.08,
+            0
+          ],
+          "cell": "0,0"
+        }
+      ],
+      "costs": {
+        "fixed": {
+          "samples": [
+            37,
+            49.1,
+            38.3,
+            81.6,
+            72.1,
+            97.9,
+            89.3,
+            78.6,
+            80.5
+          ],
+          "medianMs": 80.5
+        },
+        "moving": {
+          "samples": [
+            61,
+            63,
+            60.6,
+            60.5,
+            53,
+            41.9,
+            63.9,
+            54.2,
+            52
+          ],
+          "medianMs": 60.5
+        }
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "frames": {
+        "front": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "de7cec658317f05a3d783a979e3937d28775ac74cb127173af8089719cde3e2a",
+          "raw": "242e92b6405a08bea90f9789b4d5b4a29429419ea28dfdd2630f7e8077e89516",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "fall": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "d07a9e30f0543d2f93bb7f642ee56acba41817705156f1de906fef6069151596",
+          "raw": "242e92b6405a08bea90f9789b4d5b4a29429419ea28dfdd2630f7e8077e89516",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.63,
+          "motion": true
+        },
+        "still": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "3b8d5bbf53aa3ebf883b324ee3722ecfc8b8b2fc6b9c7e18899237872a50386e",
+          "raw": "242e92b6405a08bea90f9789b4d5b4a29429419ea28dfdd2630f7e8077e89516",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "door": {
+          "pose": [
+            3.01,
+            8.9,
+            1.34,
+            0.09,
+            0
+          ],
+          "eye": [
+            3.01,
+            1.67,
+            8.9
+          ],
+          "all": "f955abb1b87970ddea20354b41c2fe06573f04ebf8f2d68ce9bd268f87284ab3",
+          "raw": "f955abb1b87970ddea20354b41c2fe06573f04ebf8f2d68ce9bd268f87284ab3",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "eaves": {
+          "pose": [
+            4.85,
+            9.47,
+            1.54,
+            1.12,
+            0
+          ],
+          "eye": [
+            4.85,
+            1.67,
+            9.47
+          ],
+          "all": "e3304e008600665ebf0b3a538c8bd4a97fdfd7a4f7647cc537ce7fb44487bef4",
+          "raw": "e3304e008600665ebf0b3a538c8bd4a97fdfd7a4f7647cc537ce7fb44487bef4",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "tracks": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "a5166fa9af966450eb77ff8d96702a54892a563db68064c9fb6bd9f2b86b37b8",
+          "raw": "5761d76e7701c465a6faf97a58186158abf27280d259b3dbb55f91d537bdeb9f",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "thaw": {
+          "pose": [
+            -1.85,
+            9.65,
+            -0.36,
+            -0.67,
+            1
+          ],
+          "eye": [
+            -1.85,
+            1.01,
+            9.65
+          ],
+          "all": "19836305c278f861168a78bd001f0a81abd2472c84b27e6810a400f981cfb237",
+          "raw": "19836305c278f861168a78bd001f0a81abd2472c84b27e6810a400f981cfb237",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "wallDrain": {
+          "pose": [
+            -4.93,
+            12.55,
+            -0.65,
+            -0.43,
+            1
+          ],
+          "eye": [
+            -4.93,
+            1.01,
+            12.55
+          ],
+          "all": "241eeac26d1106d5a57a7f79c9a77283518e31fb55135a4a5e94f6fbf30512a0",
+          "raw": "1962ebc977a6ac291bbcc958aab7455ee923e59ac7165834fc2188af9c778f1c",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "roof": {
+          "pose": [
+            -1.2,
+            22,
+            2.73,
+            0.41,
+            0
+          ],
+          "eye": [
+            -1.2,
+            1.67,
+            22
+          ],
+          "all": "8512434a46ee20a2f4f7203681f423d5abf2fd7350cf63b797d82d8c2e1d2595",
+          "raw": "19f815e0b6d56c0f3a07bed211b76976d245707fca364637c2121f5aeb4f133d",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "cross": {
+          "pose": [
+            10,
+            0,
+            -0.98,
+            0.16,
+            0
+          ],
+          "eye": [
+            10,
+            1.67,
+            0
+          ],
+          "all": "6936b2950c9223b44f97256f2272a50cb736ca18d23bd08c2fb0d41f2d467fbe",
+          "raw": "61f981d05c90ee1a4172de8fe1e5a501bb64dd4f123631404b8519008046697f",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "distance": {
+          "pose": [
+            0.36,
+            32.8,
+            0.02,
+            0.104,
+            0
+          ],
+          "eye": [
+            0.36,
+            1.67,
+            32.8
+          ],
+          "all": "ded142a6f4df68b75680546e43dba7a2b8aafa4bd0f232dcea1d4ed01d41ba07",
+          "raw": "69e67be3678c13f86aabee66dddf43ff65ab63adf1cdda4e389ce13c0c0a33e8",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "footsteps": {
+          "pose": [
+            -1.88,
+            10,
+            0,
+            -1.19,
+            1
+          ],
+          "eye": [
+            -1.88,
+            1.01,
+            10
+          ],
+          "all": "e7edf36c00db833a29522f6f3fcd2258eb8d8ba79dfd33511ff20ade5ee7a91a",
+          "raw": "e7edf36c00db833a29522f6f3fcd2258eb8d8ba79dfd33511ff20ade5ee7a91a",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "next-block": {
+          "pose": [
+            -1.88,
+            50,
+            0,
+            -1.19,
+            1
+          ],
+          "eye": [
+            -1.88,
+            1.01,
+            50
+          ],
+          "all": "c4e67db0ebd470de36e56ee607f58784153b3dc08fbfc2ad9a55cd35bbba332a",
+          "raw": "c4e67db0ebd470de36e56ee607f58784153b3dc08fbfc2ad9a55cd35bbba332a",
+          "triangles": 77589,
+          "cell": "-1,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "active": {
+          "pose": [
+            -0.36,
+            6.6,
+            -0.16,
+            -0.48,
+            1
+          ],
+          "eye": [
+            -0.36,
+            1.01,
+            6.6
+          ],
+          "all": "7723dd0e7efd6653c6ce55d353d67af62c644267de8cfff04a3d11742a58f90c",
+          "raw": "d1ac020ed016bd786617e31abb75ca74aee91b24e585f0f7c5da30b5a5909ff7",
+          "triangles": 76578,
+          "cell": "-1,0",
+          "time": 2.25,
+          "motion": true
+        },
+        "threshold": {
+          "pose": [
+            5.73,
+            9.48,
+            1.5708,
+            0.1,
+            0
+          ],
+          "eye": [
+            5.73,
+            1.67,
+            9.48
+          ],
+          "all": "9486f6d3c6b9ea283b5ec695d257d0af29f79c183833de76f48083ab82647a8c",
+          "raw": "9486f6d3c6b9ea283b5ec695d257d0af29f79c183833de76f48083ab82647a8c",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "bank": {
+          "pose": [
+            2.94837,
+            11.75,
+            1.5708,
+            -0.32,
+            0
+          ],
+          "eye": [
+            2.94837,
+            1.67,
+            11.75
+          ],
+          "all": "f674a1c5851c38709e2671fc496aa038dc0d56becc0415c173bc26583e14e258",
+          "raw": "f674a1c5851c38709e2671fc496aa038dc0d56becc0415c173bc26583e14e258",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "approach": {
+          "pose": [
+            0,
+            39.36,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            39.36
+          ],
+          "all": "650988ca8491a09c843d0ac3b69f0c3563ba0e6704aada70155a979a1a262fbb",
+          "raw": "eddf029482374ea3e650f245e3f6bbb722119030d29a7a436d2b3bd45bfb5eae",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "north": {
+          "pose": [
+            0,
+            41.14986,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            41.14986
+          ],
+          "all": "268383bb2cc3e27783f5a584eb24fffae1da552ebe4793c87174ddb2575375b6",
+          "raw": "cfe70dffbf38d440bff5094a72990cf5286b5a336ae41e5e8ddf4014eaf163ed",
+          "triangles": 77133,
+          "cell": "0,1",
+          "time": 2.25,
+          "motion": false
+        },
+        "south": {
+          "pose": [
+            0,
+            38.4352,
+            0,
+            0.08,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            38.4352
+          ],
+          "all": "58a786a30ca889c2e0ed70dae60e48db4459c5f93d4c5e3099ea5935530f5182",
+          "raw": "486795524590e2eacdbe88234addda0f7fb3b2af7fb218cd1167dcbbe30bad61",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "alley": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.14,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "48f59e63d897490e915ee324f79bba28f923607b4e5b3c51db2afcf8d726d0f8",
+          "raw": "a2ef9a56c3bc298c87ff545c175b0b5f2d252f64c45c0e686771cb9be509d4a6",
+          "triangles": 49790,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "sunset": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.115,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "239e9dece125be03153e9c581929cd8a0aba18773435c5f75d29111874b0fe93",
+          "raw": "93c7bc6809e53ff0f91d459e2b56eefc21c00ee66fb3e0d3372caa96854e4d25",
+          "triangles": 17155,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        },
+        "return": {
+          "pose": [
+            0,
+            5,
+            0,
+            0.076,
+            0
+          ],
+          "eye": [
+            0,
+            1.67,
+            5
+          ],
+          "all": "3b8d5bbf53aa3ebf883b324ee3722ecfc8b8b2fc6b9c7e18899237872a50386e",
+          "raw": "242e92b6405a08bea90f9789b4d5b4a29429419ea28dfdd2630f7e8077e89516",
+          "triangles": 76624,
+          "cell": "0,0",
+          "time": 2.25,
+          "motion": false
+        }
+      }
+    }
+  }
+}

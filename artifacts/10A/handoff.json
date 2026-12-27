@@ -1,0 +1,287 @@
+{
+  "sourceDirectory": "IHATEIT-10",
+  "input": [
+    {
+      "file": "install-tasks.cjs",
+      "bytes": 1642,
+      "sha256": "b343c653222301b29dcb201aabede7b287c49529a01a7c9cf87a49cf9f848af9"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4466,
+      "sha256": "0030aa9c735e7c095423b4ce5e19b3ef8070e686f053eca8050cc7e699a2b327"
+    },
+    {
+      "file": "review.html",
+      "bytes": 3292,
+      "sha256": "a4f4c8e8c77bd9350c247308606b4bf523d1ab467b41790cfd68f8af9a6d0cb9"
+    },
+    {
+      "file": "kit/dist/ihateit/index.html",
+      "bytes": 2062535,
+      "sha256": "bb91581aabe6600325a89ffc596c4dc71df3413fa962acda2cc7cc477d8d3b69"
+    },
+    {
+      "file": "kit/reference/alley-before.png",
+      "bytes": 1508270,
+      "sha256": "ade4dccad40dcf52c9d55fa9ac4312ab24c3856bcf8cb125c638d92cdb84630d"
+    },
+    {
+      "file": "kit/reference/alley-candidate.png",
+      "bytes": 1400157,
+      "sha256": "69fc477e506241ba7a243ed27d47ebe38905d42b7bf458b4f0ad1a0d992b9b11"
+    },
+    {
+      "file": "kit/reference/check-results.txt",
+      "bytes": 884,
+      "sha256": "8d7ff137a59bc28d95fbf34b5c400a5cbed4d692aa8626b4a85e9735cc9543cf"
+    },
+    {
+      "file": "kit/reference/dusk-lock.png",
+      "bytes": 1470178,
+      "sha256": "deda789d93479b2e83eeee6b8bf8ffce427bf8993d9cddcdb62f49070a5c25ac"
+    },
+    {
+      "file": "kit/reference/ihateit-city.html",
+      "bytes": 2027304,
+      "sha256": "f03bfea5031b859ddd1e1a3b102d54cd3bfbf1795ed0c70383d49da511c29b23"
+    },
+    {
+      "file": "kit/reference/README.md",
+      "bytes": 2125,
+      "sha256": "7384d78bcddf15a97a696530579b3ebdfb53ef00ebf25f2b4edfb593668fe97b"
+    },
+    {
+      "file": "kit/reference/snow-before.png",
+      "bytes": 1156999,
+      "sha256": "ce36db3a4505b00d7c2d3b1498a24d35d3ccc4375c43a11c0003cc3633d92c40"
+    },
+    {
+      "file": "kit/reference/snow-candidate.png",
+      "bytes": 1280528,
+      "sha256": "b28aaff30b4e73f9178689e26b7cfa0a472a4c78da178e84d4562add2584f2a9"
+    },
+    {
+      "file": "tasks/10A_IHATEIT_BASELINE_AND_IMPORT.md",
+      "bytes": 4807,
+      "sha256": "f6a2b9c4ef2da8678d62ee0883aaba06c9f9941ce161e26412a846b29edeb8ad"
+    },
+    {
+      "file": "tasks/10B_IHATEIT_ENGLISH_AND_MEMORY.md",
+      "bytes": 4132,
+      "sha256": "284a0d12c02338637de0263336114190d6beb84dfdb09eb8cf378008caee77c6"
+    },
+    {
+      "file": "tasks/10C_IHATEIT_NORTHERN_SNOW.md",
+      "bytes": 4611,
+      "sha256": "cc75b60f967e146936880344900869d4c58f24d88771b3faf26ff0cd82026cdb"
+    },
+    {
+      "file": "tasks/10D_IHATEIT_RAIN_ALLEY.md",
+      "bytes": 4045,
+      "sha256": "c9c6bb863c96eaf2b80e407cabba679dd9597c82211d479e336c8299844aa288"
+    },
+    {
+      "file": "tasks/10E_IHATEIT_HEXO_AND_ACCEPTANCE.md",
+      "bytes": 5697,
+      "sha256": "e097d00319e855fe9055a71d0a4f78214db5bfa7164f6eaabb7d3fd0a53be9a5"
+    },
+    {
+      "file": "tasks/10F_IHATEIT_GITHUB_PAGES_RELEASE.md",
+      "bytes": 5585,
+      "sha256": "41935a0281793e503ac1404d41162ca8537ce4d95f20863df50f602d4e8cb9d1"
+    },
+    {
+      "file": "tasks/10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md",
+      "bytes": 6808,
+      "sha256": "0beb0469dd484ff2bff00d5ed878a8131cefff2be79b4021104fb83cd8d036d7"
+    }
+  ],
+  "imported": [
+    {
+      "path": ".gitattributes",
+      "bytes": 123,
+      "sha256": "fcd32d2f00c9653a42d9cd22139567dc0fc0f3b8903275a9bb93d86d66c3fbd2"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 76,
+      "sha256": "f310c041602de98ac4ea5e9bdecdb436eb00e22182c76a393d311949efb76903"
+    },
+    {
+      "path": "build.mjs",
+      "bytes": 511,
+      "sha256": "ad3ff03e5f940c0b7af925f0b32f9369fb211165419d6a77099e3acd9473ff7a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3073,
+      "sha256": "b3d0cf9dfc9f8086e8facfe4d37fe5cad272baa80206b90f915c050962cf56b6"
+    },
+    {
+      "path": "render.cjs",
+      "bytes": 1290,
+      "sha256": "548bbb1ef60ad458850a3985e55fd154c655c2e5084450f3525e854d88f3036f"
+    },
+    {
+      "path": "adapters/ihateit.js",
+      "bytes": 401,
+      "sha256": "b1b03a1b4f45c2b3cb0d55280c529f550e4d4a97babc15105ff0a8ccdcf658ae"
+    },
+    {
+      "path": "checks/check-locale.cjs",
+      "bytes": 7610,
+      "sha256": "d8307ac76be036371c539fd9fe79bfb76b8b90a44678b1e38da0c75eddb4f518"
+    },
+    {
+      "path": "checks/edge.mjs",
+      "bytes": 2105,
+      "sha256": "80c5b092916270248b130b0611499c584e0ec95b3e34440dd697699383e94e82"
+    },
+    {
+      "path": "checks/hexo.cjs",
+      "bytes": 928,
+      "sha256": "0bccf5c8f20b0b5a56b0cd2ccfa9be2bbd9e5eb49f1d06e736367b1726413a1c"
+    },
+    {
+      "path": "checks/pages.mjs",
+      "bytes": 1325,
+      "sha256": "6225c9616602cf00c173cecf142f93d14b2a24427d0db7d37719d69d9bffb516"
+    },
+    {
+      "path": "checks/verify.mjs",
+      "bytes": 1111,
+      "sha256": "efae0fa62a94eb0e96884c2beae0db91c5c319dde1fede96b37671e568f38a65"
+    },
+    {
+      "path": "checks/world.cjs",
+      "bytes": 1538,
+      "sha256": "94e0283a1cdd728e56c10ed2f0296fdbfb22b36e045fc3db0f72ac54f0d04e0d"
+    },
+    {
+      "path": "edge/worker.mjs",
+      "bytes": 1826,
+      "sha256": "f8a44ca72796257d42003acdaad9b84f6893601d09c8c2929daf4dbc86ba770c"
+    },
+    {
+      "path": "edge/wrangler.example.toml",
+      "bytes": 298,
+      "sha256": "5ce63fb641bd2aa290cad6c1a849c252eba2614735577020826f060921a7c471"
+    },
+    {
+      "path": "src/alley.webp",
+      "bytes": 577208,
+      "sha256": "0a38da7f32f8dcc5c36092df13bcb4d8ba97a429e393a830d2e78a11d6d137e0"
+    },
+    {
+      "path": "src/audio.js",
+      "bytes": 12256,
+      "sha256": "1f512766e18950207262dafcbedf29fc4e7c52a5b21b91adb44560e97f1ea40f"
+    },
+    {
+      "path": "src/boot.js",
+      "bytes": 189,
+      "sha256": "0ef4e3d5bc2d0001328643ada9a0f8a98922093871d1c50dc1558d03761bb22e"
+    },
+    {
+      "path": "src/controls.js",
+      "bytes": 11843,
+      "sha256": "c6f8500e4fdaa75bf6a542abb4b2c8e6722df9f47e82219e88de951996791a8b"
+    },
+    {
+      "path": "src/dusk.webp",
+      "bytes": 462500,
+      "sha256": "5a9cabf0debf2334f60a490cbdaf9b372635577f1af40aa9baebd181dd547ceb"
+    },
+    {
+      "path": "src/effects.js",
+      "bytes": 6650,
+      "sha256": "05f066bd9fa4018336aa7f06034a41ed12ec956c238d68093d47dbc3fda57553"
+    },
+    {
+      "path": "src/gl.js",
+      "bytes": 13156,
+      "sha256": "705b0a561a0453d87b1b687461dd3a0f3e7cfd141eebad3d5d9d51e33656c06a"
+    },
+    {
+      "path": "src/harbor.js",
+      "bytes": 14065,
+      "sha256": "91c7ee6e73956673c7483cce6d4912002e20770ebc5c869338d3f1b22f381585"
+    },
+    {
+      "path": "src/index.template.html",
+      "bytes": 8411,
+      "sha256": "8c3067f38a65f7d783190e6bbfd1ca9bcf3c712791628f315704f879bd8e2fb7"
+    },
+    {
+      "path": "src/ink.js",
+      "bytes": 10947,
+      "sha256": "6486ec38e62cfae90bfe3c18e667f11ddd128c0a203598c6a20bb8a0e0df132a"
+    },
+    {
+      "path": "src/locale.css",
+      "bytes": 2625,
+      "sha256": "6393d83eb7bd6badbe745128b6d8d49a6f5aaa5c32727576ee29218f8c247d78"
+    },
+    {
+      "path": "src/locale.js",
+      "bytes": 12240,
+      "sha256": "cfd7a464d15ffed8fe365f95ea09711a8ba3792045ca0bbe3ce05623bb34335a"
+    },
+    {
+      "path": "src/materials.js",
+      "bytes": 14796,
+      "sha256": "c91edd29940f7ef43b7f81536dcee82dc801af21b1df709b43566697f6693723"
+    },
+    {
+      "path": "src/player.js",
+      "bytes": 12964,
+      "sha256": "c9d8515ef78eb8e007a0ea501b252d55473baafa371c6061030534a2d2402691"
+    },
+    {
+      "path": "src/raster.js",
+      "bytes": 9098,
+      "sha256": "fed4e5d9326bfe488714c03eb99718d780cddf3e83f55c5256679c2cff8c7f2d"
+    },
+    {
+      "path": "src/scenery.js",
+      "bytes": 8092,
+      "sha256": "b6de01d33f7436d310fc7a7f72c68cfb80776274a9ee2548b08ff07f161bc683"
+    },
+    {
+      "path": "src/score.js",
+      "bytes": 5573,
+      "sha256": "5d2b75123df55d7e1b6af01ba13506e4b177b9560bdbda1a12b01b2ed91c415a"
+    },
+    {
+      "path": "src/snow.webp",
+      "bytes": 360818,
+      "sha256": "9fa67127e1cf692ccfa0164faa521147c033cb0734c4aff8b4a69c5f5146fee1"
+    },
+    {
+      "path": "src/streets.js",
+      "bytes": 29449,
+      "sha256": "1c78b7985ce44d734bdd107a88f28b477d5613f43828f332987a87446a5e1453"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 16414,
+      "sha256": "da06363cf9a71723835b0538236c4c0cf7feda91bd7605e056c934dc61d89bd6"
+    },
+    {
+      "path": "src/world.js",
+      "bytes": 6336,
+      "sha256": "2547c45f35bdbc751af443934ee30a059e821a72f4d31bc25a45931380f6fa90"
+    }
+  ],
+  "localReview": {
+    "path": "reference/review.html",
+    "bytes": 3243,
+    "sha256": "513bcb2962407a53c2e3c3855110c6017052cbfec58e32fd02fd3baf186050ae"
+  },
+  "offlineBuild": {
+    "path": "dist/ihateit/index.html",
+    "bytes": 2062535,
+    "sha256": "bb91581aabe6600325a89ffc596c4dc71df3413fa962acda2cc7cc477d8d3b69"
+  }
+}

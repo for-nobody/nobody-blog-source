@@ -1,0 +1,62 @@
+/* Local UI only. No scene, shader, camera or grading rules here. */
+#localeToggle{font:500 .82rem/1.3 system-ui,sans-serif;letter-spacing:.05em;color:var(--mist);min-width:35px}
+#localeToggle:hover{color:var(--paper)}
+.languageLine{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:10px 0}
+#language{appearance:auto;background:#161513e0;color:inherit;border:1px solid #eee2d34d;font:inherit;font-size:.91rem;padding:6px 9px;border-radius:5px;min-height:39px;min-width:0;max-width:65%}
+#language option{color:var(--paper);background:#161513}
+:lang(en):is(nav button,.song h2,.meta,.right button,.headline h2,#tip,#skip,#fragment){letter-spacing:.035em}
+html:lang(en) #fragment{display:inline-block;max-width:90vw;line-height:1.55;text-wrap:balance}
+html:lang(en) .slid{gap:10px}
+html:lang(en) .slid label{white-space:normal}
+html:lang(en) .slid input{min-width:0;width:56%;flex-shrink:0}
+html:lang(en) .check{gap:14px;letter-spacing:normal}
+html:lang(en) .check input{flex-shrink:0}
+html:lang(en) .cmd{gap:10px}
+html:lang(en) .cmd>:last-child{white-space:nowrap}
+html:lang(en) .switch button{padding:0 4px}
+.deck{min-width:0}
+.song{max-width:min(23vw,315px)}
+#title,.journalEntry button:first-child,.journalEntry button:first-child>span{min-width:0}
+.journalEntry b{overflow-wrap:anywhere}
+.journalEntry .heart{flex:none}
+@media(max-width:740px){#storage{top:calc(36px + clamp(74px,18.5vw,106px))}}
+@media(max-width:1270px){
+ html:lang(en) .walktips{bottom:calc(6vh + 80px)}
+ html:lang(en) .guided .compass{bottom:calc(6vh + 82px)}
+}
+@media(max-width:990px){
+ html:lang(en) nav{gap:17px}
+ html:lang(en) nav button{font-size:.9rem}
+}
+@media(min-width:741px) and (max-width:835px){
+ html:lang(en) nav{gap:14px}
+ html:lang(en) #stamp{width:135px}
+ html:lang(en) .right{gap:4px}
+}
+@media(max-width:740px){
+ .song{max-width:40vw}
+ html:lang(en) nav{gap:clamp(12px,5vw,32px)}
+ html:lang(en) nav button{font-size:clamp(.8rem,3.65vw,.93rem)}
+ html:lang(en) .meta{font-size:.74rem;gap:5px;letter-spacing:normal}
+ html:lang(en) .meta time{font-size:.73rem}
+}
+@media(max-width:415px){
+ html:lang(en) .meta{gap:4px;font-size:.7rem}
+ html:lang(en) .meta time{font-size:.69rem;letter-spacing:0}
+ html:lang(en) .switch button{font-size:.84rem}
+ html:lang(en) #options{padding-inline:15px}
+ html:lang(en) .slid input{width:50%}
+ html:lang(en) .cmd{font-size:.86rem}
+}
+@media(max-width:360px){
+ header{gap:6px}
+ #stamp{width:104px}
+ html:lang(en) nav{gap:12px}
+ html:lang(en) nav button{letter-spacing:0}
+ html:lang(en) .meta #worldName{max-width:20vw;text-overflow:ellipsis;overflow:hidden}
+}
+@media(max-height:510px) and (min-width:560px) and (max-width:740px){
+ html:lang(en) .right{gap:0}
+ html:lang(en) nav{gap:11px;top:58px}
+ html:lang(en) nav button{font-size:.84rem}
+}

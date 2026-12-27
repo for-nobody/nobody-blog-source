@@ -13,7 +13,9 @@ hexo.extend.generator.register('pages_control_files', function () {
 });
 
 hexo.extend.filter.register('after_generate', async function () {
-  const routes = this.route.list().filter(path => path.endsWith('.html') && path !== '404.html').sort();
+  // The standalone city owns its own canonical host, outside the blog sitemap.
+  const routes = this.route.list().filter(path =>
+    path.endsWith('.html') && path !== '404.html' && path !== 'ihateit/index.html').sort();
   const urls = new Set();
   for (const path of routes) {
     const html = await text(this.route.get(path));

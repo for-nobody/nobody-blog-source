@@ -1,0 +1,8 @@
+{
+  "captured": "2026-12-27T00:02:17.613Z",
+  "source": "artifacts/09B/publication.json",
+  "checks": "all paths, bytes, SHA-256",
+  "files": 62,
+  "blogTests": 36,
+  "ihateit": false
+}

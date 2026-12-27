@@ -1,0 +1,20 @@
+// Read-only. Require an explicit, already generated blog root. No Git writes or network.
+import {readFileSync, readdirSync, lstatSync} from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import render from '../render.cjs';
+const [dir,host]=process.argv.slice(2);
+if(!dir||!host)throw Error('Usage: node checks/pages.mjs <built-site-or-staged-pages-root> <verified-blog-host>');
+const file=(...parts)=>path.resolve(dir,...parts);
+const hub=file('ihateit'),entry=file('ihateit','index.html');
+assert(lstatSync(hub).isDirectory()&&!lstatSync(hub).isSymbolicLink());
+assert.deepEqual(readdirSync(hub),['index.html']);
+assert(lstatSync(entry).isFile());
+const doc=readFileSync(entry);
+assert(doc.equals(Buffer.from(render())),'The published route differs from source. Check encoding, theme, minifier and Gitattributes.');
+assert.equal(readFileSync(file('CNAME'),'utf8').trim(),host);
+assert.notEqual(host,'ihateit.for-nobody.com');
+for(const name of ['.nojekyll','404.html','index.html'])assert(lstatSync(file(name)).isFile(),name);
+assert(!readFileSync(file('index.html'),'utf8').includes('ihateit-city-v10'),'Unexpected replacement of blog root');
+console.log('OK',host,'/ihateit/index.html',doc.length,createHash('sha256').update(doc).digest('hex'));

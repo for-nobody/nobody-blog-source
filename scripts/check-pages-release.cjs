@@ -22,6 +22,7 @@ function fileList(root, directory = root) {
 
 function permitted(name) {
   if (controlFiles.has(name)) return true;
+  if (/^ihateit\//i.test(name)) return name === 'ihateit/index.html';
   if (/^archives\/qt\//i.test(name) || name.split('/').some(part => !part || part.startsWith('.') ||
     /[\\:\x00-\x1f]/.test(part) ||
     /^(?:art_resources|artifacts|hexo-core|node_modules|source|tasks|tests)$/i.test(part))) return false;

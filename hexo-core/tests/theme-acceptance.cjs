@@ -34,7 +34,8 @@ function publicationAudit() {
   const ids = new Map();
   const icons = faviconFiles.map(file => file.path).sort();
   let checkedLinks = 0;
-  const controlFiles = ['.nojekyll', 'CNAME', 'robots.txt', 'sitemap.xml'];
+  const { cityPath, cityText, checkCity } = require('./ihateit-page.cjs');
+  const controlFiles = ['.nojekyll', 'CNAME', 'robots.txt', 'sitemap.xml', cityPath];
   assert.ok(controlFiles.every(name => published.has(name)));
   assert.ok(files.every(name => name.endsWith('.html') || icons.includes(name) || controlFiles.includes(name) ||
     /^(?:core|glass|rupture)\/.+\.(?:css|js|webp)$/.test(name)));
@@ -57,7 +58,9 @@ function publicationAudit() {
   const privateText = /(?:AKIA|ASIA)[A-Z0-9]{16}|(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{24,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|[a-z]:[\\/]users[\\/][^<>"'\s]+|[a-z0-9._+-]+@[a-z0-9.-]+\.[a-z]{2,}/iu;
   const retiredUi = /themeToggle|versionToggle|prefers-color-scheme|My First Post|fixture-(?:single|[0-9]{2})/u;
   for (const file of files.filter(name => /\.(?:html|css|js)$/.test(name))) {
-    const content = fs.readFileSync(path.join(publicDir, file), 'utf8');
+    const data = fs.readFileSync(path.join(publicDir, file));
+    const text = data.toString('utf8');
+    const content = file === cityPath ? cityText(text) : text;
     assert.ok(!privateText.test(content), 'potential private material in ' + file);
     assert.doesNotMatch(content, retiredUi, 'retired/test UI in ' + file);
     if (file.endsWith('.css')) {
@@ -65,6 +68,10 @@ function publicationAudit() {
       for (const href of urls) checkLink(href, '/' + file);
     }
     if (!file.endsWith('.html')) continue;
+    if (file === cityPath) {
+      checkCity(data);
+      continue;
+    }
     const route = '/' + file.replace(/index\.html$/, '');
     const { document } = new JSDOM(content, { url: base + route }).window;
     const alternate = document.getElementById('glass-template')?.content;

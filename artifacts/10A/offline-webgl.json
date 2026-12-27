@@ -1,0 +1,174 @@
+{
+  "start": "2026-12-26T23:26:08.936Z",
+  "node": "v26.13.1",
+  "width": 1100,
+  "height": 700,
+  "dpr": 1,
+  "canvas": false,
+  "hashes": {
+    "candidate": "bb91581aabe6600325a89ffc596c4dc71df3413fa962acda2cc7cc477d8d3b69",
+    "prototype": "f03bfea5031b859ddd1e1a3b102d54cd3bfbf1795ed0c70383d49da511c29b23"
+  },
+  "results": {
+    "original": {
+      "arrivalMs": 4864,
+      "ink": [
+        {
+          "ms": 1174,
+          "painted": 7878
+        },
+        {
+          "ms": 1465,
+          "painted": 54107
+        },
+        {
+          "ms": 1787,
+          "painted": 67899
+        },
+        {
+          "ms": 2129,
+          "painted": 73849
+        },
+        {
+          "ms": 2457,
+          "painted": 75861
+        },
+        {
+          "ms": 2854,
+          "painted": 76787
+        },
+        {
+          "ms": 3184,
+          "painted": 76787
+        },
+        {
+          "ms": 3607,
+          "painted": 76787
+        },
+        {
+          "ms": 3890,
+          "painted": 76645
+        },
+        {
+          "ms": 4302,
+          "painted": 34450
+        },
+        {
+          "ms": 4650,
+          "painted": 4328
+        }
+      ],
+      "place": "0",
+      "decoded": 3,
+      "play": {
+        "state": "running",
+        "time": 1.0106666666666666,
+        "rms": 0.02610815367383018
+      },
+      "pauseTime": 1.08,
+      "favorite": {
+        "liked": 1,
+        "plays": 1
+      },
+      "walk": {
+        "distance": 2,
+        "bearing": 43,
+        "elapsed": "00:02"
+      },
+      "reload": {
+        "liked": 1,
+        "plays": 1
+      },
+      "unliked": {
+        "liked": 0,
+        "plays": 1
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      }
+    },
+    "candidate": {
+      "arrivalMs": 5106,
+      "ink": [
+        {
+          "ms": 367,
+          "painted": 6867
+        },
+        {
+          "ms": 1741,
+          "painted": 8737
+        },
+        {
+          "ms": 2179,
+          "painted": 70345
+        },
+        {
+          "ms": 2612,
+          "painted": 74913
+        },
+        {
+          "ms": 2950,
+          "painted": 76787
+        },
+        {
+          "ms": 3293,
+          "painted": 76787
+        },
+        {
+          "ms": 3647,
+          "painted": 76787
+        },
+        {
+          "ms": 3986,
+          "painted": 76787
+        },
+        {
+          "ms": 4351,
+          "painted": 61539
+        },
+        {
+          "ms": 4701,
+          "painted": 21182
+        }
+      ],
+      "place": "0",
+      "decoded": 3,
+      "play": {
+        "state": "running",
+        "time": 1.12,
+        "rms": 0.0016604104257225978
+      },
+      "pauseTime": 1.12,
+      "favorite": {
+        "liked": 1,
+        "plays": 1
+      },
+      "walk": {
+        "distance": 2,
+        "bearing": 37,
+        "elapsed": "00:02"
+      },
+      "restStart": 67.776,
+      "restEnd": 90.73066666666666,
+      "reload": {
+        "liked": 1,
+        "plays": 4
+      },
+      "unliked": {
+        "liked": 0,
+        "plays": 4
+      },
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      }
+    }
+  },
+  "browser": "Chrome/159.0.8154.113",
+  "end": "2026-12-26T23:28:10.583Z"
+}

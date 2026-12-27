@@ -1,0 +1,66 @@
+{
+  "start": "2026-12-26T23:44:40.652Z",
+  "node": "v26.13.1",
+  "width": 1366,
+  "height": 768,
+  "dpr": 1,
+  "canvas": true,
+  "hashes": {
+    "candidate": "4db99967edd77a4ccfeff66c1ee2ac7657e47ff490b84fee313ccd74c1826d40",
+    "prototype": "f03bfea5031b859ddd1e1a3b102d54cd3bfbf1795ed0c70383d49da511c29b23"
+  },
+  "results": {
+    "candidate": {
+      "locale": "fresh, override, reload, auto, languagechange, fallback, invalid, pointer lock denied",
+      "focus": true,
+      "upgrade": "same URL, original play + favorite, 4 synthetic variants, byte-identical journal",
+      "playing": {
+        "clockContinued": true,
+        "stable": true
+      },
+      "acceleratedRest": {
+        "clockContinued": true,
+        "stable": true
+      },
+      "lottery": {
+        "ratio": 4,
+        "blocked": true,
+        "cooldown": 480000,
+        "eligible": true,
+        "chance": true
+      },
+      "sizes": [
+        [
+          1366,
+          768,
+          1
+        ],
+        [
+          844,
+          390,
+          1
+        ],
+        [
+          683,
+          384,
+          2
+        ],
+        [
+          390,
+          844,
+          1
+        ]
+      ],
+      "touch": "settings, gap, close, walk, turn",
+      "denied": true,
+      "errors": {
+        "externalRequests": 0,
+        "exceptions": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      }
+    }
+  },
+  "browser": "Chrome/159.0.8154.113",
+  "end": "2026-12-26T23:45:09.668Z"
+}

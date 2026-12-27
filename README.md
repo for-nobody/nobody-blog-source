@@ -68,6 +68,14 @@ Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场
 
 精选报告与截图随源仓库维护。完整截图、录制帧和运行日志保存在本地运行目录。[证据索引](artifacts/README.md) · [06C 桌面预览](artifacts/06C/pages/rupture-home-1440.png) · [06C 手机预览](artifacts/06C/pages/rupture-home-390.png)
 
+## IHATEIT
+
+[IHATEIT](ihateit/README.md) 是独立的三维漫游与音乐单页。已在本机接管原型，并完成[双语与本地记忆](artifacts/10B/README.md)、[北境积雪](artifacts/10C/README.md)和[楼间污巷](artifacts/10D/README.md)的开发。源码与 `hexo-core/` 平级。Hexo 只生成一份独立的 `ihateit/index.html`，不在博客页面加载音乐或 Worker，也不将单页列入博客归档或 sitemap。
+
+目标地址为 `https://ihateit.for-nobody.com/`。规划由 GitHub Pages 托管单页，由 Cloudflare 路由到博客的 `/ihateit/`。[10E 候选清单](artifacts/10E/publication.json)覆盖全站。10F 只增量发布 GitHub Pages，独立域名由 10G 接入。
+
+在仓库根目录运行 `node ihateit/checks/verify.mjs`，然后用浏览器直接打开 `ihateit/dist/ihateit/index.html`。构建无需额外安装依赖。原型与新旧对照页只在本机保留，恢复步骤和复测方法见 [10A 基线](artifacts/10A/README.md)。[阶段任务与依赖](tasks/README.md)
+
 ## 部署状态
 
 正式站点于 2026-12-09 完成公网验收并上线。GitHub Pages 从 `for-nobody/for-nobody.github.io` 的 `main` 根目录发布，Cloudflare 提供 DNS 解析，HTTP 自动跳转 HTTPS。 [正式站点](https://lab.for-nobody.com/) · [09B 归档](tasks/archived_tasks/09B_GITHUB_PAGES_CLOUDFLARE_DEPLOYMENT_AND_PUBLIC_ACCEPTANCE.md) · [发布与公网验收证据](artifacts/09B/README.md)
