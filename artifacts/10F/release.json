@@ -1,0 +1,334 @@
+{
+  "source": {
+    "repo": "for-nobody/nobody-blog-source",
+    "branch": "main",
+    "base": "1281706b740ff83cf65a6e4c3753fe9407b418a6",
+    "commit": "b8b0ef15315afcc5a804c1f68dc51c6237cfea95",
+    "tree": "54aaf9fee791dd5944ed060a180564c83d093d28",
+    "workflows": 0,
+    "webhooks": 0,
+    "pages": false
+  },
+  "page": {
+    "path": "ihateit/index.html",
+    "bytes": 2078530,
+    "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd"
+  },
+  "plan": {
+    "mode": "--plan",
+    "target": "https://github.com/for-nobody/for-nobody.github.io.git",
+    "branch": "main",
+    "production": "https://lab.for-nobody.com",
+    "files": 63,
+    "bytes": 4052609,
+    "fileInventorySha256": "22a4eb6c8763d121bd93cffd062e7a88f34cfdd28e2e1ba170b663d71a25a606",
+    "previous": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+    "add": [
+      "ihateit/index.html"
+    ],
+    "remove": [],
+    "update": []
+  },
+  "staged": {
+    "mode": "--staged",
+    "target": "https://github.com/for-nobody/for-nobody.github.io.git",
+    "branch": "main",
+    "production": "https://lab.for-nobody.com",
+    "files": 63,
+    "bytes": 4052609,
+    "fileInventorySha256": "22a4eb6c8763d121bd93cffd062e7a88f34cfdd28e2e1ba170b663d71a25a606"
+  },
+  "release": {
+    "mode": "--commit",
+    "target": "https://github.com/for-nobody/for-nobody.github.io.git",
+    "branch": "main",
+    "production": "https://lab.for-nobody.com",
+    "files": 63,
+    "bytes": 4052609,
+    "fileInventorySha256": "22a4eb6c8763d121bd93cffd062e7a88f34cfdd28e2e1ba170b663d71a25a606",
+    "commit": "6977b9c06860fbcaa5c3a8c97873c2315518ccbb"
+  },
+  "tree": "7207c6be219eeb95572d782979eccbaccfa4d142",
+  "blob": "8a98f6ec316095ba258b8c5525c9498caacb6e50",
+  "build": {
+    "commit": "6977b9c06860fbcaa5c3a8c97873c2315518ccbb",
+    "created_at": "2026-12-27T01:35:39Z",
+    "status": "built",
+    "updated_at": "2026-12-27T01:36:09Z"
+  },
+  "workflow": {
+    "conclusion": "success",
+    "created_at": "2026-12-27T01:35:40Z",
+    "head_sha": "6977b9c06860fbcaa5c3a8c97873c2315518ccbb",
+    "html_url": "https://github.com/for-nobody/for-nobody.github.io/actions/runs/52038879763",
+    "id": 52038879763,
+    "name": "pages build and deployment",
+    "status": "completed",
+    "updated_at": "2026-12-27T01:36:13Z"
+  },
+  "rollback": {
+    "previous": "4d1a70858b9e8f47642c2687474b20d8bbbe88ec",
+    "previousTree": "c7b241cf0df97846fbbf59540fc6f338fcfc133a",
+    "localRevertTree": "c7b241cf0df97846fbbf59540fc6f338fcfc133a",
+    "delta": "D ihateit/index.html",
+    "pushed": false
+  },
+  "before": [
+    {
+      "url": "https://lab.for-nobody.com/",
+      "time": "2026-12-27T01:32:27.815Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 15046,
+      "sha256": "aa7e73d34d9ca4212622661433ec1d1eef3162c7b28ade66cb0783a2558cbcde",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/archives/",
+      "time": "2026-12-27T01:32:28.062Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 39004,
+      "sha256": "4821a091d1e876aebef4c8996568e5d2807d8c409957c361f199bd2d08582ae6",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+      "time": "2026-12-27T01:32:28.320Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 55096,
+      "sha256": "62fb785df9a6abf4a7c92e37146dd8f5f09fb0e3f7dcd17e5643d7f51ffad79b",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/",
+      "time": "2026-12-27T01:32:28.336Z",
+      "status": 404,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/index.html",
+      "time": "2026-12-27T01:32:28.351Z",
+      "status": 404,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/missing-a315a34f-6460-43da-91e8-3df9471af664/",
+      "time": "2026-12-27T01:32:28.719Z",
+      "status": 404,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    }
+  ],
+  "after": [
+    {
+      "url": "https://lab.for-nobody.com/",
+      "time": "2026-12-27T01:36:21.117Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 15046,
+      "sha256": "aa7e73d34d9ca4212622661433ec1d1eef3162c7b28ade66cb0783a2558cbcde",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/archives/",
+      "time": "2026-12-27T01:36:21.364Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 39004,
+      "sha256": "4821a091d1e876aebef4c8996568e5d2807d8c409957c361f199bd2d08582ae6",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/2026/01/28/qt-01-first-project/",
+      "time": "2026-12-27T01:36:21.622Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 55096,
+      "sha256": "62fb785df9a6abf4a7c92e37146dd8f5f09fb0e3f7dcd17e5643d7f51ffad79b",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/",
+      "time": "2026-12-27T01:36:22.192Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 2078530,
+      "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+      "marker": true,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/ihateit/index.html",
+      "time": "2026-12-27T01:36:22.943Z",
+      "status": 200,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 2078530,
+      "sha256": "29aa36ef1b0f435c800451a836666fa961ff91fef849104ada65f4b1a509accd",
+      "marker": true,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    },
+    {
+      "url": "https://lab.for-nobody.com/missing-84b8c121-b852-4def-b7d4-fd70d662382e/",
+      "time": "2026-12-27T01:36:23.173Z",
+      "status": 404,
+      "redirect": false,
+      "type": "text/html; charset=utf-8",
+      "encoding": "gzip",
+      "bytes": 11001,
+      "sha256": "b106f7f8832ea2bf26caacb164e0810727c97ea2dd78b58388c29aea47b349f7",
+      "marker": false,
+      "tls": {
+        "protocol": "TLSv1.3",
+        "authorized": true,
+        "validFrom": "Dec  9 02:58:53 2026 GMT",
+        "validTo": "Mar  9 02:58:52 2027 GMT",
+        "subject": "lab.for-nobody.com"
+      },
+      "pass": true
+    }
+  ],
+  "smoke": {
+    "time": "2026-12-27T01:37:07.022Z",
+    "url": "https://lab.for-nobody.com/ihateit/",
+    "version": "Chrome/159.0.8154.113",
+    "initial": {
+      "id": "ihateit-city-v10",
+      "scene": "0",
+      "decoded": 3,
+      "webgl": true
+    },
+    "play": true,
+    "walk": true,
+    "scenes": [
+      "0",
+      "1",
+      "2",
+      "0"
+    ],
+    "pause": true,
+    "errors": {
+      "external": 0,
+      "console": 0,
+      "uncaught": 0,
+      "network": 0
+    }
+  }
+}

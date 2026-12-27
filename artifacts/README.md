@@ -32,5 +32,6 @@
 | 10C | [IHATEIT 北境积雪、轨迹与对照](10C/README.md) | `runs/10C/` 双路径基线、定机位和实走记录 |
 | 10D | [IHATEIT 雨巷、三景切换与日落回归](10D/README.md) | `runs/10D/` 镜面与遮挡、轨迹、日落哈希和博客校验 |
 | 10E | [整站回归、性能和恢复](10E/README.md) · [发布清单](10E/publication.json) | `runs/10E/` 内的干净构建、HTTP、断网与双路径报告 |
+| 10F | [GitHub Pages 增量发布](10F/README.md) · [版本映射、HTTPS 与回退](10F/release.json) | `runs/10F/` 内的双库基线、独立检出、部署与公网报告 |
 
 06D 保留已有精选文件的路径及字节。`runs/<任务号>/legacy/` 保存当前工作区可取得的历史文件。全量映射包括原位置、新位置、大小与哈希。[历史迁移清单](06D/migration-map.json)

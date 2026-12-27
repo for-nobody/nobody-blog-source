@@ -3,7 +3,7 @@
 | 项目 | 内容 |
 |---|---|
 | 阶段 | IHATEIT / 发布 |
-| 状态 | `IN_PROGRESS` |
+| 状态 | `COMPLETED` |
 | 前置 | 10E 已冻结，当前候选适用本机发布授权 |
 | 工作目录 | `D:\documents\ProjectGithub\Blog\Nobody-Blog` |
 | 证据 | `artifacts/runs/10F/<run-id>/`，精选结论放 `artifacts/10F/` |
@@ -33,15 +33,15 @@
 | 编号 | 可观察结果 | 状态 | 实际命令、数据、证据路径 |
 |---|---|---|---|
 | 10F-01 | 发布授权与冻结值匹配，两库、分支、工作流、旧发布点已核对 | PASS | 10E 清单 sha256(files) 22a4eb6c…，单页 29aa36ef…，已交审阅，本轮明确执行 10F。两库均 main 可写且无分支保护，源库无 Pages、工作流或 webhook，发布库为 main 根、lab 强制 HTTPS。旧版 4d1a708，新增两路径均为原站 404。`artifacts/runs/10F/git-20261227/baseline.txt`、`origin-20261227T013227520Z/`。 |
-| 10F-02 | 源码远端提交已确认，发布 staged 路径与内容正确，博客根文件未动 | NOT RUN | 待回填 |
-| 10F-03 | Pages 对应版本部署成功，直连源网页状态、标识、字节和原站回归通过 | NOT RUN | 待回填 |
-| 10F-04 | 已记录源 SHA → 发布 SHA → 网页 SHA，回滚操作可复现 | NOT RUN | 待回填 |
+| 10F-02 | 源码远端提交已确认，发布 staged 路径与内容正确，博客根文件未动 | PASS | 远端 `b8b0ef1` 全新检出，`npm ci`、清理、构建、生产契约和 10E 全站清单一致。`pages.mjs`、`git diff --cached --check` 及 `check-pages-release.cjs --staged` 均通过，63 个 blob 一致，仅 `A ihateit/index.html`。`release-20261227-final/` 和 `git-20261227/`。 |
+| 10F-03 | Pages 对应版本部署成功，直连源网页状态、标识、字节和原站回归通过 | PASS | Pages built、[运行 52038879763](https://github.com/for-nobody/for-nobody.github.io/actions/runs/52038879763) 成功。11:36 AEST HTTPS 两入口均为 200 HTML，0 跳转，标识、2,078,530 B 和 SHA 完全一致。首页、归档、Qt 第一篇和随机 404 与 09B 一致。11:37 Chrome 实走通过。见 `origin-20261227T013620848Z/`、`git-20261227/smoke.json`。 |
+| 10F-04 | 已记录源 SHA → 发布 SHA → 网页 SHA，回滚操作可复现 | PASS | `b8b0ef1` → `6977b9c` → `29aa36ef…`。[发布与回滚记录](../../artifacts/10F/README.md) · [完整 SHA 和实测](../../artifacts/10F/release.json)。本地独立副本 `git revert --no-commit` 仅删除新增路径，树对象与 09B 一致，未回推。 |
 
 ## 执行记录与归档
 
-- 开始 / 完成时间、时区、执行环境、基线与当前 Git 状态：2026-12-27 11:32 AEST 开始。Windows，main 1281706，入场仅本阶段源码、证据与卡片待提交。按本轮完成 10E、10F 指令执行增量发布，范围为两库正常 Git 提交与推送，仅新增独立单页，不操作 Cloudflare 与域名。
-- 实际改动、目录映射和取舍：10A–E 合并源码、原卡、索引、检查和精选证据随一次实现提交入库。源码目录外单独检出源码与 Pages，按 09B 手册核对文件、Git blob 和远端。
-- 失败、修复、复测和已知限制：
-- 结论、证据索引与下游交接：
+- 开始 / 完成时间、时区、执行环境、基线与当前 Git 状态：2026-12-27 11:32–11:38 AEST。Windows，main 1281706，入场仅本阶段源码、证据与卡片待提交。按本轮完成 10E、10F 指令执行增量发布，范围为两库正常 Git 提交与推送，仅新增独立单页，不操作 Cloudflare 与域名。
+- 实际改动、目录映射和取舍：10A–E 合并源码、原卡、索引、检查和精选证据随一次实现提交入库。`git diff --cached --check` 和推送预演通过。117 项变更，源码提交 `b8b0ef15315afcc5a804c1f68dc51c6237cfea95` 已普通推送并通过 `git ls-remote` 确认。源码目录外单独检出源码与 Pages，按 09B 手册核对文件、Git blob 和远端。
+- 失败、修复、复测和已知限制：锁定依赖安装有弃用与未批准安装脚本提示，无构建差异。未变更 npm 授权、锁文件或线上配置。独立子域尚未接入。
+- 结论、证据索引与下游交接：2026-12-27 11:36:09 AEST，Pages `6977b9c06860fbcaa5c3a8c97873c2315518ccbb` 部署成功，[源页](https://lab.for-nobody.com/ihateit/) 可用。保留 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec` 为回退点。后续源码文档提交不改变发布映射。[10G](../10G_IHATEIT_CLOUDFLARE_AND_LIVE_QA.md) 接手域名。
 
 开工改为 `IN_PROGRESS`。在本卡逐行填 `PASS`、`FAIL` 或 `NOT RUN`，写明可核对证据。缺少关键条件时写 `BLOCKED` 和恢复步骤，卡留在原位，其余可独立事项继续。全部阻断项通过后标 `COMPLETED`，将本文件原名移至 `tasks/archived_tasks/`，禁止覆盖同名文件。同步修正相对引用、`tasks/README.md`、证据索引及相关根文档。按仓库惯例处理已跟踪与未跟踪卡，禁止创建第二张结项副本。

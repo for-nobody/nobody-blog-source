@@ -1,5 +1,7 @@
 # I hate it. So let's get ().
 
+[打开线上单页](https://lab.for-nobody.com/ihateit/) · [10F 发布记录](../artifacts/10F/README.md)
+
 浏览器里独自散步的三个空间。第一次面向落日。保留半途停下、只听海浪的可能。所有 WebP、笔触、程序化音乐和渲染代码随单页提供。无需远程字体、音频或脚本。
 
 ## 本地开发
@@ -45,7 +47,7 @@ node ihateit/checks/dusk.cjs 10D
 
 - [语言、同源升级与触屏](../artifacts/10B/README.md) · [雪街、碰撞与足迹](../artifacts/10C/README.md) · [积水、三景切换与日落](../artifacts/10D/README.md)
 - 语言选项写入 `ihateit_locale_v1`。原题和变奏继续按原记录存储。文件地址、本地预览与将来的独立子域之间没有自动迁移。
-- 目标 `ihateit.for-nobody.com` 由 Cloudflare 路由至 GitHub Pages 静态页面。博客构建和独立构建共用源码，绑定独立域名留给 10G。
+- 博客构建和独立构建共用源码。`ihateit.for-nobody.com` 的 Cloudflare 路由留给 10G。
 
 ## 10E · 整站复验
 

@@ -72,7 +72,7 @@ Glass 的 07G 审阅包保留实际页面、去图对照、光学事件、转场
 
 [IHATEIT](ihateit/README.md) 是独立的三维漫游与音乐单页。已在本机接管原型，并完成[双语与本地记忆](artifacts/10B/README.md)、[北境积雪](artifacts/10C/README.md)和[楼间污巷](artifacts/10D/README.md)的开发。源码与 `hexo-core/` 平级。Hexo 只生成一份独立的 `ihateit/index.html`，不在博客页面加载音乐或 Worker，也不将单页列入博客归档或 sitemap。
 
-目标地址为 `https://ihateit.for-nobody.com/`。规划由 GitHub Pages 托管单页，由 Cloudflare 路由到博客的 `/ihateit/`。[10E 候选清单](artifacts/10E/publication.json)覆盖全站。10F 只增量发布 GitHub Pages，独立域名由 10G 接入。
+[在线漫游](https://lab.for-nobody.com/ihateit/) 于 2026-12-27 通过 GitHub Pages 上线，仅新增一份 HTML。[10E 全站清单](artifacts/10E/publication.json) · [10F 发布、验收与回退](artifacts/10F/README.md)。计划在 10G 通过 Cloudflare 接入 `ihateit.for-nobody.com`。
 
 在仓库根目录运行 `node ihateit/checks/verify.mjs`，然后用浏览器直接打开 `ihateit/dist/ihateit/index.html`。构建无需额外安装依赖。原型与新旧对照页只在本机保留，恢复步骤和复测方法见 [10A 基线](artifacts/10A/README.md)。[阶段任务与依赖](tasks/README.md)
 
