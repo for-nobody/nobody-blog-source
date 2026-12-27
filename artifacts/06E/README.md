@@ -11,7 +11,7 @@
 - 实施方的设计自查、页面差异和剩余取舍。[视觉审阅](visual-review.md)
 - 动作、主题资源隔离、全路由报告和原图保护。[验收摘要](acceptance.json) · [性能样本](performance-summary.json) · [资源差异](asset-diff.json)
 
-审阅服务已在本机回环地址启动，五类页面逐一返回 HTTP 200。也可在 `hexo-core/` 运行 `npm run server`，访问命令返回的地址。从浏览器开发者工具执行 `nobodyLabTheme.set('rupture')`。需查看对照主题时使用 `nobodyLabTheme.set('glass')`。[打开本机首页](http://127.0.0.1:4040/)
+当时五类页面逐一返回 HTTP 200。复验时在 `hexo-core/` 运行 `npm run server -- --port 4040`。从浏览器开发者工具执行 `nobodyLabTheme.set('rupture')`。需查看对照主题时使用 `nobodyLabTheme.set('glass')`。[打开本机首页](http://127.0.0.1:4040/)
 
 | 页面 | 路径 |
 | --- | --- |

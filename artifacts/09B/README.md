@@ -4,15 +4,15 @@
 
 ## 公网证据
 
-- GitHub Pages 从 `main` 根目录构建，自定义域名为 `lab.for-nobody.com`，**Enforce HTTPS** 已启用。Cloudflare 的 `lab` 记录为 DNS only CNAME，目标 `for-nobody.github.io`，保留域名验证 TXT。两台权威 NS、Cloudflare 和 Google 公共递归 DNS 均核对通过。 [Pages 记录](../runs/09B/public-20261209T042223181Z/pages-verified.json) · [DNS 原始记录](../runs/09B/public-20261209T042223181Z/dns.json)
-- 公网验收覆盖 16 个 HTML 路由、15 个 Sitemap URL、62 个文件字节比对，以及随机浅、深路径和排除路径的真实 404。TLS 信任链和默认域名重定向通过。 [公网 HTTP](../runs/09B/public-20261209T042223181Z/public-http.json)
-- 真实 Chromium 覆盖 Rupture 三段入场、浏览器前后退、15 个移动视口路由、无 JS 与键盘 404、标签可见性和隐藏 Glass。标签复原实测为 3003.7 ms。移动节流 Rupture 冷缓存 LCP 中位数为 992–1628 ms，全部场景 CLS 最高 0.006。桌面目录联合样本最高 264 ms，与 09A 一致，独立五次复测最高 32 ms。数值为实验室测量。 [公网验收总表](public-acceptance.json) · [Chromium 原始结果](../runs/09B/public-20261209T042223181Z/chromium-functional/browser.json)
-- 公网实拍与维护者确认原文。 [桌面首页](screenshots/public-home-desktop.png) · [移动首页](screenshots/public-home-mobile.png) · [移动项目页](screenshots/public-project-mobile.png) · [无 JS 真 404](screenshots/public-404-no-js.png) · [确认记录](../runs/09B/public-20261209T042223181Z/maintainer-confirmation.json)
+- GitHub Pages 从 `main` 根目录构建，自定义域名为 `lab.for-nobody.com`，**Enforce HTTPS** 已启用。Cloudflare 的 `lab` 记录为 DNS only CNAME，目标 `for-nobody.github.io`，保留域名验证 TXT。两台权威 NS、Cloudflare 和 Google 公共递归 DNS 均核对通过。 [Pages 记录](../local-runs.md#09b-25) · [DNS 原始记录](../local-runs.md#09b-23)
+- 公网验收覆盖 16 个 HTML 路由、15 个 Sitemap URL、62 个文件字节比对，以及随机浅、深路径和排除路径的真实 404。TLS 信任链和默认域名重定向通过。 [公网 HTTP](../local-runs.md#09b-26)
+- 真实 Chromium 覆盖 Rupture 三段入场、浏览器前后退、15 个移动视口路由、无 JS 与键盘 404、标签可见性和隐藏 Glass。标签复原实测为 3003.7 ms。移动节流 Rupture 冷缓存 LCP 中位数为 992–1628 ms，全部场景 CLS 最高 0.006。桌面目录联合样本最高 264 ms，与 09A 一致，独立五次复测最高 32 ms。数值为实验室测量。 [公网验收总表](public-acceptance.json) · [Chromium 原始结果](../local-runs.md#09b-22)
+- 公网实拍与维护者确认原文。 [桌面首页](screenshots/public-home-desktop.png) · [移动首页](screenshots/public-home-mobile.png) · [移动项目页](screenshots/public-project-mobile.png) · [无 JS 真 404](screenshots/public-404-no-js.png) · [确认记录](../local-runs.md#09b-24)
 
 ## 首推证据
 
-- 开工时远端无 refs，没有可回滚的旧发布版本。施工使用独立源码副本，本地源码快照为 `2cd618a7277497d44847defd8ca54cb1b843bb7e`，父提交是源码仓库 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`。 [源码 bundle](../runs/09B/first-push-20261209T032505332Z/source-snapshot.bundle) · [验收汇总](verification.json)
-- 发布 commit 为 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec`，GitHub 文件树为 `c7b241cf0df97846fbbf59540fc6f338fcfc133a`。清单 SHA-256 为 `fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905`。 [发布清单](publication.json) · [远端核对](../runs/09B/first-push-20261209T032505332Z/remote-tree-verification.json)
+- 开工时远端无 refs，没有可回滚的旧发布版本。施工使用独立源码副本，本地源码快照为 `2cd618a7277497d44847defd8ca54cb1b843bb7e`，父提交是源码仓库 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`。 [源码 bundle](../local-runs.md#09b-17) · [验收汇总](verification.json)
+- 发布 commit 为 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec`，GitHub 文件树为 `c7b241cf0df97846fbbf59540fc6f338fcfc133a`。清单 SHA-256 为 `fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905`。 [发布清单](publication.json) · [远端核对](../local-runs.md#09b-14)
 
 ## 后续发布
 

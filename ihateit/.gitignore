@@ -1,6 +1,5 @@
 /dist/
 /reference/
-**/.wrangler/
-**/.dev.vars*
-**/.env*
 /edge/wrangler.toml
+/edge/wrangler.json
+/edge/wrangler.jsonc

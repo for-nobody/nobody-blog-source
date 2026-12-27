@@ -4,7 +4,7 @@
 
 ## 原证据
 
-2026-12-08 的主运行 `final-20261208T093012166Z` 记录了 19 条退出码为 0 的技术检查，07G-01 至 07G-11 记录为 PASS，当日 07G-12 仍为 NOT RUN。历史机器报告和运行文件的原状态、字节和哈希保留。原实践基于源码父版本 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881` 及当时工作树。[历史验收](acceptance.json) · [性能](performance-summary.json) · [发布保护](publication-and-protection.json) · [原运行](../runs/07G/final-20261208T093012166Z/)
+2026-12-08 的主运行 `final-20261208T093012166Z` 记录了 19 条退出码为 0 的技术检查，07G-01 至 07G-11 记录为 PASS，当日 07G-12 仍为 NOT RUN。历史机器报告和运行文件的原状态、字节和哈希保留。原实践基于源码父版本 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881` 及当时工作树。[历史验收](acceptance.json) · [性能](performance-summary.json) · [发布保护](publication-and-protection.json) · [原运行](../local-runs.md#07g-01)
 
 最终审阅证据包括五区正常画面、Art-off、强化前后与光学细节。[桌面](screenshots/desktop.png) · [桌面去图](screenshots/art-off-desktop.png) · [手机去图](screenshots/art-off-mobile.png) · [前后对照](screenshots/before-after.png) · [视觉基线](screenshots/baselines.png) · [光学细节](screenshots/optical-details.png) · [完整审阅索引](README.md)
 

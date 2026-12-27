@@ -6,13 +6,13 @@
 
 - 五个实际区域的正常场景与去图对照。[桌面](screenshots/desktop.png) · [手机](screenshots/mobile.png) · [Art-off 桌面](screenshots/art-off-desktop.png) · [Art-off 手机](screenshots/art-off-mobile.png)
 - 同一视口及光相位的前后对照、冻结旧界面和细节裁切。[强化前后](screenshots/before-after.png) · [07A 旧 Glass 与 06E Rupture](screenshots/baselines.png) · [大卫与技能刻痕](screenshots/optical-details.png)
-- 真实浏览器场景的动画短片，使用原始时间戳降采样转为 GIF。[首页四阶段](screenshots/alignment.gif) · [棱镜转场](screenshots/prism-passage.gif) · [档案到正文](screenshots/slab-passage.gif) · [全部原始转场、挽留与时序](../runs/07G/final-20261208T093012166Z/continuity/)
-- 18 组合成页面对比、去图网络拦截、10 组实际可访问树审计及四模式完整原帧。视觉截图优先展示默认光场，颜色诊断单独施加角度和强度。[页面验收原始报告](../runs/07G/final-20261208T093012166Z/visual/pages.json) · [五类区域原始帧](../runs/07G/final-20261208T093012166Z/visual/)
+- 真实浏览器场景的动画短片，使用原始时间戳降采样转为 GIF。[首页四阶段](screenshots/alignment.gif) · [棱镜转场](screenshots/prism-passage.gif) · [档案到正文](screenshots/slab-passage.gif) · [全部原始转场、挽留与时序](../local-runs.md#07g-06)
+- 18 组合成页面对比、去图网络拦截、10 组实际可访问树审计及四模式完整原帧。视觉截图优先展示默认光场，颜色诊断单独施加角度和强度。[页面验收原始报告](../local-runs.md#07g-20) · [五类区域原始帧](../local-runs.md#07g-18)
 - G01–G20 全链、修改依据、性能、发布白名单与归档状态。[强制要求追踪](requirements-trace.md) · [视觉强化记录](visual-review.md) · [验收状态](acceptance.json) · [性能](performance-summary.json) · [发布与保护](publication-and-protection.json)
 
 ## 运行环境与复现
 
-Windows 11 Home China 10.0.26300，Intel Core Ultra 9 185H，22 逻辑线程，Node 26.13.1、npm 11.20.0、Hexo 8.1.2、Chromium 158.0.8127.108。日期按 Australia/Brisbane，运行目录用 UTC。开工路径为 `start-20261208T091631215Z`，主验收路径为 `final-20261208T093012166Z`。同一构建运行真实业务、页面、光学、发布和 Rupture 专项。[开工快照](../runs/07G/start-20261208T091631215Z/) · [退出码与完整日志](../runs/07G/final-20261208T093012166Z/)
+Windows 11 Home China 10.0.26300，Intel Core Ultra 9 185H，22 逻辑线程，Node 26.13.1、npm 11.20.0、Hexo 8.1.2、Chromium 158.0.8127.108。日期按 Australia/Brisbane，运行目录用 UTC。开工路径为 `start-20261208T091631215Z`，主验收路径为 `final-20261208T093012166Z`。同一构建运行真实业务、页面、光学、发布和 Rupture 专项。[开工快照](../local-runs.md#07g-23) · [退出码与完整日志](../local-runs.md#07g-01)
 
 在仓库根目录运行下列命令可复核技术行为。启动 `npm.cmd --prefix hexo-core run server`，再用浏览器控制台 `nobodyLabTheme.set('glass')` 查看保留的实验界面。Rupture 是默认及唯一正式生产界面。
 

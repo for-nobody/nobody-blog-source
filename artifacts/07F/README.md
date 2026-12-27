@@ -23,12 +23,12 @@ Glass 的环境使用 `nobody-lab/optical-field` v2。UTC 纪元为 2026-01-01�
 
 ## 实拍与实测
 
-- 正常冷启动记录到光场、就位、对准和稳定的首个采样，距场景开绘分别为 0、300、500、933 ms。长停留以原速度另采三相位，冷、暖和减弱动态各有完整视频帧。另录到首页处于光场建立阶段时的实际点击和后续透镜转场。[首页四阶段](screenshots/alignment.png) · [慢演化三相位](screenshots/field-phases.png) · [按压离焦与其他路由](screenshots/defocus.png) · [入场中点击](../runs/07F/entry-input-20261207T191541439Z/session/)
+- 正常冷启动记录到光场、就位、对准和稳定的首个采样，距场景开绘分别为 0、300、500、933 ms。长停留以原速度另采三相位，冷、暖和减弱动态各有完整视频帧。另录到首页处于光场建立阶段时的实际点击和后续透镜转场。[首页四阶段](screenshots/alignment.png) · [慢演化三相位](screenshots/field-phases.png) · [按压离焦与其他路由](screenshots/defocus.png) · [入场中点击](../local-runs.md#07f-03)
 - 主专项在真实 HTML 记录了 12 个方向/环境样本，累计 21 组、662 张原始帧。首个目标环境画帧距离场样本 44–286 ms，连续相位在事前定义的误差范围内。档案和正文的后退/前进各实际触发 BFCache，档案恢复到 1,141 CSS px 的选中位置。正文停留至少 6.2 秒仍保持一帧环境绘制，后续环境使用真实进入时间。[棱镜双向](screenshots/prism.png) · [透镜与平板双向](screenshots/lens-slab.png) · [世界状态](world-continuity.json)
-- 移动 trace 使用 4 倍 CPU 降速及 150 ms 延迟，冷缓存从首页触控进入档案，录制到棱镜转场结束。采样检查点前共绘制至少 19 帧，测得两个长任务。组件静止时减少重复采样，指针、焦点、按键和选中状态仍立即更新。[移动原始 JPEG 帧](../runs/07F/optimized-20261207T190838040Z/continuity/mobile-route-optics/) · [压缩 trace](../runs/07F/optimized-20261207T190838040Z/continuity/mobile-trace.json.gz) · [生命周期与性能](lifecycle-performance.json)
-- 独立光场冷启动样本移动端为 1,220 / 1,260 / 1,256 ms，三次 CLS 均约 0.0095，首屏美术计入光学代码后为 293,453 B。桌面 LCP 为 72 / 60 / 60 ms。六次样本均未记录到长任务。移动转场的额外 trace 仍有两个长任务，原始记录保留。[光场回归与六次冷采样](../runs/07F/optimized-20261207T190838040Z/field/scene.json)
-- 原生导航另测独立标签、外链、下载、后退/前进、深链接、损坏或拒绝存储、缺少 Navigation API、可选转场脚本失败、动画中再次操作和实时减弱动态。外链验证使用两个不同的本机回环来源并保留生成站点的实际外链属性。隐藏恢复测试明确模拟浏览器信号，BFCache 和离屏恢复分别来自真实历史遍历和滚动。[原始浏览器报告](../runs/07F/optimized-20261207T190838040Z/continuity/continuity.json) · [外链、标签、隐藏与下载](../runs/07F/optimized-20261207T190838040Z/links/continuity.json)
-- 优化前项目键盘操作的移动 Event Timing 最大为 208 ms，优化后同组最大为 40 ms。三次冷样本后段的长任务由 27–31 个降为每次 1 个。双主题联验完成 130 项布局、665 个静态引用和 2,402 个 HTTP 响应，无本地 404。20 张 rupture 截图逐张匹配冻结哈希，六篇正文及其锚点、271 个保护路径或登记旧址均核对通过。[前一轮性能](../runs/07F/delivery-20261207T185943998Z/joint/performance.json) · [优化后性能](../runs/07F/optimized-20261207T190838040Z/joint/performance.json) · [保护结果](protection.json)
+- 移动 trace 使用 4 倍 CPU 降速及 150 ms 延迟，冷缓存从首页触控进入档案，录制到棱镜转场结束。采样检查点前共绘制至少 19 帧，测得两个长任务。组件静止时减少重复采样，指针、焦点、按键和选中状态仍立即更新。[移动原始 JPEG 帧](../local-runs.md#07f-06) · [压缩 trace](../local-runs.md#07f-07) · [生命周期与性能](lifecycle-performance.json)
+- 独立光场冷启动样本移动端为 1,220 / 1,260 / 1,256 ms，三次 CLS 均约 0.0095，首屏美术计入光学代码后为 293,453 B。桌面 LCP 为 72 / 60 / 60 ms。六次样本均未记录到长任务。移动转场的额外 trace 仍有两个长任务，原始记录保留。[光场回归与六次冷采样](../local-runs.md#07f-09)
+- 原生导航另测独立标签、外链、下载、后退/前进、深链接、损坏或拒绝存储、缺少 Navigation API、可选转场脚本失败、动画中再次操作和实时减弱动态。外链验证使用两个不同的本机回环来源并保留生成站点的实际外链属性。隐藏恢复测试明确模拟浏览器信号，BFCache 和离屏恢复分别来自真实历史遍历和滚动。[原始浏览器报告](../local-runs.md#07f-05) · [外链、标签、隐藏与下载](../local-runs.md#07f-11)
+- 优化前项目键盘操作的移动 Event Timing 最大为 208 ms，优化后同组最大为 40 ms。三次冷样本后段的长任务由 27–31 个降为每次 1 个。双主题联验完成 130 项布局、665 个静态引用和 2,402 个 HTTP 响应，无本地 404。20 张 rupture 截图逐张匹配冻结哈希，六篇正文及其锚点、271 个保护路径或登记旧址均核对通过。[前一轮性能](../local-runs.md#07f-02) · [优化后性能](../local-runs.md#07f-10) · [保护结果](protection.json)
 
 ## 复现
 

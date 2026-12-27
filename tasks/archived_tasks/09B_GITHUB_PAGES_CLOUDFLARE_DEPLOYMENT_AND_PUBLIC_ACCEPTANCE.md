@@ -124,19 +124,19 @@ Linux/macOS 可用 `dig` 与 `curl`。确认公共递归和权威 DNS 的结果�
 
 2026-12-09（Australia/Brisbane），维护者确认 09A 已结项，授权本轮首次普通推送至 `for-nobody/for-nobody.github.io` 的 `main`，推送后暂停，由维护者操作 Pages 和 Cloudflare。维护者报告个人账户已显示 `Successfully verified for-nobody.com` 与 `Verified`，验证 TXT 将长期保留。记录中不包含 TXT 值。
 
-开工源码 HEAD 为 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`，09A 的已审阅源码改动留在原工作树。工作树的 135 个构建输入与 09A 快照匹配。为建立真实的源码提交，在仓库之外的独立副本创建本地快照 `2cd618a7277497d44847defd8ca54cb1b843bb7e`。原源码仓库的分支和远端未执行 commit 或 push。快照 bundle 可基于上述父提交恢复。 [开工状态](../../artifacts/runs/09B/first-push-20261209T032505332Z/opening.json) · [本地源码 bundle][source-bundle] · [bundle 验证](../../artifacts/runs/09B/first-push-20261209T032505332Z/source-bundle-verify.log)
+开工源码 HEAD 为 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`，09A 的已审阅源码改动留在原工作树。工作树的 135 个构建输入与 09A 快照匹配。为建立真实的源码提交，在仓库之外的独立副本创建本地快照 `2cd618a7277497d44847defd8ca54cb1b843bb7e`。原源码仓库的分支和远端未执行 commit 或 push。快照 bundle 可基于上述父提交恢复。 [开工状态](../../artifacts/local-runs.md#09b-06) · [本地源码 bundle][source-bundle] · [bundle 验证](../../artifacts/local-runs.md#09b-16)
 
-使用 `git ls-remote --symref`、`gh repo view` 和 GitHub REST 只读核对。发布仓库无 refs、API 默认分支为 `main`、Pages 起初未启用，权限为 ADMIN 且 `push=true`，规则集列表为空。Pages API 开工时返回 HTTP 404。首发前没有旧发布 commit、内容树或可回滚版本。 [远端 refs](../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-before.txt) · [远端元数据](../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-rest.json) · [权限](../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-repository.json) · [规则集](../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-rulesets.json)
+使用 `git ls-remote --symref`、`gh repo view` 和 GitHub REST 只读核对。发布仓库无 refs、API 默认分支为 `main`、Pages 起初未启用，权限为 ADMIN 且 `push=true`，规则集列表为空。Pages API 开工时返回 HTTP 404。首发前没有旧发布 commit、内容树或可回滚版本。 [远端 refs](../../artifacts/local-runs.md#09b-10) · [远端元数据](../../artifacts/local-runs.md#09b-12) · [权限](../../artifacts/local-runs.md#09b-11) · [规则集](../../artifacts/local-runs.md#09b-13)
 
 ### 9.2 构建与首次推送
 
 | 命令或校验 | 实际结果 |
 | --- | --- |
-| 独立源码副本上的 `npm ci`、`npm run clean`、`npm run build` | 0 / 0 / 0。Node v26.13.1、npm 11.20.0、Hexo 8.1.2，锁文件 SHA-256 保持一致。生成 62 个文件，共 1,974,079 字节。与 09A 清单中的路径、字节数、SHA-256 和路由元数据逐项一致。 [构建退出码](../../artifacts/runs/09B/first-push-20261209T032505332Z/build-results.txt) · [发布清单][manifest] |
-| `npm run test:release`、`npm test`、`node art_resources/verify.cjs` | 0 / 0 / 0。生产与子路径契约、9 项拒绝夹具和真实 Chromium 本地 404 通过，36 项 Node 测试及两套资源清单通过。 [契约][release-test] · [单测](../../artifacts/runs/09B/first-push-20261209T032505332Z/test-unit.log) · [素材](../../artifacts/runs/09B/first-push-20261209T032505332Z/verify-art.log) |
-| 独立发布检出、`check-pages-release.cjs --plan`、`--staged`、`--commit` | 复制计划仅新增 62 个文件，覆盖和移除均为 0。逐一核对暂存和提交对象的路径、字节数与 SHA-256。发布目录为静态文件，含根级 CNAME、.nojekyll、404.html、robots.txt 和 sitemap.xml。 [复制计划][copy-plan] · [暂存差异](../../artifacts/runs/09B/first-push-20261209T032505332Z/staged-diff.log) · [提交验证](../../artifacts/runs/09B/first-push-20261209T032505332Z/commit-verification.json) |
-| `git push --dry-run --porcelain origin main`、`git push -u origin main` | 0 / 0。推送预演与正式推送均显示新分支 `main`。首次发布提交为 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec`，提交时间为 2026-12-09 13:31:05（Australia/Brisbane）。 [推送预演][dry-run] · [推送日志](../../artifacts/runs/09B/first-push-20261209T032505332Z/push.log) |
-| 推送后 `git ls-remote` 和 GitHub Git Tree API | 远端 `main` SHA 与本地发布 commit 一致。GitHub 文件树 `c7b241cf0df97846fbbf59540fc6f338fcfc133a` 未截断，62 个文件对象及字节数逐项一致。 [远端 ref](../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-verified.log) · [远端文件树][remote-tree] |
+| 独立源码副本上的 `npm ci`、`npm run clean`、`npm run build` | 0 / 0 / 0。Node v26.13.1、npm 11.20.0、Hexo 8.1.2，锁文件 SHA-256 保持一致。生成 62 个文件，共 1,974,079 字节。与 09A 清单中的路径、字节数、SHA-256 和路由元数据逐项一致。 [构建退出码](../../artifacts/local-runs.md#09b-01) · [发布清单][manifest] |
+| `npm run test:release`、`npm test`、`node art_resources/verify.cjs` | 0 / 0 / 0。生产与子路径契约、9 项拒绝夹具和真实 Chromium 本地 404 通过，36 项 Node 测试及两套资源清单通过。 [契约][release-test] · [单测](../../artifacts/local-runs.md#09b-20) · [素材](../../artifacts/local-runs.md#09b-21) |
+| 独立发布检出、`check-pages-release.cjs --plan`、`--staged`、`--commit` | 复制计划仅新增 62 个文件，覆盖和移除均为 0。逐一核对暂存和提交对象的路径、字节数与 SHA-256。发布目录为静态文件，含根级 CNAME、.nojekyll、404.html、robots.txt 和 sitemap.xml。 [复制计划][copy-plan] · [暂存差异](../../artifacts/local-runs.md#09b-18) · [提交验证](../../artifacts/local-runs.md#09b-02) |
+| `git push --dry-run --porcelain origin main`、`git push -u origin main` | 0 / 0。推送预演与正式推送均显示新分支 `main`。首次发布提交为 `4d1a70858b9e8f47642c2687474b20d8bbbe88ec`，提交时间为 2026-12-09 13:31:05（Australia/Brisbane）。 [推送预演][dry-run] · [推送日志](../../artifacts/local-runs.md#09b-08) |
+| 推送后 `git ls-remote` 和 GitHub Git Tree API | 远端 `main` SHA 与本地发布 commit 一致。GitHub 文件树 `c7b241cf0df97846fbbf59540fc6f338fcfc133a` 未截断，62 个文件对象及字节数逐项一致。 [远端 ref](../../artifacts/local-runs.md#09b-15) · [远端文件树][remote-tree] |
 
 Windows 默认沙箱身份与 Git 独立检出的创建身份不同，首次只读检查触发 Git 的所有者保护。改用同一已授权身份后通过，未调整全局 Git 信任配置。PowerShell 首轮读取中文 JSON 时使用了系统默认编码，随后显式用 UTF-8 读取，清单和待发布内容均未修改。推送前再次查询远端，仍无 refs。
 
@@ -165,18 +165,18 @@ Windows 默认沙箱身份与 Git 独立检出的创建身份不同，首次只�
 [verification]: ../../artifacts/09B/verification.json
 [manifest]: ../../artifacts/09B/publication.json
 [handoff]: ../../artifacts/09B/README.md
-[source-bundle]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/source-snapshot.bundle
-[release-test]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/test-release.log
-[copy-plan]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/copy-plan.json
-[dry-run]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/push-dry-run.log
-[remote-tree]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-tree-verification.json
-[pages-state]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/remote-after-pages.txt
-[pages-build]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/github-pages-latest-build.json
-[dns-after]: ../../artifacts/runs/09B/first-push-20261209T032505332Z/lab-dns-after.txt
-[public-dns]: ../../artifacts/runs/09B/public-20261209T042223181Z/dns.json
-[public-pages]: ../../artifacts/runs/09B/public-20261209T042223181Z/pages-verified.json
-[public-http]: ../../artifacts/runs/09B/public-20261209T042223181Z/public-http.json
-[public-browser]: ../../artifacts/runs/09B/public-20261209T042223181Z/chromium-functional/browser.json
-[public-outline]: ../../artifacts/runs/09B/public-20261209T042223181Z/public-outline.json
+[source-bundle]: ../../artifacts/local-runs.md#09b-17
+[release-test]: ../../artifacts/local-runs.md#09b-19
+[copy-plan]: ../../artifacts/local-runs.md#09b-03
+[dry-run]: ../../artifacts/local-runs.md#09b-07
+[remote-tree]: ../../artifacts/local-runs.md#09b-14
+[pages-state]: ../../artifacts/local-runs.md#09b-09
+[pages-build]: ../../artifacts/local-runs.md#09b-04
+[dns-after]: ../../artifacts/local-runs.md#09b-05
+[public-dns]: ../../artifacts/local-runs.md#09b-23
+[public-pages]: ../../artifacts/local-runs.md#09b-25
+[public-http]: ../../artifacts/local-runs.md#09b-26
+[public-browser]: ../../artifacts/local-runs.md#09b-22
+[public-outline]: ../../artifacts/local-runs.md#09b-27
 [public-acceptance]: ../../artifacts/09B/public-acceptance.json
-[maintainer-review]: ../../artifacts/runs/09B/public-20261209T042223181Z/maintainer-confirmation.json
+[maintainer-review]: ../../artifacts/local-runs.md#09b-24

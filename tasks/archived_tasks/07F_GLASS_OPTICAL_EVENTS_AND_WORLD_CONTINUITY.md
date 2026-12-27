@@ -106,8 +106,8 @@
 未解决的 MUST 为零。维护者视觉确认属于 07G。07F 的 8 项阻断要求全部通过，原任务归档至 `tasks/completed_tasks/07F_GLASS_OPTICAL_EVENTS_AND_WORLD_CONTINUITY.md`，交付光学事件、路径矩阵、世界状态和性能证据。07G 保持待执行。
 
 [evidence]: ../../artifacts/07F/README.md
-[results]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/results.txt
-[runs]: ../../artifacts/runs/07F/
+[results]: ../../artifacts/local-runs.md#07f-13
+[runs]: ../../artifacts/local-runs.md#07f-01
 [world]: ../../artifacts/07F/world-continuity.json
 [lifecycle]: ../../artifacts/07F/lifecycle-performance.json
 [protection]: ../../artifacts/07F/protection.json
@@ -115,12 +115,12 @@
 [defocus]: ../../artifacts/07F/screenshots/defocus.png
 [prism]: ../../artifacts/07F/screenshots/prism.png
 [lens-slab]: ../../artifacts/07F/screenshots/lens-slab.png
-[field]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/field/scene.json
-[caustic]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/continuity/trim-and-caustic/
-[continuity]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/continuity/continuity.json
-[links]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/links/continuity.json
-[mobile]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/continuity/mobile-route-optics/
-[trace]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/continuity/mobile-trace.json.gz
-[joint-performance]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/joint/performance.json
-[outline]: ../../artifacts/runs/07F/optimized-20261207T190838040Z/outline.json
-[entry-input]: ../../artifacts/runs/07F/entry-input-20261207T191541439Z/session/continuity.json
+[field]: ../../artifacts/local-runs.md#07f-09
+[caustic]: ../../artifacts/local-runs.md#07f-08
+[continuity]: ../../artifacts/local-runs.md#07f-05
+[links]: ../../artifacts/local-runs.md#07f-11
+[mobile]: ../../artifacts/local-runs.md#07f-06
+[trace]: ../../artifacts/local-runs.md#07f-07
+[joint-performance]: ../../artifacts/local-runs.md#07f-10
+[outline]: ../../artifacts/local-runs.md#07f-12
+[entry-input]: ../../artifacts/local-runs.md#07f-04

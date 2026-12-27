@@ -95,7 +95,7 @@ npm --prefix hexo-core run test:acceptance
 
 ### 8.1 开工环境与基线
 
-2026-12-09（Australia/Brisbane），Windows、Node v26.13.1、npm 11.20.0、Hexo 8.1.2、Chrome 158.0.8127.108。开工 HEAD 为 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`，只有维护者的 09A、09B 任务卡未跟踪。开工按原锁文件执行 `npm ci`、clean、build 和 36 项 Node 检查，退出均为 0。清洁基线有 57 个文件、15 条 HTML 路由。默认沙箱的 Chrome GPU 子进程退出，获准使用独立浏览器临时配置复跑后采集了 30 张页面图与 12 组入场时序。 [开工环境](../../artifacts/runs/09A/opening-20261209T024201230Z/opening.json) · [路由与文件哈希][opening-public] · [开工日志](../../artifacts/runs/09A/opening-20261209T024201230Z/results.txt) · [开工视觉](../../artifacts/runs/09A/opening-20261209T024201230Z/rupture-retry/rupture-visual/visual.json)
+2026-12-09（Australia/Brisbane），Windows、Node v26.13.1、npm 11.20.0、Hexo 8.1.2、Chrome 158.0.8127.108。开工 HEAD 为 `bf8cdc3792abf28fbd43cc9ebce14c096c57eed6`，只有维护者的 09A、09B 任务卡未跟踪。开工按原锁文件执行 `npm ci`、clean、build 和 36 项 Node 检查，退出均为 0。清洁基线有 57 个文件、15 条 HTML 路由。默认沙箱的 Chrome GPU 子进程退出，获准使用独立浏览器临时配置复跑后采集了 30 张页面图与 12 组入场时序。 [开工环境](../../artifacts/local-runs.md#09a-20) · [路由与文件哈希][opening-public] · [开工日志](../../artifacts/local-runs.md#09a-22) · [开工视觉](../../artifacts/local-runs.md#09a-23)
 
 ### 8.2 实施与保护
 
@@ -114,38 +114,38 @@ npm --prefix hexo-core run test:acceptance
 
 | 命令或检查 | 最终退出码与覆盖 |
 | --- | --- |
-| `npm.cmd --prefix hexo-core ci --no-audit --cache <本次 run 缓存>` | 0。默认主机缓存首次返回 EACCES；使用本轮独立缓存和获准的 registry 访问完成复跑。 [安装日志](../../artifacts/runs/09A/candidate-20261209T025935426Z/ci.log) |
-| `npm.cmd --prefix hexo-core run clean`、`run build`，分别两次 | 0 / 0 / 0 / 0。两次产物同清单同哈希。 [退出码](../../artifacts/runs/09A/candidate-20261209T025935426Z/results.txt) · [可复现报告][repro] |
-| `npm.cmd --prefix hexo-core test`、`node art_resources/verify.cjs` | 0 / 0。36 项 Node 测试通过，Rupture 28 原件、12 衍生件及 Glass 29 原件、4 衍生件通过。 [单测日志](../../artifacts/runs/09A/candidate-20261209T025935426Z/unit.log) · [素材日志](../../artifacts/runs/09A/candidate-20261209T025935426Z/assets.log) |
+| `npm.cmd --prefix hexo-core ci --no-audit --cache <本次 run 缓存>` | 0。默认主机缓存首次返回 EACCES；使用本轮独立缓存和获准的 registry 访问完成复跑。 [安装日志](../../artifacts/local-runs.md#09a-09) |
+| `npm.cmd --prefix hexo-core run clean`、`run build`，分别两次 | 0 / 0 / 0 / 0。两次产物同清单同哈希。 [退出码](../../artifacts/local-runs.md#09a-16) · [可复现报告][repro] |
+| `npm.cmd --prefix hexo-core test`、`node art_resources/verify.cjs` | 0 / 0。36 项 Node 测试通过，Rupture 28 原件、12 衍生件及 Glass 29 原件、4 衍生件通过。 [单测日志](../../artifacts/local-runs.md#09a-17) · [素材日志](../../artifacts/local-runs.md#09a-08) |
 | `npm.cmd --prefix hexo-core run test:release` | 0。生产 62 文件、16 页面，子路径夹具 34 页面、分页自身 canonical、noindex XML 排除和 9 项反例验证通过。已保留首轮未兼容现有锚点 / noopener 语义及生成 CSS/JS 换行归一化的旧日志。 [最终日志][release-log] · [测试明细][verification] |
-| `npm.cmd --prefix hexo-core run test:browser` | 0。首轮旧断言尝试聚焦已经移除的计划链接。已按同一交互场景改用 GitHub 链接，复跑通过 1,384 响应，站内意外 404 为 0。 [复验日志](../../artifacts/runs/09A/regression-recheck-20261209T030457299Z/stage1-browser.log) |
-| `npm.cmd --prefix hexo-core run test:rupture-visual`、`run test:acceptance` | 0 / 0。30 张对照、12 组入场时序和 130 布局通过。2,788 联验响应，外部 HTTP(S) 请求、意外本地 404 和网络错误均为 0。 [视觉记录](../../artifacts/runs/09A/browser-20261209T030016967Z/rupture/rupture-visual/visual.json) · [联合验收][joint] |
-| `npm.cmd --prefix hexo-core run test:rupture-tab-identity -- <证据目录> <09A 开工 public> <08 开工 public>`，有界面及 `--headless` | 0 / 0。15 个既有路由的标题元数据、两个方向的真实 BFCache、窗口最小化、同 profile 旧图标升级及四个图标格式通过。11 次原生返回为 3002.0–3014.9 ms。 [桌面][tab-desktop] · [无窗口模式](../../artifacts/runs/09A/browser-20261209T030016967Z/tab-headless/tab-states.json) |
-| `npm.cmd --prefix hexo-core run test:glass-continuity -- <证据目录>` | 0。12 个转场、跨文档光学连续性、原生导航和生命周期通过。 [连续性](../../artifacts/runs/09A/browser-20261209T030016967Z/glass-continuity/continuity.json) |
-| `npm.cmd --prefix hexo-core audit --json`、`git -c core.safecrlf=false diff --check` | 0 / 0。官方 registry 复审无告警。 [审计前结果](../../artifacts/runs/09A/opening-20261209T024201230Z/audit-network.json) · [锁文件修复](../../artifacts/runs/09A/opening-20261209T024201230Z/audit-fix.log) · [最终审计][audit-final] |
+| `npm.cmd --prefix hexo-core run test:browser` | 0。首轮旧断言尝试聚焦已经移除的计划链接。已按同一交互场景改用 GitHub 链接，复跑通过 1,384 响应，站内意外 404 为 0。 [复验日志](../../artifacts/local-runs.md#09a-25) |
+| `npm.cmd --prefix hexo-core run test:rupture-visual`、`run test:acceptance` | 0 / 0。30 张对照、12 组入场时序和 130 布局通过。2,788 联验响应，外部 HTTP(S) 请求、意外本地 404 和网络错误均为 0。 [视觉记录](../../artifacts/local-runs.md#09a-03) · [联合验收][joint] |
+| `npm.cmd --prefix hexo-core run test:rupture-tab-identity -- <证据目录> <09A 开工 public> <08 开工 public>`，有界面及 `--headless` | 0 / 0。15 个既有路由的标题元数据、两个方向的真实 BFCache、窗口最小化、同 profile 旧图标升级及四个图标格式通过。11 次原生返回为 3002.0–3014.9 ms。 [桌面][tab-desktop] · [无窗口模式](../../artifacts/local-runs.md#09a-05) |
+| `npm.cmd --prefix hexo-core run test:glass-continuity -- <证据目录>` | 0。12 个转场、跨文档光学连续性、原生导航和生命周期通过。 [连续性](../../artifacts/local-runs.md#09a-01) |
+| `npm.cmd --prefix hexo-core audit --json`、`git -c core.safecrlf=false diff --check` | 0 / 0。官方 registry 复审无告警。 [审计前结果](../../artifacts/local-runs.md#09a-19) · [锁文件修复](../../artifacts/local-runs.md#09a-18) · [最终审计][audit-final] |
 
 ### 8.4 候选构建与哈希
 
-候选包含 62 个文件，共 1,974,079 字节，含 16 个 HTML 路由和 15 个 sitemap URL。按路径排序的逐文件清单以 UTF-8 序列化后的 SHA-256 为 `fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905`。实际构建使用开工 HEAD 和本轮未提交工作树，源输入集合 SHA-256 为 `a529e886bc28fefa9f2e9bd05b600443320526ffab5651550d7c192e8bab2ec2`。发布用 commit 与正式上线记录留待 09B。 [候选目录](../../artifacts/runs/09A/candidate-20261209T025935426Z/public/) · [文件清单][manifest] · [保护与源输入][protection]
+候选包含 62 个文件，共 1,974,079 字节，含 16 个 HTML 路由和 15 个 sitemap URL。按路径排序的逐文件清单以 UTF-8 序列化后的 SHA-256 为 `fd8e143ed29bf4bd6dc1ed676002cdc4dec868aa21357ee0d955bd4270acf905`。实际构建使用开工 HEAD 和本轮未提交工作树，源输入集合 SHA-256 为 `a529e886bc28fefa9f2e9bd05b600443320526ffab5651550d7c192e8bab2ec2`。发布用 commit 与正式上线记录留待 09B。 [候选目录](../../artifacts/local-runs.md#09a-14) · [文件清单][manifest] · [保护与源输入][protection]
 
 ### 8.5 遗留事项与维护者确认
 
-- 独立 InputFlow 详情页按 `planned` 交付，公开仓库返回 HTTPS 200。详情页实际部署及内容尚不可验证。 [GitHub HTTP 记录](../../artifacts/runs/09A/candidate-20261209T025935426Z/inputflow-github.txt) · [详情页 DNS 记录](../../artifacts/runs/09A/candidate-20261209T025935426Z/inputflow-detail.txt)
-- 联合验收里桌面正文有一次 264 ms Event Timing 采样。独立执行五次键鼠目录操作，全部准确命中、保持滚动位置，最高 16 ms。移动节流三条 Rupture 场景 LCP 中位数为 1,052–2,012 ms。运行态标签标题仍可能被执行 JavaScript 的爬虫或历史记录读取。 [联合性能](../../artifacts/runs/09A/browser-20261209T030016967Z/joint/performance.json) · [独立目录复测](../../artifacts/runs/09A/outline-20261209T030747496Z/outline.json)
+- 独立 InputFlow 详情页按 `planned` 交付，公开仓库返回 HTTPS 200。详情页实际部署及内容尚不可验证。 [GitHub HTTP 记录](../../artifacts/local-runs.md#09a-12) · [详情页 DNS 记录](../../artifacts/local-runs.md#09a-11)
+- 联合验收里桌面正文有一次 264 ms Event Timing 采样。独立执行五次键鼠目录操作，全部准确命中、保持滚动位置，最高 16 ms。移动节流三条 Rupture 场景 LCP 中位数为 1,052–2,012 ms。运行态标签标题仍可能被执行 JavaScript 的爬虫或历史记录读取。 [联合性能](../../artifacts/local-runs.md#09a-02) · [独立目录复测](../../artifacts/local-runs.md#09a-24)
 - 真实移动系统切应用及现场公网 INP 为 `NOT RUN`。本地响应式和移动节流使用 Chromium 模拟。生产 DNS、TLS、实际 Pages 404 与公网性能仍属 09B。 [覆盖与实测][verification]
 - **09A-10 已通过。** 维护者于 2026-12-09（Australia/Brisbane）确认接受 09A 并授权以 `COMPLETED` 结项和归档。本卡 10 项阻断验收全部通过。09B 仍为 `TODO`，发布操作等待单独授权。 [审阅记录][verification]
 
-[audit-final]: ../../artifacts/runs/09A/candidate-20261209T025720752Z/audit.json
-[dev-check]: ../../artifacts/runs/09A/candidate-20261209T025935426Z/development-server-recheck.json
-[error-check]: ../../artifacts/runs/09A/release-final-20261209T030550819Z/release/404.json
-[joint]: ../../artifacts/runs/09A/browser-20261209T030016967Z/theme-acceptance.log
+[audit-final]: ../../artifacts/local-runs.md#09a-07
+[dev-check]: ../../artifacts/local-runs.md#09a-10
+[error-check]: ../../artifacts/local-runs.md#09a-27
+[joint]: ../../artifacts/local-runs.md#09a-06
 [manifest]: ../../artifacts/09A/publication.json
-[negative]: ../../artifacts/runs/09A/release-final-20261209T030550819Z/release/negative-fixtures.json
-[opening-public]: ../../artifacts/runs/09A/opening-20261209T024201230Z/publication.json
-[protection]: ../../artifacts/runs/09A/candidate-20261209T025935426Z/protection.json
-[release-log]: ../../artifacts/runs/09A/release-final-20261209T030550819Z/release.log
-[repro]: ../../artifacts/runs/09A/candidate-20261209T025935426Z/reproducibility.json
+[negative]: ../../artifacts/local-runs.md#09a-28
+[opening-public]: ../../artifacts/local-runs.md#09a-21
+[protection]: ../../artifacts/local-runs.md#09a-13
+[release-log]: ../../artifacts/local-runs.md#09a-26
+[repro]: ../../artifacts/local-runs.md#09a-15
 [review]: ../../artifacts/09A/README.md
-[subpath]: ../../artifacts/runs/09A/release-final-20261209T030550819Z/release/subpath-publication.json
-[tab-desktop]: ../../artifacts/runs/09A/browser-20261209T030016967Z/tab-desktop/tab-states.json
+[subpath]: ../../artifacts/local-runs.md#09a-29
+[tab-desktop]: ../../artifacts/local-runs.md#09a-04
 [verification]: ../../artifacts/09A/verification.json

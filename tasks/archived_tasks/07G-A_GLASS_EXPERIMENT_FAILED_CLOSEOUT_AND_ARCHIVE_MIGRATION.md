@@ -145,14 +145,14 @@ git diff --check
 | 验收编号 | 阻断验收要求 | 状态 | 证据 |
 | --- | --- | --- | --- |
 | 07G-A-01 | 07G-12 维护者视觉 FAIL 已写回；F01–F10 与真实证据、原要求对应；07 总体及母卡精确失败标签，技术历史结果保留 | PASS | [F01–F10、最终视觉结果及技术历史](./07G_GLASS_INTEGRATED_ACCEPTANCE_AND_VISUAL_REINFORCEMENT.md#2026-12-09-维护者验收及失败复盘) |
-| 07G-A-02 | 现有 glass 实验代码、原设计与 29 张原图/衍生资源、历史证据完整保留；原 07A–F 阶段状态不被伪造 | PASS | 复核开工 451 个路径、10 个关键原始运行文件及原报告。29 张原图与父 HEAD 旧路径逐张同 SHA-256。[保留审计](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json) · [原图迁移哈希](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/original-moves.json) |
-| 07G-A-03 | 新访问、无 JS、非法偏好、故障等默认/回退 rupture；无公开 glass 入口；普通 rupture 无 glass 专属请求/初始化 | PASS | 核验新首页及内容路由、无 JS、旧键和无效键、拒绝存储、阻断 CSS/JS 和模板缺失。正常 Rupture 实拍零 Glass 专属请求及活动光学节点。[夹具浏览器](../../artifacts/runs/07G-A/verified-20261209T001536740Z/browser.log) · [实际页面](../../artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/console-routes.json) |
-| 07G-A-04 | 真实 Console 双向 `set()`、同 URL、刷新/跨页偏好及隐藏 glass 关键路由功能正常 | PASS | Chromium Console 表达式检查双向同址选择、文章查询参数、五类实际页面、刷新、跨页、历史和跨标签。[实际页面](../../artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/console-routes.json) · [连续性](../../artifacts/runs/07G-A/verified-20261209T001536740Z/continuity/continuity.json) |
-| 07G-A-05 | 全部历史卡安全迁移，文件清单可追踪；旧目录不存在；任务状态及 README 归档制度完整且一致 | PASS | 新目录共 22 份文件，包括原 20 份历史卡、07G 母卡和本卡。07A–07F 原状态保持，维护者批准的失败状态已进入制度。[任务索引](../README.md) · [迁移清单](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json) |
-| 07G-A-06 | 全仓旧路径审计，所有现行引用可解析且无旧依赖；剩余历史出现均分类说明，原证据未伪造 | PASS | 新归档链接、锚点和发布测试路径均已核查，有效旧依赖为零。历史执行、快照及迁移约定保留旧路径。[引用审计](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json) · [历史例外](../../artifacts/07G/experiment-closeout.md) |
-| 07G-A-07 | rupture 06E 基线保护、真实构建与业务/浏览器/视觉回归、资源校验及发布边界通过 | PASS | 20 张 Rupture 对照哈希匹配、12 组入场通过。52 个发布文件、15 条路由、130 项布局、665 个站内引用、2,408 个响应，无联合本地 404。[复验汇总](../../artifacts/07G-A/verification.json) · [发布与基线](../../artifacts/runs/07G-A/verified-20261209T001536740Z/publication-and-protection.json) |
-| 07G-A-08 | 根 README、任务 README、07G 证据索引结论一致；本轮不实施 favicon/title/正式彩蛋入口/新引擎、不创建后续任务 | PASS | 审计确认 15 份 HTML 仅改变旧偏好启动逻辑，37 个发布资源及布局、文章、生产配置字节匹配。标签页标题和 favicon 也在真实浏览器比对。[保留审计](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json) · [根 README](../../README.md) · [结项索引](../../artifacts/07G/README.md) |
-| 07G-A-09 | 阶段内所有验收记录/结项路径/精选证据已回写，预提交 diff 审核通过；本卡可按新制度归档 | PASS | 工作树与暂存区 diff 检查退出 0，核对已暂存路径、冻结范围、归档移动及忽略边界。本卡结项归档。[暂存范围预检](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/stage-scope-preflight.json) |
+| 07G-A-02 | 现有 glass 实验代码、原设计与 29 张原图/衍生资源、历史证据完整保留；原 07A–F 阶段状态不被伪造 | PASS | 复核开工 451 个路径、10 个关键原始运行文件及原报告。29 张原图与父 HEAD 旧路径逐张同 SHA-256。[保留审计](../../artifacts/local-runs.md#07g-a-04) · [原图迁移哈希](../../artifacts/local-runs.md#07g-a-03) |
+| 07G-A-03 | 新访问、无 JS、非法偏好、故障等默认/回退 rupture；无公开 glass 入口；普通 rupture 无 glass 专属请求/初始化 | PASS | 核验新首页及内容路由、无 JS、旧键和无效键、拒绝存储、阻断 CSS/JS 和模板缺失。正常 Rupture 实拍零 Glass 专属请求及活动光学节点。[夹具浏览器](../../artifacts/local-runs.md#07g-a-07) · [实际页面](../../artifacts/local-runs.md#07g-a-11) |
+| 07G-A-04 | 真实 Console 双向 `set()`、同 URL、刷新/跨页偏好及隐藏 glass 关键路由功能正常 | PASS | Chromium Console 表达式检查双向同址选择、文章查询参数、五类实际页面、刷新、跨页、历史和跨标签。[实际页面](../../artifacts/local-runs.md#07g-a-11) · [连续性](../../artifacts/local-runs.md#07g-a-08) |
+| 07G-A-05 | 全部历史卡安全迁移，文件清单可追踪；旧目录不存在；任务状态及 README 归档制度完整且一致 | PASS | 新目录共 22 份文件，包括原 20 份历史卡、07G 母卡和本卡。07A–07F 原状态保持，维护者批准的失败状态已进入制度。[任务索引](../README.md) · [迁移清单](../../artifacts/local-runs.md#07g-a-04) |
+| 07G-A-06 | 全仓旧路径审计，所有现行引用可解析且无旧依赖；剩余历史出现均分类说明，原证据未伪造 | PASS | 新归档链接、锚点和发布测试路径均已核查，有效旧依赖为零。历史执行、快照及迁移约定保留旧路径。[引用审计](../../artifacts/local-runs.md#07g-a-04) · [历史例外](../../artifacts/07G/experiment-closeout.md) |
+| 07G-A-07 | rupture 06E 基线保护、真实构建与业务/浏览器/视觉回归、资源校验及发布边界通过 | PASS | 20 张 Rupture 对照哈希匹配、12 组入场通过。52 个发布文件、15 条路由、130 项布局、665 个站内引用、2,408 个响应，无联合本地 404。[复验汇总](../../artifacts/07G-A/verification.json) · [发布与基线](../../artifacts/local-runs.md#07g-a-09) |
+| 07G-A-08 | 根 README、任务 README、07G 证据索引结论一致；本轮不实施 favicon/title/正式彩蛋入口/新引擎、不创建后续任务 | PASS | 审计确认 15 份 HTML 仅改变旧偏好启动逻辑，37 个发布资源及布局、文章、生产配置字节匹配。标签页标题和 favicon 也在真实浏览器比对。[保留审计](../../artifacts/local-runs.md#07g-a-04) · [根 README](../../README.md) · [结项索引](../../artifacts/07G/README.md) |
+| 07G-A-09 | 阶段内所有验收记录/结项路径/精选证据已回写，预提交 diff 审核通过；本卡可按新制度归档 | PASS | 工作树与暂存区 diff 检查退出 0，核对已暂存路径、冻结范围、归档移动及忽略边界。本卡结项归档。[暂存范围预检](../../artifacts/local-runs.md#07g-a-06) |
 
 每项附命令、退出码、日志或截图路径、具体观察；不得以本卡 `PASS` 改写原 07G 视觉 `FAIL`。新归档目录路径与文件链接应实际存在；对迁移前后文件数量及内容变动（仅引用、状态、结项附记等合理修改）做审计。所有实际阻断项通过后才进入提交步骤。
 
@@ -169,7 +169,7 @@ git diff --check
 
 ### 开工与保留
 
-2026-12-09（Australia/Brisbane），Windows 11 Home China、Core Ultra 9 185H、Node 26.13.1、npm 11.20.0、Hexo 8.1.2、Chrome 158.0.8127.108。分支 `main` 跟踪 `origin/main`，父 HEAD 为 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881`，源码远端为 `for-nobody/nobody-blog-source`。开工时暂存区为空，工作树已有 25 项修改、30 个旧路径移除及 163 个未跟踪文件，均以实际开工清单为准。既有变动包含 07A–07G 的完整实验、29 张原图迁移、测试和精选证据。核验后延续该工作树。[开工证据](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/opening.json)
+2026-12-09（Australia/Brisbane），Windows 11 Home China、Core Ultra 9 185H、Node 26.13.1、npm 11.20.0、Hexo 8.1.2、Chrome 158.0.8127.108。分支 `main` 跟踪 `origin/main`，父 HEAD 为 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881`，源码远端为 `for-nobody/nobody-blog-source`。开工时暂存区为空，工作树已有 25 项修改、30 个旧路径移除及 163 个未跟踪文件，均以实际开工清单为准。既有变动包含 07A–07G 的完整实验、29 张原图迁移、测试和精选证据。核验后延续该工作树。[开工证据](../../artifacts/local-runs.md#07g-a-02)
 
 07G 原为 `IN_PROGRESS`。原主运行 `final-20261208T093012166Z` 与关键原始文件均可读取。07G-01 至 07G-11 原技术结果和当日 07G-12 `NOT RUN` 机器报告保留。维护者审阅后的 **07G-12 FAIL**、F01–F10 和最终状态追加到母卡与结项报告。[07G 原审阅与结果](../../artifacts/07G/README.md) · [最终结项](../../artifacts/07G/experiment-closeout.md)
 
@@ -179,18 +179,18 @@ git diff --check
 
 原目录 20 份文件中 14 份已跟踪、6 份 07A–07F 未跟踪。目标归档目录原先不存在。用 PowerShell 核对绝对路径、验证文件清单后移动原目录，再移入已失败终止的 07G 母卡。原文件名和技术标准保留。预提交审计通过后将本卡作为已完成的治理任务归入同一目录。根 README、任务索引、06E 和 07E 精选索引、07G 审阅文档和发布测试已切换现行路径。
 
-全仓文本检查包含路径分隔符、目录名、大小写、URL 编码、Markdown 目的路径及章节锚点。旧字面路径仅涉及原执行记录、原始机器报告、迁移契约和归档附记。Git 忽略的旧辅助脚本仍对应原运行文件。审计保留合法改动文件的新旧哈希，原运行与原报告哈希不回写。[路径清单和差异](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/preservation-and-paths.json) · [历史例外](../../artifacts/07G/experiment-closeout.md)
+全仓文本检查包含路径分隔符、目录名、大小写、URL 编码、Markdown 目的路径及章节锚点。旧字面路径仅涉及原执行记录、原始机器报告、迁移契约和归档附记。Git 忽略的旧辅助脚本仍对应原运行文件。审计保留合法改动文件的新旧哈希，原运行与原报告哈希不回写。[路径清单和差异](../../artifacts/local-runs.md#07g-a-04) · [历史例外](../../artifacts/07G/experiment-closeout.md)
 
 ### 命令及复验
 
 | 实际命令 | 退出码 | 记录 |
 | --- | ---: | --- |
-| `npm.cmd --prefix hexo-core run clean`、`run build`、`test` | 0 / 0 / 0 | 沿用锁定依赖，干净构建和 9 个静态用例通过。[命令退出码](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/results.txt) |
-| `node art_resources/verify.cjs` | 0 | 29 张 Glass 与 27 张 Rupture 原图、4 与 8 件衍生图通过。[素材日志](../../artifacts/runs/07G-A/closeout-20261209T000817821Z/assets.log) |
-| `npm.cmd --prefix hexo-core run test:browser`、`run test:rupture-visual`、`run test:acceptance` | 0 / 0 / 0 | 独立证据路径分别为 `stage1`、`rupture`、`joint`。[主复验退出码](../../artifacts/runs/07G-A/verified-20261209T001536740Z/results.txt) |
-| `npm.cmd --prefix hexo-core run test:glass-continuity`、`run test:glass-visual`、`run test:glass-optics` | 0 / 0 / 0 | 12 个连续性转场、72 张实拍及 90 个 Glass 布局、首页两条光链和回退通过。[主复验退出码](../../artifacts/runs/07G-A/verified-20261209T001536740Z/results.txt) |
-| `node hexo-core/tests/glass-release.cjs <迁移后基线> <复验目录> <发布报告>` | 0 | 253 个保护路径、52 个发布件、六篇正文及锚点、20 张对照图。[发布报告](../../artifacts/runs/07G-A/verified-20261209T001536740Z/publication-and-protection.json) |
-| `node artifacts/tmp/outline-06e.cjs <目录报告>`、`node <开工记录>/hidden-theme.cjs <实际页面报告>` | 0 / 0 | 目录键鼠五次全部命中，最长 16 ms。五类实际页面完成 16 项主题与网络观测。[补验退出码](../../artifacts/runs/07G-A/verified-20261209T001536740Z/supplement/results.txt) |
+| `npm.cmd --prefix hexo-core run clean`、`run build`、`test` | 0 / 0 / 0 | 沿用锁定依赖，干净构建和 9 个静态用例通过。[命令退出码](../../artifacts/local-runs.md#07g-a-05) |
+| `node art_resources/verify.cjs` | 0 | 29 张 Glass 与 27 张 Rupture 原图、4 与 8 件衍生图通过。[素材日志](../../artifacts/local-runs.md#07g-a-01) |
+| `npm.cmd --prefix hexo-core run test:browser`、`run test:rupture-visual`、`run test:acceptance` | 0 / 0 / 0 | 独立证据路径分别为 `stage1`、`rupture`、`joint`。[主复验退出码](../../artifacts/local-runs.md#07g-a-10) |
+| `npm.cmd --prefix hexo-core run test:glass-continuity`、`run test:glass-visual`、`run test:glass-optics` | 0 / 0 / 0 | 12 个连续性转场、72 张实拍及 90 个 Glass 布局、首页两条光链和回退通过。[主复验退出码](../../artifacts/local-runs.md#07g-a-10) |
+| `node hexo-core/tests/glass-release.cjs <迁移后基线> <复验目录> <发布报告>` | 0 | 253 个保护路径、52 个发布件、六篇正文及锚点、20 张对照图。[发布报告](../../artifacts/local-runs.md#07g-a-09) |
+| `node artifacts/tmp/outline-06e.cjs <目录报告>`、`node <开工记录>/hidden-theme.cjs <实际页面报告>` | 0 / 0 | 目录键鼠五次全部命中，最长 16 ms。五类实际页面完成 16 项主题与网络观测。[补验退出码](../../artifacts/local-runs.md#07g-a-12) |
 
 受限执行环境首轮 Chrome GPU 子进程无法启动，失败日志保留。复跑在本机浏览器可启动的执行环境中沿用原启动参数、数据和验收阈值。Glass 页面与光学测试仅增加 07G-A 独立证据目录支持。联合桌面目录组合测得历史已知的 248 ms Event Timing，独立键鼠复测最高 16 ms，分别保留两次测量。公网 field INP 留待发布阶段。[实际验收汇总](../../artifacts/07G-A/verification.json)
 

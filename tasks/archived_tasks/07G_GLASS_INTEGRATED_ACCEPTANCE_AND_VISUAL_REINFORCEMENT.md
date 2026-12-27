@@ -115,7 +115,7 @@ artifacts/runs/07G/<run-id>/      # 全量截图、视频、trace、日志、机
 ## 执行与回写记录（由 Codex 填写，不得预填为 PASS）
 
 - 执行日为 2026-12-08，Australia/Brisbane（UTC+10），证据目录用 UTC。Windows 11 Home China 10.0.26300，Intel Core Ultra 9 185H / 22 逻辑处理器，Node 26.13.1 / npm 11.20.0 / Hexo 8.1.2 / Chromium 158.0.8127.108。移动实验室 profile 为 4 倍 CPU 降速、150 ms 延迟及下/上行 200,000 / 93,750 B/s。
-- 开工 HEAD 为 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881`，Rupture 冻结标签解析为 `dbc2fb326c1882fceb67f0d7b84590ca6ceadac2`，锁文件 SHA-256 为 `48e84ca31926c510e26b03b4a8ea7a1acc57ca1825077e69705741fe22a3901d`。开工快照保存 380 个路径的字节哈希/已登记旧址、实际 worktree 和资源校验。基线实拍包含 07F 当前构建的真实正常模式与 UTC 纪元后 12.24 秒的相位对照。复核 07A、06E 冻结证据及 07B–07F 检查契约。[开工快照](../../artifacts/runs/07G/start-20261208T091631215Z/)
+- 开工 HEAD 为 `2ffa89cdbd37ac2d38d65ccb41e62bfb184e1881`，Rupture 冻结标签解析为 `dbc2fb326c1882fceb67f0d7b84590ca6ceadac2`，锁文件 SHA-256 为 `48e84ca31926c510e26b03b4a8ea7a1acc57ca1825077e69705741fe22a3901d`。开工快照保存 380 个路径的字节哈希/已登记旧址、实际 worktree 和资源校验。基线实拍包含 07F 当前构建的真实正常模式与 UTC 纪元后 12.24 秒的相位对照。复核 07A、06E 冻结证据及 07B–07F 检查契约。[开工快照](../../artifacts/local-runs.md#07g-23)
 - `glass/environment/regions.js` 使用实际可见薄片边缘作为档案接收点，独立选择光谱轴和折面。InputFlow 以折射落点在输出板形成双折面，画布位于展品之上。新增三个档案层的厚边材质差异及窄屏铭文背板增强。用户文本、外链和页面标识由同一实际入口服务。
 - `glass/optics/events.js` 暴露入场设备的绘制生命周期。移动转场时复用区域已有的背景画帧，让独立光学器件使用当前共享状态绘制。独立展品较慢光采样使用 100 ms，各次本地操作仍按事件请求。曲线折面使用真实坐标直接绘制，避免每波段画布状态压栈。
 - 保留现有公共交互与 Rupture 比较断言。新增 `test:glass-visual`、`test:glass-optics` 和 `test:glass-continuity` 复现入口，实际浏览器验证去图拦截、状态、原生键序、真实合成对比和冷/暖缓存。通过 Chromium 可访问性树、实测控件矩形和真实键盘核查范围，使用组件专项补足其他状态的焦点色和文本对比。发布脚本审计实际生成文件、Glass 模板、原文及冻结路径。[审阅入口](../../artifacts/07G/README.md)
@@ -135,7 +135,7 @@ artifacts/runs/07G/<run-id>/      # 全量截图、视频、trace、日志、机
 | `node art_resources/verify.cjs`、`node hexo-core/tests/glass-release.cjs …`、`git -c core.safecrlf=false diff --check` | 0 / 0 / 0 | 29 张 Glass/27 张 Rupture 原图、4/8 衍生件、281 个保护路径及 20 张 Rupture 冻结图、六篇文章及全部锚点 |
 | `test:glass-visual -- <补验目录> --keyboard` | 0 | 强制系统明暗各一遍，两主题保持各自视觉设置，实际 Tab/Shift+Tab 顺序及焦点环通过 |
 
-首轮移动档案转场连续出现重绘压力，690 ms 段落末端只采到 6 帧，最长任务为 203 ms。完成背景复用与折面绘制优化后，末段前已绘制 15 帧，最长为 102 ms，采样窗口超出 50 ms 的阻塞量从 441 ms 降至 89 ms。移动项目交互代理从首轮 144 ms 降至 64 ms。记录窗口和原始 trace 可直接比较。环境引导脚本保留现有 Rupture 主题路径，联合记录中 Rupture 桌面目录有历史性 264 ms Event Timing 峰值，独立键鼠复测最大 32 ms。[首轮实录](../../artifacts/runs/07G/review-20261208T092019421Z/continuity/) · [性能复验][performance]
+首轮移动档案转场连续出现重绘压力，690 ms 段落末端只采到 6 帧，最长任务为 203 ms。完成背景复用与折面绘制优化后，末段前已绘制 15 帧，最长为 102 ms，采样窗口超出 50 ms 的阻塞量从 441 ms 降至 89 ms。移动项目交互代理从首轮 144 ms 降至 64 ms。记录窗口和原始 trace 可直接比较。环境引导脚本保留现有 Rupture 主题路径，联合记录中 Rupture 桌面目录有历史性 264 ms Event Timing 峰值，独立键鼠复测最大 32 ms。[首轮实录](../../artifacts/local-runs.md#07g-21) · [性能复验][performance]
 
 开工时环境采集的首条 Node 内联命令遇到 PowerShell 引号展开，改为标准输入脚本后记录环境齐全。制作 GIF 时原始编码器未保留帧延迟，按 CDP 原始时间戳写入延迟并验证每个文件的实际帧数和时长。正式构建、浏览器及资源测试均有独立退出码。
 
@@ -171,13 +171,13 @@ Rupture 为唯一正式生产 UI。浏览器控制台仍可用 `nobodyLabTheme.s
 [performance]: ../../artifacts/07G/performance-summary.json
 [continuity]: ../../artifacts/07G/continuity-and-optics.json
 [acceptance]: ../../artifacts/07G/acceptance.json
-[pages]: ../../artifacts/runs/07G/final-20261208T093012166Z/visual/pages.json
-[field]: ../../artifacts/runs/07G/final-20261208T093012166Z/field/scene.json
-[prototype]: ../../artifacts/runs/07G/final-20261208T093012166Z/prototype/checks.json
-[components]: ../../artifacts/runs/07G/final-20261208T093012166Z/components/checks.json
-[browser]: ../../artifacts/runs/07G/final-20261208T093012166Z/browser.log
-[joint]: ../../artifacts/runs/07G/final-20261208T093012166Z/joint/functional.json
-[rupture]: ../../artifacts/runs/07G/final-20261208T093012166Z/rupture/rupture-visual/visual.json
-[mobile-trace]: ../../artifacts/runs/07G/final-20261208T093012166Z/continuity/mobile-trace.json.gz
-[results]: ../../artifacts/runs/07G/final-20261208T093012166Z/results.txt
-[scheme]: ../../artifacts/runs/07G/system-appearance-20261208T093536779Z/visual/pages.json
+[pages]: ../../artifacts/local-runs.md#07g-20
+[field]: ../../artifacts/local-runs.md#07g-11
+[prototype]: ../../artifacts/local-runs.md#07g-14
+[components]: ../../artifacts/local-runs.md#07g-04
+[browser]: ../../artifacts/local-runs.md#07g-02
+[joint]: ../../artifacts/local-runs.md#07g-12
+[rupture]: ../../artifacts/local-runs.md#07g-17
+[mobile-trace]: ../../artifacts/local-runs.md#07g-09
+[results]: ../../artifacts/local-runs.md#07g-16
+[scheme]: ../../artifacts/local-runs.md#07g-24

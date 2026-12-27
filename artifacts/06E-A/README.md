@@ -1,6 +1,6 @@
 # 06E-A · Rupture 二次完善审阅
 
-本机审阅服务提供正常的页面导航。若浏览器之前选择过 glass，可以在开发者工具控制台运行 `nobodyLabTheme.set('rupture')`。也可在 `hexo-core/` 运行 `npm run server`，访问命令返回的地址。
+本机审阅服务提供正常的页面导航。若浏览器之前选择过 glass，可以在开发者工具控制台运行 `nobodyLabTheme.set('rupture')`。在 `hexo-core/` 运行 `npm run server -- --port 4040` 后使用下表的预览链接。
 
 | 页面 | 审阅入口 |
 | --- | --- |

@@ -26,9 +26,9 @@ Direct 字标来自唯一的语义标题。Projected 把该标题的同一字串
 ## 实拍和布局
 
 - 五类页面原生实拍，项目拼图展示触发真实“解决方案”按钮后的 InputFlow。[桌面](screenshots/desktop.png) · [手机](screenshots/mobile.png) · [Art-off 静态](screenshots/art-off.png) · [首页原尺寸](screenshots/origin.png)
-- 真实光学响应与交互，包含棱镜挽留、技能局部聚光、展开分类、InputFlow 光路、原始代码及选字。[交互实拍](screenshots/interaction.png) · [光源偏移时的字标投影](../runs/07E/delivery-20261207T182339642Z/pages/origin-projection-shifted.png) · [移动目录](../runs/07E/delivery-20261207T182339642Z/pages/quiet-contents-open.png)
+- 真实光学响应与交互，包含棱镜挽留、技能局部聚光、展开分类、InputFlow 光路、原始代码及选字。[交互实拍](screenshots/interaction.png) · [光源偏移时的字标投影](../local-runs.md#07e-10) · [移动目录](../local-runs.md#07e-12)
 - 07A 冻结的旧 Glass 首页、关于页与 07E 当前版本使用同等静态条件对照。06E Rupture 的 20 张冻结截图与当前截图逐张比较 SHA-256。[Glass 对照](screenshots/comparison.png) · [Rupture 对照](screenshots/rupture-reference.png) · [哈希与文章正文复核](verification.json)
-- 专项采集 72 张，检查 90 个布局。五区域在 1440×900、390×844 均采正常动态、正常静态、Art-off 动态、Art-off 静态，再测 320×800、360×800、680/681×820、768×1024、1024×768、1920×1080、2560×1440、844×390、720×450。真实 2 倍页面缩放验得 720 px 布局的可视宽度为 360 px，无页面横向溢出。[原始截图目录](../runs/07E/delivery-20261207T182339642Z/pages/) · [布局与交互 JSON](../runs/07E/delivery-20261207T182339642Z/pages/pages.json)
+- 专项采集 72 张，检查 90 个布局。五区域在 1440×900、390×844 均采正常动态、正常静态、Art-off 动态、Art-off 静态，再测 320×800、360×800、680/681×820、768×1024、1024×768、1920×1080、2560×1440、844×390、720×450。真实 2 倍页面缩放验得 720 px 布局的可视宽度为 360 px，无页面横向溢出。[原始截图目录](../local-runs.md#07e-05) · [布局与交互 JSON](../local-runs.md#07e-11)
 
 ## 对比度、字体和运行成本
 
@@ -43,9 +43,9 @@ Chromium 的实际字形来自 Bahnschrift Bold、Microsoft YaHei UI Bold、Geor
 | 归档标题链接 | 8.55:1 | 3:1 |
 | 正文段落 | 12.89:1 | 4.5:1 |
 
-本地 Chromium 冷启动各取 3 次。桌面首页 LCP 80–100 ms，CLS 0.0056，美术传输 573,741 B。移动模拟为 CPU 4 倍降速、150 ms 延迟及 200,000 / 93,750 B/s 下载 / 上传，LCP 1,120–1,168 ms，CLS 0.0095，美术传输 275,445 B。该节流下每次仍有 4–13 个长任务与 50–83 ms 的帧间隔 P95，完整帧时间留在原始报告，供 07G 验收时复测。[画布、断图回退及性能样本](../runs/07E/delivery-20261207T182339642Z/field/scene.json)
+本地 Chromium 冷启动各取 3 次。桌面首页 LCP 80–100 ms，CLS 0.0056，美术传输 573,741 B。移动模拟为 CPU 4 倍降速、150 ms 延迟及 200,000 / 93,750 B/s 下载 / 上传，LCP 1,120–1,168 ms，CLS 0.0095，美术传输 275,445 B。该节流下每次仍有 4–13 个长任务与 50–83 ms 的帧间隔 P95，完整帧时间留在原始报告，供 07G 验收时复测。[画布、断图回退及性能样本](../local-runs.md#07e-03)
 
-双主题均完成 15 条生产路由及 65 项布局检查，专项业务测试覆盖停用 JS 时的 rupture、CSS / JS 缺失回退、无本地 404、分类过滤分页、文章锚点、三类项目选择及主题偏好迁移。发布清单记录生成文件的哈希与体积。[退出码](../runs/07E/delivery-20261207T182339642Z/results.txt) · [发布清单](publication.json) · [双主题验收目录](../runs/07E/delivery-20261207T182339642Z/joint/)
+双主题均完成 15 条生产路由及 65 项布局检查，专项业务测试覆盖停用 JS 时的 rupture、CSS / JS 缺失回退、无本地 404、分类过滤分页、文章锚点、三类项目选择及主题偏好迁移。发布清单记录生成文件的哈希与体积。[退出码](../local-runs.md#07e-13) · [发布清单](publication.json) · [双主题验收目录](../local-runs.md#07e-04)
 
 ## 07F 接口
 

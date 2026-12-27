@@ -115,22 +115,22 @@ Display / Heading / Reading / Instrument 四个角色需有可比较差异（可
 本卡 9 项阻断要求均通过，状态为 `COMPLETED`，原任务归档至 `tasks/completed_tasks/07E_GLASS_PAGE_UI_AND_OPTICAL_TYPOGRAPHY.md`。为 07F 留存五个真实场景的 `data-scene`、`data-optical-entry`、`data-scene-anchor` 和 `getGlassScene(root)` 光学/环境接口，07F 和 07G 保持待执行。
 
 [evidence]: ../../artifacts/07E/README.md
-[start]: ../../artifacts/runs/07E/start-20261207T175122709Z/baseline.json
-[worktree]: ../../artifacts/runs/07E/start-20261207T175122709Z/worktree.txt
+[start]: ../../artifacts/local-runs.md#07e-15
+[worktree]: ../../artifacts/local-runs.md#07e-16
 [verification]: ../../artifacts/07E/verification.json
 [publication]: ../../artifacts/07E/publication.json
-[run]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/results.txt
-[attempts]: ../../artifacts/runs/07E/
-[page-results]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/pages.json
-[nav]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/origin-navigation-retention.png
-[projection]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/origin-projection-shifted.png
+[run]: ../../artifacts/local-runs.md#07e-13
+[attempts]: ../../artifacts/local-runs.md#07e-01
+[page-results]: ../../artifacts/local-runs.md#07e-11
+[nav]: ../../artifacts/local-runs.md#07e-09
+[projection]: ../../artifacts/local-runs.md#07e-10
 [origin]: ../../artifacts/07E/screenshots/origin.png
-[field]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/field/scene.json
-[skill]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/observatory-local-focus.png
-[archive]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/archive-expanded-branch.png
-[exhibit]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/pages/exhibition-touch-inputflow.png
-[browser]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/browser.log
-[tests]: ../../artifacts/runs/07E/delivery-20261207T182339642Z/test.log
+[field]: ../../artifacts/local-runs.md#07e-03
+[skill]: ../../artifacts/local-runs.md#07e-08
+[archive]: ../../artifacts/local-runs.md#07e-06
+[exhibit]: ../../artifacts/local-runs.md#07e-07
+[browser]: ../../artifacts/local-runs.md#07e-02
+[tests]: ../../artifacts/local-runs.md#07e-14
 [desktop]: ../../artifacts/07E/screenshots/desktop.png
 [mobile]: ../../artifacts/07E/screenshots/mobile.png
 [art-off]: ../../artifacts/07E/screenshots/art-off.png

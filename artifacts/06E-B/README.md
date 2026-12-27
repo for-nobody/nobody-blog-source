@@ -2,7 +2,7 @@
 
 维护者预览后的首页修订已有独立实录，包含白色结构退场、前后遮挡与橙色主轴的证据。[当前首页修订审阅](home-revision/README.md)
 
-在本机正常打开页面即可观看入场。浏览器曾选过 glass 时，可在控制台执行 `nobodyLabTheme.set('rupture')`。若预览服务尚未运行，可在 `hexo-core/` 执行 `npm run server`。
+在本机正常打开页面即可观看入场。浏览器曾选过 glass 时，可在控制台执行 `nobodyLabTheme.set('rupture')`。若预览服务尚未运行，可在 `hexo-core/` 执行 `npm run server -- --port 4040`。
 
 | 页面 | 本机入口 |
 | --- | --- |
